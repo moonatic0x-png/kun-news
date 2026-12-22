@@ -8,8 +8,8 @@
         "ru": "×2,8"
       },
       "unit": {
-        "en": "the market price, paid with public money",
-        "ru": "к рыночной цене, за счёт бюджета"
+        "en": "the market price, auditors say",
+        "ru": "к рыночной цене, считают аудиторы"
       },
       "tint": "ember",
       "by": "Kursiv",
@@ -21,8 +21,8 @@
       },
       "url": "https://kz.kursiv.media/2026-12-22/dnlt-spk-tobol-kupila-aktsii-bayan-sulu-v-2-8-raza-dorozhe-rynka/",
       "title": {
-        "en": "The state bought into a sweet factory. It overpaid",
-        "ru": "Государство купило долю в конфетах. И переплатило"
+        "en": "Auditors: the state overpaid for a sweet factory stake",
+        "ru": "Аудиторы: государство переплатило за долю в конфетах"
       },
       "text": [
         {
@@ -30,8 +30,8 @@
           "ru": "Корпорация «Тобол», которой владеет акимат Костанайской области, потратила 4 млрд бюджетных тенге на акции «Баян Сулу». Аудиторы считают, что цена была в 2,8 раза выше рыночной."
         },
         {
-          "en": "It paid 1,250 tenge a share in 2024. This week one traded at 441.52. The auditors did not explain how they worked out the market price.",
-          "ru": "В 2024 году за бумагу отдали 1250 тенге, а на этой неделе она стоила 441,52. Как именно считали рыночную цену, аудиторы не пояснили."
+          "en": "The deal was in 2024, at 1,250 tenge a share: the price the company had set for investors on the stock exchange. The shares are rarely traded, and the auditors did not explain how they worked out the market price.",
+          "ru": "Сделка прошла в 2024 году по 1250 тенге за акцию: такую цену компания сама назначила для инвесторов на бирже. Торгуют этими бумагами редко, а как считали рыночную цену, аудиторы не пояснили."
         }
       ]
     },
@@ -325,12 +325,12 @@
       {
         "day": "2026-12-18",
         "head": {
-          "en": "Passengers are moved to old trains again",
-          "ru": "Пассажиров снова пересадили в старые вагоны"
+          "en": "Passengers are moved to other trains again",
+          "ru": "Пассажиров снова пересадили в другие вагоны"
         },
         "text": {
-          "en": "KTZ gives its official explanation for the swap.",
-          "ru": "КТЖ объясняет, почему пришлось менять составы."
+          "en": "KTZ says a diesel generator was unstable. The replacements are standard carriages built from 2014 to 2026.",
+          "ru": "В КТЖ говорят: нестабильно работал дизель-генератор. На замену дали обычные вагоны 2014–2026 годов."
         },
         "by": "Digital Business",
         "url": "https://digitalbusiness.kz/2026-12-18/ktzh-snova-prishlos-objyasnyatsya-iz-za-novih-vagonov-stadler/"
@@ -368,8 +368,8 @@
           "ru": "В КТЖ признали: подвели генераторы"
         },
         "text": {
-          "en": "It does not rule out modifying the carriages. Fuel test results are due on Wednesday or Thursday.",
-          "ru": "Вагоны, возможно, придётся дорабатывать. Результаты проверки топлива обещают в среду или четверг."
+          "en": "It may modify the carriages, but says complaints have dropped sharply and it is now 25–26 degrees inside. Fuel test results are due on Wednesday or Thursday.",
+          "ru": "Вагоны, возможно, доработают. Но жалоб, по словам КТЖ, стало намного меньше, а внутри теперь 25–26 градусов. Результаты проверки топлива ждут в среду или четверг."
         },
         "by": "NUR.KZ",
         "url": "https://www.nur.kz/society/2470930-zhaloby-kazahstancev-na-poezda-stadler-v-ktzh-rassmatrivayut-variant-s-dorabotkoy-konstrukcii-vagonov/"
