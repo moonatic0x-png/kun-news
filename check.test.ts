@@ -4,7 +4,12 @@ import { checkEdition, outletOk } from './schema.ts';
 import type { Edition } from './schema.ts';
 import { copied, numbersIn, pageText, review } from './check.ts';
 
-const good = (): Edition => JSON.parse(readFileSync(new URL('./edition.json', import.meta.url), 'utf8')) as Edition;
+const good = (): Edition => {
+  const e = JSON.parse(readFileSync(new URL('./edition.json', import.meta.url), 'utf8')) as Edition;
+  // Editions from before “More stories” have none; the tests need some.
+  e.more ??= e.places.slice(0, 4).map(({ by, url, lang, day, title }, i) => ({ topic: 'country', by, url: `${url}?${i}`, lang, day, title, line: title }));
+  return e;
+};
 let n = 0;
 const test = async (name: string, fn: () => void | Promise<void>): Promise<void> => {
   try {
@@ -29,6 +34,12 @@ await test('missing Russian is refused', () => assert.match(broken((e) => (e.bri
 await test('long headlines are refused', () => assert.match(broken((e) => (e.brief[1]!.title.en = 'x'.repeat(71))), /limit is 70/));
 await test('impossible dates are refused', () => assert.match(broken((e) => (e.edition = '2026-02-30')), /real date/));
 await test('repeated ids are refused', () => assert.match(broken((e) => (e.brief[1]!.id = e.brief[0]!.id)), /used twice/));
+await test('an edition without More stories still passes', () => assert.deepEqual(checkEdition({ ...good(), more: undefined }), []));
+await test('a short story needs a known topic and one line', () => {
+  assert.match(broken((e) => (e.more![0]!.topic = 'gossip' as never)), /more\[0\]\.topic/);
+  assert.match(broken((e) => (e.more![0]!.line.ru = '')), /more\[0\]\.line\.ru/);
+  assert.match(broken((e) => (e.more![0]!.url = 'https://example.com/')), /more\[0\]\.url/);
+});
 await test('a pin outside the country is refused', () => assert.match(broken((e) => (e.places[0]!.lon = 10)), /inside Kazakhstan/));
 await test('a timeline out of order is refused', () => assert.match(broken((e) => e.thread.steps.reverse()), /oldest to newest/));
 await test('only approved outlets can be linked', () => {
@@ -50,6 +61,7 @@ await test('a future date, a dead link and copying each block an edition', async
   const real = globalThis.fetch;
   const e = good();
   const url = e.brief[0]!.url;
+  e.more![0]!.url = e.brief[2]!.url;
   globalThis.fetch = (async (u: string) => {
     const body = u === e.brief[1]!.url ? e.brief[1]!.text[0]!.ru : 'x';
     return { url: u, ok: u !== url, status: u === url ? 404 : 200, text: async () => body } as Response;
@@ -60,6 +72,7 @@ await test('a future date, a dead link and copying each block an edition', async
     assert.match(all, /in the future/);
     assert.match(all, /Dead link/);
     assert.match(all, /word for word/);
+    assert.match(all, /already in this edition/);
     assert.ok(r.look.some((l) => /could not find/.test(l)));
     assert.match(r.report, /^## Not ready/);
   } finally {

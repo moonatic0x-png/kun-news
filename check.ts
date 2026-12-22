@@ -74,6 +74,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
   // Every passage, with the page it came from.
   const parts: { name: string; url: string; lang: string; texts: Text[] }[] = [
     ...[...ed.brief, ...ed.places].map((s: Story) => ({ name: s.title.en, url: s.url, lang: s.lang, texts: [s.title, ...s.text, ...('fig' in s ? [(s as Edition['brief'][number]).fig] : [])] })),
+    ...(ed.more ?? []).map((m) => ({ name: m.title.en, url: m.url, lang: m.lang, texts: [m.title, m.line] })),
     ...ed.thread.steps.map((s) => ({ name: s.head.en, url: s.url, lang: 'ru', texts: [s.head, s.text] })),
     ...ed.many.takes.map((k) => ({ name: k.angle.en, url: k.url, lang: 'ru', texts: [k.angle] })),
   ];
@@ -114,8 +115,15 @@ export async function review(x: unknown, previous: Edition | null, today: string
   wide('The developing story', [ed.thread.title, ed.thread.sub], ed.thread.steps.map((s) => s.url));
   wide('One story, many outlets', [ed.many.title, ed.many.sub], ed.many.takes.map((k) => k.url));
   if (previous && previous.edition !== ed.edition) {
-    const old = new Set(previous.brief.map((b) => b.url));
-    for (const b of ed.brief) if (old.has(b.url)) look.push(`“${safe(b.title.en)}” was already in the last edition.`);
+    const old = new Set([...previous.brief, ...(previous.more ?? [])].map((b) => b.url));
+    for (const b of [...ed.brief, ...(ed.more ?? [])]) if (old.has(b.url)) look.push(`“${safe(b.title.en)}” was already in the last edition.`);
+  }
+
+  // The same article told twice in one edition reads like padding.
+  const seen = new Set<string>();
+  for (const s of [...ed.brief, ...(ed.more ?? []), ...ed.places]) {
+    if (seen.has(s.url)) fix.push(`“${safe(s.title.en)}” uses an article that is already in this edition.`);
+    seen.add(s.url);
   }
 
   const item = (s: Story): string => `**${safe(s.title.ru)}**\n${s.text.map((t) => safe(t.ru)).join(' ')}\n_${safe(s.title.en)}_\n[${safe(s.by)}](${s.url}), ${s.day}\n`;
@@ -124,6 +132,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
     fix.length ? `### Must fix\n${fix.map((f) => `- ${f}`).join('\n')}` : '',
     look.length ? `### Please look at\n${look.map((f) => `- ${f}`).join('\n')}` : '',
     `### The Brief\n${ed.brief.map((b) => `${safe(b.fig.ru)} ${safe(b.unit.ru)}\n${item(b)}`).join('\n')}`,
+    ed.more ? `### More stories\n${ed.more.map((m) => `- **${safe(m.title.ru)}** ${safe(m.line.ru)} _${safe(m.title.en)}_ [${safe(m.by)}](${m.url})`).join('\n')}` : '',
     `### ${safe(ed.number.title.ru)}\n${safe(ed.number.sub.ru)}`,
     `### ${safe(ed.thread.title.ru)}\n${ed.thread.steps.map((s) => `- ${s.day}: **${safe(s.head.ru)}** ${safe(s.text.ru)} [${safe(s.by)}](${s.url})`).join('\n')}`,
     `### ${safe(ed.many.title.ru)}\n${safe(ed.many.sub.ru)}\n${ed.many.takes.map((k) => `- ${k.t} [${safe(k.by)}](${k.url}): ${safe(k.angle.ru)}`).join('\n')}`,

@@ -30,6 +30,13 @@ export interface BriefStory extends Story {
   unit: Text;
   tint: (typeof TINTS)[number];
 }
+export const TOPICS = ['country', 'money', 'tech', 'world', 'culture', 'sport'] as const;
+/** A short item under The Brief: a headline, one sentence and the link. */
+export interface MoreStory extends Credit {
+  topic: (typeof TOPICS)[number];
+  title: Text;
+  line: Text;
+}
 export interface PlaceStory extends Story {
   at: Text;
   lon: number;
@@ -38,6 +45,8 @@ export interface PlaceStory extends Story {
 export interface Edition {
   edition: string;
   brief: BriefStory[];
+  /** Optional, so that editions from before this part existed still pass. */
+  more?: MoreStory[];
   number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[] };
   thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[] };
   many: { title: Text; sub: Text; day: string; takes: { t: string; by: string; m: string; angle: Text; url: string }[] };
@@ -94,10 +103,8 @@ export function checkEdition(x: unknown): string[] {
     if (!Array.isArray(v) || v.length < min || v.length > max) return void bad.push(`${at}: needs ${min} to ${max} items`);
     v.forEach((o, i) => (isObj(o) ? each(o, `${at}[${i}]`) : bad.push(`${at}[${i}]: is not an item`)));
   };
-  const story = (o: Obj, at: string): void => {
+  const credit = (o: Obj, at: string): void => {
     text(o.title, `${at}.title`, 70);
-    if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
-    else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
     str(o.by, `${at}.by`, 30);
     url(o.url, `${at}.url`);
     day(o.day, `${at}.day`);
@@ -105,11 +112,16 @@ export function checkEdition(x: unknown): string[] {
     if (o.via !== undefined) text(o.via, `${at}.via`, 90);
     if (o.cc !== undefined && typeof o.cc !== 'boolean') bad.push(`${at}.cc: must be true or left out`);
   };
+  const story = (o: Obj, at: string): void => {
+    if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
+    else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
+    credit(o, at);
+  };
 
   if (!isObj(x)) return ['the edition is not readable'];
   day(x.edition, 'edition');
   const ids = new Set<unknown>();
-  list(x.brief, 'brief', 4, 7, (o, at) => {
+  list(x.brief, 'brief', 4, 12, (o, at) => {
     str(o.id, `${at}.id`, 30);
     if (ids.has(o.id)) bad.push(`${at}.id: is used twice`);
     ids.add(o.id);
@@ -118,6 +130,13 @@ export function checkEdition(x: unknown): string[] {
     if (!TINTS.includes(o.tint as never)) bad.push(`${at}.tint: must be one of ${TINTS.join(', ')}`);
     story(o, at);
   });
+  if (x.more !== undefined) {
+    list(x.more, 'more', 4, 16, (o, at) => {
+      if (!TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
+      text(o.line, `${at}.line`, 200);
+      credit(o, at);
+    });
+  }
   if (!isObj(x.number)) bad.push('number: is missing');
   else {
     const n = x.number;

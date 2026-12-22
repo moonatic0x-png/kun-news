@@ -32,12 +32,13 @@ The reader should want to tell someone about at least three of these stories.
 
 - **Look for:** money that went missing, power held to account, strange technology, things that touch daily life, records, science, culture, sport, one story from the wider world.
 - **Skip:** ministry visits, meetings, routine statistics, snow clearing, press releases with no news in them.
-- **Mix:** no more than two stories on one subject and no more than two from one outlet in The Brief. End it on something light or beautiful.
+- **Mix:** no more than two stories on one subject and no more than three from one outlet in The Brief. `more` should cover at least five of its six topics, and no outlet should have more than four stories there. End it on something light or beautiful.
 - Don't repeat a story from `previous.json` unless something new happened.
 
 | Part | What goes in it |
 |---|---|
-| `brief` | 6 stories, each led by one striking figure from the article |
+| `brief` | 10 stories, each led by one striking figure from the article. On a thin day 8 good ones beat 10 padded ones |
+| `more` | 12 short stories that are not in The Brief or `places`: a headline, one sentence and the link. Put the most interesting first. `topic` is `country`, `money`, `tech`, `world`, `culture` or `sport` |
 | `number` | One figure with a history, at least 4 points. Keep the previous one if there is no better one, but check that it is still current |
 | `thread` | A story that has developed over days. Continue the previous one if it moved; otherwise pick a new one |
 | `many` | One event covered by at least 3 outlets, with the time shown on each outlet's page |
@@ -47,7 +48,7 @@ The reader should want to tell someone about at least three of these stories.
 
 - Bold headline, honest story. The headline may tease, but the article must fully support it.
 - Write `ru` and `en` separately, each as a native speaker would. Don't translate word for word. Leave `kk` out for now.
-- Short sentences, plain words, no officialese. Two short paragraphs for each story.
+- Short sentences, plain words, no officialese. Two short paragraphs for each story in `brief` and `places`; exactly one sentence in `more`. Open and read the article for `more` too.
 - Use your own words and your own order. Never carry over a sentence, and don't quote.
 - Every figure, name and date must be in the article you link to.
 - Say who claims what: "auditors say", "the company denies". A suspect is not guilty, and a case is not a conviction.

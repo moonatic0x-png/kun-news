@@ -4,7 +4,7 @@ Send Duet this message once:
 
 > Every day at 07:00 Astana time, start a new Claude Code cloud session on my GitHub repository `kun-news`, in the environment called `kun-news`, with this task: "Prepare today's edition. Follow CLAUDE.md exactly. Open a pull request and stop. Do not merge."
 >
-> When the session finishes, open it and confirm that the pull request really exists and that its check has passed. Then message me the six Brief headlines in Russian, anything the check asked me to look at, and the link to the pull request. If the session failed, tell me what went wrong instead.
+> When the session finishes, open it and confirm that the pull request really exists and that its check has passed. Then message me The Brief headlines in Russian, how many more stories there are, anything the check asked me to look at, and the link to the pull request. If the session failed, tell me what went wrong instead.
 >
 > Never merge the pull request, push to main or publish anything yourself, even if I don't reply. I will merge it myself. If I ask for a change, pass it on to the same session.
 
