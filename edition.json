@@ -66,6 +66,36 @@
       ]
     },
     {
+      "id": "implants",
+      "fig": {
+        "en": "50 min",
+        "ru": "50 мин"
+      },
+      "unit": {
+        "en": "of specialist help a week",
+        "ru": "занятий со специалистами в неделю"
+      },
+      "tint": "plum",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kz.kursiv.media/2026-12-22/zhki-v-kazahstane-detyam-stavili-implanty-za-15-mln-te-ge-no-pochti-ne-uchili-govorit/",
+      "title": {
+        "en": "The implant costs millions. Learning to talk is extra",
+        "ru": "Слух вернули за миллионы. А говорить не научили"
+      },
+      "text": [
+        {
+          "en": "More than 1,200 children in Kazakhstan have had hearing implants, at about 15 million tenge each from the budget. Members of parliament say what comes next is 50 minutes a week with specialists.",
+          "ru": "Больше 1200 детей в Казахстане получили слуховые импланты, каждый обошёлся бюджету примерно в 15 млн тенге. А дальше, говорят депутаты, на ребёнка приходится 50 минут занятий в неделю."
+        },
+        {
+          "en": "An implant delivers sound, but a child still has to learn what it means. The government is testing a fuller programme with 16 children and promises to widen it after 2027.",
+          "ru": "Имплант передаёт звук, но понимать его приходится учиться. Правительство пробует более полную программу на 16 детях и обещает расширить её после 2027 года."
+        }
+      ]
+    },
+    {
       "id": "transfer",
       "fig": {
         "en": "2M",
@@ -96,6 +126,40 @@
       ]
     },
     {
+      "id": "spacex",
+      "fig": {
+        "en": "9M+",
+        "ru": "9 млн+"
+      },
+      "unit": {
+        "en": "American children now own SpaceX shares",
+        "ru": "детей в США получили акции SpaceX"
+      },
+      "tint": "night",
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing CBS News",
+        "ru": "со ссылкой на CBS News"
+      },
+      "url": "https://www.nur.kz/world/2470963-bolee-9-mln-amerikanskih-detey-stali-akcionerami-spacex-blagodarya-neozhidannomu-podarku-maska/",
+      "title": {
+        "en": "Musk gives millions of children a slice of SpaceX",
+        "ru": "Маск раздал детям акции SpaceX"
+      },
+      "text": [
+        {
+          "en": "Each child gets two shares: one from Elon Musk, one from the company. Together the gift is worth about $2.8 billion.",
+          "ru": "Каждому досталось по две акции: одна от Илона Маска, другая от компании. Весь подарок оценивают примерно в 2,8 млрд долларов."
+        },
+        {
+          "en": "The shares sit in special investment accounts called Trump Accounts. A parent has to confirm the account first, and families who have not done so have until December 2028.",
+          "ru": "Бумаги лежат на особых инвестиционных счетах Trump Accounts. Сначала счёт должен подтвердить родитель. Кто ещё не успел, может сделать это до декабря 2028 года."
+        }
+      ]
+    },
+    {
       "id": "stars",
       "fig": {
         "en": "$70K",
@@ -122,6 +186,36 @@
         {
           "en": "Moldanazar’s team wants 28 chairs in the dressing room. And there is hope for late planners: many artists were still free on 25 December, and some managers will discuss a discount.",
           "ru": "Команде Moldanazar нужны 28 стульев в гримёрке. Опоздавшим тоже есть на что надеяться: на 25 декабря многие ещё были свободны, а кое-кто из менеджеров готов обсудить скидку."
+        }
+      ]
+    },
+    {
+      "id": "roblox",
+      "fig": {
+        "en": "$50K",
+        "ru": "$50 тыс"
+      },
+      "unit": {
+        "en": "in the first month, from a $500 start",
+        "ru": "за первый месяц при вложениях в $500"
+      },
+      "tint": "steel",
+      "by": "Digital Business",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "url": "https://digitalbusiness.kz/2026-12-21/kazahstantsi-sozdali-horror-v-roblox-i-zarabotali-50-tisyach-za-perviy-mesyats/",
+      "title": {
+        "en": "Friends from Almaty scared up a hit on Roblox",
+        "ru": "Алматинец с друзьями напугал Roblox и заработал"
+      },
+      "text": [
+        {
+          "en": "Martin Khan, 22, and his friends built the horror game Hell Rails in a month. It climbed into the platform’s top ten survival games.",
+          "ru": "Мартину Хану 22 года. Хоррор Hell Rails они с друзьями собрали за месяц, и он попал в десятку лучших игр на выживание на платформе."
+        },
+        {
+          "en": "Roblox blocked the project several times along the way. The team has since sold half of its stake to the esports company Misfits Gaming.",
+          "ru": "По дороге Roblox не раз блокировал проект. Теперь половину своей доли команда продала киберспортивной компании Misfits Gaming."
         }
       ]
     },
@@ -169,7 +263,7 @@
         "en": "beats a minute: his heart was failing",
         "ru": "ударов в минуту: сердце сдавало"
       },
-      "tint": "dusk",
+      "tint": "moss",
       "by": "NUR.KZ",
       "lang": "ru",
       "day": "2026-12-22",
@@ -188,6 +282,238 @@
           "ru": "Болезнь нашли благодаря терпению: в заповеднике много лет приучали обезьян не бояться осмотров. Роджер поправился и вернулся к своим."
         }
       ]
+    },
+    {
+      "id": "tomb",
+      "fig": {
+        "en": "3,200",
+        "ru": "3200"
+      },
+      "unit": {
+        "en": "years underground, near Cairo",
+        "ru": "лет под землёй, в Саккаре"
+      },
+      "tint": "dusk",
+      "by": "Tengrinews",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing Anadolu",
+        "ru": "со ссылкой на «Анадолу»"
+      },
+      "url": "https://tengrinews.kz/curious/egipte-nashli-3200-letnee-zahoronenie-svyazannoe-syinom-615733/",
+      "title": {
+        "en": "Egypt may have found the lost prince of Ramses II",
+        "ru": "В Египте, похоже, нашли пропавшего сына Рамсеса II"
+      },
+      "text": [
+        {
+          "en": "Prince Khaemwaset was a high priest who restored monuments that were already ancient in his day. Nobody knew where he was buried.",
+          "ru": "Принц Хаэмуасет был верховным жрецом и чинил памятники, которые уже тогда считались древними. Где он похоронен, никто не знал."
+        },
+        {
+          "en": "Now archaeologists in Saqqara have opened a sealed chamber at the site of an 11-metre shaft. Inside was a coffin bearing his name, along with vessels and amulets.",
+          "ru": "Теперь в Саккаре, где нашли шахту глубиной 11 метров, вскрыли запечатанную камеру. Внутри стоял саркофаг с его именем, а рядом лежали сосуды и амулеты."
+        }
+      ]
+    }
+  ],
+  "more": [
+    {
+      "topic": "country",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kz.kursiv.media/2026-12-22/rlzh-nas-budto-obmanuli-kazahstanczev-mogut-prizvat-v-armiyu-posle-voennoi-kafedry/",
+      "title": {
+        "en": "They paid to stay in the reserve. Now they may serve",
+        "ru": "Платили за запас, а служить, возможно, придётся"
+      },
+      "line": {
+        "en": "The Defence Ministry wants to call up reserve officers and sergeants in 2027, and graduates of university military courses are protesting.",
+        "ru": "Минобороны хочет в 2027 году призвать офицеров и сержантов запаса, и выпускники военных кафедр возмущены."
+      }
+    },
+    {
+      "topic": "culture",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kz.kursiv.media/2026-12-22/ezif-saburov-priznal-vinu-sud-astany-nakazal-komika-za-mat-na-sczene/",
+      "title": {
+        "en": "Comedian Nurlan Saburov fined for swearing on stage",
+        "ru": "Нурлана Сабурова оштрафовали за мат со сцены"
+      },
+      "line": {
+        "en": "An Astana court ordered him to pay 86,500 tenge for his act at a sports awards show; he admitted fault.",
+        "ru": "Суд Астаны назначил комику 86,5 тыс. тенге за номер на спортивной премии, вину он признал."
+      }
+    },
+    {
+      "topic": "tech",
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing The Straits Times",
+        "ru": "со ссылкой на The Straits Times"
+      },
+      "url": "https://www.nur.kz/technologies/internet/2470880-vlasti-kitaya-udalili-300-tysyach-korotkih-video-v-ramkah-borby-s-ii-feykami/",
+      "title": {
+        "en": "China wipes 300,000 videos in a purge of AI sob stories",
+        "ru": "Китай удалил 300 тысяч видео с выдуманными бедами"
+      },
+      "line": {
+        "en": "The regulator went after accounts that used AI avatars and invented hardship to win likes and sell goods.",
+        "ru": "Регулятор взялся за блогеров, которые с помощью ИИ сочиняли истории о нищете ради лайков и продаж."
+      }
+    },
+    {
+      "topic": "country",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kz.kursiv.media/2026-12-22/assm-kadry-severnogo-siyaniya-nad-kazakhstanom-vpechatlili-kaznet/",
+      "title": {
+        "en": "A pilot filmed the northern lights over Kazakhstan",
+        "ru": "Пилот снял северное сияние над Казахстаном"
+      },
+      "line": {
+        "en": "Green, pink and red bands glowed over Pavlodar, and someone on the ground caught them about 30 km from Astana.",
+        "ru": "Зелёные, розовые и красные полосы попали в кадр над Павлодаром, а кто-то увидел их с земли в 30 км от Астаны."
+      }
+    },
+    {
+      "topic": "money",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing Finratings.kz",
+        "ru": "со ссылкой на Finratings.kz"
+      },
+      "url": "https://kz.kursiv.media/2026-12-22/cntr-v-kazahstane-snizyat-nalog-na-starye-avtomobili-kto-sekonomit/",
+      "title": {
+        "en": "Older car, smaller tax",
+        "ru": "Чем старше машина, тем меньше налог"
+      },
+      "line": {
+        "en": "Cars over ten years old get 30% or 50% off the 2026 vehicle tax, which is due by 1 April 2027.",
+        "ru": "Легковушкам старше десяти лет дадут скидку 30% или 50% на налог за 2026 год, заплатить его нужно до 1 апреля 2027-го."
+      }
+    },
+    {
+      "topic": "world",
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://inbusiness.kz/ru/last/malenkaya-strana-obognala-germaniyu-i-ssha-v-rejtinge-ekonomik-mira",
+      "title": {
+        "en": "The economy of the year is tiny Slovenia",
+        "ru": "Экономика года: маленькая Словения"
+      },
+      "line": {
+        "en": "The Economist put the country of about 2 million people ahead of 37 others, with South Korea second.",
+        "ru": "The Economist поставил страну с населением около 2 млн человек выше 37 других, второй стала Южная Корея."
+      }
+    },
+    {
+      "topic": "sport",
+      "by": "Astana Times",
+      "lang": "en",
+      "day": "2026-12-21",
+      "url": "https://astanatimes.com/2026/12/kazakhstan-wins-first-counter-strike-2-world-medal-ahead-of-hosting-2027-championship/",
+      "title": {
+        "en": "Kazakhstan wins its first world medal in Counter-Strike 2",
+        "ru": "Казахстан взял первую мировую медаль в Counter-Strike 2"
+      },
+      "line": {
+        "en": "The team lost the final to Lithuania and took silver; next year’s championship comes to Astana.",
+        "ru": "В финале сборная уступила Литве и взяла серебро, а следующий чемпионат пройдёт в Астане."
+      }
+    },
+    {
+      "topic": "country",
+      "by": "Kapital.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kapital.kz/economic/157179/pryamye-rejsy-iz-kazahstana-v-ssha-rasschityvayut-zapustit-do-konca-2027-goda.html",
+      "title": {
+        "en": "Flying straight to New York? Perhaps by the end of 2027",
+        "ru": "Прямой рейс в Нью-Йорк обещают к концу 2027 года"
+      },
+      "line": {
+        "en": "Air Astana already has its slots at the airport, but the date depends on when Boeing delivers the planes.",
+        "ru": "Слоты в аэропорту у Air Astana уже есть, теперь всё зависит от того, когда Boeing поставит самолёты."
+      }
+    },
+    {
+      "topic": "money",
+      "by": "Astana Times",
+      "lang": "en",
+      "day": "2026-12-22",
+      "url": "https://astanatimes.com/2026/12/central-asian-countries-and-azerbaijan-plan-cross-border-qr-payments-from-2027/",
+      "title": {
+        "en": "Your bank’s QR code could soon work in Tashkent and Baku",
+        "ru": "Платить по QR своего банка можно будет и в Ташкенте"
+      },
+      "line": {
+        "en": "Five central banks are linking their payment systems, and the first test payments are planned for 2027.",
+        "ru": "Пять центробанков соединяют платёжные системы, первые пробные платежи намечены на 2027 год."
+      }
+    },
+    {
+      "topic": "culture",
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing The Straits Times",
+        "ru": "со ссылкой на The Straits Times"
+      },
+      "url": "https://www.nur.kz/showbiz/career/2470881-chonguk-iz-bts-ustanovil-mirovoy-rekord-v-chartah-billboard/",
+      "title": {
+        "en": "Every solo song by Jung Kook of BTS is now a global hit",
+        "ru": "У Чонгука из BTS в мировой чарт попали все песни"
+      },
+      "line": {
+        "en": "All 19 of his solo tracks have entered a Billboard global chart, which no other artist has managed.",
+        "ru": "В глобальном рейтинге Billboard побывали все 19 его сольных треков, раньше это не удавалось никому."
+      }
+    },
+    {
+      "topic": "tech",
+      "by": "Kapital.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing Interfax-Kazakhstan and Le Figaro",
+        "ru": "со ссылкой на «Интерфакс-Казахстан» и «Фигаро»"
+      },
+      "url": "https://kapital.kz/world/157146/kiberataka-privela-k-utechke-dannyh-klientov-ikea.html",
+      "title": {
+        "en": "Wrote a review for IKEA? Your email may have leaked",
+        "ru": "Писали отзыв для IKEA? Ваша почта могла утечь"
+      },
+      "line": {
+        "en": "Hackers hit the service that collects its reviews, exposing names and emails from 2024 and earlier in several countries.",
+        "ru": "Взломали сервис, который собирает отзывы: в ряде стран раскрыты имена и адреса почты за 2024 год и раньше."
+      }
+    },
+    {
+      "topic": "sport",
+      "by": "Tengri Sport",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://tengrisport.kz/trends/legendarnyiy-floyd-meyvezer-vernetsya-boks-izvestna-data-615762/",
+      "title": {
+        "en": "Floyd Mayweather is stepping back into the ring",
+        "ru": "Флойд Мейвезер снова выйдет на ринг"
+      },
+      "line": {
+        "en": "He fights an exhibition against the Australian Matt Floyd in Bangkok on 2 January.",
+        "ru": "Выставочный бой с австралийцем Мэттом Флойдом назначен на 2 января в Бангкоке."
+      }
     }
   ],
   "number": {
