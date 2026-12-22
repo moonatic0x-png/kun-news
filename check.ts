@@ -9,7 +9,18 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { checkEdition, outletOk } from './schema.ts';
-import type { Edition, Story, Text } from './schema.ts';
+import type { Edition, Full, Story, Text } from './schema.ts';
+
+/** Everything a full article states as fact, and everything it says in its own words. */
+function fullTexts(f: Full): { facts: Text[]; all: Text[] } {
+  const facts = f.blocks.flatMap((b): Text[] => {
+    if (b.k === 'p') return [b.text];
+    if (b.k === 'chart') return [b.title, ...b.points.flatMap((p) => [p.at, p.say, { en: String(p.v), ru: String(p.v) }])];
+    if (b.k === 'compare') return [b.title, b.from.fig, b.from.line, b.to.fig, b.to.line];
+    return [b.title];
+  });
+  return { facts, all: [...facts, ...(f.terms ?? []).map((t) => t.means)] };
+}
 
 /** The readable text of a page. */
 export function pageText(html: string): string {
@@ -78,7 +89,8 @@ export async function review(x: unknown, previous: Edition | null, today: string
     ...ed.thread.steps.map((s) => ({ name: s.head.en, url: s.url, lang: 'ru', texts: [s.head, s.text] })),
     ...ed.many.takes.map((k) => ({ name: k.angle.en, url: k.url, lang: 'ru', texts: [k.angle] })),
   ];
-  const urls = [...new Set([...parts.map((p) => p.url), ...ed.number.sources.map((s) => s.url)])];
+  const long = [...ed.brief, ...ed.places].filter((s): s is typeof s & { full: Full } => s.full !== undefined);
+  const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
   // A few at a time, to be polite to the outlets.
   const queue = [...urls];
@@ -111,6 +123,19 @@ export async function review(x: unknown, previous: Edition | null, today: string
     const miss = [...new Set(texts.flatMap((t) => [...numbersIn(t.ru)]))].filter((n) => Number(n) > 9 && !have.has(n));
     if (miss.length) look.push(`${name}: could not find ${miss.join(', ')} in its sources. Check by eye.`);
   };
+  for (const s of long) {
+    const { facts, all } = fullTexts(s.full);
+    const from = s.full.sources.map((x) => x.url);
+    wide(`The full article “${safe(s.title.en)}”`, facts, from);
+    for (const u of from) {
+      const page = pages.get(u)!;
+      if (!page.ok) continue;
+      for (const t of all) for (const l of [t.en, t.ru, t.kk ?? '']) {
+        const run = copied(l, page.text);
+        if (run) fix.push(`The full article “${safe(s.title.en)}” repeats a source word for word: “${safe(run)}”`);
+      }
+    }
+  }
   wide('The number', [ed.number.title, ed.number.sub, { en: '', ru: ed.number.points.map((p) => String(p.v)).join(' ; ') }], ed.number.sources.map((s) => s.url));
   wide('The developing story', [ed.thread.title, ed.thread.sub], ed.thread.steps.map((s) => s.url));
   wide('One story, many outlets', [ed.many.title, ed.many.sub], ed.many.takes.map((k) => k.url));
@@ -127,11 +152,23 @@ export async function review(x: unknown, previous: Edition | null, today: string
   }
 
   const item = (s: Story): string => `**${safe(s.title.ru)}**\n${s.text.map((t) => safe(t.ru)).join(' ')}\n_${safe(s.title.en)}_\n[${safe(s.by)}](${s.url}), ${s.day}\n`;
+  const article = (s: (typeof long)[number]): string => {
+    const lines = s.full.blocks.map((b) => {
+      if (b.k === 'p') return safe(b.text.ru);
+      const head = `**[${b.k}] ${safe(b.title.ru)}**`;
+      if (b.k === 'chart') return `${head}\n${b.points.map((p) => `- ${safe(p.at.ru)}: ${p.v} ${safe(b.unit.ru)}. ${safe(p.say.ru)}`).join('\n')}`;
+      if (b.k === 'compare') return `${head}\n${[b.from, b.to].map((x) => `- ${safe(x.tag.ru)}: ${safe(x.fig.ru)} ${safe(x.line.ru)}`).join('\n')}`;
+      return `${head}\n${safe(b.src.ru)}`;
+    });
+    const terms = (s.full.terms ?? []).map((t) => `- _${safe(t.word.ru)}_: ${safe(t.means.ru)}`).join('\n');
+    return [`#### ${safe(s.title.ru)}`, ...lines, terms, s.full.sources.map((x) => `[${safe(x.by)}](${x.url})`).join(', ')].filter(Boolean).join('\n\n');
+  };
   const report = [
     `## ${fix.length ? 'Not ready' : 'Ready for you to read'}: edition of ${ed.edition}`,
     fix.length ? `### Must fix\n${fix.map((f) => `- ${f}`).join('\n')}` : '',
     look.length ? `### Please look at\n${look.map((f) => `- ${f}`).join('\n')}` : '',
     `### The Brief\n${ed.brief.map((b) => `${safe(b.fig.ru)} ${safe(b.unit.ru)}\n${item(b)}`).join('\n')}`,
+    long.length ? `### Full articles\n${long.map(article).join('\n\n')}` : '',
     ed.more ? `### More stories\n${ed.more.map((m) => `- **${safe(m.title.ru)}** ${safe(m.line.ru)} _${safe(m.title.en)}_ [${safe(m.by)}](${m.url})`).join('\n')}` : '',
     `### ${safe(ed.number.title.ru)}\n${safe(ed.number.sub.ru)}`,
     `### ${safe(ed.thread.title.ru)}\n${ed.thread.steps.map((s) => `- ${s.day}: **${safe(s.head.ru)}** ${safe(s.text.ru)} [${safe(s.by)}](${s.url})`).join('\n')}`,

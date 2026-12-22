@@ -44,6 +44,25 @@ The reader should want to tell someone about at least three of these stories.
 | `many` | One event covered by at least 3 outlets, with the time shown on each outlet's page |
 | `places` | 6 or 7 stories from different parts of the country, with the longitude and latitude of the place |
 
+## Full articles
+
+Give 3 of the Brief stories a `full` article, the ones where a reader would ask "wait, how?". Skip this for a story you can't take further than its short version.
+
+- **Sources:** use at least two pages, such as another outlet, an earlier article or the official release, and list them all in `full.sources`. Read each one. With a single source you would only be rewording someone else's work.
+- **Length:** 200 to 350 words in the `p` blocks. Don't repeat the short version; add what led to this, what the other side says and what is still unknown.
+- **Depth:** `d` says who sees a block. The `d: 0` blocks alone must read as a complete 30-second story. `d: 1` adds the explanation, `d: 2` the detail.
+- **Terms:** 1 to 3 words a reader may not know, explained in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
+
+Use 1 or 2 widgets, only where they explain something the text can't:
+
+| `k` | Use it for | Take care |
+|---|---|---|
+| `chart` | 2 to 8 amounts of the same kind, with a line about each | Every value must be in a source. Never mix units |
+| `compare` | One amount before and after a change | `v` holds the real amounts, since the circles are drawn to scale |
+| `calc` | Letting the reader try their own number | Only plain arithmetic on facts from the sources. Put the formula and its limits in `src`. Never for health, tax owed or investment advice |
+
+If no widget fits, leave the story without a `full` article. A chart for decoration is worse than none.
+
 ## Writing
 
 - Bold headline, honest story. The headline may tease, but the article must fully support it.
