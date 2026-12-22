@@ -3528,8 +3528,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "en": "The gains have been measured too. In one experiment people with ChatGPT spent 40% less time on writing; in another study a support team solved 15% more queries an hour. Beginners gained most.",
-              "ru": "Польза тоже измерена. В одном опыте люди с ChatGPT тратили на тексты на 40% меньше времени, в другом служба поддержки решала на 15% больше вопросов в час. Больше всех выигрывали новички."
+              "en": "The gains have been measured too. In one experiment people with ChatGPT spent 40% less time on writing; in another study a support team solved 15% more queries an hour. In that support work, beginners gained most.",
+              "ru": "Польза тоже измерена. В одном опыте люди с ChatGPT тратили на тексты на 40% меньше времени, в другом служба поддержки решала на 15% больше вопросов в час. Там, в поддержке, больше всех выиграли новички."
             }
           },
           {
@@ -3554,8 +3554,8 @@
                   "ru": "Зарплатные данные США"
                 },
                 "says": {
-                  "en": "In the jobs AI can do most of, there were roughly 11% fewer workers aged 22 to 25 by June 2026 than in late 2022. The figures come from clients of one payroll company.",
-                  "ru": "В профессиях, где ИИ умеет больше всего, работников 22–25 лет к июню 2026 года стало примерно на 11% меньше, чем в конце 2022-го. Это клиенты одной компании, которая считает зарплаты."
+                  "en": "Among people aged 22 to 25, employment in the jobs most open to AI fell 19% behind the less open ones from late 2022 to mid-2026. The figures come from clients of one payroll company.",
+                  "ru": "У 22–25-летних занятость в профессиях, самых открытых для ИИ, с конца 2022 до середины 2026 года отстала от менее открытых на 19%. Это клиенты одной компании, которая считает зарплаты."
                 }
               },
               {
@@ -3564,8 +3564,8 @@
                   "ru": "Госопрос в США"
                 },
                 "says": {
-                  "en": "The shift among the young shows up here too, but at about half the size. These data cannot show whether AI is to blame.",
-                  "ru": "Сдвиг у молодых виден и здесь, но он примерно вдвое слабее. Виноват ли ИИ, эти данные показать не могут."
+                  "en": "The same yardstick gives a gap of 9.2%, about half as big. The estimate is rough: anywhere from 1.4% to 16.9%. These data cannot show whether AI is to blame.",
+                  "ru": "Та же мерка даёт отставание в 9,2%, примерно вдвое меньше. Оценка неточная: от 1,4 до 16,9%. Виноват ли ИИ, эти данные показать не могут."
                 }
               },
               {
@@ -3596,8 +3596,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "en": "All three need care. Another preprint points out that similar dips among the young followed earlier downturns, with no AI around. And this is the US and Denmark; these papers have no figures for Kazakhstan.",
-              "ru": "Осторожность нужна со всеми тремя. Другой препринт напоминает: похожие провалы у молодых бывали и после прежних кризисов, без всякого ИИ. К тому же речь о США и Дании. Данных по Казахстану в этих работах нет."
+              "en": "All three need care. The Danish study, The Conversation notes, has yet to be published. Another preprint points out that similar dips among the young followed earlier downturns, with no AI around. And this is the US and Denmark; these papers have no figures for Kazakhstan.",
+              "ru": "Осторожность нужна со всеми тремя. Датская работа, по словам The Conversation, ещё не опубликована. Другой препринт напоминает: похожие провалы у молодых бывали и после прежних кризисов, без всякого ИИ. К тому же речь о США и Дании. Данных по Казахстану в этих работах нет."
             }
           },
           {
