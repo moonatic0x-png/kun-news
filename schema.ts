@@ -28,7 +28,21 @@ export type Block =
   /** Two amounts of the same thing, drawn to scale, with a divider to drag between them. */
   | { k: 'compare'; d: Depth; title: Text; from: Side; to: Side; src: Text }
   /** A slider and what it leads to: input × mul + add, rounded up to a whole number when `up` is set. */
-  | { k: 'calc'; d: Depth; title: Text; ask: Text; unit: Text; min: number; max: number; step: number; start: number; outs: { label: Text; unit: Text; mul: number; add?: number; up?: boolean; digits: number }[]; src: Text };
+  | { k: 'calc'; d: Depth; title: Text; ask: Text; unit: Text; min: number; max: number; step: number; start: number; outs: { label: Text; unit: Text; mul: number; add?: number; up?: boolean; digits: number }[]; src: Text }
+  /** The reader guesses a number on a slider, then sees the real one. */
+  | { k: 'guess'; d: Depth; title: Text; ask: Text; unit?: Text; min: number; max: number; step: number; digits: number; answer: number; reveal: Text; src: Text }
+  /** A big number as a crowd of dots. Groups add up: the first is lit alone, the next joins it. */
+  | { k: 'dots'; d: Depth; title: Text; each: Text; groups: { fig: Text; label: Text; n: number }[]; src: Text }
+  /** What each side says, with equal room for both. */
+  | { k: 'sides'; d: Depth; title: Text; sides: { who: Text; says: Text }[]; src: Text }
+  /** A journey, one tap at a time. `done` is true only for what has already happened. */
+  | { k: 'steps'; d: Depth; title: Text; steps: { head: Text; text: Text; done: boolean }[]; src: Text }
+  /** A rate that runs while the reader watches. `beat` makes it pulse once per count. */
+  | { k: 'live'; d: Depth; title: Text; unit: Text; perMinute: number; digits: number; beat?: boolean; note: Text; src: Text }
+  /** Things to put in order, smallest first. */
+  | { k: 'order'; d: Depth; title: Text; ask: Text; items: { name: Text; fig: Text; v: number }[]; src: Text }
+  /** Pick the case that is yours. */
+  | { k: 'pick'; d: Depth; title: Text; ask: Text; options: { label: Text; fig: Text; text: Text }[]; src: Text };
 export interface Side {
   tag: Text;
   fig: Text;
@@ -60,6 +74,8 @@ export interface MoreStory extends Credit {
   topic: (typeof TOPICS)[number];
   title: Text;
   line: Text;
+  /** The article it opens. */
+  full?: Full;
 }
 export interface PlaceStory extends Story {
   at: Text;
@@ -153,7 +169,7 @@ export function checkEdition(x: unknown): string[] {
     const said = { en: '', ru: '' };
     let first = false;
     let widgets = 0;
-    list(x.blocks, `${at}.blocks`, 4, 16, (o, b) => {
+    list(x.blocks, `${at}.blocks`, 3, 16, (o, b) => {
       if (o.d !== 0 && o.d !== 1 && o.d !== 2) bad.push(`${b}.d: must be 0, 1 or 2`);
       if (o.k === 'p') {
         text(o.text, `${b}.text`, 480);
@@ -197,7 +213,60 @@ export function checkEdition(x: unknown): string[] {
           if (p.up !== undefined && typeof p.up !== 'boolean') bad.push(`${c}.up: must be true or left out`);
           digits(p.digits, `${c}.digits`);
         });
-      } else bad.push(`${b}.k: must be p, chart, compare or calc`);
+      } else if (o.k === 'guess') {
+        text(o.ask, `${b}.ask`, 120);
+        if (o.unit !== undefined) text(o.unit, `${b}.unit`, 30);
+        text(o.reveal, `${b}.reveal`, 240);
+        digits(o.digits, `${b}.digits`);
+        for (const n of ['min', 'max', 'step', 'answer']) num(o[n], `${b}.${n}`);
+        if (!(Number(o.min) < Number(o.max)) || !(Number(o.step) > 0) || Number(o.answer) < Number(o.min) || Number(o.answer) > Number(o.max)) bad.push(`${b}: the slider needs min < max, a step above zero and an answer between them`);
+      } else if (o.k === 'dots') {
+        text(o.each, `${b}.each`, 80);
+        let total = 0;
+        list(o.groups, `${b}.groups`, 1, 4, (p, c) => {
+          text(p.fig, `${c}.fig`, 14);
+          text(p.label, `${c}.label`, 70);
+          if (!Number.isInteger(p.n) || Number(p.n) < 1) bad.push(`${c}.n: must be a whole number above zero`);
+          else total += Number(p.n);
+        });
+        if (total > 600) bad.push(`${b}: ${total} dots, the limit is 600`);
+      } else if (o.k === 'sides') {
+        list(o.sides, `${b}.sides`, 2, 3, (p, c) => {
+          text(p.who, `${c}.who`, 26);
+          text(p.says, `${c}.says`, 260);
+        });
+      } else if (o.k === 'steps') {
+        let open = false;
+        list(o.steps, `${b}.steps`, 3, 7, (p, c) => {
+          text(p.head, `${c}.head`, 60);
+          text(p.text, `${c}.text`, 240);
+          if (typeof p.done !== 'boolean') bad.push(`${c}.done: must be true or false`);
+          if (p.done === true && open) bad.push(`${c}.done: nothing can be done after a step that is not`);
+          if (p.done === false) open = true;
+        });
+      } else if (o.k === 'live') {
+        text(o.unit, `${b}.unit`, 30);
+        text(o.note, `${b}.note`, 240);
+        digits(o.digits, `${b}.digits`);
+        if (typeof o.perMinute !== 'number' || !(o.perMinute > 0) || !Number.isFinite(o.perMinute)) bad.push(`${b}.perMinute: must be above zero`);
+        if (o.beat !== undefined && typeof o.beat !== 'boolean') bad.push(`${b}.beat: must be true or left out`);
+        // Anything faster than this flashes too quickly to be safe or readable.
+        if (o.beat === true && Number(o.perMinute) > 150) bad.push(`${b}.perMinute: a beat can be 150 a minute at most`);
+      } else if (o.k === 'order') {
+        text(o.ask, `${b}.ask`, 120);
+        list(o.items, `${b}.items`, 3, 6, (p, c) => {
+          text(p.name, `${c}.name`, 40);
+          text(p.fig, `${c}.fig`, 14);
+          if (typeof p.v !== 'number' || !(p.v >= 0) || !Number.isFinite(p.v)) bad.push(`${c}.v: must be zero or more`);
+        });
+      } else if (o.k === 'pick') {
+        text(o.ask, `${b}.ask`, 120);
+        list(o.options, `${b}.options`, 2, 6, (p, c) => {
+          text(p.label, `${c}.label`, 40);
+          text(p.fig, `${c}.fig`, 16);
+          text(p.text, `${c}.text`, 240);
+        });
+      } else bad.push(`${b}.k: is not a block Kün knows`);
     });
     if (!first) bad.push(`${at}: needs a paragraph with d 0`);
     if (widgets > 3) bad.push(`${at}: ${widgets} widgets, the limit is 3`);
@@ -230,6 +299,7 @@ export function checkEdition(x: unknown): string[] {
     list(x.more, 'more', 4, 16, (o, at) => {
       if (!TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
       text(o.line, `${at}.line`, 200);
+      if (o.full !== undefined) full(o.full, `${at}.full`);
       credit(o, at);
     });
   }

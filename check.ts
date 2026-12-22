@@ -11,13 +11,24 @@ import { pathToFileURL } from 'node:url';
 import { checkEdition, outletOk } from './schema.ts';
 import type { Edition, Full, Story, Text } from './schema.ts';
 
+/** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
+function widgetTexts(v: unknown, key = ''): Text[] {
+  if (['src', 'each', 'unit', 'note', 'ask'].includes(key) || typeof v !== 'object' || v === null) return [];
+  if (Array.isArray(v)) return v.flatMap((x) => widgetTexts(x));
+  const o = v as Record<string, unknown>;
+  if (typeof o.en === 'string' && typeof o.ru === 'string') return [o as unknown as Text];
+  return Object.entries(o).flatMap(([k, x]) => widgetTexts(x, k));
+}
+
 /** Everything a full article states as fact, and everything it says in its own words. */
 function fullTexts(f: Full): { facts: Text[]; all: Text[] } {
+  const plain = (n: number): Text => ({ en: String(n), ru: String(n) });
   const facts = f.blocks.flatMap((b): Text[] => {
-    if (b.k === 'p') return [b.text];
-    if (b.k === 'chart') return [b.title, ...b.points.flatMap((p) => [p.at, p.say, { en: String(p.v), ru: String(p.v) }])];
-    if (b.k === 'compare') return [b.title, b.from.fig, b.from.line, b.to.fig, b.to.line];
-    return [b.title];
+    if (b.k === 'calc') return [b.title];
+    if (b.k === 'chart') return [...widgetTexts(b), ...b.points.map((p) => plain(p.v))];
+    if (b.k === 'guess') return [...widgetTexts(b), plain(b.answer)];
+    if (b.k === 'live' && b.beat) return [...widgetTexts(b), plain(b.perMinute)];
+    return widgetTexts(b);
   });
   return { facts, all: [...facts, ...(f.terms ?? []).map((t) => t.means)] };
 }
@@ -89,7 +100,9 @@ export async function review(x: unknown, previous: Edition | null, today: string
     ...ed.thread.steps.map((s) => ({ name: s.head.en, url: s.url, lang: 'ru', texts: [s.head, s.text] })),
     ...ed.many.takes.map((k) => ({ name: k.angle.en, url: k.url, lang: 'ru', texts: [k.angle] })),
   ];
-  const long = [...ed.brief, ...ed.places].filter((s): s is typeof s & { full: Full } => s.full !== undefined);
+  const everything = [...ed.brief, ...(ed.more ?? []), ...ed.places];
+  for (const s of everything) if (!s.full) fix.push(`“${safe(s.title.en)}” has no full article. Every published story needs one.`);
+  const long = everything.filter((s): s is typeof s & { full: Full } => s.full !== undefined);
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
   // A few at a time, to be polite to the outlets.
@@ -158,7 +171,9 @@ export async function review(x: unknown, previous: Edition | null, today: string
       const head = `**[${b.k}] ${safe(b.title.ru)}**`;
       if (b.k === 'chart') return `${head}\n${b.points.map((p) => `- ${safe(p.at.ru)}: ${p.v} ${safe(b.unit.ru)}. ${safe(p.say.ru)}`).join('\n')}`;
       if (b.k === 'compare') return `${head}\n${[b.from, b.to].map((x) => `- ${safe(x.tag.ru)}: ${safe(x.fig.ru)} ${safe(x.line.ru)}`).join('\n')}`;
-      return `${head}\n${safe(b.src.ru)}`;
+      if (b.k === 'calc') return `${head}\n${safe(b.src.ru)}`;
+      const extra = b.k === 'guess' ? [`${b.answer} ${safe(b.unit?.ru ?? '')}`] : b.k === 'live' ? [`${b.perMinute} ${safe(b.unit.ru)} / мин`, safe(b.note.ru)] : [];
+      return `${head}\n${[...extra, ...widgetTexts(b).slice(1).map((x) => safe(x.ru))].map((x) => `- ${x}`).join('\n')}\n_${safe(b.src.ru)}_`;
     });
     const terms = (s.full.terms ?? []).map((t) => `- _${safe(t.word.ru)}_: ${safe(t.means.ru)}`).join('\n');
     return [`#### ${safe(s.title.ru)}`, ...lines, terms, s.full.sources.map((x) => `[${safe(x.by)}](${x.url})`).join(', ')].filter(Boolean).join('\n\n');

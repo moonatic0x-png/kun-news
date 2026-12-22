@@ -46,22 +46,30 @@ The reader should want to tell someone about at least three of these stories.
 
 ## Full articles
 
-Give 3 of the Brief stories a `full` article, the ones where a reader would ask "wait, how?". Skip this for a story you can't take further than its short version.
+**Every story needs a `full` article**: The Brief, More stories and Near you. The check refuses an edition where one is missing. If you can't say more than the short version already does, choose another story.
 
-- **Sources:** use at least two pages, such as another outlet, an earlier article or the official release, and list them all in `full.sources`. Read each one. With a single source you would only be rewording someone else's work.
-- **Length:** 200 to 350 words in the `p` blocks. Don't repeat the short version; add what led to this, what the other side says and what is still unknown.
+- **Sources:** read the whole page before you write. Use a second source whenever there is one, and always for an accusation, and list everything you used in `full.sources`. With a single source, keep it short and add no facts of your own.
+- **Length follows the source.** The Brief: 120 to 350 words. More stories and Near you: 60 to 180. A short honest article is better than a padded one.
 - **Depth:** `d` says who sees a block. The `d: 0` blocks alone must read as a complete 30-second story. `d: 1` adds the explanation, `d: 2` the detail.
-- **Terms:** 1 to 3 words a reader may not know, explained in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
+- **Terms:** up to 3 words a reader may not know, in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
+- **Say what is not known:** a missing price, an unconfirmed record, an unanswered question.
 
-Use 1 or 2 widgets, only where they explain something the text can't:
+### Widgets
 
-| `k` | Use it for | Take care |
+Give most articles one, at most three. Choose by what the story is, and don't use the same kind more than six times in an edition. Leave it out if nothing fits.
+
+| `k` | Use it when | Take care |
 |---|---|---|
-| `chart` | 2 to 8 amounts of the same kind, with a line about each | Every value must be in a source. Never mix units |
-| `compare` | One amount before and after a change | `v` holds the real amounts, since the circles are drawn to scale |
-| `calc` | Letting the reader try their own number | Only plain arithmetic on facts from the sources. Put the formula and its limits in `src`. Never for health, tax owed or investment advice |
-
-If no widget fits, leave the story without a `full` article. A chart for decoration is worse than none.
+| `guess` | One number will surprise people | Leave `unit` out for things you count, since Russian endings change with the number (4 поля, 5 полей); name them in `ask`. Never put the answer in the title, the short version or an earlier paragraph |
+| `order` | 3 to 6 things can be ranked | Smallest `v` first. The order must be clear from the source |
+| `sides` | People disagree | 2 or 3 sides with equal room. Retell, never invent a quote, and say so in `src` |
+| `steps` | Something happens in stages, or is not finished | `done` is true only for what has happened |
+| `dots` | A number is too big to picture, or is part of a whole | Groups add up: the second figure includes the first. Only when one really is part of the other |
+| `live` | There is a real rate: a pulse, money per minute | `beat` only for something that beats |
+| `pick` | The answer depends on the reader, or there are a few cases to compare | Never for health, legal or investment decisions |
+| `compare` | One amount before and after | `v` holds the real amounts, since the circles are drawn to scale |
+| `calc` | The reader can try their own number | Only plain arithmetic on facts from the sources, with the formula in `src` |
+| `chart` | A real series over time | The last choice, not the first |
 
 ## Writing
 

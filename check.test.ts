@@ -56,8 +56,33 @@ await test('a full article passes, and each kind of mistake in it is refused', (
   assert.match(brokenArticle((f) => (f.terms![0]!.word.ru = 'нет такого')), /does not appear/);
   assert.match(brokenArticle((f) => (f.blocks[0]!.d = 1)), /paragraph with d 0/);
   assert.match(brokenArticle((f) => Object.assign(f.blocks[2]!, { step: 0 })), /slider needs/);
-  assert.match(brokenArticle((f) => Object.assign(f.blocks[1]!, { k: 'video' })), /must be p, chart/);
+  assert.match(brokenArticle((f) => Object.assign(f.blocks[1]!, { k: 'video' })), /not a block/);
   assert.match(brokenArticle((f) => (f.sources[0]!.url = 'https://example.com')), /approved outlet/);
+});
+await test('each new widget is checked', () => {
+  const t = { en: 'a', ru: 'a' };
+  const withBlock = (b: object): string => brokenArticle((f) => (f.blocks[1] = { d: 1, title: t, src: t, ...b } as never));
+  const step = (done: boolean): object => ({ head: t, text: t, done });
+  assert.equal(withBlock({ k: 'guess', ask: t, unit: t, min: 0, max: 9, step: 1, digits: 0, answer: 4, reveal: t }), '');
+  assert.match(withBlock({ k: 'guess', ask: t, unit: t, min: 0, max: 9, step: 1, digits: 0, answer: 12, reveal: t }), /answer between/);
+  assert.equal(withBlock({ k: 'steps', steps: [step(true), step(false), step(false)] }), '');
+  assert.match(withBlock({ k: 'steps', steps: [step(false), step(true), step(false)] }), /nothing can be done after/);
+  assert.match(withBlock({ k: 'dots', each: t, groups: [{ fig: t, label: t, n: 601 }] }), /limit is 600/);
+  assert.match(withBlock({ k: 'live', unit: t, note: t, digits: 0, beat: true, perMinute: 400 }), /150 a minute/);
+  assert.match(withBlock({ k: 'sides', sides: [{ who: t, says: t }] }), /2 to 3 items/);
+  assert.match(withBlock({ k: 'order', ask: t, items: [] }), /3 to 6 items/);
+  assert.match(withBlock({ k: 'pick', ask: t, options: [] }), /2 to 6 items/);
+});
+await test('a story without a full article is refused', async () => {
+  const e = good();
+  delete e.places[0]!.full;
+  const real = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error('offline'); };
+  try {
+    assert.match((await review(e, null, e.edition)).fix.join('\n'), /has no full article/);
+  } finally {
+    globalThis.fetch = real;
+  }
 });
 await test('a pin outside the country is refused', () => assert.match(broken((e) => (e.places[0]!.lon = 10)), /inside Kazakhstan/));
 await test('a timeline out of order is refused', () => assert.match(broken((e) => e.thread.steps.reverse()), /oldest to newest/));
