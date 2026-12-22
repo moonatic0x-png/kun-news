@@ -1,0 +1,45 @@
+name: Publish edition
+# Merges Duet's edition once "Check edition" has passed, if the repository variable AUTO_PUBLISH is "on".
+# It runs from main, never from the proposal. Set AUTO_PUBLISH to "off" to go back to merging by hand.
+on:
+  workflow_run:
+    workflows: [Check edition]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: publish
+jobs:
+  publish:
+    # Only proposals from this repository: anyone can open one from a copy of it.
+    if: >-
+      vars.AUTO_PUBLISH == 'on' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+    steps:
+      - name: Publish
+        run: |
+          set -euo pipefail
+          skip() { echo "Not published: $1"; exit 0; }
+          pr=$(gh pr list --state open --base main --head "$BRANCH" --json number,title,isDraft,headRefOid,isCrossRepository \
+            | jq -c --arg sha "$SHA" '[.[] | select(.headRefOid == $sha and (.isCrossRepository | not))][0] // empty')
+          [ -n "$pr" ] || skip "no open proposal matches the commit that was checked"
+          [ "$(jq -r .isDraft <<<"$pr")" = false ] || skip "it is marked as a draft"
+          jq -e '.title | test("^Edition [0-9]{4}-[0-9]{2}-[0-9]{2}$")' <<<"$pr" >/dev/null || skip "the title is not \"Edition YYYY-MM-DD\""
+          n=$(jq -r .number <<<"$pr")
+          files=$(gh api "repos/$GH_REPO/pulls/$n/files" --jq '[.[].filename] | join(",")')
+          [ "$files" = edition.json ] || skip "it changes more than edition.json"
+          day() { gh api "repos/$GH_REPO/contents/edition.json?ref=$1" -H 'Accept: application/vnd.github.raw' | jq -r .edition; }
+          new=$(day "$SHA"); old=$(day main)
+          [[ "$new" < "$old" ]] && skip "it is older than the published edition"
+          gh pr merge "$n" --merge --match-head-commit "$SHA"
+          gh pr comment "$n" --body "Published automatically after the check passed. To take it back, tap **Revert** above and merge the revert."

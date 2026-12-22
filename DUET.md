@@ -4,11 +4,15 @@ Send Duet this message once:
 
 > Every day at 07:00 Astana time, start a new Claude Code cloud session on my GitHub repository `kun-news`, in the environment called `kun-news`, with this task: "Prepare today's edition. Follow CLAUDE.md exactly. Open a pull request and stop. Do not merge."
 >
-> When the session finishes, open it and confirm that the pull request really exists and that its check has passed. Then message me The Brief headlines in Russian, how many more stories there are, the title of the new article that isn't news, anything the check asked me to look at, and the link to the pull request. If the session failed, tell me what went wrong instead.
+> When the session finishes, open it and confirm that the pull request really exists and that its check has passed. GitHub publishes the edition by itself a minute or two later. Wait for that, then message me: whether it was published, The Brief headlines in Russian, the title of the new article that isn't news, any story that makes an accusation, anything the check asked to look at, and the link to the pull request. If the check failed, ask the same session to fix it, twice at most. If it still isn't published, tell me why.
 >
-> Never merge the pull request, push to main or publish anything yourself, even if I don't reply. I will merge it myself. If I ask for a change, pass it on to the same session.
+> Never merge the pull request, push to main or change the repository's settings yourself. If I ask for a change to a published edition, have the session open a new pull request with the same title.
 
-To publish, open the link and tap **Merge**. Kün picks the edition up the next time someone opens the app, usually within a few minutes. To skip a day, do nothing.
+## Automatic publishing
+
+When the check passes, GitHub merges a pull request that comes from this repository, is titled `Edition YYYY-MM-DD` and changes only `edition.json`. Kün shows it within about 5 minutes. Anything else waits for you to tap **Merge**.
+
+To switch it off, open the repository on GitHub, then **Settings → Secrets and variables → Actions → Variables**, and change `AUTO_PUBLISH` to `off`. Change it back to `on` to resume.
 
 ## The cloud environment
 
