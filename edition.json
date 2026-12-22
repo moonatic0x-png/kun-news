@@ -4354,8 +4354,8 @@
       "art": "paw",
       "text": [
         {
-          "en": "The sightings are not officially confirmed. Worried parents have asked for online lessons, but the city says it is not considering that.",
-          "ru": "Официально это не подтвердили. Родители просят перевести детей на удалёнку, но в городе такой вариант не рассматривают."
+          "en": "Pictures of wolves on a street at night have spread on social media. Some residents fear for their children, others suspect AI. Officials have not confirmed wolves in the city. Parents want online lessons, but the education office is not considering that.",
+          "ru": "По соцсетям разошлись снимки волков на ночной улице. Одни жители боятся за детей, другие подозревают нейросеть. Официально волков в городе не подтвердили. Родители просят перевести детей на удалёнку, но отдел образования такой вариант не рассматривает."
         },
         {
           "en": "A wildlife inspector says heavy snow may be making it hard for the animals to hunt. The advice: keep your distance and don’t feed them.",
@@ -4368,8 +4368,16 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "People on the edge of Atyrau say they have seen wolves near homes and along roads. There is no official confirmation yet, but parents are worried and the city has sent out patrols.",
-              "ru": "Жители окраин Атырау рассказывают о волках у домов и дорог. Официально это пока не подтверждено, но родители встревожены, а город уже отправил патрули."
+              "en": "People on the edge of Atyrau say they have seen wolves near homes and along roads, and pictures are spreading on social media. There is no official confirmation that wolves came into the city. Parents are worried. City hall says mobile groups are checking the area.",
+              "ru": "Жители окраин Атырау рассказывают о волках у домов и дорог, а в соцсетях расходятся снимки. Официального подтверждения, что волки заходили в город, нет. Родители встревожены. В акимате говорят, что местность проверяют мобильные группы."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Not everyone trusts the pictures. Some residents suspected AI at once, Kursiv writes, and joke versions of the same street appeared under the posts, one with a tyrannosaur. Those who posted the first shots insist they are real. Who is right has not been established.",
+              "ru": "Снимкам верят не все. Часть горожан, пишет Kursiv, сразу заподозрила нейросеть, и под постами появились шуточные версии той же улицы, даже с тираннозавром. Те, кто выложил первые кадры, настаивают, что они настоящие. Кто прав, пока не установлено."
             }
           },
           {
@@ -4423,12 +4431,24 @@
               "en": "A wildlife inspector says wolves come closer in snowy winters because food is harder to find. The advice: don’t approach, feed or tease them, and don’t throw stones. Better not to go out alone at night.",
               "ru": "Инспектор по охране животных объясняет: в снежную зиму добычу найти труднее, и волки подходят ближе. Совет такой: не приближаться, не кормить, не дразнить и не кидать камни. Ночью лучше не ходить одному."
             }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Wolves in the region are no invention: the steppe is their natural home. In December 2024 one was reported to have attacked a man in the village of Eltay. That does not prove the current pictures are genuine.",
+              "ru": "Сами волки в области не выдумка: в степи они встречаются, это их естественная среда. В декабре 2024 года сообщалось, что хищник напал на мужчину в селе Елтай. Но это не доказывает, что нынешние снимки подлинные."
+            }
           }
         ],
         "sources": [
           {
             "by": "Zakon.kz",
             "url": "https://www.zakon.kz/stati/6542887-v-atyrau-volki-vykhodyat-k-lyudyam-roditeli-prosyat-perevesti-shkolnikov-na-udalenku.html"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/zhki-volki-ili-neyroset-v-atyrau-obsuzhdayut-nochnye-foto-zhivotnyh-na-ulicah/"
           }
         ]
       }
