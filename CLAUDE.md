@@ -83,7 +83,7 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 
 ## Not news: one article a day
 
-`reads` holds articles that aren't news. Write one new article each day and put it first, then keep up to three of the newest from `previous.json` unchanged. If you have nothing good, keep yesterday's list as it is.
+`reads` holds articles that aren't news. Write one new article each day and put it first, then keep all the older ones from `previous.json` unchanged, up to 60 in total; past that, drop the oldest. If you have nothing good, keep yesterday's list as it is. If the check says an older article has a dead link, drop that article. Older articles you carry over don't count towards the limits on pictures and widgets.
 
 Write about anything in the world that people are talking about, worried by or curious about right now. Ask: would someone in Kazakhstan with no special interest in the subject still want to read this, and tell a friend? Pick the best idea first, then the `series` it belongs to.
 

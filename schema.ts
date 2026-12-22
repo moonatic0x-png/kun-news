@@ -115,7 +115,7 @@ export interface Edition {
   brief: BriefStory[];
   /** Optional, so that editions from before this part existed still pass. */
   more?: MoreStory[];
-  /** Optional. The newest article first, then up to three from the days before. */
+  /** Optional. The newest article first, then the older ones, up to 60 in total. */
   reads?: Read[];
   number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[] };
   thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[] };
@@ -345,7 +345,7 @@ export function checkEdition(x: unknown): string[] {
     });
   }
   if (x.reads !== undefined) {
-    list(x.reads, 'reads', 1, 4, (o, at) => {
+    list(x.reads, 'reads', 1, 60, (o, at) => {
       str(o.id, `${at}.id`, 30);
       day(o.day, `${at}.day`);
       if (!SERIES.includes(o.series as never)) bad.push(`${at}.series: must be one of ${SERIES.join(', ')}`);
