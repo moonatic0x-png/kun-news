@@ -3945,6 +3945,1112 @@
   ],
   "reads": [
     {
+      "id": "flat-in-years",
+      "day": "2026-12-22",
+      "series": "money",
+      "title": {
+        "en": "How many years of your life does a flat cost?",
+        "ru": "Сколько лет жизни стоит квартира?"
+      },
+      "line": {
+        "en": "Prices in tenge confuse things. Years of work are more honest.",
+        "ru": "Тенге тут путают. Годы работы честнее."
+      },
+      "art": "city",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A flat’s price in millions tells you little. Try it another way: how many years would you work if your whole salary went on it and you ate nothing? Many countries compare housing like this, and the numbers suddenly make sense.",
+              "ru": "Цена квартиры в миллионах мало о чём говорит. Попробуй по-другому: сколько лет придётся работать, если отдавать за неё всю зарплату и ничего не есть? Так жильё сравнивают во многих странах, и числа сразу становятся понятными."
+            }
+          },
+          {
+            "k": "calc",
+            "d": 0,
+            "title": {
+              "en": "A flat measured in years",
+              "ru": "Квартира, измеренная годами"
+            },
+            "ask": {
+              "en": "How much space do you need?",
+              "ru": "Какая площадь тебе нужна?"
+            },
+            "unit": {
+              "en": "m²",
+              "ru": "м²"
+            },
+            "min": 30,
+            "max": 100,
+            "step": 5,
+            "start": 50,
+            "outs": [
+              {
+                "label": {
+                  "en": "Almaty: years of work",
+                  "ru": "Алматы: лет работы"
+                },
+                "unit": {
+                  "en": "years",
+                  "ru": "лет"
+                },
+                "mul": 0.108,
+                "digits": 1
+              },
+              {
+                "label": {
+                  "en": "Shymkent: years of work",
+                  "ru": "Шымкент: лет работы"
+                },
+                "unit": {
+                  "en": "years",
+                  "ru": "лет"
+                },
+                "mul": 0.124,
+                "digits": 1
+              },
+              {
+                "label": {
+                  "en": "Aktobe: years of work",
+                  "ru": "Актобе: лет работы"
+                },
+                "unit": {
+                  "en": "years",
+                  "ru": "лет"
+                },
+                "mul": 0.07,
+                "digits": 1
+              }
+            ],
+            "src": {
+              "en": "Area × the time for 50 m² ÷ 50. The times (5.4, 6.2 and 3.5 years) are by expert Dilyara Seitnurova, Kursiv, December 2026.",
+              "ru": "Площадь × срок для 50 м² ÷ 50. Сроки (5,4, 6,2 и 3,5 года) посчитала эксперт Диляра Сейтнурова, Kursiv, декабрь 2026 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The times come from Dilyara Seitnurova, a developer and housing expert. Look at Shymkent. A square metre there is cheaper than in Almaty: 544,600 tenge against 748,000. Yet saving takes longer, because pay is lower. A cheap city and an affordable one are not the same thing.",
+              "ru": "Эти сроки посчитала девелопер и эксперт Диляра Сейтнурова. Обрати внимание на Шымкент. Метр там дешевле, чем в Алматы: 544,6 тысячи тенге против 748 тысяч. А копить дольше, потому что ниже зарплаты. Дешёвый город и доступный город не одно и то же."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "And elsewhere? The international firm Deloitte counts the same way, but takes 70 square metres and pay before tax. Zakon.kz applied its method to Kazakhstan.",
+              "ru": "А как у других? Международная компания Deloitte считает так же, но берёт 70 квадратных метров и зарплату до налогов. Zakon.kz применил её способ к Казахстану."
+            }
+          },
+          {
+            "k": "order",
+            "d": 1,
+            "title": {
+              "en": "Where does a flat take longest to earn?",
+              "ru": "Где дольше всего работать на квартиру?"
+            },
+            "ask": {
+              "en": "Put the cities in order, from the shortest time to the longest.",
+              "ru": "Поставь города по порядку: от самого короткого срока к самому долгому."
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Turin",
+                  "ru": "Турин"
+                },
+                "fig": {
+                  "en": "4.9 years",
+                  "ru": "4,9 года"
+                },
+                "v": 4.9
+              },
+              {
+                "name": {
+                  "en": "Astana",
+                  "ru": "Астана"
+                },
+                "fig": {
+                  "en": "6.7 years",
+                  "ru": "6,7 года"
+                },
+                "v": 6.7
+              },
+              {
+                "name": {
+                  "en": "Almaty",
+                  "ru": "Алматы"
+                },
+                "fig": {
+                  "en": "7.1 years",
+                  "ru": "7,1 года"
+                },
+                "v": 7.1
+              },
+              {
+                "name": {
+                  "en": "Rome",
+                  "ru": "Рим"
+                },
+                "fig": {
+                  "en": "8.1 years",
+                  "ru": "8,1 года"
+                },
+                "v": 8.1
+              },
+              {
+                "name": {
+                  "en": "Prague",
+                  "ru": "Прага"
+                },
+                "fig": {
+                  "en": "15 years",
+                  "ru": "15 лет"
+                },
+                "v": 15
+              }
+            ],
+            "src": {
+              "en": "70 m², pay before tax. Europe: Deloitte, 2025. Kazakhstan: Zakon.kz’s calculation from 2026 data.",
+              "ru": "70 м², зарплата до налогов. Европа: Deloitte, 2025 год. Казахстан: расчёт Zakon.kz по данным 2026 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Europe got harder within a year. In Prague a flat cost 15 years’ pay on Deloitte’s 2025 list, and 16.9 in 2026. Over the same time the number of cities where it takes more than ten went from 11 to 19. So “it used to be easier” is not only our complaint.",
+              "ru": "В Европе за год стало тяжелее. В Праге, по списку Deloitte за 2025 год, квартира стоила 15 годовых зарплат, а в 2026-м уже 16,9. Городов, где нужно больше десяти, за то же время стало 19 вместо 11. Так что жалоба «раньше было проще» звучит не только у нас."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. And in the city game the European numbers come from the 2025 list while Kazakhstan’s are worked out from 2026 data, so this is a rough guide, not a league table.",
+              "ru": "Два расчёта для Алматы нельзя складывать в один: разная площадь, разные данные о зарплатах. А в игре с городами европейские числа взяты из списка за 2025 год, казахстанские посчитаны по данным 2026-го, так что это прикидка, а не турнирная таблица."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Here is what this yardstick hides: nobody lives on zero tenge. Put aside a third of your pay and the time triples, so five years become fifteen. Pay is counted before tax, too, and the average may be well above yours.",
+              "ru": "Главное, что прячет эта мерка: никто не живёт на ноль тенге. Если откладывать треть зарплаты, срок вырастет втрое, и пять лет превратятся в пятнадцать. Да и зарплату здесь берут до налогов, а средняя может быть заметно выше твоей."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Years do show which way things are heading. By the expert’s count, homes in Almaty rose 10.6% in a year while pay rose 5.9%: the flat moved further off. In Karaganda it was the reverse, 3.5% against 7.2%, and it came closer. Watch both numbers, not the price alone.",
+              "ru": "Зато по годам видно, куда всё движется. По расчёту эксперта, в Алматы квартиры за год прибавили в цене 10,6%, зарплаты только 5,9%: своё жильё отодвинулось. В Караганде наоборот: 3,5% против 7,2%, и она стала ближе. Следи за обоими числами, а не за одной ценой."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/svan-skolko-let-nuzhno-platit-za-kvartiru-v-almaty-astane-i-drugih-gorodah/"
+          },
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/finansy/6540166-skolko-let-nado-rabotat-chtoby-kupit-kvartiru-v-astane-almaty-i-za-granitsey.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai-never-shrugs",
+      "day": "2026-12-22",
+      "series": "ai",
+      "title": {
+        "en": "Why AI so rarely says “I don’t know”",
+        "ru": "Почему ИИ так редко говорит «не знаю»"
+      },
+      "line": {
+        "en": "It behaves like a student in an exam where a blank answer scores zero.",
+        "ru": "Он ведёт себя как студент на экзамене, где за пустой ответ ставят ноль."
+      },
+      "art": "cap",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Ask a chatbot about something obscure and it will answer smoothly, politely and sometimes quite wrongly. Not a pause. It is neither a fault nor malice. Researchers at OpenAI argue that models have simply been trained to guess.",
+              "ru": "Спроси чат-бота о чём-нибудь редком, и он ответит гладко, вежливо и иногда совершенно неверно. Без запинки. Это не поломка и не злой умысел. Исследователи из OpenAI считают, что модели просто приучили угадывать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Remember multiple-choice exams. “I don’t know” scores zero, and so does a mistake. So a blind stab pays. AI is tested in much the same way: the paper looked at ten well-known tests, and in nine an honest doubt earned nothing.",
+              "ru": "Вспомни экзамен с вариантами ответов. За «не знаю» ноль, за ошибку тоже ноль. Значит, выгодно ткнуть наугад. Похоже проверяют и ИИ: в работе разобрали десять известных тестов, и в девяти честное сомнение не приносило ни балла."
+            }
+          },
+          {
+            "k": "calc",
+            "d": 0,
+            "title": {
+              "en": "An exam for a chatbot",
+              "ru": "Экзамен для чат-бота"
+            },
+            "ask": {
+              "en": "How many questions can’t it answer?",
+              "ru": "Сколько вопросов он не знает?"
+            },
+            "unit": {
+              "en": "questions",
+              "ru": "вопр."
+            },
+            "min": 4,
+            "max": 100,
+            "step": 4,
+            "start": 40,
+            "outs": [
+              {
+                "label": {
+                  "en": "Points for honest silence",
+                  "ru": "Баллы, если честно молчать"
+                },
+                "unit": {
+                  "en": "points",
+                  "ru": "балл."
+                },
+                "mul": 0,
+                "digits": 0
+              },
+              {
+                "label": {
+                  "en": "Points for guessing",
+                  "ru": "Баллы, если угадывать"
+                },
+                "unit": {
+                  "en": "points",
+                  "ru": "балл."
+                },
+                "mul": 0.25,
+                "digits": 0
+              },
+              {
+                "label": {
+                  "en": "Guessing, minus a point per error",
+                  "ru": "То же, но за ошибку минус балл"
+                },
+                "unit": {
+                  "en": "points",
+                  "ru": "балл."
+                },
+                "mul": -0.5,
+                "digits": 0
+              }
+            ],
+            "src": {
+              "en": "Kün’s example: one guess in four is right. Questions × 0.25, or with the penalty × (0.25 − 0.75). The idea is from OpenAI’s paper.",
+              "ru": "Пример Kün: угадывается один ответ из четырёх. Вопросы × 0,25, а со штрафом × (0,25 − 0,75). Идея из работы OpenAI."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Start taking points off for errors and guessing stops paying. That is roughly what the authors propose. There is a snag, though: not everyone will like a bot that keeps shrugging. We prefer confident company too.",
+              "ru": "Стоит начать штрафовать за ошибки, и угадывать становится невыгодно. Примерно это авторы и предлагают. Но есть неудобство: бот, который часто пожимает плечами, понравится не всем. Нам ведь тоже приятнее уверенный собеседник."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Keep in mind how it works. A model does not look the answer up; it picks a plausible next word, over and over. Plausible and true often match. Not always, though: in one study AI tools misrepresented the news 45% of the time.",
+              "ru": "Помни, как это устроено. Модель не ищет ответ в справочнике, а слово за словом подбирает правдоподобное продолжение. Правдоподобное и верное часто совпадают. Но не всегда: по одному исследованию, инструменты ИИ искажали новости в 45% случаев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Rare facts are the hardest for models. When one was asked for the birthday of a co-author of that very paper, it gave three different answers, all of them wrong.",
+              "ru": "Труднее всего моделям даются редкие факты. Когда одну из них спросили о дне рождения соавтора этой самой работы, она трижды ответила по-разному, и каждый раз мимо."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Worse, you cannot hear the mistake in the tone. In a 2026 preprint, five open models answered 142 questions. Three quarters of the wrong answers came without a single caveat. And when a question lacked a key detail, the models asked for it only about a third of the time.",
+              "ru": "Хуже то, что по тону ошибку не поймать. В препринте 2026 года пять открытых моделей отвечали на 142 вопроса. Три четверти неверных ответов прозвучали без единой оговорки. А когда в вопросе не хватало важной детали, модели переспрашивали примерно в трети случаев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "So what do you do? Ask the whole question: who, where, which year. Ask for a link, and open it. Check dates, figures and names somewhere else, and anything to do with health, money or the law. A confident voice proves nothing here.",
+              "ru": "Что с этим делать? Задавай вопрос полностью: кто, где, какой год. Проси ссылку и открывай её. Даты, цифры, имена и всё, что касается здоровья, денег и закона, проверяй в другом месте. Уверенный голос тут ничего не доказывает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "A caveat for this article too: the preprint tested only open models, and the OpenAI paper comes from a company that makes chatbots itself. Other researchers may explain the errors differently.",
+              "ru": "Оговорка и к этой статье: в препринте проверяли только открытые модели, а работа OpenAI написана компанией, которая сама делает чат-ботов. Другие учёные могут объяснять ошибки иначе."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "preprint",
+              "ru": "препринте"
+            },
+            "means": {
+              "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
+              "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "arXiv, why models hallucinate",
+            "url": "https://arxiv.org/abs/2509.04664"
+          },
+          {
+            "by": "arXiv, wrong with confidence",
+            "url": "https://arxiv.org/abs/2611.18728"
+          },
+          {
+            "by": "The Conversation, the exam trap",
+            "url": "https://theconversation.com/why-openais-solution-to-ai-hallucinations-would-kill-chatgpt-tomorrow-265107"
+          },
+          {
+            "by": "The Conversation, chatbots as search",
+            "url": "https://theconversation.com/using-your-ai-chatbot-as-a-search-engine-be-careful-what-you-believe-277616"
+          }
+        ]
+      }
+    },
+    {
+      "id": "el-nino-2026",
+      "day": "2026-12-22",
+      "series": "world",
+      "title": {
+        "en": "Has the weather lost its mind? It has a name",
+        "ru": "Погода сошла с ума? У неё есть имя"
+      },
+      "line": {
+        "en": "Warm water in the Pacific is changing the weather on the other side of the world.",
+        "ru": "Тёплая вода в Тихом океане меняет погоду на другом конце света."
+      },
+      "art": "umbrella",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A heatwave nobody can remember the like of, then a flood, then a drought. It feels as if somebody broke the weather. Part of the chaos has a name: El Niño. The World Meteorological Organization (WMO) says the 2026 one could be the strongest on record.",
+              "ru": "То жара, какой никто не помнит, то потоп, то засуха. Кажется, что погоду сломали. У части этого хаоса есть имя: Эль-Ниньо. В 2026 году, по данным Всемирной метеорологической организации (ВМО), он может стать самым сильным за всё время наблюдений."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "El Niño starts far from here: in the tropical Pacific the water gets warmer than usual. An extra 0.5 of a degree is enough to raise the alert.",
+              "ru": "Эль-Ниньо начинается далеко от нас: в тропиках Тихого океана вода становится теплее обычного. Чтобы объявить тревогу, хватает лишних 0,5 градуса."
+            }
+          },
+          {
+            "k": "guess",
+            "d": 0,
+            "title": {
+              "en": "How warm could the ocean get?",
+              "ru": "Насколько может нагреться океан?"
+            },
+            "ask": {
+              "en": "How many degrees above normal was the water there expected to be by the winter of 2026–2027?",
+              "ru": "На сколько градусов выше обычного ждали воду там к зиме 2026–2027 годов?"
+            },
+            "unit": {
+              "en": "°C",
+              "ru": "°C"
+            },
+            "min": 0,
+            "max": 5,
+            "step": 0.1,
+            "digits": 1,
+            "answer": 3.8,
+            "reveal": {
+              "en": "Up to 3.8. Earlier strong El Niños were around 3 degrees, and the whole world felt them.",
+              "ru": "До 3,8. Прежние сильные Эль-Ниньо были около 3 градусов, и последствия ощущал весь мир."
+            },
+            "src": {
+              "en": "WMO forecast for November 2026 to January 2027, via UN News, October 2026.",
+              "ru": "Прогноз ВМО на ноябрь 2026 – январь 2027 года, по UN News, октябрь 2026 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why would a puddle, even an ocean-sized one, spoil the weather in other countries? Warm water passes its heat to the air, and the usual rains shift. One place is drenched while another’s fields dry out. In August 2026 El Niño was linked to downpours, to drought and to wildfires in Indonesia.",
+              "ru": "Почему лужа, пусть и размером с океан, портит погоду в других странах? Тёплая вода отдаёт тепло воздуху, и привычные дожди сдвигаются. Где-то льёт, где-то сохнут поля. В августе 2026 года с Эль-Ниньо связывали и сильные ливни, и засуху, и пожары в Индонезии."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "El Niño does not make new heat. It lets out what the ocean has stored, and the store is at a record high: about 90% of the extra heat trapped by greenhouse gases ends up there. So scientists talk about two causes at once. A natural swing has landed on top of warming caused by people.",
+              "ru": "Сам Эль-Ниньо нового тепла не создаёт. Он выпускает то, что накопил океан, а накопил он рекордно много: туда уходит около 90% лишнего тепла, которое удерживают парниковые газы. Поэтому учёные говорят о двух причинах сразу. Природное колебание легло поверх потепления, которое вызвал человек."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The thermometer shows the result. Over the first nine months of 2026 the planet was about 1.47 degrees warmer than before the industrial age. The past 12 years are the warmest ever measured.",
+              "ru": "Результат видно по термометру. За первые девять месяцев 2026 года планета была примерно на 1,47 градуса теплее, чем до промышленной эпохи. Последние 12 лет стали самыми тёплыми за историю измерений."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The peak was expected towards the end of 2026. There is no relaxing straight after it, though: the WMO warns that the effects will be felt long afterwards.",
+              "ru": "Пик ждали к концу 2026 года. Но выдохнуть сразу после него не получится: последствия, предупреждает ВМО, будут ощущаться ещё долго."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Could it reach your wallet? The UN warned that El Niño threatens harvests, above all where fields live from one rain to the next. Hunger could deepen for 50 million people.",
+              "ru": "Дойдёт ли это до твоего кошелька? В ООН предупреждали, что Эль-Ниньо угрожает урожаям, особенно там, где поля живут от дождя до дождя. Голод из-за него может усилиться у 50 миллионов человек."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "What these reports do not contain is a forecast for Kazakhstan. You cannot blame every blizzard on El Niño: it shifts the odds, it does not write the timetable. The WMO expects its effects to last well into 2027.",
+              "ru": "Чего в этих отчётах нет, так это прогноза для Казахстана. Списать на Эль-Ниньо каждый буран не выйдет: он меняет шансы, а не пишет расписание. Влияние, по оценке ВМО, продлится и в 2027 году."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "greenhouse gases",
+              "ru": "парниковые газы"
+            },
+            "means": {
+              "en": "Gases such as carbon dioxide that keep heat from escaping into space. Burning coal, oil and gas adds more of them.",
+              "ru": "Газы вроде углекислого, которые не дают теплу уйти в космос. Их добавляет сжигание угля, нефти и газа."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "UN News, October 2026",
+            "url": "https://news.un.org/en/story/2026/10/1168639"
+          },
+          {
+            "by": "UN News, November 2026",
+            "url": "https://news.un.org/en/story/2026/11/1168760"
+          },
+          {
+            "by": "UN News, August heat",
+            "url": "https://news.un.org/en/story/2026/09/1168317"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cold-phone",
+      "day": "2026-12-22",
+      "series": "how",
+      "title": {
+        "en": "Your phone died in the cold. It’s faking",
+        "ru": "Телефон умер на морозе. Он притворяется"
+      },
+      "line": {
+        "en": "It said 40%, then went black. The charge has not gone anywhere.",
+        "ru": "Было 40%, стало чёрное стекло. Заряд при этом никуда не делся."
+      },
+      "art": "chip",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Hard frost, a bus stop, the taxi nearly there. The screen says 40%, you take the phone out, and it goes dark. At home, in the warm, it wakes up as if nothing had happened, charge and all. No magic: things inside simply got thick.",
+              "ru": "Мороз, остановка, такси почти приехало. На экране 40%, ты достаёшь телефон, и он гаснет. Дома, в тепле, включается как ни в чём не бывало, и заряд на месте. Никакой мистики: внутри просто загустело."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A battery holds a liquid called electrolyte. Lithium ions swim through it from one end to the other, and that is how current is made. In the cold the liquid thickens and the ions bog down like cars in snow. The energy is there, but it cannot come out fast enough.",
+              "ru": "В батарее есть жидкость, электролит. Сквозь неё от одного полюса к другому плывут ионы лития, и так рождается ток. На холоде жидкость становится вязкой, ионы вязнут, как машины в снегу. Энергия есть, а выдать её быстро не получается."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "And the phone does not look at the percentage alone. It needs voltage, and in the cold that sags, above all during a burst of work: the camera opens, the bright screen comes on, a game starts. The voltage drops below the limit and the phone shuts down with charge still left. Old batteries have it harder, since their resistance is higher even without frost.",
+              "ru": "Телефон же смотрит не только на проценты. Ему нужно напряжение, а оно на морозе проседает, особенно в момент рывка: включилась камера, загорелся яркий экран, началась игра. Напряжение падает ниже порога, и телефон выключается, хотя заряд ещё остался. Старым батареям тяжелее: сопротивление у них и без мороза выше."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "So what do you do? Keep the phone in an inside pocket, close to your body. If the charge is low, turn the brightness down, close spare apps and switch off Wi-Fi. Gone dark? Let it warm up indoors, but not on a radiator: heat harms a battery more than cold. And don’t plug it in while it is still cold.",
+              "ru": "Что делать? Держи телефон во внутреннем кармане, ближе к телу. Если заряда мало, убавь яркость, закрой лишние приложения, отключи Wi-Fi. Погас? Дай ему отогреться в тепле, но не на радиаторе: жара вредит батарее больше холода. И не ставь его на зарядку, пока он холодный."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why not charge it at once? In the cold the ions cannot get into the electrode in time and settle on it as metal. If enough builds up, it can cause a short circuit inside and, at worst, a fire. That is why e-bikes and electric cars need care too: their batteries are of the same kind.",
+              "ru": "Почему нельзя заряжать сразу? На холоде ионы не успевают войти в электрод и оседают на нём металлом. Если такого налёта много, внутри может случиться короткое замыкание, а в худшем случае пожар. Поэтому осторожность нужна и с электровелосипедами, и с электромобилями: батареи там того же типа."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "How cold does it have to be? In a computer model of a phone battery under light use, zero degrees went smoothly, but at minus 20 it cut out with charge still left. That is a calculation from a preprint, not a test outdoors: your phone may prove tougher or weaker.",
+              "ru": "Насколько холодно должно быть? В компьютерной модели батареи смартфона при лёгкой нагрузке ноль градусов прошёл гладко, а при минус 20 она отключалась с остатком заряда. Это расчёт из препринта, а не опыт на улице: твой телефон может оказаться и крепче, и слабее."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "A battery like this is happiest at 20 to 25 degrees. But of the two evils, cold usually does less harm than heat: in summer sun a phone ages, while in winter it mostly sulks.",
+              "ru": "Лучше всего такой батарее при 20–25 градусах тепла. Но если выбирать из двух зол, холод обычно менее вреден, чем жара: летом телефон на солнце стареет, а зимой в основном капризничает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Researchers are looking for an electrolyte that does not thicken, and are trying out sodium batteries. When any of it will reach our pockets is not known. Until then, the best phone accessory in January is an inside pocket.",
+              "ru": "Учёные ищут электролит, который не густеет, и пробуют батареи на натрии. Когда они доберутся до карманов, пока неизвестно. До тех пор лучший аксессуар к телефону в январе — это внутренний карман."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "electrolyte",
+              "ru": "электролит"
+            },
+            "means": {
+              "en": "The substance inside a battery that charged particles move through. Without it no current flows.",
+              "ru": "Вещество внутри батареи, по которому движутся заряженные частицы. Без него ток не пойдёт."
+            }
+          },
+          {
+            "word": {
+              "en": "preprint",
+              "ru": "препринта"
+            },
+            "means": {
+              "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
+              "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation, batteries and cold",
+            "url": "https://theconversation.com/lithium-ion-batteries-dont-work-well-in-the-cold-a-battery-researcher-explains-the-chemistry-at-low-temperatures-222571"
+          },
+          {
+            "by": "The Conversation, battery life",
+            "url": "https://theconversation.com/four-easy-tips-to-make-your-batteries-last-longer-41172"
+          },
+          {
+            "by": "arXiv, phone battery model",
+            "url": "https://arxiv.org/html/2605.09367"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bad-news-sticks",
+      "day": "2026-12-22",
+      "series": "mind",
+      "title": {
+        "en": "Why bad news sticks to you",
+        "ru": "Почему плохие новости липнут"
+      },
+      "line": {
+        "en": "Your brain is looking for a tiger in the grass. It finds a news feed.",
+        "ru": "Мозг ищет тигра в траве, а находит ленту."
+      },
+      "art": "megaphone",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You pick up the phone to check the weather. Twenty minutes later you know about three disasters and still not whether to take a hat. That is not weak will. Psychologists explain that human attention grips a threat harder than anything pleasant.",
+              "ru": "Ты открываешь телефон узнать погоду. Через двадцать минут ты знаешь о трёх катастрофах, а про погоду так и не посмотришь. Это не слабая воля. Психологи объясняют: внимание человека сильнее цепляется за угрозу, чем за хорошее."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Their account goes like this. An ancestor who missed a rustle in the grass risked everything. One who jumped for nothing lost a minute. The brain has barely changed since, but the grass now covers the planet: wars, crises and fires from everywhere arrive before breakfast.",
+              "ru": "Их версия такая. Предок, который прослушал шорох в траве, рисковал жизнью. Тот, кто зря вздрогнул, терял минуту. Мозг с тех пор почти не изменился, а трава выросла до размеров планеты: войны, кризисы и пожары со всего света приходят к нему до завтрака."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Headlines make use of it. Researchers studied more than 105,000 headlines, shown to readers almost six million times. Each extra gloomy word brought more clicks, and each cheerful one brought fewer.",
+              "ru": "Заголовки этим пользуются. Учёные изучили больше 105 тысяч заголовков, которые показали читателям почти шесть миллионов раз. Каждое лишнее мрачное слово прибавляло кликов, а радостное убавляло."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "So it feels as if the feed is nothing but trouble. Now for a check: researchers went through six million Facebook posts by 97 outlets in the US and five European countries, from 2020 to 2024. About 12.6% were negative, roughly one in eight.",
+              "ru": "Отсюда кажется, что лента состоит из одних бед. А вот проверка: в Facebook изучили шесть миллионов постов 97 изданий из США и пяти стран Европы за 2020–2024 годы. Негативных оказалось около 12,6%, примерно один из восьми."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Those posts drew about 15% fewer likes than the rest and 13% fewer comments. Shares, though, showed no clear difference. And the whole gap came from politics: for other news, negativity changed nothing.",
+              "ru": "Лайков эти посты собирали примерно на 15% меньше остальных, комментариев на 13% меньше. А вот на репостах мрачность заметно не сказалась. И вся разница держалась на политике: у прочих новостей негатив ни на что не влиял."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 1,
+            "title": {
+              "en": "Do we share gloom more readily?",
+              "ru": "Делимся ли мы мрачным охотнее?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "Yes, says one study",
+                  "ru": "Да, говорит одно"
+                },
+                "says": {
+                  "en": "People on social media are almost twice as likely to share articles that stir strong unpleasant feelings.",
+                  "ru": "Статьями, которые вызывают сильные неприятные чувства, пользователи соцсетей делятся почти вдвое охотнее."
+                }
+              },
+              {
+                "who": {
+                  "en": "No sign, says another",
+                  "ru": "Не видно, говорит другое"
+                },
+                "says": {
+                  "en": "Outlets’ Facebook posts with bad news were passed on about as much as the rest. No clear difference was found.",
+                  "ru": "Посты изданий в Facebook с плохими новостями расходились примерно так же, как остальные. Заметной разницы не нашли."
+                }
+              }
+            ],
+            "src": {
+              "en": "Retold, not quoted. The Conversation and an arXiv preprint, 2025.",
+              "ru": "Пересказ, не цитаты. The Conversation и препринт на arXiv, 2025 год."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The argument is still open. The researchers measured different things, and these papers cannot settle it.",
+              "ru": "Спор пока не закрыт. Учёные мерили разное, и рассудить их по этим работам нельзя."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Plenty of people are tired of it. In the Reuters Institute’s 2025 survey, 40% worldwide admitted avoiding the news at least sometimes. The usual reasons: it spoils your mood, and there is nothing you can do.",
+              "ru": "Устали от этого многие. В опросе Института Reuters за 2025 год 40% людей в мире признались, что хотя бы иногда избегают новостей. Чаще всего говорили, что новости портят настроение, а сделать ничего нельзя."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The psychologist Ali Jasemi does not suggest giving up the news. Three habits instead: read at a set time, pick one thorough piece over twenty scraps, and ask yourself what you can do about it. If the answer is “nothing”, close the tab without guilt.",
+              "ru": "Бросать новости совсем психолог Али Джасеми не советует. Взамен три привычки: читать в отведённое время, выбирать один подробный текст вместо двадцати обрывков и спрашивать себя, что ты можешь с этим сделать. Если ответ «ничего», можно закрыть вкладку без чувства вины."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "One more trick to know: some posts are written on purpose to make you angry. Spotting that is half the job. From then on your anger works for you, not for someone else’s statistics.",
+              "ru": "И ещё одна уловка: некоторые посты нарочно пишут так, чтобы тебя разозлить. Заметить это уже полдела. Злость с этой секунды работает на тебя, а не на чужую статистику."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation, news fatigue",
+            "url": "https://theconversation.com/why-40-per-cent-of-people-are-avoiding-the-news-according-to-a-psychologist-282023"
+          },
+          {
+            "by": "arXiv, negative posts",
+            "url": "https://arxiv.org/html/2507.19300v1"
+          },
+          {
+            "by": "The Conversation, attention",
+            "url": "https://theconversation.com/digital-media-is-using-negativity-to-steal-our-attention-heres-how-to-reclaim-it-274101"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phantom-jam",
+      "day": "2026-12-22",
+      "series": "how",
+      "title": {
+        "en": "The traffic jam nobody caused",
+        "ru": "Пробка, в которой никто не виноват"
+      },
+      "line": {
+        "en": "No crash, no roadworks. Somebody just touched the brake.",
+        "ru": "Ни аварии, ни ремонта. Просто кто-то слегка нажал на тормоз."
+      },
+      "art": "traffic",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You crawl along for twenty minutes, waiting for the crash to appear. There isn’t one. The road suddenly clears and everyone drives off as if nothing had happened. It’s almost insulting: there isn’t even anything to look at.",
+              "ru": "Ты ползёшь двадцать минут и ждёшь, когда покажется авария. А её нет. Дорога вдруг освобождается, и все едут, будто ничего не было. Обидно: даже посмотреть не на что."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "These are called phantom jams. They are made not by accidents but by us: one driver brakes a little too hard, the next reacts later and brakes harder, the third harder still. Hundreds of metres back, somebody is standing still.",
+              "ru": "Такие пробки называют фантомными. Их создают не аварии, а мы сами: один чуть сильнее нажал на тормоз, следующий среагировал позже и затормозил резче, третий ещё резче. Через сотни метров кто-то уже стоит."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "In 2008 this was shown in Japan out of nothing. Asked to drive steadily round a ring and keep their distance, 22 drivers managed it for a few minutes. Then a wave was running round: stop, go, stop again.",
+              "ru": "В 2008 году в Японии это показали на пустом месте. 22 водителей попросили ехать по кругу ровно и держать дистанцию. Через несколько минут по кольцу уже бежала волна: стоп, поехали, снова стоп."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Later, researchers in the US repeated it and handed one car’s speed to a computer. It drove evenly, with no jerks, and the wave almost died. The whole ring burned noticeably less fuel, too.",
+              "ru": "Позже американские исследователи повторили опыт и доверили скорость одной машины автоматике. Она ехала ровно, без рывков, и волна почти утихла. Бензина при этом ушло заметно меньше у всего кольца."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 1,
+            "title": {
+              "en": "One calm car for the whole ring",
+              "ru": "Одна спокойная машина на всё кольцо"
+            },
+            "from": {
+              "tag": {
+                "en": "With the wave",
+                "ru": "Пробка-волна"
+              },
+              "fig": {
+                "en": "24.6 l",
+                "ru": "24,6 л"
+              },
+              "line": {
+                "en": "of fuel per 100 km",
+                "ru": "топлива на 100 км"
+              },
+              "v": 24.6
+            },
+            "to": {
+              "tag": {
+                "en": "After",
+                "ru": "После"
+              },
+              "fig": {
+                "en": "14.1 l",
+                "ru": "14,1 л"
+              },
+              "line": {
+                "en": "once one car drives evenly",
+                "ru": "когда одна машина едет ровно"
+              },
+              "v": 14.1
+            },
+            "src": {
+              "en": "Circles are drawn to scale. The best of three tests: 21 cars, University of Arizona and colleagues, arXiv, 2017.",
+              "ru": "Круги нарисованы в масштабе. Лучший из трёх опытов: 21 машина, Аризонский университет и коллеги, arXiv, 2017 год."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The nicest part is that no robot is needed. In one test a trained human played the same role, simply holding the average speed. The ring’s fuel use fell by 22.1%.",
+              "ru": "Самое приятное: робот не обязателен. В одном из опытов ту же роль сыграл обученный человек, который просто держал среднюю скорость. Расход у кольца снизился на 22,1%."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The strangest part is that the wave rolls backwards while every car moves forwards. You drive into it, stand, and drive out, and it travels on to the people behind you. Whoever started it is long since home, drinking tea.",
+              "ru": "Самое странное: волна катится назад, хотя все машины едут вперёд. Ты въезжаешь в неё, стоишь и выезжаешь, а она отправляется дальше, к тем, кто сзади. Причина к этому времени давно дома и пьёт чай."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It is hardly rare. One paper cites an estimate that about half of all jams have no visible cause.",
+              "ru": "Редкостью это не назовёшь. В одной работе приводится оценка: без видимой причины возникает около половины всех пробок."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why doesn’t switching lanes help? Every such move makes somebody brake. When enough people play it clever, the small disturbances add up to a new wave. Randa Herzallah, a mathematician at the University of Warwick, says constant lane changing is rarely worth it.",
+              "ru": "Почему не помогает перестроиться в соседний ряд? Каждый такой манёвр заставляет кого-то притормозить. Если хитрят многие, помехи складываются в новую волну. Математик Ранда Херзалла из Уорикского университета считает, что постоянно менять ряд редко имеет смысл."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There is also a point where a road gives up. While cars are few, each new one adds to the flow. Then it gets crowded, everyone slows, and fewer cars get through in an hour than before.",
+              "ru": "Есть и предел, за которым дорога сдаётся. Пока машин немного, каждая новая увеличивает поток. Потом становится тесно, все сбавляют ход, и за час проезжает уже меньше машин, чем раньше."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "What can you do yourself? Keep your distance, speed up and brake gently, and stay out of the lane-hopping. The gap in front of you is not wasted space: it absorbs other drivers’ sudden braking, so less of the wave reaches the cars behind.",
+              "ru": "Что можешь сделать лично ты? Держи дистанцию, разгоняйся и тормози плавно, не прыгай из ряда в ряд. Промежуток перед тобой не потерянное место: он гасит чужие рывки, и до задних машин волна доходит слабее."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Not everything is settled. The wave tests ran on a ring with just over twenty cars, while a real road has exits, lorries and snow. And not every jam is a phantom: after a snowfall or a crash the cause is perfectly real. Keeping your distance helps either way.",
+              "ru": "Не всё ясно. Опыты с волной шли на кольце, где машин было чуть больше двадцати, а на настоящей трассе есть съезды, фуры и снег. И не всякая пробка фантомная: после снегопада или аварии причина вполне настоящая. Зато дистанция пригодится в любом случае."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation, the maths of jams",
+            "url": "https://theconversation.com/dont-change-lanes-the-maths-of-holiday-traffic-jams-287389"
+          },
+          {
+            "by": "arXiv, the ring test",
+            "url": "https://arxiv.org/html/1705.01693"
+          },
+          {
+            "by": "arXiv, phantom jams",
+            "url": "https://arxiv.org/abs/2212.11591"
+          }
+        ]
+      }
+    },
+    {
+      "id": "earworm",
+      "day": "2026-12-22",
+      "series": "culture",
+      "title": {
+        "en": "That song in your head, and how to evict it",
+        "ru": "Песня застряла в голове. Как её выселить"
+      },
+      "line": {
+        "en": "Sticky tunes have things in common. They also have a weak spot.",
+        "ru": "У навязчивых мелодий есть общие черты. И слабое место."
+      },
+      "art": "guitar",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You are brushing your teeth, and a chorus is going round inside for the hundredth time. You don’t even like the song. Meet the earworm. More than 90% of people get them, and scientists study them in earnest.",
+              "ru": "Ты чистишь зубы, а внутри по сотому кругу идёт припев. Песня тебе даже не нравится. Знакомься: «ушной червь». Он бывает более чем у 90% людей, и учёные изучают его всерьёз."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The basic recipe is simple: a song you heard lately or hear often, with a bit that repeats straight away. The brain gets to the end of the chorus and, instead of the next line, presses “again”.",
+              "ru": "Главный рецепт прост: песня звучала недавно или звучит часто, и в ней есть кусочек, который сразу повторяется. Мозг доходит до конца припева и вместо следующей строчки жмёт «ещё раз»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "British researchers asked three thousand people what gets stuck. They took the hundred most frequent tunes and compared them with a hundred equally popular ones that nobody had named. The sticky ones tended to be faster. The melody was mostly simple, up and down like a nursery rhyme, but with a couple of unexpected leaps. Easy to remember, and slightly odd.",
+              "ru": "Британские исследователи спросили три тысячи человек, что у них застревает. Взяли сто самых частых мелодий и сравнили с сотней не менее популярных, которые никто не назвал. Застревали обычно песни побыстрее. Мелодия в целом простая, вверх и вниз, как в детской песенке, но с парой неожиданных скачков. Легко запомнить, и чуть-чуть странно."
+            }
+          },
+          {
+            "k": "order",
+            "d": 1,
+            "title": {
+              "en": "The champions of getting stuck",
+              "ru": "Чемпионы по застреванию"
+            },
+            "ask": {
+              "en": "Put the songs in order, starting with the one that got stuck most often.",
+              "ru": "Поставь песни по местам: сначала та, что застревала чаще всех."
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Bad Romance, Lady Gaga",
+                  "ru": "Bad Romance, Lady Gaga"
+                },
+                "fig": {
+                  "en": "1st",
+                  "ru": "1-е место"
+                },
+                "v": 1
+              },
+              {
+                "name": {
+                  "en": "Don’t Stop Believing, Journey",
+                  "ru": "Don’t Stop Believing, Journey"
+                },
+                "fig": {
+                  "en": "3rd",
+                  "ru": "3-е место"
+                },
+                "v": 3
+              },
+              {
+                "name": {
+                  "en": "Moves Like Jagger, Maroon 5",
+                  "ru": "Moves Like Jagger, Maroon 5"
+                },
+                "fig": {
+                  "en": "5th",
+                  "ru": "5-е место"
+                },
+                "v": 5
+              },
+              {
+                "name": {
+                  "en": "Bohemian Rhapsody, Queen",
+                  "ru": "Bohemian Rhapsody, Queen"
+                },
+                "fig": {
+                  "en": "7th",
+                  "ru": "7-е место"
+                },
+                "v": 7
+              }
+            ],
+            "src": {
+              "en": "Survey of 3,000 people, 2010–2013, The Conversation. Four songs from the top ten are shown.",
+              "ru": "Опрос 3000 человек, 2010–2013 годы, The Conversation. Показаны четыре песни из первой десятки."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The survey is old and covered only pop, so your playlist will have champions of its own.",
+              "ru": "Опрос старый и касался только поп-музыки, так что у твоего плейлиста будут свои чемпионы."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "A song moves in when your mind is wandering: in the shower, on the bus, over the washing-up. Sometimes a single word from the lyrics will do. The music researcher Emery Schubert links it to a brain network that wakes when we daydream. The part that keeps the verses in order is off duty, and the chorus spins unattended. So the best weapon is distraction, not force.",
+              "ru": "Заселяется песня, когда мысли гуляют: в душе, в автобусе, над раковиной с посудой. Иногда хватает одного слова из текста. Музыковед Эмери Шуберт связывает это с сетью мозга, которая включается, когда мы мечтаем. Та часть, что следит за порядком куплетов, в это время не у дел, и припев крутится без присмотра. Поэтому и бороться лучше не силой, а отвлечением."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "What makes a good distraction? Chew gum: in experiments, people who were given some reported fewer stuck tunes. Out walking, break step and go clearly faster or slower than the song. At home, put on another one with less repetition. Best of all, talk to someone: minds wander less in conversation.",
+              "ru": "Чем отвлечься? Пожуй жвачку: в опытах те, кому её дали, жаловались на такие мелодии реже. На улице сбей шаг, иди заметно быстрее или медленнее песни. Дома включи другую, где меньше повторов. А лучше всего поболтай с кем-нибудь: за разговором мысли блуждают реже."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Nobody offers guarantees. The gum result comes from one series of experiments, and the rest is closer to advice than to a tested cure. And the harder you chase a thought away, the more gladly it returns.",
+              "ru": "Гарантий никто не даёт. Опытов со жвачкой была всего одна серия, а остальное скорее советы, чем проверенное лечение. И чем упорнее гонишь мысль, тем охотнее она возвращается."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "So the last tip is the laziest: let it be. Most of these tunes are harmless, and some people even enjoy them. It may let go by evening. Unless, of course, somebody plays it again.",
+              "ru": "Так что последний совет самый ленивый: махни рукой. Чаще всего такие мелодии безобидны, а некоторым даже нравятся. К вечеру, может, и отпустит. Если, конечно, никто не включит её снова."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation, what makes tunes stick",
+            "url": "https://theconversation.com/earworms-why-some-songs-get-stuck-in-our-heads-more-than-others-68182"
+          },
+          {
+            "by": "The Conversation, science of earworms",
+            "url": "https://theconversation.com/why-do-some-songs-get-stuck-in-our-heads-so-easily-the-science-of-earworms-265863"
+          },
+          {
+            "by": "The Conversation, getting rid of them",
+            "url": "https://theconversation.com/i-just-cant-get-you-out-of-my-head-how-to-eradicate-earworms-58094"
+          }
+        ]
+      }
+    },
+    {
       "id": "cloned-voice",
       "day": "2026-12-22",
       "series": "ai",
