@@ -950,7 +950,7 @@
       "en": "It said 40%, then went black. The charge has not gone anywhere.",
       "ru": "Было 40%, стало чёрное стекло. Заряд при этом никуда не делся."
     },
-    "art": "cold",
+    "art": "chip",
     "full": {
       "blocks": [
         {
@@ -978,63 +978,11 @@
           }
         },
         {
-          "k": "pick",
+          "k": "p",
           "d": 0,
-          "title": {
-            "en": "What to do in the cold",
-            "ru": "Что делать на морозе"
-          },
-          "ask": {
-            "en": "What is your situation?",
-            "ru": "Что у тебя случилось?"
-          },
-          "options": [
-            {
-              "label": {
-                "en": "Waiting for a taxi, low charge",
-                "ru": "Жду такси, заряда мало"
-              },
-              "fig": {
-                "en": "Warm it",
-                "ru": "Согреть"
-              },
-              "text": {
-                "en": "Keep the phone in an inside pocket, close to your body. Turn the brightness down, close spare apps, switch off Wi-Fi.",
-                "ru": "Держи телефон во внутреннем кармане, ближе к телу. Убавь яркость, закрой лишние приложения, отключи Wi-Fi."
-              }
-            },
-            {
-              "label": {
-                "en": "It has already died",
-                "ru": "Он уже погас"
-              },
-              "fig": {
-                "en": "Wait",
-                "ru": "Подождать"
-              },
-              "text": {
-                "en": "Let it warm up indoors before you switch it on. Keep it off radiators and hot kettles: heat does it more harm than cold.",
-                "ru": "Дай ему отогреться в тепле, прежде чем включать. На батарею и горячий чайник не клади: жара вредит ему больше холода."
-              }
-            },
-            {
-              "label": {
-                "en": "Home now, want to charge it",
-                "ru": "Уже дома, хочу зарядить"
-              },
-              "fig": {
-                "en": "Not yet",
-                "ru": "Не сразу"
-              },
-              "text": {
-                "en": "Let it reach room temperature first. Charging a cold battery damages it.",
-                "ru": "Сначала пусть согреется до комнатной температуры. Зарядка холодной батареи её портит."
-              }
-            }
-          ],
-          "src": {
-            "en": "Based on advice and explanations by researchers in The Conversation.",
-            "ru": "По советам и объяснениям учёных в The Conversation."
+          "text": {
+            "en": "So what do you do? Keep the phone in an inside pocket, close to your body. If the charge is low, turn the brightness down, close spare apps and switch off Wi-Fi. Gone dark? Let it warm up indoors, but not on a radiator: heat harms a battery more than cold. And don’t plug it in while it is still cold.",
+            "ru": "Что делать? Держи телефон во внутреннем кармане, ближе к телу. Если заряда мало, убавь яркость, закрой лишние приложения, отключи Wi-Fi. Погас? Дай ему отогреться в тепле, но не на радиаторе: жара вредит батарее больше холода. И не ставь его на зарядку, пока он холодный."
           }
         },
         {
@@ -1049,8 +997,8 @@
           "k": "p",
           "d": 2,
           "text": {
-            "en": "It does not take a hard frost. In a computer model of a phone battery, usable capacity shrank sharply at zero degrees already. That is a calculation from a preprint, though, not a test outdoors: your phone may prove tougher or weaker.",
-            "ru": "Сильный мороз для этого не обязателен. В компьютерной модели батареи смартфона доступная ёмкость резко сжималась уже при нуле градусов. Правда, это расчёт из препринта, а не опыт на улице: твой телефон может оказаться и крепче, и слабее."
+            "en": "How cold does it have to be? In a computer model of a phone battery under light use, zero degrees went smoothly, but at minus 20 it cut out with charge still left. That is a calculation from a preprint, not a test outdoors: your phone may prove tougher or weaker.",
+            "ru": "Насколько холодно должно быть? В компьютерной модели батареи смартфона при лёгкой нагрузке ноль градусов прошёл гладко, а при минус 20 она отключалась с остатком заряда. Это расчёт из препринта, а не опыт на улице: твой телефон может оказаться и крепче, и слабее."
           }
         },
         {
@@ -1151,48 +1099,8 @@
           "k": "p",
           "d": 0,
           "text": {
-            "en": "So it feels as if the feed is nothing but trouble. Time to check.",
-            "ru": "Отсюда кажется, что лента состоит из одних бед. А вот и проверка."
-          }
-        },
-        {
-          "k": "dots",
-          "d": 0,
-          "title": {
-            "en": "How much of the news is really bad",
-            "ru": "Сколько плохого в новостях на самом деле"
-          },
-          "each": {
-            "en": "Each dot is one post in a hundred",
-            "ru": "Каждая точка — один пост из ста"
-          },
-          "groups": [
-            {
-              "fig": {
-                "en": "13",
-                "ru": "13"
-              },
-              "label": {
-                "en": "negative posts",
-                "ru": "негативных постов"
-              },
-              "n": 13
-            },
-            {
-              "fig": {
-                "en": "100",
-                "ru": "100"
-              },
-              "label": {
-                "en": "all posts",
-                "ru": "все посты"
-              },
-              "n": 87
-            }
-          ],
-          "src": {
-            "en": "Rounded from 12.6%. Facebook posts by 97 outlets in the US and five European countries, 2020–2024. arXiv preprint, 2025.",
-            "ru": "Округлено с 12,6%. Посты 97 изданий из США и пяти стран Европы в Facebook, 2020–2024 годы. Препринт на arXiv, 2025 год."
+            "en": "So it feels as if the feed is nothing but trouble. Now for a check: researchers went through six million Facebook posts by 97 outlets in the US and five European countries, from 2020 to 2024. About 12.6% were negative, roughly one in eight.",
+            "ru": "Отсюда кажется, что лента состоит из одних бед. А вот проверка: в Facebook изучили шесть миллионов постов 97 изданий из США и пяти стран Европы за 2020–2024 годы. Негативных оказалось около 12,6%, примерно один из восьми."
           }
         },
         {
@@ -1204,11 +1112,45 @@
           }
         },
         {
+          "k": "sides",
+          "d": 1,
+          "title": {
+            "en": "Do we share gloom more readily?",
+            "ru": "Делимся ли мы мрачным охотнее?"
+          },
+          "sides": [
+            {
+              "who": {
+                "en": "Yes, says one study",
+                "ru": "Да, говорит одно"
+              },
+              "says": {
+                "en": "People on social media are almost twice as likely to share articles that stir strong unpleasant feelings.",
+                "ru": "Статьями, которые вызывают сильные неприятные чувства, пользователи соцсетей делятся почти вдвое охотнее."
+              }
+            },
+            {
+              "who": {
+                "en": "No sign, says another",
+                "ru": "Не видно, говорит другое"
+              },
+              "says": {
+                "en": "Outlets’ Facebook posts with bad news were passed on about as much as the rest. No clear difference was found.",
+                "ru": "Посты изданий в Facebook с плохими новостями расходились примерно так же, как остальные. Заметной разницы не нашли."
+              }
+            }
+          ],
+          "src": {
+            "en": "Retold, not quoted. The Conversation and an arXiv preprint, 2025.",
+            "ru": "Пересказ, не цитаты. The Conversation и препринт на arXiv, 2025 год."
+          }
+        },
+        {
           "k": "p",
           "d": 1,
           "text": {
-            "en": "So the argument is still open. Gloomy headlines get more clicks. One study found that gloomy articles are also shared almost twice as often. Another, on outlets’ Facebook posts, saw no such thing. The researchers measured different things, and these papers cannot settle it.",
-            "ru": "Выходит спор, который пока не закрыт. На мрачные заголовки нажимают чаще. Одно исследование нашло, что и делятся мрачными статьями почти вдвое чаще. Другое, про посты изданий в Facebook, этого не увидело. Учёные мерили разное, и рассудить их по этим работам нельзя."
+            "en": "The argument is still open. The researchers measured different things, and these papers cannot settle it.",
+            "ru": "Спор пока не закрыт. Учёные мерили разное, и рассудить их по этим работам нельзя."
           }
         },
         {
@@ -1284,61 +1226,69 @@
           }
         },
         {
-          "k": "steps",
+          "k": "p",
           "d": 0,
+          "text": {
+            "en": "In 2008 this was shown in Japan out of nothing. Asked to drive steadily round a ring and keep their distance, 22 drivers managed it for a few minutes. Then a wave was running round: stop, go, stop again.",
+            "ru": "В 2008 году в Японии это показали на пустом месте. 22 водителей попросили ехать по кругу ровно и держать дистанцию. Через несколько минут по кольцу уже бежала волна: стоп, поехали, снова стоп."
+          }
+        },
+        {
+          "k": "p",
+          "d": 1,
+          "text": {
+            "en": "Later, researchers in the US repeated it and handed one car’s speed to a computer. It drove evenly, with no jerks, and the wave almost died. The whole ring burned noticeably less fuel, too.",
+            "ru": "Позже американские исследователи повторили опыт и доверили скорость одной машины автоматике. Она ехала ровно, без рывков, и волна почти утихла. Бензина при этом ушло заметно меньше у всего кольца."
+          }
+        },
+        {
+          "k": "compare",
+          "d": 1,
           "title": {
-            "en": "How a jam was grown from nothing",
-            "ru": "Как пробку вырастили на пустом месте"
+            "en": "One calm car for the whole ring",
+            "ru": "Одна спокойная машина на всё кольцо"
           },
-          "steps": [
-            {
-              "head": {
-                "en": "A ring and 22 drivers",
-                "ru": "Круг и 22 водителя"
-              },
-              "text": {
-                "en": "Japan, 2008. Everyone is asked to drive round steadily and keep their distance.",
-                "ru": "Япония, 2008 год. Всех просят ехать по кругу ровно и держать дистанцию."
-              },
-              "done": true
+          "from": {
+            "tag": {
+              "en": "With the wave",
+              "ru": "Пробка-волна"
             },
-            {
-              "head": {
-                "en": "Tiny slips",
-                "ru": "Мелкие промахи"
-              },
-              "text": {
-                "en": "Someone brakes slightly early, someone slightly late. At first nobody notices.",
-                "ru": "Кто-то тормозит чуть раньше, кто-то чуть позже. Поначалу это незаметно."
-              },
-              "done": true
+            "fig": {
+              "en": "24.6 l",
+              "ru": "24,6 л"
             },
-            {
-              "head": {
-                "en": "The wave",
-                "ru": "Волна"
-              },
-              "text": {
-                "en": "A few minutes in, a wave is running round the ring: stop, go, stop again.",
-                "ru": "Проходит несколько минут, и по кругу бежит волна: стоп, поехали, снова стоп."
-              },
-              "done": true
+            "line": {
+              "en": "of fuel per 100 km",
+              "ru": "топлива на 100 км"
             },
-            {
-              "head": {
-                "en": "One calm car",
-                "ru": "Одна спокойная машина"
-              },
-              "text": {
-                "en": "Later, in a similar test, one car’s speed was handed to a computer. The wave died down.",
-                "ru": "Позже в похожем опыте скорость одной машины доверили автоматике. Волна утихла."
-              },
-              "done": true
-            }
-          ],
+            "v": 24.6
+          },
+          "to": {
+            "tag": {
+              "en": "After",
+              "ru": "После"
+            },
+            "fig": {
+              "en": "14.1 l",
+              "ru": "14,1 л"
+            },
+            "line": {
+              "en": "once one car drives evenly",
+              "ru": "когда одна машина едет ровно"
+            },
+            "v": 14.1
+          },
           "src": {
-            "en": "The Conversation, 2026, and the paper on the test, arXiv, 2017.",
-            "ru": "The Conversation, 2026 год, и статья об опыте на arXiv, 2017 год."
+            "en": "Circles are drawn to scale. The best of three tests: 21 cars, University of Arizona and colleagues, arXiv, 2017.",
+            "ru": "Круги нарисованы в масштабе. Лучший из трёх опытов: 21 машина, Аризонский университет и коллеги, arXiv, 2017 год."
+          }
+        },
+        {
+          "k": "p",
+          "d": 1,
+          "text": {
+            "en": "The nicest part is that no robot is needed. In one test a trained human played the same role, simply holding the average speed. The ring’s fuel use fell by 22.1%.",
+            "ru": "Самое приятное: робот не обязателен. В одном из опытов ту же роль сыграл обученный человек, который просто держал среднюю скорость. Расход у кольца снизился на 22,1%."
           }
         },
         {
@@ -1397,7 +1347,7 @@
         },
         {
           "by": "arXiv, the ring test",
-          "url": "https://arxiv.org/abs/1705.01693"
+          "url": "https://arxiv.org/html/1705.01693"
         },
         {
           "by": "arXiv, phantom jams",
@@ -1446,11 +1396,73 @@
           }
         },
         {
+          "k": "order",
+          "d": 1,
+          "title": {
+            "en": "The champions of getting stuck",
+            "ru": "Чемпионы по застреванию"
+          },
+          "ask": {
+            "en": "Put the songs in order, starting with the one that got stuck most often.",
+            "ru": "Поставь песни по местам: сначала та, что застревала чаще всех."
+          },
+          "items": [
+            {
+              "name": {
+                "en": "Bad Romance, Lady Gaga",
+                "ru": "Bad Romance, Lady Gaga"
+              },
+              "fig": {
+                "en": "1st",
+                "ru": "1-е место"
+              },
+              "v": 1
+            },
+            {
+              "name": {
+                "en": "Don’t Stop Believing, Journey",
+                "ru": "Don’t Stop Believing, Journey"
+              },
+              "fig": {
+                "en": "3rd",
+                "ru": "3-е место"
+              },
+              "v": 3
+            },
+            {
+              "name": {
+                "en": "Moves Like Jagger, Maroon 5",
+                "ru": "Moves Like Jagger, Maroon 5"
+              },
+              "fig": {
+                "en": "5th",
+                "ru": "5-е место"
+              },
+              "v": 5
+            },
+            {
+              "name": {
+                "en": "Bohemian Rhapsody, Queen",
+                "ru": "Bohemian Rhapsody, Queen"
+              },
+              "fig": {
+                "en": "7th",
+                "ru": "7-е место"
+              },
+              "v": 7
+            }
+          ],
+          "src": {
+            "en": "Survey of 3,000 people, 2010–2013, The Conversation. Four songs from the top ten are shown.",
+            "ru": "Опрос 3000 человек, 2010–2013 годы, The Conversation. Показаны четыре песни из первой десятки."
+          }
+        },
+        {
           "k": "p",
           "d": 1,
           "text": {
-            "en": "Top of that list was Lady Gaga’s Bad Romance, with Kylie Minogue and Queen close by. But the survey ran in 2010–2013 and covered only pop, so your playlist will have champions of its own.",
-            "ru": "Первой в том списке стала Bad Romance Леди Гаги, рядом оказались Кайли Миноуг и Queen. Но опрос шёл в 2010–2013 годах и касался только поп-музыки, так что у твоего плейлиста будут свои чемпионы."
+            "en": "The survey is old and covered only pop, so your playlist will have champions of its own.",
+            "ru": "Опрос старый и касался только поп-музыки, так что у твоего плейлиста будут свои чемпионы."
           }
         },
         {
@@ -1462,77 +1474,11 @@
           }
         },
         {
-          "k": "pick",
+          "k": "p",
           "d": 0,
-          "title": {
-            "en": "Evicting the song",
-            "ru": "Выселяем песню"
-          },
-          "ask": {
-            "en": "Where did it catch you?",
-            "ru": "Где она тебя застала?"
-          },
-          "options": [
-            {
-              "label": {
-                "en": "At work or in class",
-                "ru": "На работе или учёбе"
-              },
-              "fig": {
-                "en": "Gum",
-                "ru": "Жвачка"
-              },
-              "text": {
-                "en": "In experiments, people given gum reported fewer stuck tunes. Perhaps a busy jaw makes it harder to sing along silently.",
-                "ru": "В опытах люди, которым дали жевательную резинку, жаловались на навязчивые мелодии реже. Возможно, занятым челюстям труднее подпевать про себя."
-              }
-            },
-            {
-              "label": {
-                "en": "Out walking",
-                "ru": "На улице"
-              },
-              "fig": {
-                "en": "Break step",
-                "ru": "Сбить шаг"
-              },
-              "text": {
-                "en": "Walk clearly faster or slower than the song. We remember tempo quite well, and a different rhythm can break the loop.",
-                "ru": "Иди заметно быстрее или медленнее песни. Темп мы помним довольно точно, и чужой ритм может сбить повтор."
-              }
-            },
-            {
-              "label": {
-                "en": "At home",
-                "ru": "Дома"
-              },
-              "fig": {
-                "en": "Swap",
-                "ru": "Замена"
-              },
-              "text": {
-                "en": "Play or sing another song with less repetition. The music researcher Emery Schubert suggests Happy Birthday.",
-                "ru": "Включи или спой другую песню, где меньше повторов. Музыковед Эмери Шуберт предлагает Happy Birthday."
-              }
-            },
-            {
-              "label": {
-                "en": "With friends",
-                "ru": "Среди друзей"
-              },
-              "fig": {
-                "en": "Talk",
-                "ru": "Поговорить"
-              },
-              "text": {
-                "en": "Your mind wanders less while you talk, and the song has nowhere to roam.",
-                "ru": "За разговором мысли блуждают реже, и песне негде разгуляться."
-              }
-            }
-          ],
-          "src": {
-            "en": "Based on articles by music researchers in The Conversation.",
-            "ru": "По статьям исследователей музыки в The Conversation."
+          "text": {
+            "en": "What makes a good distraction? Chew gum: in experiments, people who were given some reported fewer stuck tunes. Out walking, break step and go clearly faster or slower than the song. At home, put on another one with less repetition. Best of all, talk to someone: minds wander less in conversation.",
+            "ru": "Чем отвлечься? Пожуй жвачку: в опытах те, кому её дали, жаловались на такие мелодии реже. На улице сбей шаг, иди заметно быстрее или медленнее песни. Дома включи другую, где меньше повторов. А лучше всего поболтай с кем-нибудь: за разговором мысли блуждают реже."
           }
         },
         {
