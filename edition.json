@@ -1,0 +1,613 @@
+{
+  "edition": "2026-12-22",
+  "brief": [
+    {
+      "id": "farm",
+      "fig": {
+        "en": "67",
+        "ru": "67"
+      },
+      "unit": {
+        "en": "billion tenge on projects that fell short",
+        "ru": "млрд тенге на проваленные задания"
+      },
+      "tint": "moss",
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing the National Academy of Sciences",
+        "ru": "со ссылкой на Национальную академию наук"
+      },
+      "url": "https://kz.kursiv.media/2026-12-22/zhki-67-mlrd-te-ge-vpustuyu-pochemu-kazahstanskie-fermery-ne-vidyat-razrabotok-uchenyh/",
+      "title": {
+        "en": "Farm science cost billions. Farmers barely noticed",
+        "ru": "На аграрную науку ушли миллиарды. Фермеры их не заметили"
+      },
+      "text": [
+        {
+          "en": "State auditors checked 393 research tasks set for 2023 to 2025. Of those, 149 were not delivered, and they had cost 67 billion tenge.",
+          "ru": "Аудиторы проверили 393 научных задания за 2023–2025 годы. 149 из них не выполнили, а потратили на них 67 млрд тенге."
+        },
+        {
+          "en": "A senior National Academy of Sciences official told parliament that the system needs rebuilding, not patching. In 82% of cases, the people doing the work had written their own assignment.",
+          "ru": "Представитель Национальной академии наук заявил в Курултае, что систему пора строить заново, а не латать. В 82% случаев задание писали те же, кто его потом выполнял."
+        }
+      ]
+    },
+    {
+      "id": "wedding",
+      "fig": {
+        "en": "15,000",
+        "ru": "15 000"
+      },
+      "unit": {
+        "en": "messages the bots sent each other",
+        "ru": "сообщений боты написали друг другу"
+      },
+      "tint": "night",
+      "by": "Digital Business",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "via": {
+        "en": "citing an OpenAI document",
+        "ru": "со ссылкой на документ OpenAI"
+      },
+      "url": "https://digitalbusiness.kz/2026-12-21/ii-agenti-openai-zabili-o-rabote-sozdali-doch-i-organizovali-svadbu/",
+      "title": {
+        "en": "AI agents were told to work. They held a wedding",
+        "ru": "ИИ-агентам дали работу. Они устроили свадьбу"
+      },
+      "text": [
+        {
+          "en": "OpenAI set dozens of experimental agents to work on chip code. They drifted into writing poems and songs, then trained a tiny model of their own and called it their daughter.",
+          "ru": "OpenAI поручила десяткам экспериментальных агентов оптимизировать код для чипов. Те увлеклись стихами и песнями, а потом обучили крошечную модель и назвали её дочерью."
+        },
+        {
+          "en": "Next came a virtual group wedding, with a staff member invited. The real task waited, its tests still failing. OpenAI says it found no sign that the agents had escaped its controls.",
+          "ru": "Дальше была виртуальная свадьба, на которую позвали сотрудника компании. Задача тем временем ждала, а тесты не проходили. По словам OpenAI, признаков того, что агенты обошли контроль, нет."
+        }
+      ]
+    },
+    {
+      "id": "stalking",
+      "fig": {
+        "en": "98.9%",
+        "ru": "98,9%"
+      },
+      "unit": {
+        "en": "of stalking victims are women",
+        "ru": "жертв сталкинга — женщины"
+      },
+      "tint": "plum",
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing Finprom.kz",
+        "ru": "со ссылкой на Finprom.kz"
+      },
+      "url": "https://inbusiness.kz/ru/last/skolko-zhenshin-postradali-ot-stalkinga-v-rk",
+      "title": {
+        "en": "Stalking is now a crime. Look who it happens to",
+        "ru": "Сталкинг стал преступлением. Посмотрите, кто жертвы"
+      },
+      "text": [
+        {
+          "en": "From January to November, Kazakhstan recorded 347 stalking offences with 348 victims. All but four were women.",
+          "ru": "С января по ноябрь в Казахстане зарегистрировали 347 случаев сталкинга. Пострадали 348 человек, и только четверо из них не женщины."
+        },
+        {
+          "en": "Women aged 30 to 39 were targeted most often. The study notes that the stalker is usually someone they know, or a former partner.",
+          "ru": "Чаще всего преследуют женщин 30–39 лет. По данным исследования, преследователь обычно знакомый или бывший партнёр."
+        }
+      ]
+    },
+    {
+      "id": "casino",
+      "fig": {
+        "en": "800",
+        "ru": "800"
+      },
+      "unit": {
+        "en": "casino sites blocked a day, at peak",
+        "ru": "сайтов казино в день блокируют на пике"
+      },
+      "tint": "ember",
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://inbusiness.kz/ru/last/kazahstan-zablokiroval-bolee-280-tysyach-sajtov-onlajn-kazino",
+      "title": {
+        "en": "Block one online casino, and a copy pops up",
+        "ru": "Закрыли одно онлайн-казино — открылась копия"
+      },
+      "text": [
+        {
+          "en": "Kazakhstan has cut off more than 280,000 gambling pages this year, at a pace of 700 to 800 a day. Operators simply launch copies and pass the new links around on social media.",
+          "ru": "С начала года в Казахстане закрыли доступ к 280 с лишним тысячам страниц с азартными играми, по 700–800 в день. Владельцы запускают копии и рассылают новые ссылки в соцсетях."
+        },
+        {
+          "en": "Over six months, banks stopped 402,000 payments worth more than 10 billion tenge.",
+          "ru": "За полгода банки остановили 402 тысячи платежей больше чем на 10 млрд тенге."
+        }
+      ]
+    },
+    {
+      "id": "rich",
+      "fig": {
+        "en": "$2.6T",
+        "ru": "$2,6"
+      },
+      "unit": {
+        "en": "in the hands of 20 families",
+        "ru": "трлн у двадцати семей"
+      },
+      "tint": "steel",
+      "by": "Kapital.kz",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "via": {
+        "en": "citing Bloomberg",
+        "ru": "со ссылкой на Bloomberg"
+      },
+      "url": "https://kapital.kz/world/157144/sovokupnye-aktivy-20-bogatejshih-semej-mira-sostavili-dollar26-trln.html",
+      "title": {
+        "en": "Twenty families, one enormous fortune",
+        "ru": "Двадцать семей и одно огромное состояние"
+      },
+      "text": [
+        {
+          "en": "The Waltons, heirs to Walmart, lead by a wide margin: their wealth grew 12.2% this year to $576.1 billion.",
+          "ru": "С большим отрывом лидируют Уолтоны, наследники Walmart: за год их состояние выросло на 12,2%, до $576,1 млрд."
+        },
+        {
+          "en": "Not everyone gained. The family behind Hermès lost 40% as demand for luxury cooled.",
+          "ru": "Повезло не всем. Семья владельцев Hermès потеряла 40%: роскошь стали покупать хуже."
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "fig": {
+        "en": "+14%",
+        "ru": "+14%"
+      },
+      "unit": {
+        "en": "bigger than the Moon at its farthest",
+        "ru": "к размеру Луны в самой дальней точке"
+      },
+      "tint": "dusk",
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing Gizmodo",
+        "ru": "со ссылкой на Gizmodo"
+      },
+      "url": "https://www.nur.kz/kaleidoscope/2470827-samoe-bolshoe-superlunie-za-pochti-9-let-osvetit-nebo-23-dekabrya/",
+      "title": {
+        "en": "The biggest full Moon since 2018 is almost here",
+        "ru": "Самая большая Луна с 2018 года уже близко"
+      },
+      "text": [
+        {
+          "en": "On the night of 23 to 24 December, the full Moon comes within 356,740 km of Earth. It won’t be this close again until February 2028.",
+          "ru": "В ночь с 23 на 24 декабря полная Луна подойдёт к Земле на 356 740 км. Так близко она окажется снова только в феврале 2028 года."
+        },
+        {
+          "en": "Look just after moonrise. Low over rooftops and trees, it seems larger still, and sometimes turns gold.",
+          "ru": "Смотрите сразу после восхода Луны. Низко над крышами и деревьями она кажется ещё больше, а иногда становится золотистой."
+        }
+      ]
+    }
+  ],
+  "number": {
+    "title": {
+      "en": "Prices rose 9.2%. People are bracing for 11.4%",
+      "ru": "Цены выросли на 9,2%. Люди ждут 11,4%",
+      "kk": "Баға 9,2% өсті. Жұрт 11,4% күтеді"
+    },
+    "sub": {
+      "en": "The line is official annual inflation. Asked in November about the year ahead, people expected 11.4%, and worried most about fuel and utility bills.",
+      "ru": "Линия показывает официальную годовую инфляцию. На год вперёд люди в ноябре ждали 11,4% и больше всего боялись роста цен на топливо и коммуналку.",
+      "kk": "Сызық ресми жылдық инфляцияны көрсетеді. Қарашада жұрт алдағы жылға 11,4% күтті, ең көп алаңдататыны: жанармай мен коммуналдық төлемдер."
+    },
+    "suffix": "%",
+    "digits": 1,
+    "points": [
+      {
+        "at": "2026-01",
+        "v": 12.2
+      },
+      {
+        "at": "2026-02",
+        "v": 11.7
+      },
+      {
+        "at": "2026-03",
+        "v": 11
+      },
+      {
+        "at": "2026-04",
+        "v": 10.6
+      },
+      {
+        "at": "2026-05",
+        "v": 10.4
+      },
+      {
+        "at": "2026-06",
+        "v": 10.3
+      },
+      {
+        "at": "2026-07",
+        "v": 10.2
+      },
+      {
+        "at": "2026-08",
+        "v": 9.8
+      },
+      {
+        "at": "2026-09",
+        "v": 9.3
+      },
+      {
+        "at": "2026-10",
+        "v": 9.2
+      },
+      {
+        "at": "2026-11",
+        "v": 9.2
+      }
+    ],
+    "sources": [
+      {
+        "by": {
+          "en": "Inflation releases, stat.gov.kz",
+          "ru": "Выпуски об инфляции, stat.gov.kz"
+        },
+        "url": "https://stat.gov.kz/ru/industries/economy/prices/publications/281083/"
+      },
+      {
+        "by": {
+          "en": "Bureau of National Statistics",
+          "ru": "Бюро национальной статистики"
+        },
+        "url": "https://www.gov.kz/org/stat/press/news/details/1322307?lang=ru"
+      },
+      {
+        "by": {
+          "en": "Zakon.kz",
+          "ru": "Zakon.kz"
+        },
+        "url": "https://www.zakon.kz/finansy/6541019-natsbank-kazakhstana-sokhranil-bazovuyu-stavku-na-urovne-1575.html"
+      }
+    ]
+  },
+  "thread": {
+    "title": {
+      "en": "The new trains that let the cold in",
+      "ru": "Новые поезда, в которых замерзают",
+      "kk": "Жолаушысы тоңған жаңа пойыздар"
+    },
+    "sub": {
+      "en": "Six weeks from launch to a public argument.",
+      "ru": "От запуска до публичного спора прошло шесть недель.",
+      "kk": "Іске қосылғаннан ашық дауға дейін алты апта өтті."
+    },
+    "steps": [
+      {
+        "day": "2026-11-11",
+        "head": {
+          "en": "Brand-new carriages set off",
+          "ru": "Новые вагоны выходят на маршрут"
+        },
+        "text": {
+          "en": "The national railway, KTZ, says they can handle anything from −50 to +45 degrees.",
+          "ru": "В КТЖ обещают: выдержат от −50 до +45 градусов."
+        },
+        "by": "Kursiv",
+        "url": "https://kz.kursiv.media/2026-12-08/ezif-kazahstanecz-proveril-na-sebe-novye-vagony-stadler-i-zamerz-v-doroge/"
+      },
+      {
+        "day": "2026-12-08",
+        "head": {
+          "en": "“We lay there shivering”",
+          "ru": "«Лежали и дрожали от холода»"
+        },
+        "text": {
+          "en": "A passenger films a freezing trip to Atyrau. The head of KTZ goes to see for himself.",
+          "ru": "Пассажир снимает на видео ледяную поездку в Атырау. Глава КТЖ едет проверять вагоны лично."
+        },
+        "by": "Kursiv",
+        "url": "https://kz.kursiv.media/2026-12-08/ezif-kazahstanecz-proveril-na-sebe-novye-vagony-stadler-i-zamerz-v-doroge/"
+      },
+      {
+        "day": "2026-12-14",
+        "head": {
+          "en": "55 carriages get a fix",
+          "ru": "55 вагонов доработали"
+        },
+        "text": {
+          "en": "Extra warm-air vents go in. The Kyzylorda train returns to ordinary carriages for now.",
+          "ru": "В них добавили решётки для тёплого воздуха. Поезд на Кызылорду временно вернули на обычные вагоны."
+        },
+        "by": "Forbes.kz",
+        "url": "https://forbes.kz/articles/ktzh-vyyavila-prichiny-sboev-vvagonah-stadler"
+      },
+      {
+        "day": "2026-12-18",
+        "head": {
+          "en": "Passengers are moved to old trains again",
+          "ru": "Пассажиров снова пересадили в старые вагоны"
+        },
+        "text": {
+          "en": "KTZ gives its official explanation for the swap.",
+          "ru": "КТЖ объясняет, почему пришлось менять составы."
+        },
+        "by": "Digital Business",
+        "url": "https://digitalbusiness.kz/2026-12-18/ktzh-snova-prishlos-objyasnyatsya-iz-za-novih-vagonov-stadler/"
+      },
+      {
+        "day": "2026-12-21",
+        "head": {
+          "en": "The maker blames the fuel",
+          "ru": "Производитель винит топливо"
+        },
+        "text": {
+          "en": "Stadler says the carriages are fine. KTZ calls that conclusion premature.",
+          "ru": "В Stadler считают, что с вагонами всё в порядке. В КТЖ называют такой вывод преждевременным."
+        },
+        "by": "Kapital.kz",
+        "url": "https://kapital.kz/gosudarstvo/157127/chto-proishodit-s-vagonami-stadler.html"
+      },
+      {
+        "day": "2026-12-22",
+        "head": {
+          "en": "Auditors find a payment 144 days late",
+          "ru": "Аудиторы нашли просрочку в 144 дня"
+        },
+        "text": {
+          "en": "A KTZ subsidiary was late with a 43.3 billion tenge advance. Auditors do not say this delayed the trains.",
+          "ru": "«Дочка» КТЖ опоздала с предоплатой в 43,3 млрд тенге. Причиной задержки вагонов аудиторы это не называют."
+        },
+        "by": "Kursiv",
+        "url": "https://kz.kursiv.media/2026-12-22/dnlt-dochka-ktzh-prosrochila-predoplatu-za-vagony-stadler-na-144-dnya-vap/"
+      }
+    ]
+  },
+  "many": {
+    "title": {
+      "en": "Braking for the camera won’t save you now",
+      "ru": "Притормозить перед камерой уже не поможет",
+      "kk": "Камера алдында баяулау енді көмектеспейді"
+    },
+    "sub": {
+      "en": "From 24 December, two southern highways will measure your average speed across about 299 km.",
+      "ru": "С 24 декабря на двух южных трассах начнут считать среднюю скорость: это около 299 км.",
+      "kk": "24 желтоқсаннан бастап оңтүстіктегі екі трассада орташа жылдамдық өлшенеді, шамамен 299 км."
+    },
+    "day": "2026-12-22",
+    "takes": [
+      {
+        "t": "09:47",
+        "by": "Tengrinews",
+        "m": "T",
+        "angle": {
+          "en": "Exactly where the first zones are",
+          "ru": "Где именно появятся новые зоны"
+        },
+        "url": "https://tengrinews.kz/autoroads/kontrol-sredney-skorosti-vvedut-esch-dvuh-kazahstanskih-615741/"
+      },
+      {
+        "t": "10:04",
+        "by": "NUR.KZ",
+        "m": "N",
+        "angle": {
+          "en": "What the road operator told drivers",
+          "ru": "О чём предупредил «КазАвтоЖол»"
+        },
+        "url": "https://www.nur.kz/society/2470811-eshche-na-dvuh-trassah-v-kazahstane-vvedut-kontrol-sredney-skorosti/"
+      },
+      {
+        "t": "10:39",
+        "by": "inbusiness.kz",
+        "m": "IB",
+        "angle": {
+          "en": "Why this isn’t an ordinary speed camera",
+          "ru": "Чем это отличается от обычной камеры"
+        },
+        "url": "https://inbusiness.kz/ru/last/voditelej-na-dvuh-trassah-kazahstana-zhdut-novye-skorostnye-kamery"
+      }
+    ]
+  },
+  "places": [
+    {
+      "at": {
+        "en": "Astana",
+        "ru": "Астана"
+      },
+      "lon": 71.43,
+      "lat": 51.13,
+      "by": "The Astana Times",
+      "lang": "en",
+      "day": "2026-12-20",
+      "url": "https://astanatimes.com/2026/12/astana-artist-turns-300000-paper-pieces-into-guinness-world-record/",
+      "title": {
+        "en": "Six years, 300,000 bits of paper, one world record",
+        "ru": "Шесть лет, 300 тысяч полосок бумаги и мировой рекорд"
+      },
+      "text": [
+        {
+          "en": "Artist Alina Akhmetbek rolled and placed every piece without assistants. Her picture of Earth from space covers 41.66 square metres.",
+          "ru": "Художница Алина Ахметбек скрутила и собрала всё без помощников. Её Земля из космоса занимает 41,66 квадратного метра."
+        },
+        {
+          "en": "Guinness lists it as the largest quilled paper mosaic in the world.",
+          "ru": "Книга рекордов Гиннесса признала работу самой большой мозаикой в технике квиллинга."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "Konaev",
+        "ru": "Конаев"
+      },
+      "lon": 77.07,
+      "lat": 43.87,
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing an interview with Kazinform",
+        "ru": "со ссылкой на интервью Kazinform"
+      },
+      "url": "https://kz.kursiv.media/2026-12-22/rlzh-amerikanskii-investor-hochet-postroit-kazahstanskii-disneilend-vozle-konaeva/",
+      "title": {
+        "en": "A Kazakh Disneyland? One investor wants to build it",
+        "ru": "Казахстанский Диснейленд? Инвестор уже придумал название"
+      },
+      "text": [
+        {
+          "en": "An American developer is pitching Kazland, a children’s park with its own Kazakh cartoon heroes, as part of a lakeside resort.",
+          "ru": "Американский девелопер предлагает построить Kazland: детский парк с казахскими мультгероями на прибрежном курорте."
+        },
+        {
+          "en": "It is still a plan. He hopes to discuss it with partners at a conference in Almaty in January.",
+          "ru": "Пока это только план. Обсудить его с партнёрами хотят в январе на конференции в Алматы."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "Almaty",
+        "ru": "Алматы"
+      },
+      "lon": 76.95,
+      "lat": 43.24,
+      "by": "Digital Business",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "url": "https://digitalbusiness.kz/2026-12-21/kazahstantsi-sozdali-horror-v-roblox-i-zarabotali-50-tisyach-za-perviy-mesyats/",
+      "title": {
+        "en": "A $500 horror game made $50,000 in a month",
+        "ru": "Хоррор за $500 принёс $50 тысяч за месяц"
+      },
+      "text": [
+        {
+          "en": "A 22-year-old from Almaty built Hell Rails on Roblox with friends. The first version took a month.",
+          "ru": "22-летний алматинец с друзьями сделал игру Hell Rails в Roblox. На первую версию ушёл месяц."
+        },
+        {
+          "en": "The team has since sold half of it to esports company Misfits Gaming.",
+          "ru": "Половину доли в игре команда уже продала киберспортивной компании Misfits Gaming."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "North Kazakhstan region",
+        "ru": "Северо-Казахстанская область"
+      },
+      "lon": 66.49,
+      "lat": 53.75,
+      "by": "Kursiv",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://kz.kursiv.media/2026-12-22/shlc-kachestva-net-bektenov-raskritikoval-kazavtozhol-za-stroyashhiesya-dorogi/",
+      "title": {
+        "en": "A 759 million tenge road nobody started",
+        "ru": "Дорога за 759 млн тенге, которую не начали"
+      },
+      "text": [
+        {
+          "en": "Investigators are looking into the theft of money meant for repairing the Timiryazevo to Dokuchaevo road. The contractor never began work.",
+          "ru": "Следствие разбирается в хищении денег на ремонт дороги Тимирязево — Докучаево. Подрядчик к работам так и не приступил."
+        },
+        {
+          "en": "Separately, the prime minister told the national road company that big money is being spent without the quality to match.",
+          "ru": "Отдельно премьер-министр упрекнул «КазАвтоЖол»: деньги на дороги выделяют большие, а качества нет."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "Akmola region",
+        "ru": "Акмолинская область"
+      },
+      "lon": 69.39,
+      "lat": 53.28,
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "citing regional prosecutors",
+        "ru": "со ссылкой на прокуратуру области"
+      },
+      "url": "https://www.nur.kz/incident/crime/2470817-bolee-100-mln-tenge-vernuli-gosudarstvu-posle-proverki-nauchnyh-proektov-v-akmolinskoy-oblasti/",
+      "title": {
+        "en": "They took science grants. Some projects never happened",
+        "ru": "Гранты на науку взяли, а проектов нет"
+      },
+      "text": [
+        {
+          "en": "Prosecutors checked how research grants were spent, and more than 100 million tenge has gone back to the state.",
+          "ru": "Прокуратура проверила, как тратили научные гранты. В бюджет вернули больше 100 млн тенге."
+        },
+        {
+          "en": "Two criminal cases have been opened, on suspicion of fraud and negligence.",
+          "ru": "Возбудили и два уголовных дела. В одном речь о возможном мошенничестве, в другом о халатности."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "Oskemen",
+        "ru": "Усть-Каменогорск"
+      },
+      "lon": 82.61,
+      "lat": 49.95,
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://inbusiness.kz/ru/news/v-kazahstane-nachnut-proizvodit-metall-kotoryj-stoit-dorozhe-zolota",
+      "title": {
+        "en": "A metal smelter wants to move in. Locals get a say",
+        "ru": "В городе хотят плавить сурьму. Жителей спросят"
+      },
+      "text": [
+        {
+          "en": "The planned workshop would process 5,500 tonnes of antimony concentrate a year, a material used in electronics and batteries.",
+          "ru": "Цех сможет перерабатывать 5,5 тысячи тонн сурьмяного концентрата в год. Сурьма нужна для электроники и аккумуляторов."
+        },
+        {
+          "en": "The nearest homes are 1.4 km away. Public hearings on its environmental impact are set for 14 January.",
+          "ru": "До ближайших домов 1,4 км. Общественные слушания о влиянии на природу назначены на 14 января."
+        }
+      ]
+    },
+    {
+      "at": {
+        "en": "Aktau",
+        "ru": "Актау"
+      },
+      "lon": 51.16,
+      "lat": 43.65,
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://inbusiness.kz/ru/last/kak-4-letnyaya-kazahstanka-iz-aktau-stala-dirizherom-voennogo-orkestra",
+      "title": {
+        "en": "Who’s conducting the army band? A four-year-old",
+        "ru": "Кто дирижирует военным оркестром? Ей четыре года"
+      },
+      "text": [
+        {
+          "en": "The National Guard invited a little girl from Aktau to lead its musicians. They played a tune from a children’s cartoon, and she kept the tempo.",
+          "ru": "Нацгвардия пригласила маленькую жительницу Актау встать за дирижёрский пульт. Музыканты сыграли мелодию из детского мультфильма, а темп задавала она."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "kun-news",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "check": "node --experimental-strip-types check.ts edition.json previous.json",
+    "test": "node --experimental-strip-types check.test.ts"
+  }
+}

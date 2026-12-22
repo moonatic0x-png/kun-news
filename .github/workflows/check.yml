@@ -1,0 +1,40 @@
+name: Check edition
+# Runs the checker from main, never the one in the proposal, and only reads edition.json from the proposal.
+on:
+  pull_request_target:
+    branches: [main]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check
+        run: |
+          git fetch --quiet origin "refs/pull/$PR/head"
+          code=0
+          other=$(git diff --name-only HEAD...FETCH_HEAD | grep -vx 'edition.json' || true)
+          git show FETCH_HEAD:edition.json > "$RUNNER_TEMP/new.json" || echo null > "$RUNNER_TEMP/new.json"
+          node check.ts "$RUNNER_TEMP/new.json" edition.json > "$RUNNER_TEMP/report.md" || code=1
+          if [ -n "$other" ]; then
+            code=1
+            printf '## Not ready\n\nThis proposal changes files other than edition.json, so do not merge it unless you made those changes yourself.\n\n' | cat - "$RUNNER_TEMP/report.md" > "$RUNNER_TEMP/r2.md"
+            mv "$RUNNER_TEMP/r2.md" "$RUNNER_TEMP/report.md"
+          fi
+          head -c 60000 "$RUNNER_TEMP/report.md" > "$RUNNER_TEMP/short.md"
+          gh pr comment "$PR" --edit-last --create-if-none --body-file "$RUNNER_TEMP/short.md"
+          exit $code

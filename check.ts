@@ -1,0 +1,149 @@
+/**
+ * Checks an edition before anyone is asked to approve it:
+ *   node check.ts edition.json [previous.json]
+ * Prints a report in Markdown. Exits with 1 if anything must be fixed.
+ *
+ * Must fix: wrong format, a dead link, a future date, or sentences copied from the source.
+ * Look at: numbers that were not found in the source, and pages that refuse automatic reading.
+ */
+import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import { checkEdition, outletOk } from './schema.ts';
+import type { Edition, Story, Text } from './schema.ts';
+
+/** The readable text of a page. */
+export function pageText(html: string): string {
+  const named: Record<string, string> = { nbsp: ' ', amp: '&', quot: '"', laquo: '«', raquo: '»', mdash: '—', ndash: '–', lt: '<', gt: '>' };
+  return html
+    .replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')
+    // Lazy-loaded images can carry a whole <svg> inside an attribute; drop those before looking for real ones.
+    .replace(/="[^"]*<[^"]*"/g, '=""')
+    .replace(/<(svg|noscript)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Math.min(Number(n), 0x10ffff)))
+    .replace(/&([a-z]+);/g, (m, n: string) => named[n] ?? m)
+    .replace(/\s+/g, ' ');
+}
+
+/** Numbers worth checking, written one way: 15 000 and 15,000 become 15000; 9,2 becomes 9.2. */
+export function numbersIn(text: string): Set<string> {
+  const flat = text.replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/(\d),(?=\d)/g, '$1.');
+  const found = new Set(flat.match(/\d+(?:\.\d+)?/g) ?? []);
+  // “15 тысяч” also counts as 15000.
+  for (const [, n] of flat.matchAll(/(\d+(?:\.\d+)?)\s*(?:тыс|мың|thousand)/giu)) found.add(String(Math.round(Number(n) * 1000)));
+  return found;
+}
+
+const words = (s: string): string[] => s.toLowerCase().replace(/ё/g, 'е').match(/[\p{L}\p{N}]+/gu) ?? [];
+
+/** The first run of `n` words that appears word for word in the source, or null. */
+export function copied(ours: string, source: string, n = 8): string | null {
+  const hay = ` ${words(source).join(' ')} `;
+  const w = words(ours);
+  for (let i = 0; i + n <= w.length; i++) {
+    const run = w.slice(i, i + n).join(' ');
+    if (hay.includes(` ${run} `)) return run;
+  }
+  return null;
+}
+
+type Page = { ok: true; text: string } | { ok: false; dead: boolean; why: string };
+async function open(url: string): Promise<Page> {
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': 'NewsDeskCheck/1.0', accept: 'text/html' }, signal: AbortSignal.timeout(20_000) });
+    if (!outletOk(r.url)) return { ok: false, dead: true, why: 'the link leads away from the approved outlets' };
+    if (r.status === 404 || r.status === 410) return { ok: false, dead: true, why: 'the page does not exist' };
+    if (!r.ok) return { ok: false, dead: false, why: `the site answered ${r.status}` };
+    return { ok: true, text: pageText(await r.text()) };
+  } catch {
+    return { ok: false, dead: false, why: 'the site did not answer' };
+  }
+}
+
+/** Edition text is written by a model that read web pages, so nothing in it may act as Markdown or a mention. */
+const safe = (s: string): string => s.replace(/[\\`*_{}[\]()#<>|~!]/g, '\\$&').replace(/@/g, '@\u200b').replace(/\s+/g, ' ');
+
+export async function review(x: unknown, previous: Edition | null, today: string): Promise<{ fix: string[]; look: string[]; report: string }> {
+  const fix = checkEdition(x);
+  const look: string[] = [];
+  if (fix.length) return { fix, look, report: `## Not ready\n\n${fix.map((f) => `- ${safe(f)}`).join('\n')}\n` };
+  const ed = x as Edition;
+  if (ed.edition > today) fix.push(`The edition is dated ${ed.edition}, which is in the future.`);
+  if (previous && ed.edition < previous.edition) look.push(`This edition is older than the published one (${previous.edition}). Merge it only if you are taking an edition back.`);
+
+  // Every passage, with the page it came from.
+  const parts: { name: string; url: string; lang: string; texts: Text[] }[] = [
+    ...[...ed.brief, ...ed.places].map((s: Story) => ({ name: s.title.en, url: s.url, lang: s.lang, texts: [s.title, ...s.text, ...('fig' in s ? [(s as Edition['brief'][number]).fig] : [])] })),
+    ...ed.thread.steps.map((s) => ({ name: s.head.en, url: s.url, lang: 'ru', texts: [s.head, s.text] })),
+    ...ed.many.takes.map((k) => ({ name: k.angle.en, url: k.url, lang: 'ru', texts: [k.angle] })),
+  ];
+  const urls = [...new Set([...parts.map((p) => p.url), ...ed.number.sources.map((s) => s.url)])];
+  const pages = new Map<string, Page>();
+  // A few at a time, to be polite to the outlets.
+  const queue = [...urls];
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    for (let u = queue.shift(); u; u = queue.shift()) pages.set(u, await open(u));
+  }));
+  for (const u of urls) {
+    const p = pages.get(u)!;
+    if (!p.ok) (p.dead ? fix : look).push(`${p.dead ? 'Dead link' : 'Open this one yourself'}: ${u} (${p.why})`);
+  }
+  for (const p of parts) {
+    const page = pages.get(p.url)!;
+    if (!page.ok) continue;
+    const have = numbersIn(page.text);
+    const miss = new Set<string>();
+    for (const t of p.texts) {
+      for (const n of numbersIn(p.lang === 'en' ? t.en : t.ru)) if (Number(n) > 9 && !have.has(n)) miss.add(n);
+      for (const l of [t.en, t.ru, t.kk ?? '']) {
+        const run = copied(l, page.text);
+        if (run) fix.push(`“${safe(p.name)}” repeats the source word for word: “${safe(run)}”`);
+      }
+    }
+    if (miss.size) look.push(`“${safe(p.name)}”: could not find ${[...miss].join(', ')} in the source. Check by eye.`);
+  }
+  // The chart and the two introductions draw on several pages, so they are checked against all of their sources together.
+  const wide = (name: string, texts: Text[], from: string[]): void => {
+    const got = from.map((u) => pages.get(u)!);
+    const all = got.map((g) => (g.ok ? g.text : '')).join(' ');
+    const have = numbersIn(all);
+    const miss = [...new Set(texts.flatMap((t) => [...numbersIn(t.ru)]))].filter((n) => Number(n) > 9 && !have.has(n));
+    if (miss.length) look.push(`${name}: could not find ${miss.join(', ')} in its sources. Check by eye.`);
+  };
+  wide('The number', [ed.number.title, ed.number.sub, { en: '', ru: ed.number.points.map((p) => String(p.v)).join(' ; ') }], ed.number.sources.map((s) => s.url));
+  wide('The developing story', [ed.thread.title, ed.thread.sub], ed.thread.steps.map((s) => s.url));
+  wide('One story, many outlets', [ed.many.title, ed.many.sub], ed.many.takes.map((k) => k.url));
+  if (previous && previous.edition !== ed.edition) {
+    const old = new Set(previous.brief.map((b) => b.url));
+    for (const b of ed.brief) if (old.has(b.url)) look.push(`“${safe(b.title.en)}” was already in the last edition.`);
+  }
+
+  const item = (s: Story): string => `**${safe(s.title.ru)}**\n${s.text.map((t) => safe(t.ru)).join(' ')}\n_${safe(s.title.en)}_\n[${safe(s.by)}](${s.url}), ${s.day}\n`;
+  const report = [
+    `## ${fix.length ? 'Not ready' : 'Ready for you to read'}: edition of ${ed.edition}`,
+    fix.length ? `### Must fix\n${fix.map((f) => `- ${f}`).join('\n')}` : '',
+    look.length ? `### Please look at\n${look.map((f) => `- ${f}`).join('\n')}` : '',
+    `### The Brief\n${ed.brief.map((b) => `${safe(b.fig.ru)} ${safe(b.unit.ru)}\n${item(b)}`).join('\n')}`,
+    `### ${safe(ed.number.title.ru)}\n${safe(ed.number.sub.ru)}`,
+    `### ${safe(ed.thread.title.ru)}\n${ed.thread.steps.map((s) => `- ${s.day}: **${safe(s.head.ru)}** ${safe(s.text.ru)} [${safe(s.by)}](${s.url})`).join('\n')}`,
+    `### ${safe(ed.many.title.ru)}\n${safe(ed.many.sub.ru)}\n${ed.many.takes.map((k) => `- ${k.t} [${safe(k.by)}](${k.url}): ${safe(k.angle.ru)}`).join('\n')}`,
+    `### Near you\n${ed.places.map((p) => `${safe(p.at.ru)}: ${item(p)}`).join('\n')}`,
+  ].filter(Boolean).join('\n\n');
+  return { fix, look, report: `${report}\n` };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const load = (p: string): unknown => {
+    try {
+      return JSON.parse(readFileSync(p, 'utf8'));
+    } catch {
+      return null;
+    }
+  };
+  const [file = 'edition.json', prev] = process.argv.slice(2);
+  // Editions are dated by the clock in Astana.
+  const today = new Date(Date.now() + 5 * 3600_000).toISOString().slice(0, 10);
+  const r = await review(load(file), prev ? (load(prev) as Edition | null) : null, today);
+  console.log(r.report);
+  process.exitCode = r.fix.length ? 1 : 0;
+}

@@ -1,0 +1,171 @@
+/**
+ * The shape of a news edition, and the rules every edition must pass.
+ * Kün runs this before showing an edition; check.ts runs it before one can be published.
+ */
+export interface Text {
+  en: string;
+  ru: string;
+  /** Optional. Without it, the Kazakh interface shows the Russian text. */
+  kk?: string;
+}
+export interface Credit {
+  by: string;
+  url: string;
+  /** Language of the original page. */
+  lang: 'ru' | 'en' | 'kk';
+  day: string;
+  /** True only when the source is under CC BY 4.0. */
+  cc?: boolean;
+  /** Who the outlet itself was quoting. */
+  via?: Text;
+}
+export interface Story extends Credit {
+  title: Text;
+  text: Text[];
+}
+export const TINTS = ['night', 'steel', 'plum', 'ember', 'moss', 'dusk'] as const;
+export interface BriefStory extends Story {
+  id: string;
+  fig: Text;
+  unit: Text;
+  tint: (typeof TINTS)[number];
+}
+export interface PlaceStory extends Story {
+  at: Text;
+  lon: number;
+  lat: number;
+}
+export interface Edition {
+  edition: string;
+  brief: BriefStory[];
+  number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[] };
+  thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[] };
+  many: { title: Text; sub: Text; day: string; takes: { t: string; by: string; m: string; angle: Text; url: string }[] };
+  places: PlaceStory[];
+}
+
+/** Links may only go to these sites (and their subdomains). Add an outlet here on purpose, never in passing. */
+export const OUTLETS = [
+  'tengrinews.kz', 'tengrihealth.kz', 'tengrisport.kz', 'kursiv.media', 'nur.kz', 'inbusiness.kz', 'digitalbusiness.kz', 'kapital.kz', 'astanatimes.com',
+  'zakon.kz', 'informburo.kz', 'vlast.kz', 'forbes.kz', 'inform.kz', 'the-steppe.com', 'primeminister.kz', 'gov.kz', 'nationalbank.kz', 'globalvoices.org',
+];
+
+type Obj = Record<string, unknown>;
+const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
+
+export function outletOk(url: unknown): boolean {
+  if (typeof url !== 'string') return false;
+  try {
+    const u = new URL(url);
+    return u.protocol === 'https:' && !u.username && !u.port && OUTLETS.some((d) => u.hostname === d || u.hostname.endsWith(`.${d}`));
+  } catch {
+    return false;
+  }
+}
+
+export function realDay(v: unknown): boolean {
+  if (typeof v !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(v)) return false;
+  const d = new Date(`${v}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === v;
+}
+
+/** Everything wrong with an edition, in plain words. An empty list means it can be shown. */
+export function checkEdition(x: unknown): string[] {
+  const bad: string[] = [];
+  const text = (v: unknown, at: string, max: number): void => {
+    if (!isObj(v)) return void bad.push(`${at}: needs en and ru text`);
+    for (const l of ['en', 'ru', 'kk']) {
+      const s = v[l];
+      if (l === 'kk' && s === undefined) continue;
+      if (typeof s !== 'string' || !s.trim()) bad.push(`${at}.${l}: is missing`);
+      else if (s.length > max) bad.push(`${at}.${l}: ${s.length} characters, the limit is ${max}`);
+    }
+  };
+  const str = (v: unknown, at: string, max: number): void => {
+    if (typeof v !== 'string' || !v.trim() || v.length > max) bad.push(`${at}: needs text of up to ${max} characters`);
+  };
+  const url = (v: unknown, at: string): void => {
+    if (!outletOk(v)) bad.push(`${at}: link must be https and go to an approved outlet`);
+  };
+  const day = (v: unknown, at: string): void => {
+    if (!realDay(v)) bad.push(`${at}: needs a real date, YYYY-MM-DD`);
+  };
+  const list = (v: unknown, at: string, min: number, max: number, each: (o: Obj, at: string) => void): void => {
+    if (!Array.isArray(v) || v.length < min || v.length > max) return void bad.push(`${at}: needs ${min} to ${max} items`);
+    v.forEach((o, i) => (isObj(o) ? each(o, `${at}[${i}]`) : bad.push(`${at}[${i}]: is not an item`)));
+  };
+  const story = (o: Obj, at: string): void => {
+    text(o.title, `${at}.title`, 70);
+    if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
+    else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
+    str(o.by, `${at}.by`, 30);
+    url(o.url, `${at}.url`);
+    day(o.day, `${at}.day`);
+    if (o.lang !== 'ru' && o.lang !== 'en' && o.lang !== 'kk') bad.push(`${at}.lang: must be ru, en or kk`);
+    if (o.via !== undefined) text(o.via, `${at}.via`, 90);
+    if (o.cc !== undefined && typeof o.cc !== 'boolean') bad.push(`${at}.cc: must be true or left out`);
+  };
+
+  if (!isObj(x)) return ['the edition is not readable'];
+  day(x.edition, 'edition');
+  const ids = new Set<unknown>();
+  list(x.brief, 'brief', 4, 7, (o, at) => {
+    str(o.id, `${at}.id`, 30);
+    if (ids.has(o.id)) bad.push(`${at}.id: is used twice`);
+    ids.add(o.id);
+    text(o.fig, `${at}.fig`, 7);
+    text(o.unit, `${at}.unit`, 42);
+    if (!TINTS.includes(o.tint as never)) bad.push(`${at}.tint: must be one of ${TINTS.join(', ')}`);
+    story(o, at);
+  });
+  if (!isObj(x.number)) bad.push('number: is missing');
+  else {
+    const n = x.number;
+    text(n.title, 'number.title', 70);
+    text(n.sub, 'number.sub', 260);
+    if (typeof n.suffix !== 'string' || n.suffix.length > 3) bad.push('number.suffix: needs up to 3 characters');
+    if (n.digits !== 0 && n.digits !== 1 && n.digits !== 2) bad.push('number.digits: must be 0, 1 or 2');
+    list(n.points, 'number.points', 4, 40, (o, at) => {
+      if (typeof o.v !== 'number' || !Number.isFinite(o.v)) bad.push(`${at}.v: must be a number`);
+      if (!realDay(typeof o.at === 'string' && o.at.length === 7 ? `${o.at}-01` : o.at)) bad.push(`${at}.at: needs YYYY-MM or YYYY-MM-DD`);
+    });
+    list(n.sources, 'number.sources', 1, 3, (o, at) => {
+      text(o.by, `${at}.by`, 40);
+      url(o.url, `${at}.url`);
+    });
+  }
+  if (!isObj(x.thread)) bad.push('thread: is missing');
+  else {
+    text(x.thread.title, 'thread.title', 70);
+    text(x.thread.sub, 'thread.sub', 160);
+    let last = '';
+    list(x.thread.steps, 'thread.steps', 3, 8, (o, at) => {
+      day(o.day, `${at}.day`);
+      if (typeof o.day === 'string' && o.day < last) bad.push(`${at}.day: steps must run from oldest to newest`);
+      if (typeof o.day === 'string') last = o.day;
+      text(o.head, `${at}.head`, 60);
+      text(o.text, `${at}.text`, 180);
+      str(o.by, `${at}.by`, 30);
+      url(o.url, `${at}.url`);
+    });
+  }
+  if (!isObj(x.many)) bad.push('many: is missing');
+  else {
+    text(x.many.title, 'many.title', 70);
+    text(x.many.sub, 'many.sub', 160);
+    day(x.many.day, 'many.day');
+    list(x.many.takes, 'many.takes', 3, 6, (o, at) => {
+      if (typeof o.t !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(o.t)) bad.push(`${at}.t: needs a time, HH:MM`);
+      str(o.by, `${at}.by`, 30);
+      str(o.m, `${at}.m`, 2);
+      text(o.angle, `${at}.angle`, 70);
+      url(o.url, `${at}.url`);
+    });
+  }
+  list(x.places, 'places', 4, 9, (o, at) => {
+    text(o.at, `${at}.at`, 40);
+    if (typeof o.lon !== 'number' || typeof o.lat !== 'number' || o.lon < 46 || o.lon > 88 || o.lat < 40 || o.lat > 56) bad.push(`${at}: lon and lat must be inside Kazakhstan`);
+    story(o, at);
+  });
+  return bad;
+}
