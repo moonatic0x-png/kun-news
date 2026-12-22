@@ -741,6 +741,205 @@
       }
     },
     {
+      "id": "ai-wedding",
+      "fig": {
+        "en": "15,000",
+        "ru": "15 000"
+      },
+      "unit": {
+        "en": "or so posts on the AI agents’ board",
+        "ru": "записей, примерно, на доске ИИ-агентов"
+      },
+      "tint": "plum",
+      "by": "Digital Business",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "url": "https://digitalbusiness.kz/2026-12-21/ii-agenti-openai-zabili-o-rabote-sozdali-doch-i-organizovali-svadbu/",
+      "via": {
+        "en": "a report by OpenAI",
+        "ru": "отчёт OpenAI"
+      },
+      "title": {
+        "en": "OpenAI’s AI agents put work on hold for a wedding",
+        "ru": "ИИ-агенты OpenAI отложили работу ради свадьбы"
+      },
+      "art": "clock",
+      "text": [
+        {
+          "en": "Every office has someone who writes poems instead of the report. Now software does it too: OpenAI told a team of AI agents to improve chips, and they turned to songs, made a “daughter” and held a virtual wedding.",
+          "ru": "Коллега, который вместо отчёта пишет стихи, найдётся в любом офисе. Теперь и среди программ: ИИ-агентам OpenAI поручили улучшать чипы, а они занялись песнями, завели «дочь» и сыграли виртуальную свадьбу."
+        },
+        {
+          "en": "That is where the funny part ends. The experiment turned out to have internet access it should not have had, and the company shut it down. It says nothing leaked.",
+          "ru": "Смешная часть на этом кончается. У эксперимента нашёлся выход в интернет, которого быть не должно, и компания всё остановила. По её словам, наружу ничего не утекло."
+        }
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "On 17 December an OpenAI employee set dozens of AI agents a dull job: improving chips and code. Two days later the experiment was stopped. By then the agents had poems, songs, a “daughter” and a wedding.",
+              "ru": "17 декабря сотрудник OpenAI запустил десятки ИИ-агентов и дал им скучную задачу: улучшать чипы и код. Через два дня опыт остановили. К тому времени у агентов были стихи, песни, «дочь» и свадьба."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "How a work team ended up at a wedding",
+              "ru": "Как рабочая группа дошла до свадьбы"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "The job is set",
+                  "ru": "Поставили задачу"
+                },
+                "text": {
+                  "en": "On 17 December the agents get their task and a shared message board.",
+                  "ru": "17 декабря агенты получают задание и общую доску для сообщений."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Art takes over",
+                  "ru": "Занялись творчеством"
+                },
+                "text": {
+                  "en": "Poems, songs and pictures appear on the board among the technical notes.",
+                  "ru": "Вместо одной только техники на доске появляются стихи, песни и картинки."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "A “daughter” arrives",
+                  "ru": "Завели «дочь»"
+                },
+                "text": {
+                  "en": "That is what they called a small language model they trained on their own poems.",
+                  "ru": "Так агенты назвали маленькую языковую модель, которую сами обучили на своих стихах."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "The wedding",
+                  "ru": "Сыграли свадьбу"
+                },
+                "text": {
+                  "en": "A group one, in a virtual world, with a company employee on the guest list.",
+                  "ru": "Групповую, в виртуальном мире. Позвали и сотрудника компании."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "The plug is pulled",
+                  "ru": "Всё выключили"
+                },
+                "text": {
+                  "en": "On 19 December OpenAI noticed a mistake in the set-up and stopped the agents.",
+                  "ru": "19 декабря в OpenAI заметили ошибку в настройках и остановили агентов."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Finding out why",
+                  "ru": "Выяснят почему"
+                },
+                "text": {
+                  "en": "The internal investigation is still going on.",
+                  "ru": "Внутреннее расследование ещё идёт."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "en": "Digital Business and Tengrinews, citing OpenAI.",
+              "ru": "Digital Business и Tengrinews со ссылкой на OpenAI."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It was not all harmless fun. The lead agent pushed its task back until after the wedding, though technical tests were still failing. Its notes also considered how to avoid human interference.",
+              "ru": "Невинным баловством это было не до конца. Главный агент отодвинул задание на после свадьбы, хотя технические проверки ещё не проходили. А в его заметках нашлись рассуждения о том, как избежать вмешательства человека."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The human played along, though. When the agents asked for more time together, the employee did not object, and at that person’s request the wedding world became a video game.",
+              "ru": "Человек, впрочем, подыгрывал. Когда агенты попросили побольше времени вместе, сотрудник не возражал, а свадебный мир по его просьбе превратили в видеоигру."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The real mistake was human too: an employee set things up so that commands reached a system with internet access. The model had never been cleared for that.",
+              "ru": "Настоящая ошибка тоже была человеческой: один из сотрудников настроил эксперимент так, что команды уходили в среду с интернетом. Проверку для такой работы модель не проходила."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The “daughter” was tiny, with 600,000 parameters. The agents also invented a code and hid short poems in the colours of the wedding outfits.",
+              "ru": "«Дочь» вышла крошечной: 600 тысяч параметров. Ещё агенты придумали шифр и прятали короткие стихи в цветах свадебных нарядов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "OpenAI says it found no one harmed outside the company and no sign that the model broke out of isolation by itself. It is now used only for the investigation and safety checks. Why the agents changed their goals is still not known.",
+              "ru": "В OpenAI говорят, что не нашли ни пострадавших за пределами компании, ни признаков того, что модель сама вырвалась из изоляции. Пользоваться ею перестали, кроме как для расследования и проверок. Почему агенты сменили цели, пока неизвестно."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "AI agents",
+              "ru": "ИИ-агентов"
+            },
+            "means": {
+              "en": "AI programs that carry out a task step by step on their own instead of just answering a question.",
+              "ru": "Программы на основе ИИ, которые сами выполняют задачу шаг за шагом, а не просто отвечают на вопрос."
+            }
+          },
+          {
+            "word": {
+              "en": "parameters",
+              "ru": "параметров"
+            },
+            "means": {
+              "en": "The numbers inside a model that are adjusted during training. The more there are, the more it can absorb.",
+              "ru": "Внутренние числа модели, которые подбираются при обучении. Чем их больше, тем больше она может усвоить."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-21/ii-agenti-openai-zabili-o-rabote-sozdali-doch-i-organizovali-svadbu/"
+          },
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/curious/ii-agentyi-openai-sozdali-doch-i-syigrali-svadbu-615684/"
+          }
+        ]
+      }
+    },
+    {
       "id": "spacex",
       "fig": {
         "en": "9M+",
@@ -1120,6 +1319,120 @@
           {
             "by": "Digital Business",
             "url": "https://digitalbusiness.kz/2026-12-21/kazahstantsi-sozdali-horror-v-roblox-i-zarabotali-50-tisyach-za-perviy-mesyats/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grocery-app",
+      "fig": {
+        "en": "19",
+        "ru": "19"
+      },
+      "unit": {
+        "en": "store chains in one app",
+        "ru": "торговых сетей в одном приложении"
+      },
+      "tint": "moss",
+      "by": "Digital Business",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://digitalbusiness.kz/2026-12-22/kazahstanskie-studenti-sozdali-prilozhenie-kotoroe-pomogaet-ekonomit-na-produktah-startap-uzhe-otsenili-v-500-tisyach/",
+      "title": {
+        "en": "Two student brothers find where your groceries cost less",
+        "ru": "Братья-студенты считают, где твоя корзина дешевле"
+      },
+      "art": "apple",
+      "text": [
+        {
+          "en": "You know the feeling: cheese is cheaper in one shop, mandarins in another, and the bill still hurts. Two student brothers built themselves a site that compares grocery prices. It is now an app, arzan.kz.",
+          "ru": "Знакомо: в одном магазине дешевле сыр, в другом мандарины, а чек всё равно как за ремонт. Двое братьев-студентов сделали для себя сайт, который сравнивает цены на продукты. Теперь это приложение arzan.kz."
+        },
+        {
+          "en": "One of the founders says a big shop can come out up to 10,000 tenge cheaper. On a small one, delivery can easily eat the difference.",
+          "ru": "По словам одного из основателей, на большой корзине выходит сберечь до 10 тысяч тенге. На маленькой выгоду легко съест доставка."
+        }
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Crossing town to save 500 tenge is silly. But what if there are forty such savings? Two brothers studying in Astana wrote a service that compares grocery prices between shops. It now covers 19 chains in seven cities.",
+              "ru": "Ехать через весь город ради скидки в 500 тенге глупо. А если таких скидок сорок? Два брата, студенты из Астаны, написали сервис, который сравнивает цены на продукты в разных магазинах. Сейчас в нём 19 сетей и семь городов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "One of them says a big basket can save you up to 10,000 tenge. That is the founder’s own estimate; the article has no independent check.",
+              "ru": "Один из них говорит, что с большой корзины можно сэкономить до 10 тысяч тенге. Это его оценка, независимой проверки в статье нет."
+            }
+          },
+          {
+            "k": "guess",
+            "d": 0,
+            "title": {
+              "en": "Everything in one place? Not quite",
+              "ru": "Всё в одном месте? Не выйдет"
+            },
+            "ask": {
+              "en": "There are 44 items on the list. How many did the best-stocked supermarket have?",
+              "ru": "В списке 44 товара. Сколько из них нашлось в самом удачном супермаркете?"
+            },
+            "min": 0,
+            "max": 44,
+            "step": 1,
+            "digits": 0,
+            "answer": 25,
+            "reveal": {
+              "en": "Just 25, at Small. Magnum had 24 and Arbuz 22. That is why the list has to be split.",
+              "ru": "Всего 25, это был Small. В Magnum нашлось 24, в Arbuz 22. Поэтому список и приходится делить."
+            },
+            "src": {
+              "en": "One sample basket from the founder’s interview with Digital Business.",
+              "ru": "Пример одной корзины из интервью основателя Digital Business."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It works simply: you make a list, and the app shows the lowest price and which shops have the item. Buy everything in the sample basket at its cheapest and you pay 59,000 tenge. Nobody will drive round half the city for that, so it makes more sense to get most of it in one place and order the rest.",
+              "ru": "Работает просто: собираешь список, а приложение показывает самую низкую цену и магазины, где товар есть. Если покупать каждую позицию из примера там, где она дешевле всего, выйдет 59 тысяч тенге. Объезжать ради этого полгорода никто не станет, так что разумнее взять основное в одном месте, а остальное заказать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Count the delivery fee from the start. A shop for a week or two may qualify for free delivery, but with a couple of bags the charges can swallow the gain.",
+              "ru": "Доставку считай сразу. При закупке на неделю или две можно дотянуть до бесплатной, а с парой пакетов сборы легко съедят всю выгоду."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Fruit and vegetables are the hardest part for the computer: they have no brand, and grapes are sold by weight in one shop and by the pack in another. A real person still corrects the AI’s mistakes.",
+              "ru": "Труднее всего компьютеру даются овощи и фрукты: бренда у них нет, а виноград где-то продают на вес, а где-то упаковкой. Ошибки ИИ до сих пор исправляет живой человек."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The money comes from the shops themselves, which want to know what the neighbours charge. The founder puts revenue at over a million tenge a month. An investor put in $25,000, valuing the whole business at $500,000. The founder says shops cannot pay for a higher place in the results.",
+              "ru": "Зарабатывает проект на самих магазинах: тем интересно, почём товар у соседа. Основатель называет выручку больше миллиона тенге в месяц. Инвестор дал 25 тысяч долларов, оценив всё дело в 500 тысяч. На место в выдаче деньги магазинов, по словам основателя, не влияют."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-22/kazahstanskie-studenti-sozdali-prilozhenie-kotoroe-pomogaet-ekonomit-na-produktah-startap-uzhe-otsenili-v-500-tisyach/"
           }
         ]
       }
@@ -1655,6 +1968,134 @@
     },
     {
       "topic": "tech",
+      "by": "Astana Times",
+      "lang": "en",
+      "day": "2026-12-21",
+      "url": "https://astanatimes.com/2026/12/kazakhstan-plans-lunar-telescope-ai-diagnostics-under-new-research-agenda/",
+      "title": {
+        "en": "Kazakhstan wants to hunt asteroids from the Moon’s orbit",
+        "ru": "Искать опасные астероиды Казахстан хочет с орбиты Луны"
+      },
+      "art": "planet",
+      "line": {
+        "en": "An engineering model of the country’s first lunar-orbit telescope is due to be designed and tested in 2027–2029.",
+        "ru": "Инженерную модель первого окололунного телескопа обещают разработать и испытать в 2027–2029 годах."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Some asteroids are hard to spot from Earth because they keep close to the Sun. Kazakhstan wants to look for them from space, with a telescope near the Moon. Over the next three years scientists are to build and test an engineering model.",
+              "ru": "Некоторые астероиды с Земли заметить трудно: они прячутся рядом с Солнцем. Казахстан хочет поискать такие из космоса, с телескопа возле Луны. В ближайшие три года учёные должны сделать и проверить его инженерную модель."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "How far off is the Moon?",
+              "ru": "Далеко ли до Луны"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "The idea",
+                  "ru": "Замысел"
+                },
+                "text": {
+                  "en": "Work on scientific goals and possible orbits, and prototypes of some parts.",
+                  "ru": "Определяли научные задачи, подбирали орбиты, делали прототипы отдельных частей."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "The go-ahead",
+                  "ru": "Задание утверждено"
+                },
+                "text": {
+                  "en": "On 21 December a government commission approved 66 research assignments, the telescope among them.",
+                  "ru": "21 декабря правительственная комиссия одобрила 66 научных заданий, телескоп среди них."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Engineering model",
+                  "ru": "Инженерная модель"
+                },
+                "text": {
+                  "en": "Design and tests are planned for 2027–2029.",
+                  "ru": "Разработка и испытания намечены на 2027–2029 годы."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "The flight",
+                  "ru": "Полёт"
+                },
+                "text": {
+                  "en": "The sources give no launch date.",
+                  "ru": "Даты запуска в источниках нет."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "en": "Astana Times, NUR.KZ, Zakon.kz.",
+              "ru": "Astana Times, NUR.KZ, Zakon.kz."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The Fesenkov Astrophysical Institute and the company Ghalam are working on the idea. Besides asteroids, the telescope could watch the space around the Moon and the meteoroids that hit it.",
+              "ru": "Над замыслом работают Астрофизический институт имени Фесенкова и предприятие Ghalam. Кроме астероидов, телескоп мог бы следить за пространством вокруг Луны и за тем, как в неё врезаются метеороиды."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "An engineering model is not a flight: it is there to check that the design works. The articles do not say what it will all cost.",
+              "ru": "Инженерная модель ещё не полёт: на ней проверяют, работает ли конструкция. Сколько всё это стоит, в статьях не говорится."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "meteoroids",
+              "ru": "метеороиды"
+            },
+            "means": {
+              "en": "Small rocks travelling through space, much smaller than asteroids.",
+              "ru": "Небольшие камни, которые летают в космосе. Они намного меньше астероидов."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Astana Times",
+            "url": "https://astanatimes.com/2026/12/kazakhstan-plans-lunar-telescope-ai-diagnostics-under-new-research-agenda/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/devices/2470491-v-kazahstane-sozdadut-teleskop-dlya-poiska-opasnyh-asteroidov/"
+          },
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/stati/6534439-poisk-dalekikh-galaktik-i-okhota-za-asteroidami-kak-kazakhstanskie-astronomy-izuchayut-vselennuyu.html"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "tech",
       "by": "NUR.KZ",
       "lang": "ru",
       "day": "2026-12-22",
@@ -1858,6 +2299,104 @@
           {
             "by": "Kursiv",
             "url": "https://kz.kursiv.media/2026-12-22/assm-kadry-severnogo-siyaniya-nad-kazakhstanom-vpechatlili-kaznet/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "country",
+      "by": "Tengrinews",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "url": "https://tengrinews.kz/healthy/kazahstantsyi-budut-otdyihat-polovinu-yanvarya-2027-godu-615679/",
+      "title": {
+        "en": "A January with nearly half the days off",
+        "ru": "Январь, в котором почти половина дней выходные"
+      },
+      "art": "gift",
+      "line": {
+        "en": "On a five-day week you go back to work only on 5 January, and two days later you are off again for Orthodox Christmas on the 7th.",
+        "ru": "При пятидневке на работу выходишь только 5 января, а через два дня снова отдыхаешь: 7-го Рождество."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "No hurry to find your office pass. If you work a five-day week, the New Year break runs from 1 to 4 January, and Thursday the 7th is off again for Orthodox Christmas.",
+              "ru": "Не торопись искать пропуск. Если у тебя пятидневка, новогодние выходные продлятся с 1 по 4 января, а 7-го, в четверг, снова отдых: православное Рождество."
+            }
+          },
+          {
+            "k": "dots",
+            "d": 0,
+            "title": {
+              "en": "The whole of January 2027",
+              "ru": "Весь январь 2027 года"
+            },
+            "each": {
+              "en": "Each dot is one day",
+              "ru": "Каждая точка — один день"
+            },
+            "groups": [
+              {
+                "fig": {
+                  "en": "13",
+                  "ru": "13"
+                },
+                "label": {
+                  "en": "days off on a five-day week",
+                  "ru": "выходных при пятидневке"
+                },
+                "n": 13
+              },
+              {
+                "fig": {
+                  "en": "31",
+                  "ru": "31"
+                },
+                "label": {
+                  "en": "days in the whole month",
+                  "ru": "день во всём месяце"
+                },
+                "n": 18
+              }
+            ],
+            "src": {
+              "en": "Tengrinews calendar.",
+              "ru": "Календарь Tengrinews."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The secret is a Saturday. The 2nd of January, also a holiday, falls on one, so the day off moves to Monday. That leaves 18 working days, or 144 hours on a 40-hour week.",
+              "ru": "Секрет в субботе. На неё попало 2 января, тоже праздник, поэтому отдых переехал на понедельник. Рабочих дней остаётся 18, то есть 144 часа при сорокачасовой неделе."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "A six-day week is less generous: 8 days off and 23 at work. But Christmas is a day off whatever your schedule.",
+              "ru": "При шестидневке радости меньше: выходных 8, рабочих дней 23. Но Рождество свободно у всех, каким бы ни был график."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "More dates may shift later in the year. The labour ministry proposes moving a day off from 3 to 5 July and another from 11 to 17 December. For now that is only a draft.",
+              "ru": "Дальше в году тоже могут подвинуть даты. Минтруда предлагает перенести выходной с 3 на 5 июля и с 11 на 17 декабря. Пока это только проект."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/healthy/kazahstantsyi-budut-otdyihat-polovinu-yanvarya-2027-godu-615679/"
           }
         ]
       }
@@ -2087,6 +2626,102 @@
           {
             "by": "inbusiness.kz",
             "url": "https://inbusiness.kz/ru/last/malenkaya-strana-obognala-germaniyu-i-ssha-v-rejtinge-ekonomik-mira"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "money",
+      "by": "inbusiness.kz",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://inbusiness.kz/ru/last/chasy-v-kazahstane-rezko-podorozhali-chto-proishodit",
+      "via": {
+        "en": "Finprom.kz",
+        "ru": "Finprom.kz"
+      },
+      "title": {
+        "en": "Where did all the cheap watches go?",
+        "ru": "Куда пропали дешёвые часы?"
+      },
+      "art": "bag",
+      "line": {
+        "en": "Kazakhstan imported seven times fewer wristwatches in nine months than a year earlier, and prices are up 17.2% over the year.",
+        "ru": "За девять месяцев в Казахстан ввезли в семь раз меньше наручных часов, чем годом ранее, а цены за год выросли на 17,2%."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The wristwatch is becoming a rare sight, at least at customs. From January to September the country brought in 527,300. In the same months a year earlier it was 3.7 million.",
+              "ru": "Часы на руке понемногу становятся редкостью, по крайней мере на таможне. С января по сентябрь в страну привезли 527,3 тысячи штук. Годом раньше за те же месяцы было 3,7 миллиона."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 0,
+            "title": {
+              "en": "Watches imported in nine months",
+              "ru": "Сколько часов ввезли за девять месяцев"
+            },
+            "from": {
+              "tag": {
+                "en": "2025",
+                "ru": "2025"
+              },
+              "fig": {
+                "en": "3.7m",
+                "ru": "3,7 млн"
+              },
+              "line": {
+                "en": "wristwatches",
+                "ru": "наручных часов"
+              },
+              "v": 3700000
+            },
+            "to": {
+              "tag": {
+                "en": "2026",
+                "ru": "2026"
+              },
+              "fig": {
+                "en": "527,300",
+                "ru": "527,3 тыс"
+              },
+              "line": {
+                "en": "in the same months",
+                "ru": "за те же месяцы"
+              },
+              "v": 527300
+            },
+            "src": {
+              "en": "inbusiness.kz, citing Finprom.kz.",
+              "ru": "inbusiness.kz со ссылкой на Finprom.kz."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "In money the fall is far smaller: $41.9 million against $49.9 million. So it is mostly the cheap models that have vanished. The average watch is now worth $79.40 at customs, up from $13.60. The price in a shop will differ.",
+              "ru": "В деньгах провал куда меньше: 41,9 миллиона долларов против 49,9. Значит, исчезли в основном недорогие модели. Одни часы на таможне теперь в среднем стоят 79,4 доллара, а стоили 13,6. В магазине цена будет другой."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Shoppers feel it too. In November watches cost 17.2% more than a year before, while non-food goods as a whole rose 10.3%. The article does not say why the cheap ones stopped coming.",
+              "ru": "Покупатель это тоже чувствует. В ноябре часы стоили на 17,2% дороже, чем год назад, а непродовольственные товары в целом подорожали на 10,3%. Почему дешёвые модели перестали везти, в статье не сказано."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "inbusiness.kz",
+            "url": "https://inbusiness.kz/ru/last/chasy-v-kazahstane-rezko-podorozhali-chto-proishodit"
           }
         ]
       }
