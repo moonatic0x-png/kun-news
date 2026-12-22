@@ -314,16 +314,16 @@
           "k": "p",
           "d": 1,
           "text": {
-            "en": "Parts of Europe have it harder. In Vlora, Albania, the same measure gives 21.3 years. The number of cities where a flat costs more than ten years’ pay went from 11 to 19 in a year. So “it used to be easier” is not only our complaint.",
-            "ru": "В Европе бывает и тяжелее. В албанской Влёре по этой мерке нужно 21,3 года. Городов, где квартира стоит больше десяти годовых зарплат, за год стало 19 вместо 11. Так что жалоба «раньше было проще» звучит не только у нас."
+            "en": "Europe got harder within a year. In Prague a flat cost 15 years’ pay on Deloitte’s 2025 list, and 16.9 in 2026. Over the same time the number of cities where it takes more than ten went from 11 to 19. So “it used to be easier” is not only our complaint.",
+            "ru": "В Европе за год стало тяжелее. В Праге, по списку Deloitte за 2025 год, квартира стоила 15 годовых зарплат, а в 2026-м уже 16,9. Городов, где нужно больше десяти, за то же время стало 19 вместо 11. Так что жалоба «раньше было проще» звучит не только у нас."
           }
         },
         {
           "k": "p",
           "d": 2,
           "text": {
-            "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. The European figures are also a year older than Kazakhstan’s, so this is a rough guide, not a league table.",
-            "ru": "Два расчёта для Алматы нельзя складывать в один: разная площадь, разные данные о зарплатах. И годы в Европе взяты на год раньше казахстанских, так что это прикидка, а не турнирная таблица."
+            "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. And in the city game the European numbers come from the 2025 list while Kazakhstan’s are worked out from 2026 data, so this is a rough guide, not a league table.",
+            "ru": "Два расчёта для Алматы нельзя складывать в один: разная площадь, разные данные о зарплатах. А в игре с городами европейские числа взяты из списка за 2025 год, казахстанские посчитаны по данным 2026-го, так что это прикидка, а не турнирная таблица."
           }
         },
         {
@@ -1199,8 +1199,16 @@
           "k": "p",
           "d": 1,
           "text": {
-            "en": "Those posts also drew about 15% fewer likes and 13% fewer comments than the rest. A contradiction? Not quite. One team measured clicks on headlines, the other likes and comments on a social network. Clicking out of worry is easy; giving a disaster a heart is not. That last part is a guess, though, not a finding.",
-            "ru": "Эти посты к тому же собирали примерно на 15% меньше лайков и на 13% меньше комментариев, чем остальные. Противоречие? Не совсем. Одни учёные мерили клики по заголовкам, другие лайки и комментарии в соцсети. Нажать из тревоги легко, а поставить сердечко катастрофе рука не поднимается. Но это уже догадка, а не вывод исследования."
+            "en": "Those posts drew about 15% fewer likes than the rest and 13% fewer comments. Shares, though, showed no clear difference. And the whole gap came from politics: for other news, negativity changed nothing.",
+            "ru": "Лайков эти посты собирали примерно на 15% меньше остальных, комментариев на 13% меньше. А вот на репостах мрачность заметно не сказалась. И вся разница держалась на политике: у прочих новостей негатив ни на что не влиял."
+          }
+        },
+        {
+          "k": "p",
+          "d": 1,
+          "text": {
+            "en": "So the argument is still open. Gloomy headlines get more clicks. One study found that gloomy articles are also shared almost twice as often. Another, on outlets’ Facebook posts, saw no such thing. The researchers measured different things, and these papers cannot settle it.",
+            "ru": "Выходит спор, который пока не закрыт. На мрачные заголовки нажимают чаще. Одно исследование нашло, что и делятся мрачными статьями почти вдвое чаще. Другое, про посты изданий в Facebook, этого не увидело. Учёные мерили разное, и рассудить их по этим работам нельзя."
           }
         },
         {
@@ -1354,7 +1362,7 @@
           "d": 1,
           "text": {
             "en": "Why doesn’t switching lanes help? Every such move makes somebody brake. When enough people play it clever, the small disturbances add up to a new wave. Randa Herzallah, a mathematician at the University of Warwick, says constant lane changing is rarely worth it.",
-            "ru": "Почему не помогает перестроиться в соседний ряд? Каждый такой манёвр заставляет кого-то притормозить. Если хитрят многие, помехи складываются в новую волну. Математик Ранда Херзалла из Уорикского университета считает, что постоянно менять ряд почти никогда не стоит."
+            "ru": "Почему не помогает перестроиться в соседний ряд? Каждый такой манёвр заставляет кого-то притормозить. Если хитрят многие, помехи складываются в новую волну. Математик Ранда Херзалла из Уорикского университета считает, что постоянно менять ряд редко имеет смысл."
           }
         },
         {
