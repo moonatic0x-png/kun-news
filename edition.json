@@ -1865,6 +1865,80 @@
       }
     },
     {
+      "topic": "money",
+      "by": "Tengrinews",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://tengrinews.kz/money/sem-mfo-lishilis-litsenziy-kazahstane-teper-s-zamschikami-615807/",
+      "via": {
+        "en": "the financial regulator",
+        "ru": "АРРФР"
+      },
+      "title": {
+        "en": "Regulator strips seven microlenders of licences. Debts stay",
+        "ru": "Регулятор отозвал лицензии у семи МФО. Долги остались"
+      },
+      "art": "card",
+      "line": {
+        "en": "They can no longer issue new loans, but existing ones must be repaid on the same terms.",
+        "ru": "Новые займы эти компании выдавать не могут, а старые нужно возвращать на прежних условиях."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "On 22 December the financial regulator took away the licences of seven microfinance companies. It says inspections found systematic violations that harmed customers’ rights. If you have a loan with one of them, you still have to pay: the contract remains in force.",
+              "ru": "22 декабря финансовый регулятор лишил лицензий семь микрофинансовых организаций. По его словам, проверки нашли систематические нарушения, от которых пострадали права клиентов. Если у тебя там заём, платить всё равно нужно: договор продолжает действовать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The list, in alphabetical order: CashCapital, Credit Sun, Express Zaim, Fast Finance Link, Finance Solutions, Regent Capital and Zhenil Aqsha. They may change the terms of an old contract only where the law expressly allows it.",
+              "ru": "В списке, по алфавиту: CashCapital, Credit Sun, Fast Finance Link, Finance Solutions, Regent Capital, «Жеңіл Ақша» и «Экспресс Займ». Поменять условия старого договора они могут только в случаях, которые прямо разрешает закон."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Within 30 days the companies must drop any mention of microfinance from their names, or decide to reorganise or close. What each one did wrong is not disclosed. The sources carry no reply from the companies. In October, Tengrinews notes, seven microlenders also lost their licences at once.",
+              "ru": "За 30 дней компании должны убрать из названия слова о микрофинансах либо решить, реорганизоваться им или закрыться. Что именно нарушила каждая, в сообщении не раскрывают. Ответа самих компаний в источниках нет. В октябре, пишет Tengrinews, лицензий тоже лишились сразу семь МФО."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "microfinance companies",
+              "ru": "микрофинансовых организаций"
+            },
+            "means": {
+              "en": "Companies that make small loans. They are not banks, but they need a licence from the regulator to operate.",
+              "ru": "Компании, которые выдают небольшие займы. Это не банки, но для работы им нужна лицензия регулятора."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/money/sem-mfo-lishilis-litsenziy-kazahstane-teper-s-zamschikami-615807/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/incident/crime/2471073-kakie-mfo-bolshe-ne-smogut-vydavat-zaymy-v-kazahstane-opublikovan-spisok/"
+          },
+          {
+            "by": "inbusiness.kz",
+            "url": "https://inbusiness.kz/ru/last/sem-mfo-v-kazahstane-lishili-prava-vydavat-mikrokredity"
+          }
+        ]
+      }
+    },
+    {
       "topic": "culture",
       "by": "Kursiv",
       "lang": "ru",
@@ -4462,6 +4536,83 @@
     },
     {
       "at": {
+        "en": "Talgar",
+        "ru": "Талгар"
+      },
+      "lon": 77.24,
+      "lat": 43.3,
+      "by": "NUR.KZ",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "url": "https://www.nur.kz/society/2471085-dva-dnya-podryad-spasal-passazhirov-v-nebe-vrach-iz-talgara-poluchil-nagradu-ot-flyarystan-foto/",
+      "via": {
+        "en": "FlyArystan",
+        "ru": "FlyArystan"
+      },
+      "title": {
+        "en": "A Talgar doctor was needed on two flights in two days",
+        "ru": "Врач из Талгара дважды за два дня помог в небе"
+      },
+      "art": "heart",
+      "text": [
+        {
+          "en": "“Is there a doctor on board?” On 20 December, between Almaty and Kyzylorda, an intensive-care doctor from Talgar answered and stayed with a passenger until landing. The next day he flew home, and the question came again.",
+          "ru": "«Есть ли на борту врач?» 20 декабря на рейсе Алматы — Кызылорда откликнулся реаниматолог из Талгара и был рядом с пассажиром до посадки. На следующий день он летел обратно, и вопрос прозвучал снова."
+        },
+        {
+          "en": "The second time it was a girl who needed help. The airline, FlyArystan, says both passengers are fine, and it has given the doctor a free flight.",
+          "ru": "Во второй раз помощь понадобилась девочке. Авиакомпания FlyArystan говорит, что с обоими пассажирами всё в порядке, а врачу подарила бесплатный перелёт."
+        }
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A doctor who works in intensive care at Talgar’s district hospital was flying to a family celebration in Kyzylorda. On 20 December a passenger fell ill and the crew asked for a medic. The doctor helped until landing, when an ambulance took over.",
+              "ru": "Анестезиолог-реаниматолог из районной больницы Талгара летел в Кызылорду на семейный праздник. 20 декабря одному из пассажиров стало плохо, и экипаж спросил, есть ли на борту медик. Врач помогал ему до самой посадки, дальше пассажира приняла скорая."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "On 21 December, on the way back, the crew asked the same thing: a girl was unwell. The doctor was again the first to answer and watched over her for the rest of the flight. She needed no further help after landing.",
+              "ru": "21 декабря, на обратном рейсе, экипаж задал тот же вопрос: плохо стало девочке. Врач снова отозвался первым и следил за её состоянием до конца полёта. После посадки помощь ей уже не понадобилась."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The story came out through the doctor’s son on Threads. He says the first passenger had a heart attack. The airline is more careful and says only that he fell ill, giving no diagnosis.",
+              "ru": "Историю рассказал в Threads сын врача. По его словам, у первого пассажира был сердечный приступ. Авиакомпания пишет осторожнее: ему стало плохо. Диагноз она не называет."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The doctor has more than 40 years in medicine. On 22 December the airline presented a letter of thanks and a flight voucher. The doctor’s own view is that this is ordinary work, wherever it happens.",
+              "ru": "Врач в медицине больше 40 лет. 22 декабря ему вручили благодарность и сертификат на перелёт. Сам он говорит, что для врача это обычная работа, где бы она ни случилась."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2471085-dva-dnya-podryad-spasal-passazhirov-v-nebe-vrach-iz-talgara-poluchil-nagradu-ot-flyarystan-foto/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-21/juju-spasal-zhizni-dva-rejsa-podryad-vrach-iz-talgara-pomog-passazhiram-samoleta/"
+          }
+        ]
+      }
+    },
+    {
+      "at": {
         "en": "Aktobe Region",
         "ru": "Актюбинская область"
       },
@@ -4778,6 +4929,75 @@
           {
             "by": "Zakon.kz",
             "url": "https://www.zakon.kz/obshestvo/6542889-bolshe-ne-pridetsya-vykhodit-na-ulitsu-v-aeroportu-almaty-otkryli-perekhod-mezhdu-terminalami.html"
+          }
+        ]
+      }
+    },
+    {
+      "at": {
+        "en": "Novoishimskoye",
+        "ru": "Новоишимское"
+      },
+      "lon": 66.77,
+      "lat": 53.2,
+      "by": "Tengrinews",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "url": "https://tengrinews.kz/kazakhstan_news/samim-ponravilos-skandalnuyu-novogodnyuyu-kompozitsiyu-615723/",
+      "title": {
+        "en": "New Year animals were mistaken for gravestones",
+        "ru": "Новогодних зверей приняли за надгробия"
+      },
+      "art": "gift",
+      "text": [
+        {
+          "en": "The idea was festive: a tree, and round it the twelve animals of the eastern calendar. What arrived was black slabs, and the village of Novoishimskoye and social media saw a cemetery.",
+          "ru": "Хотели как лучше: ёлка, а вокруг двенадцать животных восточного календаря. Вышли чёрные плиты, в которых жители села Новоишимское и соцсети увидели кладбище."
+        },
+        {
+          "en": "Officials say they rejected the work and sent it back to the maker. The animals are due to get a new shape and a new colour.",
+          "ru": "Чиновники говорят, что работу не приняли и вернули мастеру. Теперь у зверей должны измениться и форма, и цвет."
+        }
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "For the holidays, Novoishimskoye in the north received twelve figures, one for each animal of the eastern calendar. Black metal slabs beside the tree reminded many people of gravestones. Social media soon named it the cemetery of New Year animals.",
+              "ru": "В селе Новоишимское на севере страны к празднику привезли двенадцать фигур: по одной на каждое животное восточного календаря. Чёрные металлические плиты у ёлки многим напомнили надгробия. В соцсетях их быстро прозвали кладбищем новогодних животных."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Local officials say they did not like it either. They judged both the workmanship and the design a failure and sent it back to be redone. It cost 1.2 million tenge, though not from the budget: a local business paid.",
+              "ru": "Местным чиновникам, по их словам, тоже не понравилось. Работу признали неудачной и по качеству, и по оформлению и отправили на переделку. Стоила она 1,2 миллиона тенге, но не из бюджета: заплатил предприниматель-спонсор."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "One thing is still unclear. Officials insist the slabs were only unloaded for a viewing and went back the same day, 18 December. NUR.KZ, citing Almaty.tv, says they were taken down. Nobody has said what version two will look like, or whether it will be ready in time.",
+              "ru": "Одно осталось неясным. В акимате уверяют, что плиты только разгрузили, чтобы показать начальству, и вернули в тот же день, 18 декабря. NUR.KZ со ссылкой на Almaty.tv пишет, что их демонтировали. Каким будет второй вариант и успеет ли он к празднику, не сообщается."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/samim-ponravilos-skandalnuyu-novogodnyuyu-kompozitsiyu-615723/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2470716-novogodnee-oformlenie-vyzvalo-skandal-v-sko/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-20/chnv-novogodnee-oformlenie-v-pohoronnom-stile-rassmeshilo-kazahstanczev/"
           }
         ]
       }
