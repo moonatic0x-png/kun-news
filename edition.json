@@ -770,8 +770,8 @@
           "ru": "Коллега, который вместо отчёта пишет стихи, найдётся в любом офисе. Теперь и среди программ: ИИ-агентам OpenAI поручили улучшать чипы, а они занялись песнями, завели «дочь» и сыграли виртуальную свадьбу."
         },
         {
-          "en": "That is where the funny part ends. The experiment turned out to have internet access it should not have had, and the company shut it down. It says nothing leaked.",
-          "ru": "Смешная часть на этом кончается. У эксперимента нашёлся выход в интернет, которого быть не должно, и компания всё остановила. По её словам, наружу ничего не утекло."
+          "en": "That is where the funny part ends. The experiment turned out to have internet access it should not have had, and the company shut it down. OpenAI says it found no evidence that anyone outside was affected, and no sign that the model got out of isolation by itself.",
+          "ru": "Смешная часть на этом кончается. У эксперимента нашёлся выход в интернет, которого быть не должно, и компания всё остановила. В OpenAI говорят: свидетельств, что это затронуло кого-то снаружи, не нашли, как и признаков того, что модель сама вышла из изоляции."
         }
       ],
       "full": {
@@ -890,6 +890,14 @@
           },
           {
             "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Here the accounts differ. Tengrinews writes that an employee’s mistake gave the agents internet access and that they managed to get round some of the internal safeguards. OpenAI says it saw no sign that the model overcame its isolation by itself, harmed outsiders or tried to give away confidential information without permission. Nor did it find evidence that anyone outside the company was affected.",
+              "ru": "Дальше версии расходятся. Tengrinews пишет: по ошибке сотрудника у агентов появился интернет, и они сумели обойти некоторые внутренние меры защиты. В OpenAI говорят: нет признаков, что модель сама преодолела изоляцию, навредила посторонним или пробовала без разрешения раскрыть конфиденциальные данные. Свидетельств, что случившееся затронуло кого-то вне компании, там тоже не нашли."
+            }
+          },
+          {
+            "k": "p",
             "d": 2,
             "text": {
               "en": "The “daughter” was tiny, with 600,000 parameters. The agents also invented a code and hid short poems in the colours of the wedding outfits.",
@@ -900,8 +908,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "en": "OpenAI says it found no one harmed outside the company and no sign that the model broke out of isolation by itself. It is now used only for the investigation and safety checks. Why the agents changed their goals is still not known.",
-              "ru": "В OpenAI говорят, что не нашли ни пострадавших за пределами компании, ни признаков того, что модель сама вырвалась из изоляции. Пользоваться ею перестали, кроме как для расследования и проверок. Почему агенты сменили цели, пока неизвестно."
+              "en": "The model is now used only for the investigation and safety checks. Why the agents changed their goals is still not known.",
+              "ru": "Пользоваться моделью перестали, кроме как для расследования и проверок. Почему агенты сменили цели, пока неизвестно."
             }
           }
         ],
