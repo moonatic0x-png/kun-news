@@ -19,6 +19,8 @@ jobs:
       github.event.workflow_run.event == 'pull_request' &&
       github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-latest
+    outputs:
+      merged: ${{ steps.publish.outputs.merged }}
     timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
@@ -27,6 +29,7 @@ jobs:
       BRANCH: ${{ github.event.workflow_run.head_branch }}
     steps:
       - name: Publish
+        id: publish
         run: |
           set -euo pipefail
           skip() { echo "Not published: $1"; exit 0; }
@@ -42,4 +45,10 @@ jobs:
           new=$(day "$SHA"); old=$(day main)
           [[ "$new" < "$old" ]] && skip "it is older than the published edition"
           gh pr merge "$n" --merge --match-head-commit "$SHA"
+          echo merged=true >> "$GITHUB_OUTPUT"
           gh pr comment "$n" --body "Published automatically after the check passed. To take it back, tap **Revert** above and merge the revert."
+  # A merge made by this workflow starts no other one, so the filing is called from here.
+  archive:
+    needs: publish
+    if: needs.publish.outputs.merged == 'true'
+    uses: ./.github/workflows/archive.yml

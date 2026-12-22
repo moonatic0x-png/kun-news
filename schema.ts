@@ -66,7 +66,10 @@ export const ART = [
   'cold', 'paw', 'city', 'bulb', 'tap', 'apple', 'cap', 'clock', 'gift', 'bag',
 ] as const;
 export type ArtId = (typeof ART)[number];
+/** What a news story is about. Readers filter the whole edition by it. */
+export const TOPICS = ['country', 'politics', 'law', 'money', 'world', 'ai', 'tech', 'science', 'health', 'nature', 'auto', 'travel', 'culture', 'stars', 'games', 'sport'] as const;
 export interface Story extends Credit {
+  topic?: (typeof TOPICS)[number];
   title: Text;
   /** The picture above the story, an id from ART. */
   art?: string;
@@ -81,7 +84,6 @@ export interface BriefStory extends Story {
   unit: Text;
   tint: (typeof TINTS)[number];
 }
-export const TOPICS = ['country', 'money', 'tech', 'world', 'culture', 'sport'] as const;
 /** A short item under The Brief: a headline, one sentence and the link. */
 export interface MoreStory extends Credit {
   topic: (typeof TOPICS)[number];
@@ -97,7 +99,7 @@ export interface PlaceStory extends Story {
   lon: number;
   lat: number;
 }
-export const SERIES = ['world', 'people', 'tech', 'mind', 'money', 'culture', 'how', 'weekend', 'sun'] as const;
+export const SERIES = ['world', 'people', 'ai', 'tech', 'mind', 'money', 'culture', 'how', 'weekend', 'sun', 'love', 'work', 'health', 'food', 'history', 'space', 'nature', 'travel', 'games'] as const;
 /** An article that is not news. It has no outlet behind it, only the sources listed in `full`. */
 export interface Read {
   id: string;
@@ -117,9 +119,9 @@ export interface Edition {
   more?: MoreStory[];
   /** Optional. The newest article first, then up to three from the days before. */
   reads?: Read[];
-  number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[] };
-  thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[] };
-  many: { title: Text; sub: Text; day: string; takes: { t: string; by: string; m: string; angle: Text; url: string }[] };
+  number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[]; full?: Full };
+  thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[]; full?: Full };
+  many: { title: Text; sub: Text; day: string; takes: { t: string; by: string; m: string; angle: Text; url: string }[]; full?: Full };
   places: PlaceStory[];
 }
 
@@ -153,8 +155,20 @@ export function realDay(v: unknown): boolean {
   return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === v;
 }
 
+/** A short, stable name for a story: its own id, or a hash of the page it came from. */
+export function keyOf(x: { url?: string; id?: string }): string {
+  if (!x.url) return x.id ? `r-${x.id}` : '';
+  let n = 2166136261;
+  for (let i = 0; i < x.url.length; i++) n = Math.imul(n ^ x.url.charCodeAt(i), 16777619);
+  return `s-${(n >>> 0).toString(36)}`;
+}
+
 /** Everything wrong with an edition, in plain words. An empty list means it can be shown. */
-export function checkEdition(x: unknown): string[] {
+export const checkEdition = (x: unknown): string[] => check(x, false);
+/** The same for one article filed away on its own. */
+export const checkArticle = (x: unknown): string[] => check(x, true);
+
+function check(x: unknown, filed: boolean): string[] {
   const bad: string[] = [];
   const text = (v: unknown, at: string, max: number): void => {
     if (!isObj(v)) return void bad.push(`${at}: needs en and ru text`);
@@ -174,8 +188,10 @@ export function checkEdition(x: unknown): string[] {
   const day = (v: unknown, at: string): void => {
     if (!realDay(v)) bad.push(`${at}: needs a real date, YYYY-MM-DD`);
   };
+  /** A section may hold as many stories as there are. */
+  const ANY = Infinity;
   const list = (v: unknown, at: string, min: number, max: number, each: (o: Obj, at: string) => void): void => {
-    if (!Array.isArray(v) || v.length < min || v.length > max) return void bad.push(`${at}: needs ${min} to ${max} items`);
+    if (!Array.isArray(v) || v.length < min || v.length > max) return void bad.push(`${at}: needs ${max === ANY ? `at least ${min}` : `${min} to ${max}`} items`);
     v.forEach((o, i) => (isObj(o) ? each(o, `${at}[${i}]`) : bad.push(`${at}[${i}]: is not an item`)));
   };
   const credit = (o: Obj, at: string): void => {
@@ -193,6 +209,7 @@ export function checkEdition(x: unknown): string[] {
     if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
     else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
     credit(o, at);
+    if (o.topic !== undefined && !TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
     if (o.full !== undefined) full(o.full, `${at}.full`);
   };
   const num = (v: unknown, at: string): void => {
@@ -325,9 +342,18 @@ export function checkEdition(x: unknown): string[] {
   };
 
   if (!isObj(x)) return ['the edition is not readable'];
+  if (filed) {
+    text(x.title, 'title', 70);
+    day(x.day, 'day');
+    if (x.art !== undefined) str(x.art, 'art', 20);
+    if (x.url !== undefined) url(x.url, 'url');
+    if (x.series !== undefined && !SERIES.includes(x.series as never)) bad.push('series: is unknown');
+    full(x.full, 'full', x.series !== undefined);
+    return bad;
+  }
   day(x.edition, 'edition');
   const ids = new Set<unknown>();
-  list(x.brief, 'brief', 4, 12, (o, at) => {
+  list(x.brief, 'brief', 4, ANY, (o, at) => {
     str(o.id, `${at}.id`, 30);
     if (ids.has(o.id)) bad.push(`${at}.id: is used twice`);
     ids.add(o.id);
@@ -337,7 +363,7 @@ export function checkEdition(x: unknown): string[] {
     story(o, at);
   });
   if (x.more !== undefined) {
-    list(x.more, 'more', 4, 16, (o, at) => {
+    list(x.more, 'more', 4, ANY, (o, at) => {
       if (!TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
       text(o.line, `${at}.line`, 200);
       if (o.full !== undefined) full(o.full, `${at}.full`);
@@ -345,7 +371,7 @@ export function checkEdition(x: unknown): string[] {
     });
   }
   if (x.reads !== undefined) {
-    list(x.reads, 'reads', 1, 4, (o, at) => {
+    list(x.reads, 'reads', 1, ANY, (o, at) => {
       str(o.id, `${at}.id`, 30);
       day(o.day, `${at}.day`);
       if (!SERIES.includes(o.series as never)) bad.push(`${at}.series: must be one of ${SERIES.join(', ')}`);
@@ -366,6 +392,7 @@ export function checkEdition(x: unknown): string[] {
       if (typeof o.v !== 'number' || !Number.isFinite(o.v)) bad.push(`${at}.v: must be a number`);
       if (!realDay(typeof o.at === 'string' && o.at.length === 7 ? `${o.at}-01` : o.at)) bad.push(`${at}.at: needs YYYY-MM or YYYY-MM-DD`);
     });
+    if (n.full !== undefined) full(n.full, 'number.full');
     list(n.sources, 'number.sources', 1, 3, (o, at) => {
       text(o.by, `${at}.by`, 40);
       url(o.url, `${at}.url`);
@@ -375,6 +402,7 @@ export function checkEdition(x: unknown): string[] {
   else {
     text(x.thread.title, 'thread.title', 70);
     text(x.thread.sub, 'thread.sub', 160);
+    if (x.thread.full !== undefined) full(x.thread.full, 'thread.full');
     let last = '';
     list(x.thread.steps, 'thread.steps', 3, 8, (o, at) => {
       day(o.day, `${at}.day`);
@@ -390,6 +418,7 @@ export function checkEdition(x: unknown): string[] {
   else {
     text(x.many.title, 'many.title', 70);
     text(x.many.sub, 'many.sub', 160);
+    if (x.many.full !== undefined) full(x.many.full, 'many.full');
     day(x.many.day, 'many.day');
     list(x.many.takes, 'many.takes', 3, 6, (o, at) => {
       if (typeof o.t !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(o.t)) bad.push(`${at}.t: needs a time, HH:MM`);
@@ -399,7 +428,7 @@ export function checkEdition(x: unknown): string[] {
       url(o.url, `${at}.url`);
     });
   }
-  list(x.places, 'places', 4, 9, (o, at) => {
+  list(x.places, 'places', 4, ANY, (o, at) => {
     text(o.at, `${at}.at`, 40);
     if (typeof o.lon !== 'number' || typeof o.lat !== 'number' || o.lon < 46 || o.lon > 88 || o.lat < 40 || o.lat > 56) bad.push(`${at}: lon and lat must be inside Kazakhstan`);
     story(o, at);

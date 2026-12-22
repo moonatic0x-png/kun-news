@@ -8,7 +8,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { ART, checkEdition, outletOk, referenceOk } from './schema.ts';
+import { ART, checkEdition, outletOk, referenceOk, TOPICS } from './schema.ts';
 import type { Edition, Full, Story, Text } from './schema.ts';
 
 /** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
@@ -102,7 +102,15 @@ export async function review(x: unknown, previous: Edition | null, today: string
   ];
   const reads = ed.reads ?? [];
   const everything = [...ed.brief, ...(ed.more ?? []), ...ed.places];
+  for (const s of everything) if (!s.topic) fix.push(`“${safe(s.title.en)}” needs a topic: set it to one of the names in CLAUDE.md`);
   for (const s of everything) if (!s.full) fix.push(`“${safe(s.title.en)}” has no full article. Every published story needs one.`);
+  const empty = TOPICS.filter((k) => !everything.some((s) => s.topic === k));
+  if (empty.length) look.push(`No story yet about: ${empty.join(', ')}`);
+  if (ed.brief.length !== 12) look.push(`The Brief has ${ed.brief.length} cards. It should have 12, or 9 to 11 on a thin day.`);
+  for (const k of TOPICS) {
+    const n = ed.brief.filter((s) => s.topic === k).length;
+    if (n > 2) fix.push(`The Brief has ${n} cards about ${k}, the limit is 2`);
+  }
   const shown = new Map<string, number>();
   for (const s of everything) {
     if (!ART.includes(s.art as never)) fix.push(`“${safe(s.title.en)}” needs a picture: set art to one of the names in CLAUDE.md`);
@@ -113,10 +121,21 @@ export async function review(x: unknown, previous: Edition | null, today: string
     if (r.day > ed.edition) fix.push(`“${safe(r.title.en)}” is dated after the edition`);
     if (r.full.sources.length < 2) fix.push(`“${safe(r.title.en)}” needs at least two sources`);
   }
-  for (const [a, n] of shown) if (n > 2) fix.push(`The picture ${a} is used ${n} times, the limit is 2`);
+  // There are only so many pictures, so a bigger edition may repeat them more often.
+  const most = Math.max(2, Math.ceil((everything.length + reads.length) / 20));
+  for (const [a, n] of shown) if (n > most) fix.push(`The picture ${a} is used ${n} times, the limit is ${most}`);
   const top = ed.brief.map((b) => b.art);
-  for (const a of new Set(top.filter((x, i) => x && top.indexOf(x) !== i))) fix.push(`The picture ${safe(a!)} is used twice in The Brief`);
-  const long: { title: Text; full: Full }[] = [...everything.filter((s): s is typeof s & { full: Full } => s.full !== undefined), ...reads];
+  // In The Brief the same picture may come back, but not within the next eleven cards.
+  for (const a of new Set(top.filter((x, i) => x && top.slice(Math.max(0, i - 11), i).includes(x)))) fix.push(`The picture ${safe(a!)} is used twice in The Brief, close together`);
+  // The three sections open an article of their own too.
+  const sections = [ed.number, ed.thread, ed.many];
+  for (const s of sections) if (!s.full) fix.push(`“${safe(s.title.en)}” has no full article. Every published story needs one.`);
+  const long: { title: Text; full: Full }[] = [...[...everything, ...sections].filter((s): s is typeof s & { full: Full } => s.full !== undefined), ...reads];
+  // Readers asked for long reads. A thin source can justify a shorter one, so this is a note and not a block.
+  for (const s of long) {
+    const words = s.full.blocks.reduce((n, b) => n + (b.k === 'p' ? b.text.ru.trim().split(/\s+/).length : 0), 0);
+    if (words < 180) look.push(`The full article “${safe(s.title.en)}” is short: ${words} Russian words. Aim for 200 or more.`);
+  }
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
   // A few at a time, to be polite to the outlets.
@@ -126,7 +145,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
   }));
   for (const u of urls) {
     const p = pages.get(u)!;
-    if (!p.ok) (p.dead ? fix : look).push(`${p.dead ? 'Dead link' : 'Open this one yourself'}: ${u} (${p.why})`);
+    if (!p.ok) (p.dead ? fix : look).push(`${p.dead ? 'Dead link' : 'Could not be opened automatically'}: ${u} (${p.why})`);
   }
   for (const p of parts) {
     const page = pages.get(p.url)!;
@@ -193,7 +212,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
     return [`#### ${safe(s.title.ru)}`, ...lines, terms, s.full.sources.map((x) => `[${safe(x.by)}](${x.url})`).join(', ')].filter(Boolean).join('\n\n');
   };
   const report = [
-    `## ${fix.length ? 'Not ready' : 'Ready for you to read'}: edition of ${ed.edition}`,
+    `## ${fix.length ? 'Not ready' : 'Passed'}: edition of ${ed.edition}`,
     fix.length ? `### Must fix\n${fix.map((f) => `- ${f}`).join('\n')}` : '',
     look.length ? `### Please look at\n${look.map((f) => `- ${f}`).join('\n')}` : '',
     `### The Brief\n${ed.brief.map((b) => `${safe(b.fig.ru)} ${safe(b.unit.ru)}\n${item(b)}`).join('\n')}`,

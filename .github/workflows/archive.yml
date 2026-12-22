@@ -1,0 +1,40 @@
+name: File the edition
+# Keeps every published story on the "archive" branch, one file per article, so it outlives its edition.
+on:
+  # An edition merged by hand.
+  push:
+    branches: [main]
+    paths: [edition.json]
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: archive
+jobs:
+  file:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: File the stories
+        run: |
+          set -euo pipefail
+          if git fetch --depth 1 origin archive; then
+            git worktree add -B archive ../filed FETCH_HEAD
+          else
+            git worktree add --detach ../filed
+            git -C ../filed checkout --orphan archive
+            git -C ../filed rm -rfq .
+          fi
+          node --experimental-strip-types archive.ts edition.json ../filed
+          cd ../filed
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "File $(jq -r .edition "$GITHUB_WORKSPACE/edition.json")"
+          git push -q origin HEAD:archive

@@ -1,16 +1,14 @@
-# Setting up the daily routine in Claude Duet
+# How Claude Duet publishes Kün's news
 
-Send Duet this message once:
+Duet runs a cloud task called **Kün daily edition** three times a day, at 06:44, 12:44 and 18:44 Astana time. Each time it starts a Claude Code session on `kun-news`, which follows `CLAUDE.md` and opens a pull request. GitHub checks and publishes it. Nobody has to confirm or merge anything.
 
-> Every day at 07:00 Astana time, start a new Claude Code cloud session on my GitHub repository `kun-news`, in the environment called `kun-news`, with this task: "Prepare today's edition. Follow CLAUDE.md exactly. Open a pull request and stop. Do not merge."
->
-> When the session finishes, open it and confirm that the pull request really exists and that its check has passed. GitHub publishes the edition by itself a minute or two later. Wait for that, then message me: whether it was published, The Brief headlines in Russian, the title of the new article that isn't news, any story that makes an accusation, anything the check asked to look at, and the link to the pull request. If the check failed, ask the same session to fix it, twice at most. If it still isn't published, tell me why.
->
-> Never merge the pull request, push to main or change the repository's settings yourself. If I ask for a change to a published edition, have the session open a new pull request with the same title.
+The task's times and wording can be changed at [claude.ai/code](https://claude.ai/code) under scheduled tasks. If Duet ever asks you to confirm an edition, send it this:
+
+> Never ask me about an edition. Everything that passes the check is already approved, and GitHub merges it by itself. Just send me a short report afterwards.
 
 ## Automatic publishing
 
-When the check passes, GitHub merges a pull request that comes from this repository, is titled `Edition YYYY-MM-DD` and changes only `edition.json`. Kün shows it within about 5 minutes. Anything else waits for you to tap **Merge**.
+When the check passes, GitHub merges a pull request that comes from this repository, is titled `Edition YYYY-MM-DD` and changes only `edition.json`. Kün shows it within about 5 minutes. A change to anything else, such as the rules or the checker, still needs you.
 
 To switch it off, open the repository on GitHub, then **Settings → Secrets and variables → Actions → Variables**, and change `AUTO_PUBLISH` to `off`. Change it back to `on` to resume.
 
@@ -95,7 +93,7 @@ apnews.com
 webarchive.library.unt.edu
 ```
 
-The sites from `nih.gov` down are for the daily article that isn't news.
+The sites from `nih.gov` down are for the articles that aren't news.
 
 ## Taking an edition back
 

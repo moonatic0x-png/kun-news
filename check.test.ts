@@ -75,6 +75,11 @@ await test('each new widget is checked', () => {
   assert.match(withBlock({ k: 'order', ask: t, items: [] }), /3 to 6 items/);
   assert.match(withBlock({ k: 'pick', ask: t, options: [] }), /2 to 6 items/);
 });
+await test('a section without a full article is refused', async () => {
+  const e = good();
+  delete e.number.full;
+  assert.match((await review(e, null, e.edition)).fix.join('\n'), /has no full article/);
+});
 await test('a story without a full article is refused', async () => {
   const e = good();
   delete e.places[0]!.full;
