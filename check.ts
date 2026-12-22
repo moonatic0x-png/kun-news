@@ -8,7 +8,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { checkEdition, outletOk } from './schema.ts';
+import { ART, checkEdition, outletOk, referenceOk } from './schema.ts';
 import type { Edition, Full, Story, Text } from './schema.ts';
 
 /** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
@@ -73,7 +73,7 @@ type Page = { ok: true; text: string } | { ok: false; dead: boolean; why: string
 async function open(url: string): Promise<Page> {
   try {
     const r = await fetch(url, { headers: { 'user-agent': 'NewsDeskCheck/1.0', accept: 'text/html' }, signal: AbortSignal.timeout(20_000) });
-    if (!outletOk(r.url)) return { ok: false, dead: true, why: 'the link leads away from the approved outlets' };
+    if (!(outletOk(url) ? outletOk : referenceOk)(r.url)) return { ok: false, dead: true, why: 'the link leads away from the approved sites' };
     if (r.status === 404 || r.status === 410) return { ok: false, dead: true, why: 'the page does not exist' };
     if (!r.ok) return { ok: false, dead: false, why: `the site answered ${r.status}` };
     return { ok: true, text: pageText(await r.text()) };
@@ -100,9 +100,23 @@ export async function review(x: unknown, previous: Edition | null, today: string
     ...ed.thread.steps.map((s) => ({ name: s.head.en, url: s.url, lang: 'ru', texts: [s.head, s.text] })),
     ...ed.many.takes.map((k) => ({ name: k.angle.en, url: k.url, lang: 'ru', texts: [k.angle] })),
   ];
+  const reads = ed.reads ?? [];
   const everything = [...ed.brief, ...(ed.more ?? []), ...ed.places];
   for (const s of everything) if (!s.full) fix.push(`“${safe(s.title.en)}” has no full article. Every published story needs one.`);
-  const long = everything.filter((s): s is typeof s & { full: Full } => s.full !== undefined);
+  const shown = new Map<string, number>();
+  for (const s of everything) {
+    if (!ART.includes(s.art as never)) fix.push(`“${safe(s.title.en)}” needs a picture: set art to one of the names in CLAUDE.md`);
+    else shown.set(s.art!, (shown.get(s.art!) ?? 0) + 1);
+  }
+  for (const r of reads) {
+    if (!ART.includes(r.art as never)) fix.push(`“${safe(r.title.en)}” needs a picture: set art to one of the names in CLAUDE.md`);
+    if (r.day > ed.edition) fix.push(`“${safe(r.title.en)}” is dated after the edition`);
+    if (r.full.sources.length < 2) fix.push(`“${safe(r.title.en)}” needs at least two sources`);
+  }
+  for (const [a, n] of shown) if (n > 2) fix.push(`The picture ${a} is used ${n} times, the limit is 2`);
+  const top = ed.brief.map((b) => b.art);
+  for (const a of new Set(top.filter((x, i) => x && top.indexOf(x) !== i))) fix.push(`The picture ${safe(a!)} is used twice in The Brief`);
+  const long: { title: Text; full: Full }[] = [...everything.filter((s): s is typeof s & { full: Full } => s.full !== undefined), ...reads];
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
   // A few at a time, to be polite to the outlets.
@@ -185,6 +199,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
     `### The Brief\n${ed.brief.map((b) => `${safe(b.fig.ru)} ${safe(b.unit.ru)}\n${item(b)}`).join('\n')}`,
     long.length ? `### Full articles\n${long.map(article).join('\n\n')}` : '',
     ed.more ? `### More stories\n${ed.more.map((m) => `- **${safe(m.title.ru)}** ${safe(m.line.ru)} _${safe(m.title.en)}_ [${safe(m.by)}](${m.url})`).join('\n')}` : '',
+    reads.length ? `### Not news\n${reads.map((r) => `- ${r.day} **${safe(r.title.ru)}** ${safe(r.line.ru)}`).join('\n')}` : '',
     `### ${safe(ed.number.title.ru)}\n${safe(ed.number.sub.ru)}`,
     `### ${safe(ed.thread.title.ru)}\n${ed.thread.steps.map((s) => `- ${s.day}: **${safe(s.head.ru)}** ${safe(s.text.ru)} [${safe(s.by)}](${s.url})`).join('\n')}`,
     `### ${safe(ed.many.title.ru)}\n${safe(ed.many.sub.ru)}\n${ed.many.takes.map((k) => `- ${k.t} [${safe(k.by)}](${k.url}): ${safe(k.angle.ru)}`).join('\n')}`,

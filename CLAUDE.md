@@ -71,6 +71,92 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 | `calc` | The reader can try their own number | Only plain arithmetic on facts from the sources, with the formula in `src` |
 | `chart` | A real series over time | The last choice, not the first |
 
+## Not news: one article a day
+
+`reads` holds articles that aren't news. Write one new article each day and put it first, then keep up to three of the newest from `previous.json` unchanged. If you have nothing good, keep yesterday's list as it is.
+
+Write about anything in the world that people are talking about, worried by or curious about right now. Ask: would someone in Kazakhstan with no special interest in the subject still want to read this, and tell a friend? Pick the best idea first, then the `series` it belongs to.
+
+| `series` | About |
+|---|---|
+| `world` | What is behind a big event or change abroad, and why it reaches us |
+| `people` | A remarkable life, a decision, a rise or a fall, of public figures living or dead |
+| `tech` | AI, gadgets, the internet, and what they do to ordinary life |
+| `mind` | Habits, work, friendship, relationships, attention, sleep |
+| `money` | Prices, jobs, habits and small traps. Never what to invest in |
+| `culture` | Films, music, books, games, sport, fashion, food, internet phenomena |
+| `how` | How an everyday thing, a piece of science or a bit of history works |
+| `weekend` | Something to do or notice in Kazakhstan, in this season |
+| `sun` | Light, seasons and the sky |
+
+- **Keep it varied.** Never the same `series` two days running, and none more than twice in seven days. `sun` at most once a week.
+- **Tie it to now** when you can: something in the news, the season, a date, a release. An old subject is fine if there is a fresh reason to tell it.
+- **Explain, don't campaign.** On politics, war, religion and other divided subjects, give the background and each side fairly, take no side, and use two independent sources for every disputed fact.
+- **Idea first.** Start from something the reader has noticed but never had explained. The title names that feeling. Don't repeat a subject from the last few weeks; look through the merged pull requests if you are unsure.
+- **Two sources or more**, opened and read. They can be outlets or the sites in `REFERENCE` in `schema.ts`. Prefer the people who did the research. Leave out any fact you can't find there.
+- **250 to 450 words**, in the voice below, with one widget, or two if both help.
+- **The reader's own day,** only where the subject is light, sleep or seasons: in paragraphs you can write `{city}`, `{sunrise}`, `{sunset}`, `{day}` (length of daylight), `{latest}` and `{latestDay}` (time and date of the winter's latest sunrise). Kün fills them in. Put `{city}` in brackets, since its ending can't change. The `morning` widget lets readers compare their alarm with sunrise; use it at most once a week.
+- An article stays up for several days, so avoid "today" and "tomorrow" unless a token makes them true.
+- **Health:** general habits only, from public health bodies. No diagnoses, doses, supplements or treatments, and say when to see a doctor.
+- Don't take ideas, structure or sentences from other magazines.
+
+## Pictures
+
+Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of the drawn picture shown above it. Choose by what the story is about, not by a word in it. Use a picture once in The Brief and at most twice in the edition. A picture must never say more than the story does: `cuffs` is only for an arrest or a sentence that has happened.
+
+| `art` | Suits |
+|---|---|
+| `coins` | money in general, pay, taxes, pensions, budgets |
+| `card` | banks, transfers, loans |
+| `chart` | the economy, inflation, growth |
+| `factory` | industry and companies |
+| `oil` | oil and fuel |
+| `crane` | construction and big projects |
+| `scales` | fairness, rights, audits, a dispute |
+| `gavel` | courts, fines, rulings |
+| `cuffs` | an arrest or a sentence that has really happened, never a suspicion |
+| `lock` | data leaks, fraud, passwords, privacy |
+| `parliament` | laws and government |
+| `ballot` | elections and votes |
+| `megaphone` | protest, complaints, public debate |
+| `globe` | other countries, diplomacy |
+| `helmet` | the army |
+| `phone` | apps, mobile services, social networks |
+| `chip` | technology and electronics |
+| `robot` | AI and robots |
+| `satellite` | satellites, internet, communications |
+| `rocket` | space flight |
+| `planet` | astronomy and the sky |
+| `pills` | medicine and hospitals |
+| `syringe` | vaccines and epidemics |
+| `heart` | the body, surgery, a life saved |
+| `microscope` | science and research |
+| `train` | railways |
+| `car` | cars and drivers |
+| `plane` | flights and airports |
+| `traffic` | roads, traffic rules, speed cameras |
+| `mic` | performers, shows, interviews |
+| `film` | cinema, series, video |
+| `book` | books, history, language |
+| `guitar` | music |
+| `trophy` | sport, records, prizes |
+| `football` | football |
+| `gamepad` | video games and esports |
+| `pyramid` | archaeology and the ancient world |
+| `tree` | nature and ecology |
+| `flame` | fires, gas, heat |
+| `umbrella` | rain, storms, insurance |
+| `cold` | frost, snow, ice |
+| `paw` | animals |
+| `city` | cities and housing |
+| `bulb` | electricity, ideas, inventions |
+| `tap` | water, heating, utilities |
+| `apple` | food and farming |
+| `cap` | schools and universities |
+| `clock` | time, deadlines, working hours |
+| `gift` | holidays and good news |
+| `bag` | shops, prices, brands |
+
 ## Writing
 
 - Bold headline, honest story. The headline may tease, but the article must fully support it.
@@ -80,6 +166,23 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 - Every figure, name and date must be in the article you link to.
 - Say who claims what: "auditors say", "the company denies". A suspect is not guilty, and a case is not a conviction.
 - Put the outlet in `by`. If it was quoting someone else, name them in `via`. Set `cc` only for primeminister.kz.
+
+### Voice
+
+Write like a sharp friend telling you the news over coffee: a men's magazine column, not a news agency. This is a tone to write in, not a site to copy from.
+
+- **Talk to one reader.** In Russian say «ты», in widgets too; in English say "you". Don't assume the reader is a man, and avoid past-tense verbs that would give «ты» a gender.
+- **Start from life.** Open with a situation the reader knows (the queue, the bill, the car that won't start), then bring in the news. The main fact still has to be in the first two sentences.
+- **Dry humour, one touch per story.** Irony about situations, habits and institutions. Never about victims, looks, nationality, faith or gender.
+- **Say why it matters.** Finish with what changes for the reader, what to do, or the question still open. No moral, no slogan.
+- **Headlines** can be a small twist, a question or a straight "how". Never promise what the article doesn't have.
+- **No filler.** Cut "it is worth noting", "in today's world" and any sentence that only repeats the one before.
+- **Drop the jokes and the chatty tone** for death, injury, illness, violence, disasters, children in trouble and accusations against a named person or company. Write those plainly.
+- The tone never bends a fact. A joke must not add a claim, a motive or a feeling that the source doesn't have.
+
+Example, on the vehicle tax:
+- Flat: «Владельцы автомобилей старше десяти лет получат скидку на налог.»
+- Ours: «Твоей машине больше десяти лет? Наконец-то от этого есть польза: налог за 2026 год будет меньше на 30 или 50%. Заплатить нужно до 1 апреля, и это не шутка.»
 
 ## Care
 

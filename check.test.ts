@@ -8,6 +8,8 @@ const good = (): Edition => {
   const e = JSON.parse(readFileSync(new URL('./edition.json', import.meta.url), 'utf8')) as Edition;
   // Editions from before “More stories” have none; the tests need some.
   e.more ??= e.places.slice(0, 4).map(({ by, url, lang, day, title }, i) => ({ topic: 'country', by, url: `${url}?${i}`, lang, day, title, line: title }));
+  // The same for articles that are not news.
+  e.reads ??= [{ id: 'r', day: e.edition, series: 'how', title: e.brief[0]!.title, line: e.brief[0]!.title, art: 'clock', full: structuredClone(e.brief[0]!.full!) }];
   return e;
 };
 let n = 0;
@@ -119,6 +121,31 @@ await test('a future date, a dead link and copying each block an edition', async
     assert.match(all, /already in this edition/);
     assert.ok(r.look.some((l) => /could not find/.test(l)));
     assert.match(r.report, /^## Not ready/);
+  } finally {
+    globalThis.fetch = real;
+  }
+});
+await test('articles that are not news are optional, but checked', () => {
+  assert.deepEqual(checkEdition({ ...good(), reads: undefined }), []);
+  assert.match(broken((e) => (e.reads![0]!.series = 'gossip' as never)), /reads\[0\]\.series/);
+  assert.match(broken((e) => (e.reads![0]!.full.sources[0]!.url = 'https://example.com/')), /OUTLETS or REFERENCE/);
+});
+await test('the reader’s own day can only be filled in there', () => {
+  const p = { k: 'p' as const, d: 0 as const, text: { en: 'At {sunrise}', ru: 'В {sunrise}' } };
+  assert.deepEqual(checkEdition((() => { const e = good(); const f = e.reads![0]!.full; f.blocks[0] = p; delete f.terms; return e; })()), []);
+  assert.match(broken((e) => (e.brief[0]!.full!.blocks[0] = p)), /cannot|can fill/);
+  assert.match(broken((e) => (e.reads![0]!.full.blocks[0] = { ...p, text: { en: '{moon}', ru: '{moon}' } })), /\{moon\}/);
+});
+await test('every story needs a known picture', async () => {
+  const real = globalThis.fetch;
+  globalThis.fetch = (async (u: string) => ({ url: u, ok: true, status: 200, text: async () => 'x' })) as unknown as typeof fetch;
+  try {
+    const e = good();
+    e.brief[0]!.art = 'unicorn';
+    e.brief[1]!.art = e.brief[2]!.art = 'robot';
+    const all = (await review(e, null, '2027-01-01')).fix.join('\n');
+    assert.match(all, /needs a picture/);
+    assert.match(all, /used twice in The Brief/);
   } finally {
     globalThis.fetch = real;
   }

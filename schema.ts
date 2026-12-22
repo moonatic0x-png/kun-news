@@ -42,7 +42,9 @@ export type Block =
   /** Things to put in order, smallest first. */
   | { k: 'order'; d: Depth; title: Text; ask: Text; items: { name: Text; fig: Text; v: number }[]; src: Text }
   /** Pick the case that is yours. */
-  | { k: 'pick'; d: Depth; title: Text; ask: Text; options: { label: Text; fig: Text; text: Text }[]; src: Text };
+  | { k: 'pick'; d: Depth; title: Text; ask: Text; options: { label: Text; fig: Text; text: Text }[]; src: Text }
+  /** The reader sets the time they get up; Kün compares it with sunrise where they live. */
+  | { k: 'morning'; d: Depth; title: Text; ask: Text; src: Text };
 export interface Side {
   tag: Text;
   fig: Text;
@@ -55,8 +57,19 @@ export interface Full {
   terms?: { word: Text; means: Text }[];
   sources: { by: string; url: string }[];
 }
+/** Pictures drawn for Kün, one per subject. CLAUDE.md says what each one suits. */
+export const ART = [
+  'coins', 'card', 'chart', 'factory', 'oil', 'crane', 'scales', 'gavel', 'cuffs', 'lock',
+  'parliament', 'ballot', 'megaphone', 'globe', 'helmet', 'phone', 'chip', 'robot', 'satellite', 'rocket',
+  'planet', 'pills', 'syringe', 'heart', 'microscope', 'train', 'car', 'plane', 'traffic', 'mic',
+  'film', 'book', 'guitar', 'trophy', 'football', 'gamepad', 'pyramid', 'tree', 'flame', 'umbrella',
+  'cold', 'paw', 'city', 'bulb', 'tap', 'apple', 'cap', 'clock', 'gift', 'bag',
+] as const;
+export type ArtId = (typeof ART)[number];
 export interface Story extends Credit {
   title: Text;
+  /** The picture above the story, an id from ART. */
+  art?: string;
   text: Text[];
   /** The long version. The short one above is always shown first. */
   full?: Full;
@@ -73,6 +86,8 @@ export const TOPICS = ['country', 'money', 'tech', 'world', 'culture', 'sport'] 
 export interface MoreStory extends Credit {
   topic: (typeof TOPICS)[number];
   title: Text;
+  /** The picture above its article, an id from ART. */
+  art?: string;
   line: Text;
   /** The article it opens. */
   full?: Full;
@@ -82,11 +97,26 @@ export interface PlaceStory extends Story {
   lon: number;
   lat: number;
 }
+export const SERIES = ['world', 'people', 'tech', 'mind', 'money', 'culture', 'how', 'weekend', 'sun'] as const;
+/** An article that is not news. It has no outlet behind it, only the sources listed in `full`. */
+export interface Read {
+  id: string;
+  day: string;
+  series: (typeof SERIES)[number];
+  title: Text;
+  line: Text;
+  art: string;
+  full: Full;
+}
+/** Kün replaces these in the paragraphs of a Read with the reader's own day, for example {sunrise} with 08:17. */
+export const TOKENS = ['city', 'sunrise', 'sunset', 'day', 'latest', 'latestDay'] as const;
 export interface Edition {
   edition: string;
   brief: BriefStory[];
   /** Optional, so that editions from before this part existed still pass. */
   more?: MoreStory[];
+  /** Optional. The newest article first, then up to three from the days before. */
+  reads?: Read[];
   number: { title: Text; sub: Text; suffix: string; digits: number; points: { at: string; v: number }[]; sources: { by: Text; url: string }[] };
   thread: { title: Text; sub: Text; steps: { day: string; head: Text; text: Text; by: string; url: string }[] };
   many: { title: Text; sub: Text; day: string; takes: { t: string; by: string; m: string; angle: Text; url: string }[] };
@@ -99,14 +129,19 @@ export const OUTLETS = [
   'zakon.kz', 'informburo.kz', 'vlast.kz', 'forbes.kz', 'inform.kz', 'the-steppe.com', 'primeminister.kz', 'gov.kz', 'nationalbank.kz', 'globalvoices.org',
 ];
 
+/** Where articles that are not news may take their facts from, besides the outlets. */
+export const REFERENCE = ['nih.gov', 'nhs.uk', 'who.int', 'nasa.gov', 'noaa.gov', 'esa.int', 'rmg.co.uk', 'arxiv.org', 'nobelprize.org', 'un.org', 'unesco.org', 'worldbank.org', 'imf.org', 'oecd.org', 'europa.eu', 'ourworldindata.org', 'nature.com', 'science.org', 'theconversation.com', 'smithsonianmag.com', 'si.edu', 'loc.gov', 'bbc.com', 'bbc.co.uk', 'reuters.com', 'apnews.com', 'webarchive.library.unt.edu'];
+
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 
-export function outletOk(url: unknown): boolean {
+export const referenceOk = (url: unknown): boolean => linkOk(url, [...OUTLETS, ...REFERENCE]);
+export const outletOk = (url: unknown): boolean => linkOk(url, OUTLETS);
+function linkOk(url: unknown, sites: string[]): boolean {
   if (typeof url !== 'string') return false;
   try {
     const u = new URL(url);
-    return u.protocol === 'https:' && !u.username && !u.port && OUTLETS.some((d) => u.hostname === d || u.hostname.endsWith(`.${d}`));
+    return u.protocol === 'https:' && !u.username && !u.port && sites.some((d) => u.hostname === d || u.hostname.endsWith(`.${d}`));
   } catch {
     return false;
   }
@@ -145,6 +180,8 @@ export function checkEdition(x: unknown): string[] {
   };
   const credit = (o: Obj, at: string): void => {
     text(o.title, `${at}.title`, 70);
+    // Kün picks a picture itself when it does not know the name, so only check.ts insists on a known one.
+    if (o.art !== undefined) str(o.art, `${at}.art`, 20);
     str(o.by, `${at}.by`, 30);
     url(o.url, `${at}.url`);
     day(o.day, `${at}.day`);
@@ -164,7 +201,7 @@ export function checkEdition(x: unknown): string[] {
   const digits = (v: unknown, at: string): void => {
     if (v !== 0 && v !== 1 && v !== 2) bad.push(`${at}: must be 0, 1 or 2`);
   };
-  const full = (x: unknown, at: string): void => {
+  const full = (x: unknown, at: string, read = false): void => {
     if (!isObj(x)) return void bad.push(`${at}: is not an article`);
     const said = { en: '', ru: '' };
     let first = false;
@@ -174,6 +211,7 @@ export function checkEdition(x: unknown): string[] {
       if (o.k === 'p') {
         text(o.text, `${b}.text`, 480);
         if (o.d === 0) first = true;
+        if (isObj(o.text)) for (const s of Object.values(o.text)) for (const [, w] of String(s).matchAll(/\{(.*?)\}/g)) if (!read || !TOKENS.includes(w as never)) bad.push(`${b}.text: {${w}} is not something Kün can fill in here`);
         if (isObj(o.text)) for (const l of ['en', 'ru'] as const) said[l] += ` ${String(o.text[l])}`;
         return;
       }
@@ -266,6 +304,8 @@ export function checkEdition(x: unknown): string[] {
           text(p.fig, `${c}.fig`, 16);
           text(p.text, `${c}.text`, 240);
         });
+      } else if (o.k === 'morning') {
+        text(o.ask, `${b}.ask`, 60);
       } else bad.push(`${b}.k: is not a block Kün knows`);
     });
     if (!first) bad.push(`${at}: needs a paragraph with d 0`);
@@ -279,7 +319,8 @@ export function checkEdition(x: unknown): string[] {
     }
     list(x.sources, `${at}.sources`, 1, 6, (o, b) => {
       str(o.by, `${b}.by`, 40);
-      url(o.url, `${b}.url`);
+      if (!read) url(o.url, `${b}.url`);
+      else if (!referenceOk(o.url)) bad.push(`${b}.url: link must be https and go to a site listed in OUTLETS or REFERENCE`);
     });
   };
 
@@ -301,6 +342,17 @@ export function checkEdition(x: unknown): string[] {
       text(o.line, `${at}.line`, 200);
       if (o.full !== undefined) full(o.full, `${at}.full`);
       credit(o, at);
+    });
+  }
+  if (x.reads !== undefined) {
+    list(x.reads, 'reads', 1, 4, (o, at) => {
+      str(o.id, `${at}.id`, 30);
+      day(o.day, `${at}.day`);
+      if (!SERIES.includes(o.series as never)) bad.push(`${at}.series: must be one of ${SERIES.join(', ')}`);
+      text(o.title, `${at}.title`, 70);
+      text(o.line, `${at}.line`, 200);
+      str(o.art, `${at}.art`, 20);
+      full(o.full, `${at}.full`, true);
     });
   }
   if (!isObj(x.number)) bad.push('number: is missing');
