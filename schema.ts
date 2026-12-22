@@ -19,9 +19,33 @@ export interface Credit {
   /** Who the outlet itself was quoting. */
   via?: Text;
 }
+/** How deep a reader must go to see a part: 0 in 30 seconds, 1 in a minute, 2 in the full story. */
+export type Depth = 0 | 1 | 2;
+export type Block =
+  | { k: 'p'; d: Depth; text: Text }
+  /** Bars that light up one by one as the reader scrolls past the line written for each. */
+  | { k: 'chart'; d: Depth; title: Text; unit: Text; digits: number; points: { at: Text; v: number; say: Text }[]; src: Text }
+  /** Two amounts of the same thing, drawn to scale, with a divider to drag between them. */
+  | { k: 'compare'; d: Depth; title: Text; from: Side; to: Side; src: Text }
+  /** A slider and what it leads to: input × mul + add, rounded up to a whole number when `up` is set. */
+  | { k: 'calc'; d: Depth; title: Text; ask: Text; unit: Text; min: number; max: number; step: number; start: number; outs: { label: Text; unit: Text; mul: number; add?: number; up?: boolean; digits: number }[]; src: Text };
+export interface Side {
+  tag: Text;
+  fig: Text;
+  line: Text;
+  v: number;
+}
+export interface Full {
+  blocks: Block[];
+  /** Words explained on tap. Each must appear, spelled the same way, in a paragraph. */
+  terms?: { word: Text; means: Text }[];
+  sources: { by: string; url: string }[];
+}
 export interface Story extends Credit {
   title: Text;
   text: Text[];
+  /** The long version. The short one above is always shown first. */
+  full?: Full;
 }
 export const TINTS = ['night', 'steel', 'plum', 'ember', 'moss', 'dusk'] as const;
 export interface BriefStory extends Story {
@@ -116,6 +140,78 @@ export function checkEdition(x: unknown): string[] {
     if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
     else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
     credit(o, at);
+    if (o.full !== undefined) full(o.full, `${at}.full`);
+  };
+  const num = (v: unknown, at: string): void => {
+    if (typeof v !== 'number' || !Number.isFinite(v)) bad.push(`${at}: must be a number`);
+  };
+  const digits = (v: unknown, at: string): void => {
+    if (v !== 0 && v !== 1 && v !== 2) bad.push(`${at}: must be 0, 1 or 2`);
+  };
+  const full = (x: unknown, at: string): void => {
+    if (!isObj(x)) return void bad.push(`${at}: is not an article`);
+    const said = { en: '', ru: '' };
+    let first = false;
+    let widgets = 0;
+    list(x.blocks, `${at}.blocks`, 4, 16, (o, b) => {
+      if (o.d !== 0 && o.d !== 1 && o.d !== 2) bad.push(`${b}.d: must be 0, 1 or 2`);
+      if (o.k === 'p') {
+        text(o.text, `${b}.text`, 480);
+        if (o.d === 0) first = true;
+        if (isObj(o.text)) for (const l of ['en', 'ru'] as const) said[l] += ` ${String(o.text[l])}`;
+        return;
+      }
+      widgets++;
+      text(o.title, `${b}.title`, 70);
+      text(o.src, `${b}.src`, 220);
+      if (o.k === 'chart') {
+        text(o.unit, `${b}.unit`, 40);
+        digits(o.digits, `${b}.digits`);
+        list(o.points, `${b}.points`, 2, 8, (p, c) => {
+          text(p.at, `${c}.at`, 18);
+          num(p.v, `${c}.v`);
+          if (typeof p.v === 'number' && p.v < 0) bad.push(`${c}.v: bars cannot be negative`);
+          text(p.say, `${c}.say`, 240);
+        });
+      } else if (o.k === 'compare') {
+        for (const side of ['from', 'to']) {
+          const p = o[side];
+          if (!isObj(p)) bad.push(`${b}.${side}: is missing`);
+          else {
+            text(p.tag, `${b}.${side}.tag`, 18);
+            text(p.fig, `${b}.${side}.fig`, 9);
+            text(p.line, `${b}.${side}.line`, 60);
+            if (typeof p.v !== 'number' || !(p.v > 0) || !Number.isFinite(p.v)) bad.push(`${b}.${side}.v: must be above zero`);
+          }
+        }
+      } else if (o.k === 'calc') {
+        text(o.ask, `${b}.ask`, 60);
+        text(o.unit, `${b}.unit`, 20);
+        for (const n of ['min', 'max', 'step', 'start']) num(o[n], `${b}.${n}`);
+        if (!(Number(o.min) < Number(o.max)) || !(Number(o.step) > 0) || Number(o.start) < Number(o.min) || Number(o.start) > Number(o.max)) bad.push(`${b}: the slider needs min < max, a step above zero and a start between them`);
+        list(o.outs, `${b}.outs`, 1, 3, (p, c) => {
+          text(p.label, `${c}.label`, 60);
+          text(p.unit, `${c}.unit`, 20);
+          num(p.mul, `${c}.mul`);
+          if (p.add !== undefined) num(p.add, `${c}.add`);
+          if (p.up !== undefined && typeof p.up !== 'boolean') bad.push(`${c}.up: must be true or left out`);
+          digits(p.digits, `${c}.digits`);
+        });
+      } else bad.push(`${b}.k: must be p, chart, compare or calc`);
+    });
+    if (!first) bad.push(`${at}: needs a paragraph with d 0`);
+    if (widgets > 3) bad.push(`${at}: ${widgets} widgets, the limit is 3`);
+    if (x.terms !== undefined) {
+      list(x.terms, `${at}.terms`, 1, 6, (o, b) => {
+        text(o.word, `${b}.word`, 40);
+        text(o.means, `${b}.means`, 260);
+        if (isObj(o.word)) for (const l of ['en', 'ru'] as const) if (!said[l].includes(String(o.word[l]))) bad.push(`${b}.word.${l}: does not appear in any paragraph`);
+      });
+    }
+    list(x.sources, `${at}.sources`, 1, 6, (o, b) => {
+      str(o.by, `${b}.by`, 40);
+      url(o.url, `${b}.url`);
+    });
   };
 
   if (!isObj(x)) return ['the edition is not readable'];

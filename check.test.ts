@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { checkEdition, outletOk } from './schema.ts';
-import type { Edition } from './schema.ts';
+import type { Edition, Full } from './schema.ts';
 import { copied, numbersIn, pageText, review } from './check.ts';
 
 const good = (): Edition => {
@@ -39,6 +39,25 @@ await test('a short story needs a known topic and one line', () => {
   assert.match(broken((e) => (e.more![0]!.topic = 'gossip' as never)), /more\[0\]\.topic/);
   assert.match(broken((e) => (e.more![0]!.line.ru = '')), /more\[0\]\.line\.ru/);
   assert.match(broken((e) => (e.more![0]!.url = 'https://example.com/')), /more\[0\]\.url/);
+});
+const article = (): Full => ({
+  blocks: [
+    { k: 'p', d: 0, text: { en: 'A rare word here.', ru: 'Тут редкое слово.' } },
+    { k: 'chart', d: 1, title: { en: 'c', ru: 'c' }, unit: { en: 'u', ru: 'u' }, digits: 0, points: [1, 2].map((v) => ({ at: { en: 'a', ru: 'a' }, v, say: { en: 's', ru: 's' } })), src: { en: 's', ru: 's' } },
+    { k: 'calc', d: 1, title: { en: 'c', ru: 'c' }, ask: { en: 'a', ru: 'a' }, unit: { en: 'u', ru: 'u' }, min: 0, max: 5, step: 1, start: 1, outs: [{ label: { en: 'l', ru: 'l' }, unit: { en: 'u', ru: 'u' }, mul: 2, digits: 0 }], src: { en: 's', ru: 's' } },
+    { k: 'p', d: 2, text: { en: 'More.', ru: 'Ещё.' } },
+  ],
+  terms: [{ word: { en: 'rare word', ru: 'редкое слово' }, means: { en: 'm', ru: 'm' } }],
+  sources: [{ by: 'x', url: 'https://nur.kz/a' }],
+});
+const brokenArticle = (change: (f: Full) => void): string => broken((e) => { const f = article(); change(f); e.brief[0]!.full = f; });
+await test('a full article passes, and each kind of mistake in it is refused', () => {
+  assert.equal(brokenArticle(() => {}), '');
+  assert.match(brokenArticle((f) => (f.terms![0]!.word.ru = 'нет такого')), /does not appear/);
+  assert.match(brokenArticle((f) => (f.blocks[0]!.d = 1)), /paragraph with d 0/);
+  assert.match(brokenArticle((f) => Object.assign(f.blocks[2]!, { step: 0 })), /slider needs/);
+  assert.match(brokenArticle((f) => Object.assign(f.blocks[1]!, { k: 'video' })), /must be p, chart/);
+  assert.match(brokenArticle((f) => (f.sources[0]!.url = 'https://example.com')), /approved outlet/);
 });
 await test('a pin outside the country is refused', () => assert.match(broken((e) => (e.places[0]!.lon = 10)), /inside Kazakhstan/));
 await test('a timeline out of order is refused', () => assert.match(broken((e) => e.thread.steps.reverse()), /oldest to newest/));
