@@ -254,7 +254,75 @@
           "en": "The company calls the strike irresponsible in the middle of virus season. It says AI does not replace a clinician’s judgement and that its hospitals remain open.",
           "ru": "В компании считают забастовку безответственной: сейчас сезон вирусов. Там уверяют, что решения по-прежнему принимают люди, а больницы работают."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "About 25,000 nurses walked out of 22 Kaiser Permanente clinics in California for two days. The argument is not whether hospitals should use AI, but who may say no to it.",
+              "ru": "Около 25 тысяч медсестёр на два дня остановили работу в 22 клиниках Kaiser Permanente в Калифорнии. Спор не о том, нужен ли больницам ИИ, а о том, кто может сказать ему «нет»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Talks on a new contract have dragged on since July. The nurses want a written right to refuse a tool they consider unsafe, less blame when software is wrong, and stronger protection for patient data.",
+              "ru": "Переговоры о новом контракте тянутся с июля. Медсёстры хотят письменного права отказаться от программы, которую считают опасной, меньшей ответственности за её ошибки и лучшей защиты данных пациентов."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 1,
+            "title": {
+              "en": "Who should have the last word?",
+              "ru": "За кем последнее слово?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "The nurses’ union",
+                  "ru": "Профсоюз"
+                },
+                "says": {
+                  "en": "Patients must not be guinea pigs for untested technology. Money spent on automating care and predicting illness should pay for more people at the bedside.",
+                  "ru": "Нельзя испытывать на больных непроверенные технологии. Деньги, которые уходят на автоматизацию и прогнозы, лучше потратить на живых сотрудников."
+                }
+              },
+              {
+                "who": {
+                  "en": "Kaiser Permanente",
+                  "ru": "Kaiser Permanente"
+                },
+                "says": {
+                  "en": "AI does not replace a doctor’s judgement. Striking over the holidays, at the peak of seasonal viruses, is irresponsible.",
+                  "ru": "ИИ не подменяет решение врача. А бастовать в праздники, на пике сезонных вирусов, безответственно."
+                }
+              }
+            ],
+            "src": {
+              "en": "Positions as reported by NUR.KZ, citing People. Retold, not quoted.",
+              "ru": "Позиции по материалу NUR.KZ со ссылкой на People. Это пересказ, не цитаты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Hospitals and offices stayed open, the company says, because replacements had been arranged. The union had given ten days’ warning so that clinics could prepare.",
+              "ru": "Компания говорит, что больницы и офисы работали: замену подготовили заранее. О забастовке профсоюз объявил за десять дней: у клиник было время подготовиться."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/health/healthcare/2470866-25-tysyach-medsester-vyshli-na-zabastovku-protiv-vnedreniya-ii-v-bolnicah/"
+          }
+        ]
+      }
     },
     {
       "id": "implants",
@@ -350,55 +418,51 @@
             }
           },
           {
-            "k": "chart",
+            "k": "dots",
             "d": 1,
             "title": {
               "en": "How many children get help",
               "ru": "Скольким детям помогают"
             },
-            "unit": {
-              "en": "children",
-              "ru": "детей"
+            "each": {
+              "en": "Each dot is 16 children",
+              "ru": "Каждая точка — 16 детей"
             },
-            "digits": 0,
-            "points": [
+            "groups": [
               {
-                "at": {
-                  "en": "Hearing loss",
-                  "ru": "С потерей слуха"
+                "fig": {
+                  "en": "384",
+                  "ru": "384"
                 },
-                "v": 4576,
-                "say": {
-                  "en": "This many children with impaired hearing are registered across the country. Not all of them need an implant.",
-                  "ru": "Столько детей с нарушениями слуха стоит на учёте в стране. Имплант нужен не каждому."
-                }
+                "label": {
+                  "en": "are in hearing and speech therapy, by the government’s count",
+                  "ru": "ходят на занятия по слуху и речи, по подсчёту правительства"
+                },
+                "n": 24
               },
               {
-                "at": {
-                  "en": "Implants",
-                  "ru": "С имплантами"
+                "fig": {
+                  "en": "4,576",
+                  "ru": "4576"
                 },
-                "v": 1200,
-                "say": {
-                  "en": "More than this many have already had the operation, according to the members of parliament.",
-                  "ru": "Больше стольких, по словам депутатов, уже прооперировали."
-                }
-              },
-              {
-                "at": {
-                  "en": "In therapy",
-                  "ru": "На занятиях"
+                "label": {
+                  "en": "are registered with impaired hearing",
+                  "ru": "стоят на учёте с нарушениями слуха"
                 },
-                "v": 384,
-                "say": {
-                  "en": "And this is how many are covered by hearing and speech rehabilitation, by the government’s own count.",
-                  "ru": "А столько охвачено слухоречевой реабилитацией. Это подсчёт самого правительства."
-                }
+                "n": 262
               }
             ],
             "src": {
               "en": "Source: government reply to parliament, reported by Kursiv.",
               "ru": "Источник: ответ правительства депутатам, передаёт «Курсив»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Not every one of them needs an implant. But members of parliament say more than 1,200 children have already had the operation, about three times as many as are in therapy.",
+              "ru": "Имплант нужен не каждому из них. Но, по словам депутатов, операцию сделали уже больше чем 1200 детям. Это примерно втрое больше, чем охвачено занятиями."
             }
           },
           {
@@ -704,7 +768,89 @@
           "en": "The shares sit in special investment accounts called Trump Accounts. A parent has to confirm the account first, and families who have not done so have until December 2028.",
           "ru": "Бумаги лежат на особых инвестиционных счетах Trump Accounts. Сначала счёт должен подтвердить родитель. Кто ещё не успел, может сделать это до декабря 2028 года."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "More than 9 million American children now own two shares of SpaceX each. One came from Elon Musk himself and the other from his company.",
+              "ru": "Больше 9 млн американских детей теперь владеют двумя акциями SpaceX каждый. Одну подарил сам Илон Маск, другую его компания."
+            }
+          },
+          {
+            "k": "dots",
+            "d": 1,
+            "title": {
+              "en": "Who has got the gift so far",
+              "ru": "Кому подарок уже достался"
+            },
+            "each": {
+              "en": "Each dot is half a million children",
+              "ru": "Каждая точка — полмиллиона детей"
+            },
+            "groups": [
+              {
+                "fig": {
+                  "en": "9 million+",
+                  "ru": "9 млн+"
+                },
+                "label": {
+                  "en": "have the shares already",
+                  "ru": "уже получили акции"
+                },
+                "n": 18
+              },
+              {
+                "fig": {
+                  "en": "70 million",
+                  "ru": "70 млн"
+                },
+                "label": {
+                  "en": "could join the programme",
+                  "ru": "могут участвовать в программе"
+                },
+                "n": 122
+              }
+            ],
+            "src": {
+              "en": "NUR.KZ, citing CBS News. Rounded to half a million children.",
+              "ru": "NUR.KZ со ссылкой на CBS News. Округлено до полумиллиона детей."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The rest is up to parents. Each account has to be confirmed by a parent or guardian, who then runs it through an app. Families have until December 2028, and the child must be born by the end of 2026.",
+              "ru": "Остальное зависит от родителей. Счёт должен подтвердить кто-то из взрослых, он же управляет им через приложение. Срок — до декабря 2028 года, а ребёнок должен родиться не позже конца 2026-го."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Shares closed at $151.77 on Monday, so the gift is worth about $2.8 billion today. If every eligible child joined, it would pass $21 billion. The price can fall as well as rise.",
+              "ru": "В понедельник акция стоила 151,77 доллара, так что весь подарок сейчас тянет примерно на 2,8 млрд долларов. Если подключатся все дети, сумма превысит 21 млрд. Но цена может и упасть."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "A third share is meant for some children from poorer districts. It comes from the company’s president, Gwynne Shotwell, and her husband Robert.",
+              "ru": "Часть детей из небогатых районов получит и третью акцию. Её подарили президент компании Гвинн Шотвелл и её муж Роберт."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/world/2470963-bolee-9-mln-amerikanskih-detey-stali-akcionerami-spacex-blagodarya-neozhidannomu-podarku-maska/"
+          }
+        ]
+      }
     },
     {
       "id": "stars",
@@ -734,7 +880,136 @@
           "en": "Moldanazar’s team wants 28 chairs in the dressing room. And there is hope for late planners: many artists were still free on 25 December, and some managers will discuss a discount.",
           "ru": "Команде Moldanazar нужны 28 стульев в гримёрке. Опоздавшим тоже есть на что надеяться: на 25 декабря многие ещё были свободны, а кое-кто из менеджеров готов обсудить скидку."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "How much does a star cost for one evening in December? Kursiv asked the managers. The answers run from 2 million tenge to $70,000, which is about 33 million.",
+              "ru": "Сколько стоит звезда на один декабрьский вечер? «Курсив» спросил у менеджеров. Разброс — от 2 млн тенге до $70 тыс., а это примерно 33 млн."
+            }
+          },
+          {
+            "k": "order",
+            "d": 0,
+            "title": {
+              "en": "Who costs more?",
+              "ru": "Кто дороже?"
+            },
+            "ask": {
+              "en": "Tap them from cheapest to most expensive",
+              "ru": "Нажимайте от самого доступного к самому дорогому"
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Kairat Nurtas",
+                  "ru": "Кайрат Нуртас"
+                },
+                "fig": {
+                  "en": "10 m ₸",
+                  "ru": "10 млн ₸"
+                },
+                "v": 10
+              },
+              {
+                "name": {
+                  "en": "Kalifarniya",
+                  "ru": "Kalifarniya"
+                },
+                "fig": {
+                  "en": "4 m ₸",
+                  "ru": "4 млн ₸"
+                },
+                "v": 4
+              },
+              {
+                "name": {
+                  "en": "Irina Kairatovna",
+                  "ru": "Ирина Кайратовна"
+                },
+                "fig": {
+                  "en": "~33 m ₸",
+                  "ru": "~33 млн ₸"
+                },
+                "v": 33
+              },
+              {
+                "name": {
+                  "en": "Abzal Uteshov",
+                  "ru": "Абзал Утешов"
+                },
+                "fig": {
+                  "en": "2 m ₸",
+                  "ru": "2 млн ₸"
+                },
+                "v": 2
+              },
+              {
+                "name": {
+                  "en": "Alem",
+                  "ru": "Alem"
+                },
+                "fig": {
+                  "en": "7 m ₸",
+                  "ru": "7 млн ₸"
+                },
+                "v": 7
+              }
+            ],
+            "src": {
+              "en": "Kursiv LifeStyle, December 2026. Fees before travel, tax and equipment.",
+              "ru": "Kursiv LifeStyle, декабрь 2026 года. Без дороги, налога и техники."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The fee is only the start. Moldanazar’s team asks for a sound check at least six hours before the show, 28 chairs and hot food. Irina Kairatovna’s list includes two cars and a dressing room with baursaks and kurt.",
+              "ru": "Гонорар — это только начало. Команде Moldanazar нужен саундчек минимум за шесть часов, 28 стульев и горячая еда. У «Ирины Кайратовны» в списке две машины и гримёрка с баурсаками и куртом."
+            }
+          },
+          {
+            "k": "live",
+            "d": 1,
+            "title": {
+              "en": "What $70,000 feels like",
+              "ru": "Как выглядят $70 тысяч"
+            },
+            "unit": {
+              "en": "dollars",
+              "ru": "долларов"
+            },
+            "perMinute": 2000,
+            "digits": 0,
+            "note": {
+              "en": "The meter runs at the speed the band would earn on stage.",
+              "ru": "Счётчик идёт с той скоростью, с какой группа зарабатывала бы на сцене."
+            },
+            "src": {
+              "en": "$70,000 ÷ 35 minutes, the upper estimate for the set. Tax and expenses not included.",
+              "ru": "$70 тыс. ÷ 35 минут, верхняя оценка длины выступления. Без налога и расходов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Late planners still have a chance. Four days before 25 December many artists were free, and some managers were ready to talk about a discount.",
+              "ru": "У опоздавших ещё есть шанс. За четыре дня до 25 декабря многие артисты были свободны, а кое-кто из менеджеров соглашался обсудить скидку."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/aina-skolko-stoit-priglasit-kazahstanskih-artistov-na-novogodnii-korporativ-2026/"
+          }
+        ]
+      }
     },
     {
       "id": "roblox",
@@ -764,7 +1039,83 @@
           "en": "Roblox blocked the project several times along the way. The team has since sold half of its stake to the esports company Misfits Gaming.",
           "ru": "По дороге Roblox не раз блокировал проект. Теперь половину своей доли команда продала киберспортивной компании Misfits Gaming."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Martin Khan from Almaty is 22. He and his friends made a horror game called Hell Rails for the Roblox platform. It took them a month.",
+              "ru": "Алматинцу Мартину Хану 22 года. Вместе с друзьями он сделал для платформы Roblox хоррор Hell Rails. Ушёл на это месяц."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 0,
+            "title": {
+              "en": "The first month in two circles",
+              "ru": "Первый месяц в двух кругах"
+            },
+            "from": {
+              "tag": {
+                "en": "Spent",
+                "ru": "Потратили"
+              },
+              "fig": {
+                "en": "$500",
+                "ru": "$500"
+              },
+              "line": {
+                "en": "on the first version",
+                "ru": "на первую версию"
+              },
+              "v": 500
+            },
+            "to": {
+              "tag": {
+                "en": "Earned",
+                "ru": "Заработали"
+              },
+              "fig": {
+                "en": "$50k",
+                "ru": "$50 тыс"
+              },
+              "line": {
+                "en": "in the first month",
+                "ru": "за первый месяц"
+              },
+              "v": 50000
+            },
+            "src": {
+              "en": "Circles are drawn to scale. Digital Business; the earnings are the developers’ own figure.",
+              "ru": "Круги нарисованы в масштабе. Digital Business; доход назвали сами разработчики."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The game reached the top ten survival projects on the platform, with thousands of people playing at once. Along the way Roblox blocked it more than once.",
+              "ru": "Игра вошла в десятку лучших survival-проектов платформы, в неё одновременно играли тысячи людей. По пути Roblox не раз её блокировал."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The team has since sold half of its share to the esports company Misfits Gaming. The article does not say for how much.",
+              "ru": "Половину своей доли команда уже продала киберспортивной компании Misfits Gaming. За сколько, в статье не сказано."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-21/kazahstantsi-sozdali-horror-v-roblox-i-zarabotali-50-tisyach-za-perviy-mesyats/"
+          }
+        ]
+      }
     },
     {
       "id": "rink",
@@ -798,7 +1149,66 @@
           "en": "Crews worked two shifts and used about 3,000 cubic metres of well water, not drinking water. What it cost the city, officials have not said.",
           "ru": "Лёд заливали в две смены: ушло около 3 тысяч кубометров воды из скважин, питьевую не трогали. Сколько заплатил город, чиновники не говорят."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Karaganda has flooded a whole square and turned it into a skating rink. City officials say no artificial open-air rink on the planet is bigger. Guinness has not confirmed it.",
+              "ru": "В Караганде залили водой целую площадь и сделали из неё каток. Чиновники уверяют: искусственного льда под открытым небом такого размера нет нигде. Гиннесс этого пока не подтвердил."
+            }
+          },
+          {
+            "k": "guess",
+            "d": 0,
+            "title": {
+              "en": "How big is it?",
+              "ru": "Насколько он большой?"
+            },
+            "ask": {
+              "en": "How many football pitches would fit on the ice?",
+              "ru": "Сколько футбольных полей поместится на этом льду?"
+            },
+            "min": 1,
+            "max": 21,
+            "step": 1,
+            "digits": 0,
+            "answer": 4,
+            "reveal": {
+              "en": "The rink covers 30,000 square metres. In summer the same place hosts concerts and farm fairs.",
+              "ru": "Площадь катка — 30 тысяч квадратных метров. Летом на этом месте концерты и ярмарки."
+            },
+            "src": {
+              "en": "Tengrinews, citing KTK. The comparison is theirs.",
+              "ru": "Tengrinews со ссылкой на КТК. Сравнение из их материала."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Water trucks could not have done it in two weeks, so crews drew from two wells, working two shifts. About 3,000 cubic metres went in. Spread evenly, that is a layer 10 centimetres deep.",
+              "ru": "Водовозы не справились бы за две недели, поэтому воду качали из двух скважин в две смены. Ушло около 3 тысяч кубометров. Если разлить ровно, выйдет слой в 10 сантиметров."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "One visitor who comes twice a day likes everything but one thing: there are too few warm places to change shoes. What the ice cost the city, officials are not saying.",
+              "ru": "Один из горожан ходит сюда утром и вечером и просит об одном: побольше тёплых мест, чтобы переобуться. Сколько лёд стоил бюджету, власти не говорят."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/karagande-zalili-gigantskiy-katok-zamahnulis-mirovoy-rekord-615729/"
+          }
+        ]
+      }
     },
     {
       "id": "chimp",
@@ -828,7 +1238,76 @@
           "en": "The illness was spotted because sanctuary staff had spent years teaching the animals to stay calm during check-ups. Roger has recovered and is back with his friends.",
           "ru": "Болезнь нашли благодаря терпению: в заповеднике много лет приучали обезьян не бояться осмотров. Роджер поправился и вернулся к своим."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Roger is 35 and lives in a sanctuary in Florida. His heart had slowed to a dangerous rate, so doctors gave him a modern pacemaker. He is reported to be the first chimpanzee to have one.",
+              "ru": "Роджеру 35 лет, он живёт в заповеднике во Флориде. Его сердце билось опасно медленно, и врачи поставили ему современный кардиостимулятор. Сообщается, что среди шимпанзе он первый."
+            }
+          },
+          {
+            "k": "live",
+            "d": 0,
+            "title": {
+              "en": "Roger’s heart before the operation",
+              "ru": "Сердце Роджера до операции"
+            },
+            "unit": {
+              "en": "beats",
+              "ru": "ударов"
+            },
+            "perMinute": 35,
+            "digits": 0,
+            "beat": true,
+            "note": {
+              "en": "This is 35 beats a minute, in real time. Put a finger on your own pulse and compare.",
+              "ru": "Это 35 ударов в минуту, в реальном времени. Приложите палец к своему пульсу и сравните."
+            },
+            "src": {
+              "en": "NUR.KZ, citing Smithsonian Magazine.",
+              "ru": "NUR.KZ со ссылкой на Smithsonian Magazine."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "An ordinary pacemaker would not do. Its wires could tear while he played or groomed a friend, and nobody can tell a chimpanzee to lie still. So the team chose a wireless one that sits inside the heart.",
+              "ru": "Обычный прибор не годился. Провода могли порваться в игре, а попросить шимпанзе полежать спокойно нельзя. Поэтому выбрали беспроводной: он целиком прячется в сердце."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Apes cannot say that they feel unwell, so heart disease is often found too late. Here the staff had spent years teaching the animals to trust doctors, and that is how they caught it. Roger is back with his friends.",
+              "ru": "Обезьяна не пожалуется на самочувствие, и болезни сердца часто находят слишком поздно. Здесь животных годами приучали не бояться врачей, это и помогло. Роджер уже вернулся к друзьям."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "pacemaker",
+              "ru": "кардиостимулятор"
+            },
+            "means": {
+              "en": "A small device that sends the heart electrical signals when it beats too slowly.",
+              "ru": "Маленький прибор, который подталкивает сердце электрическими сигналами, если оно бьётся слишком медленно."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/kaleidoscope/2470884-vpervye-v-istorii-shimpanze-ustanovili-kardiostimulyator-dlya-spaseniya-serdca/"
+          }
+        ]
+      }
     },
     {
       "id": "tomb",
@@ -862,7 +1341,101 @@
           "en": "Now archaeologists in Saqqara have opened a sealed chamber at the site of an 11-metre shaft. Inside was a coffin bearing his name, along with vessels and amulets.",
           "ru": "Теперь в Саккаре, где нашли шахту глубиной 11 метров, вскрыли запечатанную камеру. Внутри стоял саркофаг с его именем, а рядом лежали сосуды и амулеты."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Prince Khaemwaset, a son of Ramses II, was famous for repairing monuments that were old even then. Where he himself was buried, nobody knew. Now archaeologists in Saqqara may have the answer.",
+              "ru": "Принц Хаэмуасет, сын Рамсеса II, прославился тем, что чинил памятники, древние уже тогда. А где похоронили его самого, никто не знал. Теперь у археологов в Саккаре, возможно, есть ответ."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "What lay underground",
+              "ru": "Что лежало под землёй"
+            },
+            "ask": {
+              "en": "Choose a find",
+              "ru": "Выберите находку"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "The shaft",
+                  "ru": "Шахта"
+                },
+                "fig": {
+                  "en": "11 metres",
+                  "ru": "11 метров"
+                },
+                "text": {
+                  "en": "A burial shaft leads down to several chambers. The complex is about 3,200 years old.",
+                  "ru": "Погребальный колодец ведёт к нескольким камерам. Всему комплексу около 3200 лет."
+                }
+              },
+              {
+                "label": {
+                  "en": "Pink granite",
+                  "ru": "Розовый гранит"
+                },
+                "fig": {
+                  "en": "2 coffins",
+                  "ru": "2 саркофага"
+                },
+                "text": {
+                  "en": "One bears the name of Queen Isetnofret, wife of Ramses II. The other bears the name of their son.",
+                  "ru": "На одном имя царицы Исетнофрет, жены Рамсеса II. На другом — имя их сына."
+                }
+              },
+              {
+                "label": {
+                  "en": "The sealed room",
+                  "ru": "Закрытая камера"
+                },
+                "fig": {
+                  "en": "1 more",
+                  "ru": "Ещё один"
+                },
+                "text": {
+                  "en": "Behind the seal stood another coffin with the prince’s name and titles, along with vessels and amulets.",
+                  "ru": "За печатью нашли третий саркофаг: на нём имя принца и его титулы. Рядом лежали сосуды и амулеты."
+                }
+              }
+            ],
+            "src": {
+              "en": "Tengrinews, citing Anadolu and Egypt’s antiquities ministry.",
+              "ru": "Tengrinews со ссылкой на «Анадолу» и министерство древностей Египта."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Khaemwaset was the fourth son of the king and high priest of the god Ptah in Memphis. His work is well recorded, which made the missing tomb all the stranger.",
+              "ru": "Хаэмуасет был четвёртым сыном царя и верховным жрецом бога Птаха в Мемфисе. О его делах известно много, и тем страннее, что могилу не могли найти."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "A name on a coffin is strong evidence, but the report does not say whether the prince’s remains were inside.",
+              "ru": "Имя на саркофаге — сильный довод. Но были ли внутри останки принца, в сообщении не сказано."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/curious/egipte-nashli-3200-letnee-zahoronenie-svyazannoe-syinom-615733/"
+          }
+        ]
+      }
     }
   ],
   "more": [
@@ -879,6 +1452,84 @@
       "line": {
         "en": "The Defence Ministry wants to call up reserve officers and sergeants in 2027, and graduates of university military courses are protesting.",
         "ru": "Минобороны хочет в 2027 году призвать офицеров и сержантов запаса, и выпускники военных кафедр возмущены."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Many students paid for a university military course so as to stay in the reserve. In 2027 some of them may be called up for two years, and they say the rules changed after they had paid.",
+              "ru": "Многие студенты платили за военную кафедру, чтобы остаться в запасе. В 2027 году часть из них могут призвать на два года. Они говорят: правила изменили уже после оплаты."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 0,
+            "title": {
+              "en": "Is it fair?",
+              "ru": "Честно ли это?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "Reservists",
+                  "ru": "Запасники"
+                },
+                "says": {
+                  "en": "We decided under one set of rules and now live under another. Two years away could cost us a promotion, a mortgage and the skills we have built.",
+                  "ru": "Мы решали по одним правилам, а жить придётся по другим. Два года службы могут стоить повышения, ипотеки и навыков."
+                }
+              },
+              {
+                "who": {
+                  "en": "Defence Ministry",
+                  "ru": "Минобороны"
+                },
+                "says": {
+                  "en": "A military course has never ruled out being called up. There will be no mass draft: it depends on which specialists are needed.",
+                  "ru": "Кафедра никогда не освобождала от призыва. Массового набора не будет: всё решит нужда в конкретных специалистах."
+                }
+              },
+              {
+                "who": {
+                  "en": "Another idea",
+                  "ru": "Третий вариант"
+                },
+                "says": {
+                  "en": "One commenter suggests regular training camps every one to three years instead, without a long break from work and family.",
+                  "ru": "Один из участников предлагает взамен регулярные сборы раз в один — три года, без долгой разлуки с работой и семьёй."
+                }
+              }
+            ],
+            "src": {
+              "en": "Comments on the draft on the Open Legal Acts portal, reported by Kursiv. Retold, not quoted.",
+              "ru": "Комментарии к проекту на портале «Открытые НПА», по материалу «Курсива». Пересказ, не цитаты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The draft names four services with vacancies: the army, the border service, the National Guard and the emergencies ministry. It does not say how many people they need.",
+              "ru": "В проекте четыре ведомства с вакансиями: армия, пограничники, Нацгвардия и МЧС. Сколько людей им нужно, не указано."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Public discussion closed on 22 December. The proposal is not yet a decision.",
+              "ru": "Обсуждение закрылось 22 декабря. Это пока предложение, а не решение."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/rlzh-nas-budto-obmanuli-kazahstanczev-mogut-prizvat-v-armiyu-posle-voennoi-kafedry/"
+          }
+        ]
       }
     },
     {
@@ -894,6 +1545,100 @@
       "line": {
         "en": "An Astana court ordered him to pay 86,500 tenge for his act at a sports awards show; he admitted fault.",
         "ru": "Суд Астаны назначил комику 86,5 тыс. тенге за номер на спортивной премии, вину он признал."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Comedian Nurlan Saburov swore on stage at the NAMYS sports awards in Astana on 11 December and showed his middle finger. The video spread, and police opened a case.",
+              "ru": "Комик Нурлан Сабуров ругался матом на спортивной премии NAMYS в Астане 11 декабря и показал залу средний палец. Видео разошлось, полиция завела дело."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "What could he have got?",
+              "ru": "Что ему грозило?"
+            },
+            "ask": {
+              "en": "Three possible outcomes for petty hooliganism",
+              "ru": "Три варианта по статье о мелком хулиганстве"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "A fine",
+                  "ru": "Штраф"
+                },
+                "fig": {
+                  "en": "86,500 ₸",
+                  "ru": "86 500 ₸"
+                },
+                "text": {
+                  "en": "This is what the court chose: 20 monthly calculation indices. He admitted fault.",
+                  "ru": "Это и выбрал суд: 20 МРП. Вину комик признал."
+                }
+              },
+              {
+                "label": {
+                  "en": "Community service",
+                  "ru": "Общественные работы"
+                },
+                "fig": {
+                  "en": "60 hours",
+                  "ru": "60 часов"
+                },
+                "text": {
+                  "en": "The upper limit. The court did not go this way.",
+                  "ru": "Это верхний предел. Суд решил иначе."
+                }
+              },
+              {
+                "label": {
+                  "en": "Arrest",
+                  "ru": "Арест"
+                },
+                "fig": {
+                  "en": "15 days",
+                  "ru": "15 суток"
+                },
+                "text": {
+                  "en": "The strictest option, also a maximum. He avoided it.",
+                  "ru": "Самый строгий вариант, тоже по максимуму. Его удалось избежать."
+                }
+              }
+            ],
+            "src": {
+              "en": "Kursiv, citing the court.",
+              "ru": "«Курсив» со ссылкой на суд."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It has been a loud month. In Kyrgyzstan people demanded that his show be cancelled over a joke about domestic violence. In Bali a poster in Russian annoyed residents before he had even performed.",
+              "ru": "Месяц у него вышел громким. В Кыргызстане из-за шутки о домашнем насилии требовали отменить концерт. На Бали местных задела афиша на русском, хотя выступить он ещё не успел."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Russia, meanwhile, barred him from entering for 50 years in February 2026.",
+              "ru": "А Россия ещё в феврале 2026 года закрыла ему въезд на 50 лет."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/ezif-saburov-priznal-vinu-sud-astany-nakazal-komika-za-mat-na-sczene/"
+          }
+        ]
       }
     },
     {
@@ -913,6 +1658,106 @@
       "line": {
         "en": "The regulator went after accounts that used AI avatars and invented hardship to win likes and sell goods.",
         "ru": "Регулятор взялся за блогеров, которые с помощью ИИ сочиняли истории о нищете ради лайков и продаж."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "China’s internet regulator has finished a clean-up of Douyin and Kuaishou. About 300,000 short videos are gone, many of them built on hardship that never happened.",
+              "ru": "Интернет-регулятор Китая закончил чистку Douyin и Kuaishou. Около 300 тысяч коротких видео удалены, и многие держались на бедах, которых не было."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "How the tricks worked",
+              "ru": "Как это работало"
+            },
+            "ask": {
+              "en": "Choose a trick",
+              "ru": "Выберите приём"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "Invented poverty",
+                  "ru": "Выдуманная бедность"
+                },
+                "fig": {
+                  "en": "Pity",
+                  "ru": "Жалость"
+                },
+                "text": {
+                  "en": "AI avatars told tearful stories of extreme poverty. Likes came first, and then goods for sale.",
+                  "ru": "Созданные ИИ герои рассказывали слезливые истории о нищете. Сначала лайки, потом продажа товаров."
+                }
+              },
+              {
+                "label": {
+                  "en": "Staged couriers",
+                  "ru": "Постановочные курьеры"
+                },
+                "fig": {
+                  "en": "Sympathy",
+                  "ru": "Сочувствие"
+                },
+                "text": {
+                  "en": "Actors played disabled couriers and parents delivering orders with their children.",
+                  "ru": "Актёры играли курьеров с инвалидностью и родителей, которые развозят заказы с детьми."
+                }
+              },
+              {
+                "label": {
+                  "en": "Magic goods",
+                  "ru": "Волшебные вещи"
+                },
+                "fig": {
+                  "en": "Hope",
+                  "ru": "Надежда"
+                },
+                "text": {
+                  "en": "Self-styled experts in metaphysics led viewers off to mini-apps selling “magic” objects.",
+                  "ru": "Самозваные знатоки метафизики уводили зрителей в мини-приложения за «волшебными» предметами."
+                }
+              },
+              {
+                "label": {
+                  "en": "School fears",
+                  "ru": "Страх за учёбу"
+                },
+                "fig": {
+                  "en": "Fear",
+                  "ru": "Страх"
+                },
+                "text": {
+                  "en": "Some videos played on parents’ worry about how their children were doing at school.",
+                  "ru": "Часть роликов давила на тревогу родителей за учёбу детей."
+                }
+              }
+            ],
+            "src": {
+              "en": "NUR.KZ, citing The Straits Times and China’s regulator.",
+              "ru": "NUR.KZ со ссылкой на The Straits Times и регулятора Китая."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The regulator says it will watch platforms more closely and make them check facts in short videos. New rules on AI in this field are planned too.",
+              "ru": "Регулятор обещает жёстче следить за платформами и требовать проверки фактов в коротких видео. Готовят и новые правила для ИИ в этой сфере."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/internet/2470880-vlasti-kitaya-udalili-300-tysyach-korotkih-video-v-ramkah-borby-s-ii-feykami/"
+          }
+        ]
       }
     },
     {
@@ -928,6 +1773,79 @@
       "line": {
         "en": "Green, pink and red bands glowed over Pavlodar, and someone on the ground caught them about 30 km from Astana.",
         "ru": "Зелёные, розовые и красные полосы попали в кадр над Павлодаром, а кто-то увидел их с земли в 30 км от Астаны."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A Kazakh pilot filmed the northern lights from the cockpit: bands of green, pink and red over a dark horizon, with city lights below. One shot was taken over Pavlodar.",
+              "ru": "Казахстанский пилот снял полярное сияние прямо из самолёта: зелёные, розовые и красные ленты над тёмным горизонтом, внизу огни городов. Один из кадров сделан над Павлодаром."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "en": "Why the sky lit up",
+              "ru": "Почему небо засветилось"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "The Sun throws out particles",
+                  "ru": "Солнце выбрасывает частицы"
+                },
+                "text": {
+                  "en": "During strong activity, more of them than usual fly towards Earth.",
+                  "ru": "При сильной активности к Земле их летит больше обычного."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "They hit the air",
+                  "ru": "Они врезаются в воздух"
+                },
+                "text": {
+                  "en": "The particles collide with the atmosphere, and it begins to glow.",
+                  "ru": "Частицы сталкиваются с атмосферой, и та начинает светиться."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "A storm pushes the glow south",
+                  "ru": "Буря сдвигает свет на юг"
+                },
+                "text": {
+                  "en": "Usually this is seen near the Pole. A strong magnetic storm brings it as far as Kazakhstan.",
+                  "ru": "Обычно это видно ближе к полюсу. Сильная магнитная буря доводит его и до Казахстана."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "en": "Kursiv LifeStyle.",
+              "ru": "Kursiv LifeStyle."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "You did not need a plane to see it. One person read the forecast, drove about 30 km out of Astana, away from the city lights, and caught it from the ground.",
+              "ru": "Самолёт для этого не обязателен. Один из пользователей увидел прогноз, отъехал от Астаны примерно на 30 км, подальше от фонарей, и застал сияние с земли."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/assm-kadry-severnogo-siyaniya-nad-kazakhstanom-vpechatlili-kaznet/"
+          }
+        ]
       }
     },
     {
@@ -947,6 +1865,92 @@
       "line": {
         "en": "Cars over ten years old get 30% or 50% off the 2026 vehicle tax, which is due by 1 April 2027.",
         "ru": "Легковушкам старше десяти лет дадут скидку 30% или 50% на налог за 2026 год, заплатить его нужно до 1 апреля 2027-го."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "From this tax year, the age of a car matters. Pay for 2026 by 1 April 2027, and an older car will cost you less.",
+              "ru": "С этого налогового года важен возраст машины. Платить за 2026-й нужно до 1 апреля 2027 года, и за старый автомобиль выйдет меньше."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "How old is your car?",
+              "ru": "Сколько лет вашей машине?"
+            },
+            "ask": {
+              "en": "Choose its age",
+              "ru": "Выберите возраст"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "Up to 10 years",
+                  "ru": "До 10 лет"
+                },
+                "fig": {
+                  "en": "No discount",
+                  "ru": "Без скидки"
+                },
+                "text": {
+                  "en": "The full rate applies, including the year it turns ten.",
+                  "ru": "Действует полная ставка, в том числе в год десятилетия."
+                }
+              },
+              {
+                "label": {
+                  "en": "Over 10, up to 20",
+                  "ru": "От 10 до 20 лет"
+                },
+                "fig": {
+                  "en": "−30%",
+                  "ru": "−30%"
+                },
+                "text": {
+                  "en": "The tax is multiplied by 0.7. A 2010 car with a 2.4-litre engine pays 20,125 tenge instead of 26,392.",
+                  "ru": "Налог умножают на 0,7. Машина 2010 года с мотором 2,4 литра обойдётся в 20 125 тенге вместо 26 392."
+                }
+              },
+              {
+                "label": {
+                  "en": "Over 20",
+                  "ru": "Старше 20 лет"
+                },
+                "fig": {
+                  "en": "−50%",
+                  "ru": "−50%"
+                },
+                "text": {
+                  "en": "The tax is cut in half.",
+                  "ru": "Налог делят пополам."
+                }
+              }
+            ],
+            "src": {
+              "en": "Kursiv, citing Finratings.kz. For passenger cars; the year is taken from the car’s papers.",
+              "ru": "«Курсив» со ссылкой на Finratings.kz. Для легковых; год берут из документов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Large engines get a gift too. Higher rates are gone for cars over 3 litres that were built in Kazakhstan or imported after 2013. In one example the bill falls from 182,972 to 68,375 tenge.",
+              "ru": "Подарок достался и большим моторам. Повышенные ставки сняли с машин объёмом больше 3 литров, собранных здесь или ввезённых после 2013 года. В одном из примеров сумма падает со 182 972 до 68 375 тенге."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/cntr-v-kazahstane-snizyat-nalog-na-starye-avtomobili-kto-sekonomit/"
+          }
+        ]
       }
     },
     {
@@ -962,6 +1966,113 @@
       "line": {
         "en": "The Economist put the country of about 2 million people ahead of 37 others, with South Korea second.",
         "ru": "The Economist поставил страну с населением около 2 млн человек выше 37 других, второй стала Южная Корея."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Slovenia has about 2 million people. The Economist has just named it the best-performing economy of 2026.",
+              "ru": "В Словении живёт около 2 млн человек. The Economist только что назвал её самой успешной экономикой 2026 года."
+            }
+          },
+          {
+            "k": "order",
+            "d": 0,
+            "title": {
+              "en": "Who came where?",
+              "ru": "Кто на каком месте?"
+            },
+            "ask": {
+              "en": "Tap from the highest place to the lowest",
+              "ru": "Нажимайте от высшего места к низшему"
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Greece",
+                  "ru": "Греция"
+                },
+                "fig": {
+                  "en": "5th",
+                  "ru": "5-е"
+                },
+                "v": 5
+              },
+              {
+                "name": {
+                  "en": "Iceland",
+                  "ru": "Исландия"
+                },
+                "fig": {
+                  "en": "38th",
+                  "ru": "38-е"
+                },
+                "v": 38
+              },
+              {
+                "name": {
+                  "en": "South Korea",
+                  "ru": "Южная Корея"
+                },
+                "fig": {
+                  "en": "2nd",
+                  "ru": "2-е"
+                },
+                "v": 2
+              },
+              {
+                "name": {
+                  "en": "Denmark",
+                  "ru": "Дания"
+                },
+                "fig": {
+                  "en": "4th",
+                  "ru": "4-е"
+                },
+                "v": 4
+              },
+              {
+                "name": {
+                  "en": "Portugal",
+                  "ru": "Португалия"
+                },
+                "fig": {
+                  "en": "3rd",
+                  "ru": "3-е"
+                },
+                "v": 3
+              }
+            ],
+            "src": {
+              "en": "The Economist, reported by inbusiness.kz. 38 economies were compared. A longer bar means a lower place.",
+              "ru": "The Economist, по материалу inbusiness.kz. Сравнили 38 экономик. Чем длиннее полоса, тем ниже место."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Slovenia won on several fronts: families spent more, companies invested more, and real pay rose by almost 5%. Too few workers pushed wages up.",
+              "ru": "Словения выиграла сразу по нескольким статьям: семьи больше тратили, бизнес больше вкладывал, а реальные зарплаты прибавили почти 5%. Работников не хватало, и платить им стали лучше."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "South Korea rode the demand for memory chips for AI. Germany and France landed near the bottom, and Iceland came last: its economy shrank and its airline Play went bankrupt.",
+              "ru": "Корее помог спрос на чипы памяти для ИИ. Германия и Франция оказались ближе к концу, а последней стала Исландия: экономика сжалась, авиакомпания Play разорилась."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "inbusiness.kz",
+            "url": "https://inbusiness.kz/ru/last/malenkaya-strana-obognala-germaniyu-i-ssha-v-rejtinge-ekonomik-mira"
+          }
+        ]
       }
     },
     {
@@ -977,6 +2088,78 @@
       "line": {
         "en": "The team lost the final to Lithuania and took silver; next year’s championship comes to Astana.",
         "ru": "В финале сборная уступила Литве и взяла серебро, а следующий чемпионат пройдёт в Астане."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Kazakhstan’s Counter-Strike 2 team has brought home silver from the IESF world championship in Indonesia. It is the country’s first world medal in this game.",
+              "ru": "Сборная Казахстана по Counter-Strike 2 привезла серебро с чемпионата мира IESF в Индонезии. Это первая мировая медаль страны в этой дисциплине."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "The final, map by map",
+              "ru": "Финал по картам"
+            },
+            "ask": {
+              "en": "Kazakhstan against Lithuania",
+              "ru": "Казахстан против Литвы"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "Cache",
+                  "ru": "Cache"
+                },
+                "fig": {
+                  "en": "6:13",
+                  "ru": "6:13"
+                },
+                "text": {
+                  "en": "The first map went to Lithuania.",
+                  "ru": "Первую карту забрала Литва."
+                }
+              },
+              {
+                "label": {
+                  "en": "Dust 2",
+                  "ru": "Dust 2"
+                },
+                "fig": {
+                  "en": "2:13",
+                  "ru": "2:13"
+                },
+                "text": {
+                  "en": "The second was even harder, and that settled the final, 0:2.",
+                  "ru": "Вторая далась ещё тяжелее, и финал закончился 0:2."
+                }
+              }
+            ],
+            "src": {
+              "en": "The Astana Times, citing the Qazaq Cybersport Federation.",
+              "ru": "The Astana Times со ссылкой на Qazaq Cybersport Federation."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The team takes $30,000 in prize money. Next year it can try again at home: Astana will host the 2027 championship.",
+              "ru": "Команда получит $30 тысяч призовых. В следующем году можно взять реванш дома: чемпионат 2027 года примет Астана."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Astana Times",
+            "url": "https://astanatimes.com/2026/12/kazakhstan-wins-first-counter-strike-2-world-medal-ahead-of-hosting-2027-championship/"
+          }
+        ]
       }
     },
     {
@@ -992,6 +2175,105 @@
       "line": {
         "en": "Air Astana already has its slots at the airport, but the date depends on when Boeing delivers the planes.",
         "ru": "Слоты в аэропорту у Air Astana уже есть, теперь всё зависит от того, когда Boeing поставит самолёты."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A direct flight from Kazakhstan to New York is now promised by the end of 2027. The airport slots are there. The planes are not.",
+              "ru": "Прямой рейс из Казахстана в Нью-Йорк обещают до конца 2027 года. Слоты в аэропорту есть. Самолётов пока нет."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "What is left before take-off",
+              "ru": "Что осталось до взлёта"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "Safety check",
+                  "ru": "Проверка безопасности"
+                },
+                "text": {
+                  "en": "American specialists assessed Kazakhstan’s flight safety on 21–25 September 2026.",
+                  "ru": "Американские специалисты оценивали безопасность полётов в Казахстане 21–25 сентября 2026 года."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Slots in New York",
+                  "ru": "Слоты в Нью-Йорке"
+                },
+                "text": {
+                  "en": "Air Astana already has its times at the airport.",
+                  "ru": "У Air Astana уже есть своё время в аэропорту."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "The American verdict",
+                  "ru": "Ответ американцев"
+                },
+                "text": {
+                  "en": "The final result of the audit is expected at the start of February 2027.",
+                  "ru": "Итог аудита обещают огласить в начале февраля 2027 года."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "The first Dreamliner",
+                  "ru": "Первый Dreamliner"
+                },
+                "text": {
+                  "en": "It was due in September 2026. Boeing now says the end of the first quarter of 2027.",
+                  "ru": "Его ждали в сентябре 2026-го. Теперь Boeing называет конец первого квартала 2027 года."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "The first flight",
+                  "ru": "Первый рейс"
+                },
+                "text": {
+                  "en": "Planned before the end of 2027, if everything above goes to plan.",
+                  "ru": "Намечен до конца 2027 года, если всё остальное сложится."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "en": "Kapital.kz and Kursiv, citing deputy transport minister Talgat Lastayev.",
+              "ru": "Kapital.kz и «Курсив» со ссылкой на вице-министра транспорта Талгата Ластаева."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The delay is Boeing’s: the maker has trouble with production and supplies. The first aircraft for Kazakhstan was already in test flights in October.",
+              "ru": "Задержка на стороне Boeing: у компании трудности с производством и поставками. Первый борт для Казахстана ещё в октябре проходил испытания в воздухе."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kapital.kz",
+            "url": "https://kapital.kz/economic/157179/pryamye-rejsy-iz-kazahstana-v-ssha-rasschityvayut-zapustit-do-konca-2027-goda.html"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/shlc-u-boeing-est-voprosy-v-mintranse-obyasnili-perenos-pryamogo-rejsa-v-ssha/"
+          }
+        ]
       }
     },
     {
@@ -1007,6 +2289,90 @@
       "line": {
         "en": "Five central banks are linking their payment systems, and the first test payments are planned for 2027.",
         "ru": "Пять центробанков соединяют платёжные системы, первые пробные платежи намечены на 2027 год."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Scan a code in a Tashkent café and pay from your own Kazakh bank app: that is the plan. Five central banks have started to connect their payment systems.",
+              "ru": "Навести камеру на код в кафе Ташкента и заплатить из приложения своего банка — таков план. Пять центробанков начали соединять свои платёжные системы."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "How far along is it?",
+              "ru": "Как далеко продвинулись?"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "Agreed",
+                  "ru": "Договорились"
+                },
+                "text": {
+                  "en": "Central banks decided to set up a working group in Dushanbe on 22–23 October.",
+                  "ru": "Создать рабочую группу центробанки решили в Душанбе 22–23 октября."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Met",
+                  "ru": "Встретились"
+                },
+                "text": {
+                  "en": "The group first sat down in Almaty on 17–18 December to discuss technical standards.",
+                  "ru": "Группа впервые собралась в Алматы 17–18 декабря и обсудила технические стандарты."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Test payments",
+                  "ru": "Пробные платежи"
+                },
+                "text": {
+                  "en": "The first pilot transactions are planned for 2027.",
+                  "ru": "Первые пробные операции намечены на 2027 год."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "And later",
+                  "ru": "А потом"
+                },
+                "text": {
+                  "en": "Transfers by phone number, online shopping abroad and payments between companies could follow.",
+                  "ru": "Дальше возможны переводы по номеру телефона, покупки в сети за границей и расчёты между компаниями."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "en": "The Astana Times.",
+              "ru": "The Astana Times."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Besides Kazakhstan, the group includes Uzbekistan, Kyrgyzstan, Tajikistan and Azerbaijan. So the same would work in Bishkek, Dushanbe and Baku. No date for ordinary customers has been named.",
+              "ru": "Кроме Казахстана, в группе Узбекистан, Кыргызстан, Таджикистан и Азербайджан. Значит, то же заработает в Бишкеке, Душанбе и Баку. Когда это станет доступно всем, пока не говорят."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Astana Times",
+            "url": "https://astanatimes.com/2026/12/central-asian-countries-and-azerbaijan-plan-cross-border-qr-payments-from-2027/"
+          }
+        ]
       }
     },
     {
@@ -1026,6 +2392,57 @@
       "line": {
         "en": "All 19 of his solo tracks have entered a Billboard global chart, which no other artist has managed.",
         "ru": "В глобальном рейтинге Billboard побывали все 19 его сольных треков, раньше это не удавалось никому."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Jungkook of BTS has released 19 solo songs. Every one of them has made a Billboard global chart, and no other artist has done that.",
+              "ru": "У Чонгука из BTS 19 сольных песен. Каждая побывала в глобальном чарте Billboard, и больше такого не удавалось никому."
+            }
+          },
+          {
+            "k": "guess",
+            "d": 0,
+            "title": {
+              "en": "How high did it climb?",
+              "ru": "Как высоко она поднялась?"
+            },
+            "ask": {
+              "en": "Love Is Blind entered at number 134. Where was it by 19 December?",
+              "ru": "Love Is Blind начала со 134-го места. А где была к 19 декабря?"
+            },
+            "min": 1,
+            "max": 134,
+            "step": 1,
+            "digits": 0,
+            "answer": 18,
+            "reveal": {
+              "en": "It entered the chart a day after release. Code Kunst, a South Korean composer, worked on it too.",
+              "ru": "В чарт песня попала через день после выхода. Записать её помог корейский композитор Code Kunst."
+            },
+            "src": {
+              "en": "NUR.KZ, citing The Straits Times. Billboard Global Excl. US.",
+              "ru": "NUR.KZ со ссылкой на The Straits Times. Чарт Billboard Global Excl. US."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Three of his songs have topped both of Billboard’s global charts: Seven, Standing Next to You and 3D. The whole band, meanwhile, is on tour, moving from Singapore to Jakarta.",
+              "ru": "Три песни возглавляли оба мировых чарта: Seven, Standing Next to You и 3D. А вся группа сейчас в туре и едет из Сингапура в Джакарту."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/showbiz/career/2470881-chonguk-iz-bts-ustanovil-mirovoy-rekord-v-chartah-billboard/"
+          }
+        ]
       }
     },
     {
@@ -1045,6 +2462,92 @@
       "line": {
         "en": "Hackers hit the service that collects its reviews, exposing names and emails from 2024 and earlier in several countries.",
         "ru": "Взломали сервис, который собирает отзывы: в ряде стран раскрыты имена и адреса почты за 2024 год и раньше."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "If you ever reviewed something you bought at IKEA, your name and email may have leaked. Hackers got into Yotpo, a service that collects reviews for the chain.",
+              "ru": "Если вы когда-то писали отзыв о покупке в IKEA, ваши имя и почта могли утечь. Взломали Yotpo — сервис, который собирает отзывы для сети."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "Does it concern you?",
+              "ru": "Касается ли это вас?"
+            },
+            "ask": {
+              "en": "When did you leave a review?",
+              "ru": "Когда вы оставляли отзыв?"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "In 2024 or earlier",
+                  "ru": "В 2024-м или раньше"
+                },
+                "fig": {
+                  "en": "Possibly",
+                  "ru": "Возможно"
+                },
+                "text": {
+                  "en": "First names, surnames and email addresses from this period were exposed in several countries.",
+                  "ru": "За этот период в ряде стран раскрыты имена, фамилии и адреса почты."
+                }
+              },
+              {
+                "label": {
+                  "en": "After 2024",
+                  "ru": "После 2024-го"
+                },
+                "fig": {
+                  "en": "Not mentioned",
+                  "ru": "Не упомянуто"
+                },
+                "text": {
+                  "en": "The company speaks only of reviews from 2024 and before.",
+                  "ru": "Компания говорит только об отзывах 2024 года и более ранних."
+                }
+              },
+              {
+                "label": {
+                  "en": "Never",
+                  "ru": "Никогда"
+                },
+                "fig": {
+                  "en": "Not mentioned",
+                  "ru": "Не упомянуто"
+                },
+                "text": {
+                  "en": "The leak concerns people who wrote reviews. The scale is still being assessed.",
+                  "ru": "Речь об авторах отзывов. Масштаб ещё оценивают."
+                }
+              }
+            ],
+            "src": {
+              "en": "Kapital.kz, citing Interfax-Kazakhstan and Le Figaro. The countries were not named.",
+              "ru": "Kapital.kz со ссылкой на «Интерфакс-Казахстан» и «Фигаро». Страны не названы."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The report does not mention passwords or cards. A sensible habit after any leak: don’t trust letters that call you by name and hurry you to click.",
+              "ru": "О паролях и картах в сообщении речи нет. Полезная привычка после любой утечки: не верить письмам, которые зовут вас по имени и торопят нажать на ссылку."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kapital.kz",
+            "url": "https://kapital.kz/world/157146/kiberataka-privela-k-utechke-dannyh-klientov-ikea.html"
+          }
+        ]
       }
     },
     {
@@ -1060,6 +2563,80 @@
       "line": {
         "en": "He fights an exhibition against the Australian Matt Floyd in Bangkok on 2 January.",
         "ru": "Выставочный бой с австралийцем Мэттом Флойдом назначен на 2 января в Бангкоке."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Floyd Mayweather retired unbeaten. On 2 January 2027 he steps back into the ring in Bangkok for an exhibition bout with the Australian Matt Floyd.",
+              "ru": "Флойд Мейвезер ушёл из бокса непобеждённым. 2 января 2027 года он снова выйдет на ринг: в Бангкоке его ждёт выставочный бой с австралийцем Мэттом Флойдом."
+            }
+          },
+          {
+            "k": "dots",
+            "d": 0,
+            "title": {
+              "en": "Fifty fights, no defeats",
+              "ru": "Пятьдесят боёв, ноль поражений"
+            },
+            "each": {
+              "en": "Each dot is one professional fight",
+              "ru": "Каждая точка — один профессиональный бой"
+            },
+            "groups": [
+              {
+                "fig": {
+                  "en": "27",
+                  "ru": "27"
+                },
+                "label": {
+                  "en": "won by knockout",
+                  "ru": "выиграны нокаутом"
+                },
+                "n": 27
+              },
+              {
+                "fig": {
+                  "en": "50",
+                  "ru": "50"
+                },
+                "label": {
+                  "en": "all of his wins",
+                  "ru": "все его победы"
+                },
+                "n": 23
+              }
+            ],
+            "src": {
+              "en": "Tengri Sport.",
+              "ru": "Tengri Sport."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "His opponent is 37 and turned professional only in 2021. He has 15 wins and 2 defeats, and took up boxing seriously in prison.",
+              "ru": "Сопернику 37 лет, в профессионалах он только с 2021 года. У него 15 побед и 2 поражения, а всерьёз боксировать он начал в тюрьме."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The bout was first set for 19 December and then moved because of legal and organisational problems. Experts see it as a warm-up for a possible fight with champion Ryan Garcia.",
+              "ru": "Сначала бой назначили на 19 декабря, но перенесли из-за юридических и организационных проблем. Эксперты видят в нём разминку перед возможной встречей с чемпионом Райаном Гарсией."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengri Sport",
+            "url": "https://tengrisport.kz/trends/legendarnyiy-floyd-meyvezer-vernetsya-boks-izvestna-data-615762/"
+          }
+        ]
       }
     }
   ],
@@ -1337,7 +2914,91 @@
           "en": "The place to look is the shore by the Bely Kamen dachas. People are already going there for photos.",
           "ru": "Смотреть лучше у дач Белого Камня. Туда уже едут за снимками."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Walls of ice have risen on the shore of Lake Balkhash. Usually locals wait for them until spring, but this year they came in December.",
+              "ru": "На берегу Балхаша выросли ледяные стены. Обычно их ждут весной, но в этом году они появились в декабре."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "How a lake builds a wall",
+              "ru": "Как озеро строит стену"
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "Frost",
+                  "ru": "Мороз"
+                },
+                "text": {
+                  "en": "Real winter cold set in during the first days of December and covered the lake with ice.",
+                  "ru": "С первых дней декабря ударили морозы, и озеро покрылось льдом."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Wind",
+                  "ru": "Ветер"
+                },
+                "text": {
+                  "en": "For several days in a row a strong wind drove the ice towards the shore.",
+                  "ru": "Несколько суток сильный ветер толкал лёд к берегу."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Collision",
+                  "ru": "Удар"
+                },
+                "text": {
+                  "en": "The sheets hit one another, broke and climbed on top of each other.",
+                  "ru": "Льдины бились друг о друга, ломались и лезли одна на другую."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "A wall",
+                  "ru": "Стена"
+                },
+                "text": {
+                  "en": "What is left on the shore are hummocks: huge heaps of broken ice.",
+                  "ru": "На берегу остались торосы — огромные груды битого льда."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "en": "Zakon.kz and Balkhash resident Pavel Novokshonov.",
+              "ru": "Zakon.kz и житель Балхаша Павел Новокшонов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The place to go is the shore by the Bely Kamen dachas. Photographers advise coming at sunset, when low light turns the ice gold.",
+              "ru": "Смотреть лучше всего у дач Белого Камня. Фотографы советуют приезжать к закату: низкое солнце красит лёд в золото."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/stati/6542838-arktika-posredi-kazakhstana-na-balkhashe-poyavilis-ogromnye-ledyanye-torosy.html"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1363,7 +3024,77 @@
           "en": "A wildlife inspector says heavy snow may be making it hard for the animals to hunt. The advice: keep your distance and don’t feed them.",
           "ru": "Инспектор по охране животных объясняет: из-за снега волкам, возможно, трудно охотиться. Совет простой: не подходить и не кормить."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "People on the edge of Atyrau say they have seen wolves near homes and along roads. There is no official confirmation yet, but parents are worried and the city has sent out patrols.",
+              "ru": "Жители окраин Атырау рассказывают о волках у домов и дорог. Официально это пока не подтверждено, но родители встревожены, а город уже отправил патрули."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 0,
+            "title": {
+              "en": "Should lessons go online?",
+              "ru": "Переводить ли школы на удалёнку?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "Parents",
+                  "ru": "Родители"
+                },
+                "says": {
+                  "en": "Children walk to school in the dark and come home in the dark. Let them study at home until it is safe.",
+                  "ru": "Дети идут в школу затемно и возвращаются тоже в темноте. Пусть учатся дома, пока не станет безопасно."
+                }
+              },
+              {
+                "who": {
+                  "en": "Education office",
+                  "ru": "Отдел образования"
+                },
+                "says": {
+                  "en": "Online lessons are not being considered for now. Schools and police are discussing what to do if an animal appears.",
+                  "ru": "Удалёнку пока не рассматривают. Школы вместе с полицией обсуждают, что делать, если зверь появится."
+                }
+              },
+              {
+                "who": {
+                  "en": "City hall",
+                  "ru": "Акимат"
+                },
+                "says": {
+                  "en": "Mobile groups are tracking the animals with drones and thermal cameras. Stay calm and don’t share unchecked reports.",
+                  "ru": "Мобильные группы ищут зверей с дронами и тепловизорами. Сохраняйте спокойствие и не пересылайте непроверенное."
+                }
+              }
+            ],
+            "src": {
+              "en": "Zakon.kz. Retold, not quoted.",
+              "ru": "Zakon.kz. Пересказ, не цитаты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "A wildlife inspector says wolves come closer in snowy winters because food is harder to find. The advice: don’t approach, feed or tease them, and don’t throw stones. Better not to go out alone at night.",
+              "ru": "Инспектор по охране животных объясняет: в снежную зиму добычу найти труднее, и волки подходят ближе. Совет такой: не приближаться, не кормить, не дразнить и не кидать камни. Ночью лучше не ходить одному."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/stati/6542887-v-atyrau-volki-vykhodyat-k-lyudyam-roditeli-prosyat-perevesti-shkolnikov-na-udalenku.html"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1389,7 +3120,81 @@
           "en": "He got one year of restricted freedom and may not do the job for three. He is also barred from gambling.",
           "ru": "Приговор: год ограничения свободы и три года без права на профессию. Играть на деньги ему тоже запретили."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A private bailiff in North Kazakhstan collected debts for a living and lost the money at an online casino. A court found him guilty of taking 12.5 million tenge.",
+              "ru": "Частный судебный исполнитель на севере Казахстана взыскивал чужие долги, а деньги проигрывал в интернет-казино. Суд признал: он присвоил 12,5 млн тенге."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It began in November 2025, prosecutors say. First he bet his own savings, then money that had reached his work account and belonged to other people.",
+              "ru": "По данным прокуратуры, всё началось в ноябре 2025 года. Сначала он ставил свои сбережения, а затем и чужие деньги, которые приходили на рабочий счёт."
+            }
+          },
+          {
+            "k": "dots",
+            "d": 1,
+            "title": {
+              "en": "He is not the only one",
+              "ru": "Он не один такой"
+            },
+            "each": {
+              "en": "Each dot is one person held to account",
+              "ru": "Каждая точка — один привлечённый человек"
+            },
+            "groups": [
+              {
+                "fig": {
+                  "en": "25",
+                  "ru": "25"
+                },
+                "label": {
+                  "en": "this year",
+                  "ru": "в этом году"
+                },
+                "n": 25
+              },
+              {
+                "fig": {
+                  "en": "117",
+                  "ru": "117"
+                },
+                "label": {
+                  "en": "over three years",
+                  "ru": "за три года"
+                },
+                "n": 92
+              }
+            ],
+            "src": {
+              "en": "NUR.KZ, citing prosecutors. Similar offences across the country.",
+              "ru": "NUR.KZ со ссылкой на прокуратуру. Похожие преступления по всей стране."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The sentence is one year of restricted freedom. For three years he may not work as a bailiff, and he is banned from betting and gambling halls.",
+              "ru": "Наказание — год ограничения свободы. Три года ему нельзя работать исполнителем, а ещё запрещены ставки и игорные заведения."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/incident/crime/2470901-sudebnyy-ispolnitel-prisvoil-12-5-mln-tenge-v-sko-chast-deneg-on-potratil-na-azartnye-igry/"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1415,7 +3220,87 @@
           "en": "It won the top prize in the region and second place nationally. Similar fridges are already sold abroad, the outlet notes.",
           "ru": "Проект взял главный приз в области и второе место в стране. Издание напоминает, что за рубежом похожие уже продают."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Artur Nechaev, a ninth-grader from Aktobe region, has built a portable fridge that needs no socket. A solar panel and a battery do the work.",
+              "ru": "Девятиклассник Артур Нечаев из Актюбинской области собрал переносной холодильник, которому не нужна розетка. Его питают солнечная батарея и аккумулятор."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 1,
+            "title": {
+              "en": "Two ways to make cold",
+              "ru": "Два способа сделать холод"
+            },
+            "ask": {
+              "en": "Choose a fridge",
+              "ru": "Выберите холодильник"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "Artur’s model",
+                  "ru": "Модель Артура"
+                },
+                "fig": {
+                  "en": "Peltier",
+                  "ru": "Пельтье"
+                },
+                "text": {
+                  "en": "A small plate that cools on one side when current passes through it. No motor inside.",
+                  "ru": "Небольшая пластина: под током одна её сторона холодеет. Мотора внутри нет."
+                }
+              },
+              {
+                "label": {
+                  "en": "A shop model",
+                  "ru": "Магазинная модель"
+                },
+                "fig": {
+                  "en": "Compressor",
+                  "ru": "Компрессор"
+                },
+                "text": {
+                  "en": "Many solar fridges on sale work like the one in your kitchen. One example, GoSun Chillest, holds 45 litres.",
+                  "ru": "Многие солнечные холодильники из магазина устроены как кухонные. Например, GoSun Chillest на 45 литров."
+                }
+              }
+            ],
+            "src": {
+              "en": "Digital Business.",
+              "ru": "Digital Business."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The project won the top prize in the region and second place in the national Zerde contest. Artur says he wanted to show that solar energy is useful in everyday life.",
+              "ru": "Проект взял Гран-при в области и второе место на республиканском конкурсе «Зерде». Артур говорит, что хотел показать пользу солнечной энергии в быту."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Will it go on sale? The outlet does not know yet.",
+              "ru": "Появится ли он в продаже, издание пока не знает."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-22/aktyubinskiy-shkolnik-razrabotal-ustroystvo-kotoroe-letom-otsenyat-lyubiteli-shashlikov-i-ohoti/"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1437,7 +3322,41 @@
           "en": "Their car got stuck at night on the way out of the village of Akbiik. Rescuers towed it free, and nobody needed a doctor.",
           "ru": "Ночью их машина застряла на выезде из села Акбиик. Спасатели вытащили её на буксире, врачи никому не понадобились."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Three visitors from China set out by car at night from the village of Akbiik in Turkistan region. Just outside the village, snow closed in around them.",
+              "ru": "Трое гостей из Китая ночью выехали на машине из села Акбиик в Туркестанской области. Сразу за селом их остановил снег."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Rescuers arrived with heavy vehicles and pulled the car out. Nobody needed a doctor.",
+              "ru": "Приехали спасатели на спецтехнике и вытащили автомобиль. Врач никому не понадобился."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Their advice for a long winter drive is short: look at the forecast, check the state of the road, and never turn onto a closed stretch.",
+              "ru": "Их совет перед дальней зимней дорогой короткий: посмотрите прогноз, узнайте, что с трассой, и не сворачивайте на закрытый участок."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/incident/emergency/2470892-troe-grazhdan-kitaya-okazalis-v-snezhnom-plenu-na-yuge-kazahstana-video/"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1463,7 +3382,81 @@
           "en": "The regional governor raised local jobs and taxes with the investor.",
           "ru": "Аким области напомнил инвестору о рабочих местах для местных и о налогах."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A Turkish-owned company, Miryildiz Kz, plans a gold plant in Abai region for $482 million. So far a small part of that has been spent.",
+              "ru": "Компания Miryildiz Kz с турецким владельцем задумала в области Абай золотую фабрику за $482 млн. Пока потрачена лишь малая часть."
+            }
+          },
+          {
+            "k": "dots",
+            "d": 0,
+            "title": {
+              "en": "Promised and spent",
+              "ru": "Обещано и вложено"
+            },
+            "each": {
+              "en": "Each dot is $2 million",
+              "ru": "Каждая точка — $2 млн"
+            },
+            "groups": [
+              {
+                "fig": {
+                  "en": "$20 m",
+                  "ru": "$20 млн"
+                },
+                "label": {
+                  "en": "already invested",
+                  "ru": "уже вложено"
+                },
+                "n": 10
+              },
+              {
+                "fig": {
+                  "en": "$482 m",
+                  "ru": "$482 млн"
+                },
+                "label": {
+                  "en": "the whole project",
+                  "ru": "весь проект"
+                },
+                "n": 231
+              }
+            ],
+            "src": {
+              "en": "Kursiv. The full cost comes from a memorandum signed this year.",
+              "ru": "«Курсив». Полная стоимость взята из меморандума, подписанного в этом году."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The company is still exploring the site, putting up temporary buildings for workers and buying materials. Main construction has not begun.",
+              "ru": "Сейчас компания ведёт разведку, ставит временные постройки для рабочих и закупает материалы. Основная стройка не началась."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Governor Berik Uali raised three things with the investor: jobs for local people, registering firms in the region and paying taxes there.",
+              "ru": "Аким Берик Уали говорил с инвестором о трёх вещах: работе для местных, регистрации предприятий в области и налогах."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/svan-turki-stroyat-v-abae-zolotuyu-fabriku-za-482-mln/"
+          }
+        ]
+      }
     },
     {
       "at": {
@@ -1485,7 +3478,41 @@
           "en": "The indoor walkway between the domestic and international terminals has reopened after repairs. It came just in time: snow was delaying flights the day before.",
           "ru": "После ремонта снова открыли крытый переход между внутренним и международным терминалами. Как раз вовремя: накануне рейсы задерживались из-за снега."
         }
-      ]
+      ],
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "At Almaty airport you can walk between the domestic and international terminals indoors again. The passage has reopened after repairs.",
+              "ru": "В аэропорту Алматы снова можно пройти из внутреннего терминала в международный под крышей. Переход открыли после ремонта."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Until now, passengers with a connection had to go outside: from T1 for domestic flights to T2 for international ones.",
+              "ru": "До этого пассажирам с пересадкой приходилось идти улицей: из T1, где внутренние рейсы, в T2, где международные."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The timing is good. Only a day earlier, heavy snow had delayed both arrivals and departures.",
+              "ru": "Момент удачный. Всего днём раньше из-за снегопада задерживались и вылеты, и прилёты."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/obshestvo/6542889-bolshe-ne-pridetsya-vykhodit-na-ulitsu-v-aeroportu-almaty-otkryli-perekhod-mezhdu-terminalami.html"
+          }
+        ]
+      }
     }
   ]
 }
