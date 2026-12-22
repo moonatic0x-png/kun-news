@@ -24,6 +24,7 @@
         "en": "Auditors: the state overpaid for a sweet factory stake",
         "ru": "Аудиторы: государство переплатило за долю в конфетах"
       },
+      "art": "factory",
       "text": [
         {
           "en": "Tobol, a corporation owned by the Kostanay regional government, spent 4 billion tenge of budget money on shares in the confectioner Bayan Sulu. Auditors say the price was 2.8 times the market level.",
@@ -245,6 +246,7 @@
         "en": "Nurses in California want the right to say no to AI",
         "ru": "Медсёстры в Калифорнии хотят право отказать ИИ"
       },
+      "art": "robot",
       "text": [
         {
           "en": "A two-day walkout began on Monday at the Kaiser Permanente hospital network. Staff want a contract that lets them refuse an AI tool they think is unsafe, and limits their blame when software gets it wrong.",
@@ -343,6 +345,7 @@
         "en": "The implant costs millions. Learning to talk is extra",
         "ru": "Слух вернули за миллионы. А говорить не научили"
       },
+      "art": "chip",
       "text": [
         {
           "en": "More than 1,200 children in Kazakhstan have had hearing implants, at about 15 million tenge each from the budget. Members of parliament say what comes next is 50 minutes a week with specialists.",
@@ -551,6 +554,7 @@
         "en": "Sending money to another bank just got easier",
         "ru": "Переводить деньги в другой банк стало проще"
       },
+      "art": "card",
       "text": [
         {
           "en": "From today the cap on a single transfer by phone number to a customer of a different bank is twice what it was. Your own bank may still set a lower limit.",
@@ -759,6 +763,7 @@
         "en": "Musk gives millions of children a slice of SpaceX",
         "ru": "Маск раздал детям акции SpaceX"
       },
+      "art": "rocket",
       "text": [
         {
           "en": "Each child gets two shares: one from Elon Musk, one from the company. Together the gift is worth about $2.8 billion.",
@@ -871,6 +876,7 @@
         "en": "What a star costs at your office party",
         "ru": "Во сколько обойдётся звезда на корпоративе"
       },
+      "art": "mic",
       "text": [
         {
           "en": "Irina Kairatovna named the highest fee in Kursiv’s survey, before tax and expenses. Kairat Nurtas asks 10 million tenge for six songs. Abzal Uteshov sings five for 2 million.",
@@ -1030,6 +1036,7 @@
         "en": "Friends from Almaty scared up a hit on Roblox",
         "ru": "Алматинец с друзьями напугал Roblox и заработал"
       },
+      "art": "gamepad",
       "text": [
         {
           "en": "Martin Khan, 22, and his friends built the horror game Hell Rails in a month. It climbed into the platform’s top ten survival games.",
@@ -1140,6 +1147,7 @@
         "en": "Karaganda froze a square and wants a world record",
         "ru": "Караганда залила площадь льдом и ждёт рекорда"
       },
+      "art": "cold",
       "text": [
         {
           "en": "City officials say it is the largest artificial open-air rink on the planet and are preparing papers for Guinness. The record is not confirmed yet.",
@@ -1229,6 +1237,7 @@
         "en": "Roger the chimp gets a pacemaker, and his life back",
         "ru": "Шимпанзе Роджеру вживили кардиостимулятор"
       },
+      "art": "heart",
       "text": [
         {
           "en": "An ordinary pacemaker has wires, and you can’t ask a chimpanzee to take it easy. So heart doctors and vets put a tiny wireless one right inside his heart. It is reported as a world first.",
@@ -1332,6 +1341,7 @@
         "en": "Egypt may have found the lost prince of Ramses II",
         "ru": "В Египте, похоже, нашли пропавшего сына Рамсеса II"
       },
+      "art": "pyramid",
       "text": [
         {
           "en": "Prince Khaemwaset was a high priest who restored monuments that were already ancient in his day. Nobody knew where he was buried.",
@@ -1449,6 +1459,7 @@
         "en": "They paid to stay in the reserve. Now they may serve",
         "ru": "Платили за запас, а служить, возможно, придётся"
       },
+      "art": "helmet",
       "line": {
         "en": "The Defence Ministry wants to call up reserve officers and sergeants in 2027, and graduates of university military courses are protesting.",
         "ru": "Минобороны хочет в 2027 году призвать офицеров и сержантов запаса, и выпускники военных кафедр возмущены."
@@ -1542,6 +1553,7 @@
         "en": "Comedian Nurlan Saburov fined for swearing on stage",
         "ru": "Нурлана Сабурова оштрафовали за мат со сцены"
       },
+      "art": "gavel",
       "line": {
         "en": "An Astana court ordered him to pay 86,500 tenge for his act at a sports awards show; he admitted fault.",
         "ru": "Суд Астаны назначил комику 86,5 тыс. тенге за номер на спортивной премии, вину он признал."
@@ -1655,6 +1667,7 @@
         "en": "China wipes 300,000 videos in a purge of AI sob stories",
         "ru": "Китай удалил 300 тысяч видео с выдуманными бедами"
       },
+      "art": "film",
       "line": {
         "en": "The regulator went after accounts that used AI avatars and invented hardship to win likes and sell goods.",
         "ru": "Регулятор взялся за блогеров, которые с помощью ИИ сочиняли истории о нищете ради лайков и продаж."
@@ -1770,6 +1783,7 @@
         "en": "A pilot filmed the northern lights over Kazakhstan",
         "ru": "Пилот снял северное сияние над Казахстаном"
       },
+      "art": "planet",
       "line": {
         "en": "Green, pink and red bands glowed over Pavlodar, and someone on the ground caught them about 30 km from Astana.",
         "ru": "Зелёные, розовые и красные полосы попали в кадр над Павлодаром, а кто-то увидел их с земли в 30 км от Астаны."
@@ -1862,6 +1876,7 @@
         "en": "Older car, smaller tax",
         "ru": "Чем старше машина, тем меньше налог"
       },
+      "art": "car",
       "line": {
         "en": "Cars over ten years old get 30% or 50% off the 2026 vehicle tax, which is due by 1 April 2027.",
         "ru": "Легковушкам старше десяти лет дадут скидку 30% или 50% на налог за 2026 год, заплатить его нужно до 1 апреля 2027-го."
@@ -1963,6 +1978,7 @@
         "en": "The economy of the year is tiny Slovenia",
         "ru": "Экономика года: маленькая Словения"
       },
+      "art": "globe",
       "line": {
         "en": "The Economist put the country of about 2 million people ahead of 37 others, with South Korea second.",
         "ru": "The Economist поставил страну с населением около 2 млн человек выше 37 других, второй стала Южная Корея."
@@ -2085,6 +2101,7 @@
         "en": "Kazakhstan wins its first world medal in Counter-Strike 2",
         "ru": "Казахстан взял первую мировую медаль в Counter-Strike 2"
       },
+      "art": "gamepad",
       "line": {
         "en": "The team lost the final to Lithuania and took silver; next year’s championship comes to Astana.",
         "ru": "В финале сборная уступила Литве и взяла серебро, а следующий чемпионат пройдёт в Астане."
@@ -2172,6 +2189,7 @@
         "en": "Flying straight to New York? Perhaps by the end of 2027",
         "ru": "Прямой рейс в Нью-Йорк обещают к концу 2027 года"
       },
+      "art": "plane",
       "line": {
         "en": "Air Astana already has its slots at the airport, but the date depends on when Boeing delivers the planes.",
         "ru": "Слоты в аэропорту у Air Astana уже есть, теперь всё зависит от того, когда Boeing поставит самолёты."
@@ -2286,6 +2304,7 @@
         "en": "Your bank’s QR code could soon work in Tashkent and Baku",
         "ru": "Платить по QR своего банка можно будет и в Ташкенте"
       },
+      "art": "phone",
       "line": {
         "en": "Five central banks are linking their payment systems, and the first test payments are planned for 2027.",
         "ru": "Пять центробанков соединяют платёжные системы, первые пробные платежи намечены на 2027 год."
@@ -2389,6 +2408,7 @@
         "en": "Every solo song by Jung Kook of BTS is now a global hit",
         "ru": "У Чонгука из BTS в мировой чарт попали все песни"
       },
+      "art": "guitar",
       "line": {
         "en": "All 19 of his solo tracks have entered a Billboard global chart, which no other artist has managed.",
         "ru": "В глобальном рейтинге Billboard побывали все 19 его сольных треков, раньше это не удавалось никому."
@@ -2459,6 +2479,7 @@
         "en": "Wrote a review for IKEA? Your email may have leaked",
         "ru": "Писали отзыв для IKEA? Ваша почта могла утечь"
       },
+      "art": "lock",
       "line": {
         "en": "Hackers hit the service that collects its reviews, exposing names and emails from 2024 and earlier in several countries.",
         "ru": "Взломали сервис, который собирает отзывы: в ряде стран раскрыты имена и адреса почты за 2024 год и раньше."
@@ -2560,6 +2581,7 @@
         "en": "Floyd Mayweather is stepping back into the ring",
         "ru": "Флойд Мейвезер снова выйдет на ринг"
       },
+      "art": "trophy",
       "line": {
         "en": "He fights an exhibition against the Australian Matt Floyd in Bangkok on 2 January.",
         "ru": "Выставочный бой с австралийцем Мэттом Флойдом назначен на 2 января в Бангкоке."
@@ -2635,6 +2657,263 @@
           {
             "by": "Tengri Sport",
             "url": "https://tengrisport.kz/trends/legendarnyiy-floyd-meyvezer-vernetsya-boks-izvestna-data-615762/"
+          }
+        ]
+      }
+    }
+  ],
+  "reads": [
+    {
+      "id": "late-sunrise",
+      "day": "2026-12-22",
+      "series": "sun",
+      "title": {
+        "en": "The days are growing. So why are mornings getting darker?",
+        "ru": "День растёт, а утро темнеет. Тебя не обманули"
+      },
+      "line": {
+        "en": "The shortest day is behind us, but the sun isn’t done oversleeping.",
+        "ru": "Самый короткий день позади, но солнце ещё не закончило просыпать."
+      },
+      "art": "clock",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The longest night of the year is over. You’d think tomorrow’s alarm would ring in slightly better light. It won’t: for a while yet, the sun will keep getting up later than the day before.",
+              "ru": "Самая длинная ночь года позади. Логично ждать, что завтра будильник прозвенит хоть чуть-чуть посветлее. Не прозвенит: солнце ещё какое-то время будет вставать позже, чем накануне."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Where you are ({city}), it rises at {sunrise} today. The darkest morning of the winter is {latestDay}, with sunrise at {latest}. The day still grows, just from the other end: evenings get the light first.",
+              "ru": "У тебя ({city}) сегодня оно встаёт в {sunrise}. Самое тёмное утро зимы — {latestDay}, восход в {latest}. День при этом всё равно растёт, только с другого конца: свет сначала возвращается вечером."
+            }
+          },
+          {
+            "k": "order",
+            "d": 1,
+            "title": {
+              "en": "Three turning points of one winter",
+              "ru": "Три поворота одной зимы"
+            },
+            "ask": {
+              "en": "Which comes first? Tap from earliest to latest.",
+              "ru": "Что наступает раньше? Нажимай от первого к последнему."
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Earliest sunset",
+                  "ru": "Самый ранний закат"
+                },
+                "fig": {
+                  "en": "12 December",
+                  "ru": "12 декабря"
+                },
+                "v": 12
+              },
+              {
+                "name": {
+                  "en": "Shortest day",
+                  "ru": "Самый короткий день"
+                },
+                "fig": {
+                  "en": "22 December",
+                  "ru": "22 декабря"
+                },
+                "v": 22
+              },
+              {
+                "name": {
+                  "en": "Latest sunrise",
+                  "ru": "Самый поздний восход"
+                },
+                "fig": {
+                  "en": "31 December",
+                  "ru": "31 декабря"
+                },
+                "v": 31
+              }
+            ],
+            "src": {
+              "en": "Calculated by Kün for Astana, winter 2026/27. In other cities the dates shift by a few days.",
+              "ru": "Рассчитано Kün для Астаны, зима 2026/27. В других городах даты сдвигаются на несколько дней."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Blame the clock on your wall. It gives every day exactly 24 hours, but that is only an average. The time from one solar noon to the next is sometimes a little more, sometimes a little less. The main reason is the tilt of the Earth; its slightly stretched orbit adds the rest.",
+              "ru": "Виноваты часы на стене. Они отмеряют каждым суткам ровно 24 часа, но это лишь среднее. От одного солнечного полудня до другого проходит то чуть больше, то чуть меньше. Главная причина в наклоне Земли, остальное добавляет её слегка вытянутая орбита."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "In late December those solar days run long, so real noon slips later on the clock, and drags sunrise and sunset along with it. The growing day pulls sunrise back the other way, but at first too weakly. Sunset gets pushed later by both, which is why evenings win.",
+              "ru": "В конце декабря солнечные сутки длиннее обычных. Настоящий полдень каждый день немного опаздывает и тащит за собой и восход, и закат. Растущий день тянет восход обратно, но поначалу слабовато. А закат обе силы толкают в одну сторону, поэтому вечер и побеждает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "A physicist at Berkeley, Matthias Reinsch, was curious enough to work out a formula for the gap between the shortest day and the latest sunrise. It depends on how far north you live, so Astana and Almaty get their darkest mornings on different dates. In the tropics and the Arctic the formula gives up.",
+              "ru": "Физику из Беркли Маттиасу Рейншу стало настолько любопытно, что он вывел формулу: сколько дней проходит от самого короткого дня до самого позднего восхода. Ответ зависит от широты, поэтому в Астане и Алматы самое тёмное утро выпадает на разные даты. В тропиках и Арктике формула сдаётся."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "So don’t look for progress at breakfast. Look at the other end of the day: sunset today is at {sunset}. Check again in a week. That’s where the winter is quietly losing.",
+              "ru": "Так что не ищи прогресс за завтраком. Смотри на другой конец дня: сегодня закат в {sunset}. Проверь через неделю. Именно там зима потихоньку сдаёт позиции."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "solar noon",
+              "ru": "солнечного полудня"
+            },
+            "means": {
+              "en": "The moment the sun stands highest in the sky. It rarely matches 12:00 on the clock.",
+              "ru": "Момент, когда солнце выше всего на небе. С 12:00 на часах он почти никогда не совпадает."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Royal Observatory Greenwich",
+            "url": "https://www.rmg.co.uk/stories/topics/when-winter-solstice-shortest-day"
+          },
+          {
+            "by": "M. Reinsch, arXiv",
+            "url": "https://arxiv.org/pdf/astro-ph/0201074"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dark-morning",
+      "day": "2026-12-21",
+      "series": "sun",
+      "title": {
+        "en": "Alarm clock against the dark: why mornings are so hard",
+        "ru": "Будильник против темноты: почему утром так тяжело"
+      },
+      "line": {
+        "en": "Your brain has a clock of its own, and it doesn’t check your phone.",
+        "ru": "У мозга свои часы, и сверяются они не с телефоном."
+      },
+      "art": "bulb",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The first alarm rings. Then the second, the serious one. Outside it’s still night, and your body has drawn its own conclusions. That isn’t laziness: the brain keeps its own time, and light is what it trusts most.",
+              "ru": "Звонит первый будильник. Потом второй, контрольный. За окном ночь, и тело уже сделало выводы. Это не лень: у мозга свои часы, и больше всего они доверяют свету."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Where you are ({city}), the sun comes up at {sunrise} today and stays for {day}. Get up before that, and you’re starting the day while the main signal is still switched off.",
+              "ru": "У тебя ({city}) солнце сегодня встаёт в {sunrise}, а светло будет {day}. Подъём раньше восхода — это старт, когда главный сигнал ещё не включили."
+            }
+          },
+          {
+            "k": "morning",
+            "d": 0,
+            "title": {
+              "en": "Your alarm against the sun",
+              "ru": "Твой будильник против солнца"
+            },
+            "ask": {
+              "en": "What time do you get up?",
+              "ru": "Во сколько ты встаёшь?"
+            },
+            "src": {
+              "en": "Calculated by Kün for the city you chose.",
+              "ru": "Рассчитано Kün для выбранного города."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The clock is a cluster of nerve cells deep in the brain. It tracks how much light reaches your eyes and adjusts melatonin to match. In the evening the level climbs and you get sleepy. A bright phone in bed muddles the signal: as far as those cells know, somebody has turned the day back on.",
+              "ru": "Часы эти — группа нервных клеток в глубине мозга. Они следят, сколько света попадает в глаза, и под него подстраивают мелатонин. Вечером его больше, и тебя клонит в сон. Яркий телефон в кровати сбивает сигнал: для этих клеток кто-то снова включил день."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "What the US heart, lung and blood institute suggests is almost insultingly simple. Keep the same wake-up time, and on days off drift by an hour at most. Dim the lights and screens in the last hour before bed. Get outside every day. In December it makes sense to do that at lunch, while there’s something to see.",
+              "ru": "Советы американского Института сердца, лёгких и крови просты почти до обидного. Вставай в одно и то же время, а в выходные сдвигайся максимум на час. В последний час перед сном убавь свет и экраны. Каждый день выходи на улицу. В декабре логично делать это в обед, пока там что-то видно."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "And the evening coffee: caffeine can keep working for up to 8 hours. A cup at five in the afternoon may still be on shift at one in the morning.",
+              "ru": "Отдельно про вечерний кофе: кофеин может действовать до 8 часов. Чашка в пять вечера вполне способна дежурить до часу ночи."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Most adults need 7 to 9 hours of sleep, says Britain’s NHS. If you’ve fixed your routine and nights are still bad, take it to a doctor, not to a third alarm.",
+              "ru": "Большинству взрослых нужно от 7 до 9 часов сна, напоминает британская служба здравоохранения NHS. Если режим уже налажен, а ночи всё равно плохие, с этим идут к врачу, а не за третьим будильником."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "One consolation: the darkest morning of the winter is {latestDay}. After that the sun starts meeting you halfway.",
+              "ru": "И утешение: самое тёмное утро зимы — {latestDay}. Дальше солнце начнёт идти тебе навстречу."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "melatonin",
+              "ru": "мелатонин"
+            },
+            "means": {
+              "en": "A hormone the brain makes in the dark. It tells the body that night has come.",
+              "ru": "Гормон, который мозг вырабатывает в темноте. Он сообщает телу, что наступила ночь."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NIGMS, circadian rhythms",
+            "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+          },
+          {
+            "by": "NHLBI, healthy sleep habits",
+            "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+          },
+          {
+            "by": "NHS, sleep problems",
+            "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/"
           }
         ]
       }
@@ -2905,6 +3184,7 @@
         "en": "Walls of ice rise on Lake Balkhash, months early",
         "ru": "На Балхаше выросли ледяные стены. Раньше срока"
       },
+      "art": "cold",
       "text": [
         {
           "en": "Locals usually wait until spring for this sight. This December, days of strong wind pushed the ice ashore, where it cracked and piled up.",
@@ -3015,6 +3295,7 @@
         "en": "Residents report wolves on the edge of Atyrau",
         "ru": "Жители Атырау сообщают о волках у окраин"
       },
+      "art": "paw",
       "text": [
         {
           "en": "The sightings are not officially confirmed. Worried parents have asked for online lessons, but the city says it is not considering that.",
@@ -3111,6 +3392,7 @@
         "en": "He collected debts, then gambled the money away",
         "ru": "Взыскивал долги, а деньги проигрывал"
       },
+      "art": "scales",
       "text": [
         {
           "en": "A court found a private bailiff guilty of taking 12.5 million tenge that belonged to creditors. Prosecutors say part of it went to an online casino.",
@@ -3211,6 +3493,7 @@
         "en": "A ninth-grader built a fridge that runs on sunlight",
         "ru": "Девятиклассник собрал холодильник на солнце"
       },
+      "art": "bulb",
       "text": [
         {
           "en": "No socket needed: the portable model cools using a solar panel and a battery. It would suit a picnic or a fishing trip.",
@@ -3317,6 +3600,7 @@
         "en": "Three travellers from China, one snowdrift",
         "ru": "Трое гостей из Китая и один сугроб"
       },
+      "art": "car",
       "text": [
         {
           "en": "Their car got stuck at night on the way out of the village of Akbiik. Rescuers towed it free, and nobody needed a doctor.",
@@ -3373,6 +3657,7 @@
         "en": "A $482 million gold plant is planned in Abai",
         "ru": "В Абае затеяли золотую фабрику за $482 млн"
       },
+      "art": "crane",
       "text": [
         {
           "en": "A Turkish-owned company has put in about $20 million so far. It is still exploring the site and setting up temporary buildings for workers.",
@@ -3473,6 +3758,7 @@
         "en": "Changing terminals in Almaty without your coat",
         "ru": "Из терминала в терминал — без куртки"
       },
+      "art": "plane",
       "text": [
         {
           "en": "The indoor walkway between the domestic and international terminals has reopened after repairs. It came just in time: snow was delaying flights the day before.",
