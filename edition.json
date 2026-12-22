@@ -3381,6 +3381,289 @@
   ],
   "reads": [
     {
+      "id": "cloned-voice",
+      "day": "2026-12-22",
+      "series": "tech",
+      "title": {
+        "en": "Mum’s calling. Are you sure it’s Mum?",
+        "ru": "Звонит мама. А точно мама?"
+      },
+      "line": {
+        "en": "A voice no longer proves anything. But there is a trick that costs nothing.",
+        "ru": "Голос больше не доказательство. Зато есть приём, который ничего не стоит."
+      },
+      "art": "lock",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The phone rings, the voice is family, and it needs money right now. A voice like that used to be almost a passport. In August 2026 Kazakhstan’s interior ministry warned that scammers use AI to fake relatives’ voices and faces, even during a live call.",
+              "ru": "Телефон звонит, голос родной, и ему срочно нужны деньги. Раньше такой голос был почти паспортом. В августе 2026 года МВД Казахстана предупредило: мошенники с помощью ИИ подделывают голос и лицо родственников, даже во время разговора."
+            }
+          },
+          {
+            "k": "guess",
+            "d": 0,
+            "title": {
+              "en": "Test your confidence",
+              "ru": "Проверь свою уверенность"
+            },
+            "ask": {
+              "en": "People heard a real voice and its AI copy. How many times in 100 did they decide it was one person?",
+              "ru": "Люди слушали настоящий голос и его копию от ИИ. Сколько раз из 100 они решали, что говорит один человек?"
+            },
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "digits": 0,
+            "answer": 80,
+            "reveal": {
+              "en": "About 80. Asked directly whether a voice was fake, they spotted it only about 60 times in 100.",
+              "ru": "Примерно 80. Узнать подделку, когда спрашивали прямо, удавалось лишь примерно в 60 случаях из 100."
+            },
+            "src": {
+              "en": "University of California, Berkeley, arXiv preprint, 2025. The listeners did not know the speakers.",
+              "ru": "Калифорнийский университет в Беркли, препринт на arXiv, 2025 год. Слушатели не были знакомы с говорящими."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "That experiment had 604 listeners, and the voices were strangers to them. It did not test whether you would catch a fake of your own brother. Still, relying on your ear is risky: the copy supplies the tone, and your worry fills in the rest.",
+              "ru": "В том опыте участвовали 604 человека, и голоса были им чужие. Узнаешь ли ты подделку под собственного брата, он не проверял. Но рассчитывать на слух рискованно: копия берёт тембр, а остальное дорисовывает твоя тревога."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "In another preprint, from 2026, people listened to clips in the style of scam calls and often erred both ways: machine taken for human, human for machine. They felt fairly sure of themselves all the same. There were only 22 participants, so treat it as a hint, not a verdict on our ears.",
+              "ru": "В другом препринте, 2026 года, люди слушали записи в духе звонков мошенников и часто ошибались в обе стороны: машину принимали за человека, человека за машину. При этом были довольно уверены в себе. Участников там всего 22, так что это скорее намёк, чем приговор нашим ушам."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The tools are within anyone’s reach. The service used in 2024 to fake US President Joe Biden’s voice for calls to voters offered cloning from five dollars a month.",
+              "ru": "Инструменты при этом доступны каждому. Сервис, которым в 2024 году подделали голос президента США Джо Байдена для звонков избирателям, предлагал клонирование от пяти долларов в месяц."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Besides, the main weapon here is not technology but hurry. Police say the plan is to frighten you into sending money without thinking. So the defence is simple: break the rhythm.",
+              "ru": "Да и главное оружие тут не технология, а спешка. По словам полиции, расчёт на то, что ты испугаешься и переведёшь деньги, не подумав. Поэтому и защита простая: сломать темп."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Hang up and ring the person yourself, on their usual number. Better still, agree in advance on a family word, or a question an outsider could not answer. The interior ministry gives both tips too.",
+              "ru": "Положи трубку и перезвони близкому на его обычный номер. А ещё лучше заранее придумать семейное слово или вопрос, на который чужой не ответит. Оба совета даёт и МВД."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Pick a word that is nowhere on social media: the name of the cat in your photos will not do. You can settle it over dinner, especially with older relatives. And never read out SMS codes, passwords or card details, not even to the dearest voice. If something feels off, call the police.",
+              "ru": "Слово лучше брать такое, которого нет в соцсетях: кличка кота с твоих фотографий не годится. Договориться можно за ужином, особенно со старшими. И никому не называй коды из SMS, пароли и данные карты, даже самому родному голосу. Если что-то кажется странным, звони в полицию."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "What we do not know is how many such calls in Kazakhstan really used a cloned voice. The ministry’s warning gives no figure.",
+              "ru": "Чего мы не знаем: сколько таких звонков в Казахстане сделано именно с поддельным голосом. В предупреждении МВД этой цифры нет."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "preprint",
+              "ru": "препринте"
+            },
+            "means": {
+              "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
+              "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/obshestvo/6527885-mama-ya-popal-v-bedu-mvd-predupredilo-kazakhstantsev-o-novom-vide-moshennichestva-s-ii.html"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-08-12/lngr-police-ai-scammers/"
+          },
+          {
+            "by": "arXiv, voice clones",
+            "url": "https://arxiv.org/html/2410.03791v2"
+          },
+          {
+            "by": "arXiv, scam calls",
+            "url": "https://arxiv.org/html/2602.20061v1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "write-to-a-friend",
+      "day": "2026-12-22",
+      "series": "mind",
+      "title": {
+        "en": "That message you keep not sending",
+        "ru": "Напиши тому, с кем давно не говорил"
+      },
+      "line": {
+        "en": "You expect it to be awkward. You are probably wrong.",
+        "ru": "Кажется, что будет неловко. Скорее всего, ты зря так думаешь."
+      },
+      "art": "phone",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "There is someone you think of now and then. A classmate, a former colleague, a cousin. Your hand goes to the phone, and a voice inside says: it’s been three years, what would I write, it’s weird. The phone goes back down.",
+              "ru": "Есть человек, о котором ты иногда вспоминаешь. Одноклассник, бывшая коллега, двоюродный брат. Рука тянется к телефону, и тут голос внутри: прошло три года, что я напишу, это странно. Телефон ложится обратно."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Researchers in the US tested that voice in 13 experiments with more than 5,900 people. It gets things wrong. Time after time, people underestimated how much the other person would enjoy hearing from them.",
+              "ru": "Учёные из США проверили этот голос в 13 экспериментах, где было больше 5900 участников. Он ошибается. Люди раз за разом недооценивали, насколько другому приятно получить от них весточку."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "In one experiment students wrote a short note to someone they had lost touch with, just to say hello. Then both sides were asked about it. Those who got the notes valued them clearly more than the writers expected. A small treat, say a coffee or some cookies, worked in a similar way.",
+              "ru": "В одном опыте студенты писали короткую записку тому, с кем давно не общались, просто поздороваться. Потом спросили обе стороны. Получатели ценили записку заметно больше, чем ожидали авторы. С маленьким подарком вроде печенья или кофе вышло похоже."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The secret is surprise. The sender is busy feeling awkward, while the other person is enjoying something unexpected. That is why we misjudge distant acquaintances most of all.",
+              "ru": "Дело в сюрпризе. Отправитель думает о своей неловкости, а получатель радуется тому, чего не ждал. Поэтому сильнее всего мы промахиваемся как раз с дальними знакомыми."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Strangers are the same story. Psychologists asked people to talk to someone new about something that mattered. The participants expected it to be awkward, then admitted it had gone more easily and pleasantly than they thought.",
+              "ru": "С незнакомыми та же история. Психологи просили людей поговорить с чужим человеком о чём-то важном. Участники ждали неловкости, а потом признавались: вышло легче и приятнее, чем казалось."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "This is no small thing. The World Health Organization (WHO) says one person in six worldwide feels lonely. Contrary to the usual picture, it is teenagers, not the old, who report it most.",
+              "ru": "И это не мелочь. По данным Всемирной организации здравоохранения (ВОЗ), одиночество чувствует каждый шестой человек на Земле. Вопреки привычной картинке, чаще всего о нём говорят не старики, а подростки."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 1,
+            "title": {
+              "en": "Loneliness and a country’s income",
+              "ru": "Одиночество и деньги страны"
+            },
+            "from": {
+              "tag": {
+                "en": "Rich countries",
+                "ru": "Богатые страны"
+              },
+              "fig": {
+                "en": "11%",
+                "ru": "11%"
+              },
+              "line": {
+                "en": "say they feel lonely",
+                "ru": "говорят, что им одиноко"
+              },
+              "v": 11
+            },
+            "to": {
+              "tag": {
+                "en": "Poor countries",
+                "ru": "Бедные страны"
+              },
+              "fig": {
+                "en": "24%",
+                "ru": "24%"
+              },
+              "line": {
+                "en": "say they feel lonely",
+                "ru": "говорят, что им одиноко"
+              },
+              "v": 24
+            },
+            "src": {
+              "en": "Circles are drawn to scale. WHO, June 2025.",
+              "ru": "Круги нарисованы в масштабе. ВОЗ, июнь 2025 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The WHO separates two things. You can live alone and be fine. And you can sit at a full table and feel empty: loneliness begins where you have less connection than you want.",
+              "ru": "ВОЗ различает две вещи. Можно жить одному и не страдать. А можно сидеть за полным столом и чувствовать пустоту: одиночество начинается там, где общения меньше, чем хочется."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "What helps? Among the simple steps the WHO suggests: message a friend, put the phone away while you talk, say hello to a neighbour. The text can be very short: “Hi, you crossed my mind. How are you?” No occasion needed.",
+              "ru": "Что помогает? Среди простых шагов ВОЗ называет такие: написать другу, убрать телефон во время разговора, поздороваться с соседом. Текст может быть совсем коротким: «Привет, думаю о тебе. Как ты?» Повод не нужен."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "You may not get a reply: the experiments show what usually happens, not what always does. And if loneliness has weighed on you for a long time and gets in the way of living, one message is not enough. That is worth taking to a doctor or a psychologist.",
+              "ru": "Ответа может и не быть: эксперименты говорят о том, что бывает обычно, а не всегда. Если же одиночество давит долго и мешает жить, одного сообщения мало. С этим стоит пойти к врачу или психологу."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation, reaching out",
+            "url": "https://theconversation.com/lost-touch-with-someone-reach-out-your-friend-will-likely-appreciate-it-more-than-you-think-185001"
+          },
+          {
+            "by": "The Conversation, talking to strangers",
+            "url": "https://theconversation.com/when-meeting-someone-new-try-skirting-the-small-talk-and-digging-a-little-deeper-173832"
+          },
+          {
+            "by": "WHO, social connection",
+            "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+          }
+        ]
+      }
+    },
+    {
       "id": "prices-still-high",
       "day": "2026-12-22",
       "series": "money",
@@ -3715,261 +3998,6 @@
           {
             "by": "The Conversation, AI and work",
             "url": "https://theconversation.com/ai-and-work-an-expert-assesses-how-far-this-revolution-still-has-to-run-277650"
-          }
-        ]
-      }
-    },
-    {
-      "id": "late-sunrise",
-      "day": "2026-12-22",
-      "series": "sun",
-      "title": {
-        "en": "The days are growing. So why are mornings getting darker?",
-        "ru": "День растёт, а утро темнеет. Тебя не обманули"
-      },
-      "line": {
-        "en": "The shortest day is behind us, but the sun isn’t done oversleeping.",
-        "ru": "Самый короткий день позади, но солнце ещё не закончило просыпать."
-      },
-      "art": "clock",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "The longest night of the year is over. You’d think tomorrow’s alarm would ring in slightly better light. It won’t: for a while yet, the sun will keep getting up later than the day before.",
-              "ru": "Самая длинная ночь года позади. Логично ждать, что завтра будильник прозвенит хоть чуть-чуть посветлее. Не прозвенит: солнце ещё какое-то время будет вставать позже, чем накануне."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Where you are ({city}), it rises at {sunrise} today. The darkest morning of the winter is {latestDay}, with sunrise at {latest}. The day still grows, just from the other end: evenings get the light first.",
-              "ru": "У тебя ({city}) сегодня оно встаёт в {sunrise}. Самое тёмное утро зимы — {latestDay}, восход в {latest}. День при этом всё равно растёт, только с другого конца: свет сначала возвращается вечером."
-            }
-          },
-          {
-            "k": "order",
-            "d": 1,
-            "title": {
-              "en": "Three turning points of one winter",
-              "ru": "Три поворота одной зимы"
-            },
-            "ask": {
-              "en": "Which comes first? Tap from earliest to latest.",
-              "ru": "Что наступает раньше? Нажимай от первого к последнему."
-            },
-            "items": [
-              {
-                "name": {
-                  "en": "Earliest sunset",
-                  "ru": "Самый ранний закат"
-                },
-                "fig": {
-                  "en": "12 December",
-                  "ru": "12 декабря"
-                },
-                "v": 12
-              },
-              {
-                "name": {
-                  "en": "Shortest day",
-                  "ru": "Самый короткий день"
-                },
-                "fig": {
-                  "en": "22 December",
-                  "ru": "22 декабря"
-                },
-                "v": 22
-              },
-              {
-                "name": {
-                  "en": "Latest sunrise",
-                  "ru": "Самый поздний восход"
-                },
-                "fig": {
-                  "en": "31 December",
-                  "ru": "31 декабря"
-                },
-                "v": 31
-              }
-            ],
-            "src": {
-              "en": "Calculated by Kün for Astana, winter 2026/27. In other cities the dates shift by a few days.",
-              "ru": "Рассчитано Kün для Астаны, зима 2026/27. В других городах даты сдвигаются на несколько дней."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Blame the clock on your wall. It gives every day exactly 24 hours, but that is only an average. The time from one solar noon to the next is sometimes a little more, sometimes a little less. The main reason is the tilt of the Earth; its slightly stretched orbit adds the rest.",
-              "ru": "Виноваты часы на стене. Они отмеряют каждым суткам ровно 24 часа, но это лишь среднее. От одного солнечного полудня до другого проходит то чуть больше, то чуть меньше. Главная причина в наклоне Земли, остальное добавляет её слегка вытянутая орбита."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "In late December those solar days run long, so real noon slips later on the clock, and drags sunrise and sunset along with it. The growing day pulls sunrise back the other way, but at first too weakly. Sunset gets pushed later by both, which is why evenings win.",
-              "ru": "В конце декабря солнечные сутки длиннее обычных. Настоящий полдень каждый день немного опаздывает и тащит за собой и восход, и закат. Растущий день тянет восход обратно, но поначалу слабовато. А закат обе силы толкают в одну сторону, поэтому вечер и побеждает."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "A physicist at Berkeley, Matthias Reinsch, was curious enough to work out a formula for the gap between the shortest day and the latest sunrise. It depends on how far north you live, so Astana and Almaty get their darkest mornings on different dates. In the tropics and the Arctic the formula gives up.",
-              "ru": "Физику из Беркли Маттиасу Рейншу стало настолько любопытно, что он вывел формулу: сколько дней проходит от самого короткого дня до самого позднего восхода. Ответ зависит от широты, поэтому в Астане и Алматы самое тёмное утро выпадает на разные даты. В тропиках и Арктике формула сдаётся."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "So don’t look for progress at breakfast. Look at the other end of the day: sunset today is at {sunset}. Check again in a week. That’s where the winter is quietly losing.",
-              "ru": "Так что не ищи прогресс за завтраком. Смотри на другой конец дня: сегодня закат в {sunset}. Проверь через неделю. Именно там зима потихоньку сдаёт позиции."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "solar noon",
-              "ru": "солнечного полудня"
-            },
-            "means": {
-              "en": "The moment the sun stands highest in the sky. It rarely matches 12:00 on the clock.",
-              "ru": "Момент, когда солнце выше всего на небе. С 12:00 на часах он почти никогда не совпадает."
-            }
-          }
-        ],
-        "sources": [
-          {
-            "by": "Royal Observatory Greenwich",
-            "url": "https://www.rmg.co.uk/stories/topics/when-winter-solstice-shortest-day"
-          },
-          {
-            "by": "M. Reinsch, arXiv",
-            "url": "https://arxiv.org/pdf/astro-ph/0201074"
-          }
-        ]
-      }
-    },
-    {
-      "id": "dark-morning",
-      "day": "2026-12-21",
-      "series": "sun",
-      "title": {
-        "en": "Alarm clock against the dark: why mornings are so hard",
-        "ru": "Будильник против темноты: почему утром так тяжело"
-      },
-      "line": {
-        "en": "Your brain has a clock of its own, and it doesn’t check your phone.",
-        "ru": "У мозга свои часы, и сверяются они не с телефоном."
-      },
-      "art": "bulb",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "The first alarm rings. Then the second, the serious one. Outside it’s still night, and your body has drawn its own conclusions. That isn’t laziness: the brain keeps its own time, and light is what it trusts most.",
-              "ru": "Звонит первый будильник. Потом второй, контрольный. За окном ночь, и тело уже сделало выводы. Это не лень: у мозга свои часы, и больше всего они доверяют свету."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Where you are ({city}), the sun comes up at {sunrise} today and stays for {day}. Get up before that, and you’re starting the day while the main signal is still switched off.",
-              "ru": "У тебя ({city}) солнце сегодня встаёт в {sunrise}, а светло будет {day}. Подъём раньше восхода — это старт, когда главный сигнал ещё не включили."
-            }
-          },
-          {
-            "k": "morning",
-            "d": 0,
-            "title": {
-              "en": "Your alarm against the sun",
-              "ru": "Твой будильник против солнца"
-            },
-            "ask": {
-              "en": "What time do you get up?",
-              "ru": "Во сколько ты встаёшь?"
-            },
-            "src": {
-              "en": "Calculated by Kün for the city you chose.",
-              "ru": "Рассчитано Kün для выбранного города."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The clock is a cluster of nerve cells deep in the brain. It tracks how much light reaches your eyes and adjusts melatonin to match. In the evening the level climbs and you get sleepy. A bright phone in bed muddles the signal: as far as those cells know, somebody has turned the day back on.",
-              "ru": "Часы эти — группа нервных клеток в глубине мозга. Они следят, сколько света попадает в глаза, и под него подстраивают мелатонин. Вечером его больше, и тебя клонит в сон. Яркий телефон в кровати сбивает сигнал: для этих клеток кто-то снова включил день."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "What the US heart, lung and blood institute suggests is almost insultingly simple. Keep the same wake-up time, and on days off drift by an hour at most. Dim the lights and screens in the last hour before bed. Get outside every day. In December it makes sense to do that at lunch, while there’s something to see.",
-              "ru": "Советы американского Института сердца, лёгких и крови просты почти до обидного. Вставай в одно и то же время, а в выходные сдвигайся максимум на час. В последний час перед сном убавь свет и экраны. Каждый день выходи на улицу. В декабре логично делать это в обед, пока там что-то видно."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "And the evening coffee: caffeine can keep working for up to 8 hours. A cup at five in the afternoon may still be on shift at one in the morning.",
-              "ru": "Отдельно про вечерний кофе: кофеин может действовать до 8 часов. Чашка в пять вечера вполне способна дежурить до часу ночи."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "Most adults need 7 to 9 hours of sleep, says Britain’s NHS. If you’ve fixed your routine and nights are still bad, take it to a doctor, not to a third alarm.",
-              "ru": "Большинству взрослых нужно от 7 до 9 часов сна, напоминает британская служба здравоохранения NHS. Если режим уже налажен, а ночи всё равно плохие, с этим идут к врачу, а не за третьим будильником."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "One consolation: the darkest morning of the winter is {latestDay}. After that the sun starts meeting you halfway.",
-              "ru": "И утешение: самое тёмное утро зимы — {latestDay}. Дальше солнце начнёт идти тебе навстречу."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "melatonin",
-              "ru": "мелатонин"
-            },
-            "means": {
-              "en": "A hormone the brain makes in the dark. It tells the body that night has come.",
-              "ru": "Гормон, который мозг вырабатывает в темноте. Он сообщает телу, что наступила ночь."
-            }
-          }
-        ],
-        "sources": [
-          {
-            "by": "NIGMS, circadian rhythms",
-            "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
-          },
-          {
-            "by": "NHLBI, healthy sleep habits",
-            "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
-          },
-          {
-            "by": "NHS, sleep problems",
-            "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/"
           }
         ]
       }
