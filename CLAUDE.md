@@ -26,7 +26,7 @@ All three carry today's date and the same title. For **midday and evening**, sta
 2. Read the feeds below. Collect stories from the last 24 hours, or 48 for a topic that is still empty. At midday and in the evening, look first at what is new since the last edition.
 3. Choose the stories, then open and read every article you plan to use. Never write from a headline or a feed summary alone.
 4. Write `edition.json`: completely in the morning, as an update after that. Set `edition` to today's date in Astana (UTC+5).
-5. Run `npm run check`. Fix everything under "Must fix". For each line under "Please look at", go back to the source and make sure the number is right. If you can't confirm it, take it out. Then do the last read below.
+5. Run `npm run check`. Fix everything under "Must fix". For each line under "Please look at", go back to the source and make sure the number is right. If you can't confirm it, take it out. Then do the editor's pass in `STYLE.md` for every new article, and the last read below.
 6. Commit only `edition.json` to a new branch and open a pull request into `main` titled exactly `Edition YYYY-MM-DD`, ready for review and not as a draft. In the description, list the headlines in Russian and anything you were unsure about.
 7. Stop there. **Never merge, never push to `main`, and never turn on auto-merge.** GitHub publishes the edition. A pull request that changes anything but `edition.json` is never published, so don't open one: if a rule or limit gets in the way, work within it and say so in the description. Never change the workflows, the checker or the `AUTO_PUBLISH` setting.
 
@@ -81,7 +81,7 @@ The reader should want to tell someone about at least three of these stories.
 - **Sources:** read the whole page before you write. Look for a second source every time, and always use one for an accusation. List everything you used in `full.sources` (`by` is a short plain name, not `{en, ru}`).
 - **Length:** The Brief and the three sections: 300 to 450 Russian words. More stories and Near you: 200 to 300. The check notes anything under 180.
 - **Where length comes from:** the background, how the thing works, earlier events, the other side, what it changes for the reader, what is still unknown. All of it from pages you opened. Never stretch with repetition or guesses. If a short notice is all there is, write it short or choose another story.
-- **Shape:** 7 to 10 paragraphs of up to 480 characters. Open with a scene the reader knows, and stop when the story is told. An ending may be useful, funny or just a fact, but don't give every article the same kind. The voice below applies all the way through, not only to the first lines.
+- **Shape:** 7 to 10 paragraphs of up to 480 characters. Open with a scene the reader knows, and stop when the story is told. An ending may be useful, funny or just a fact, but don't give every article the same kind. The voice in `STYLE.md` applies all the way through, not only to the first lines.
 - **Echoes:** the check rejects a run of words copied from a source, names of organisations included. Turn the sentence around instead of swapping one word.
 - **Depth:** `d` says who sees a block. The `d: 0` blocks alone must read as a complete 30-second story. `d: 1` adds the explanation, `d: 2` the detail.
 - **Terms:** up to 3 words a reader may not know, in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
@@ -201,7 +201,7 @@ Write about anything in the world that people are talking about, worried by or c
 - **Explain, don't campaign.** On politics, war, religion and other divided subjects, give the background and each side fairly, take no side, and use two independent sources for every disputed fact.
 - **Idea first.** Start from something the reader has noticed but never had explained. The title names that feeling. Don't repeat a subject from the last few weeks; look through the merged pull requests if you are unsure.
 - **Two sources or more**, opened and read. They can be outlets or the sites in `REFERENCE` in `schema.ts`. Prefer the people who did the research. Leave out any fact you can't find there.
-- **250 to 450 words**, in the voice below, with one widget, or two if both help.
+- **250 to 450 words**, in the voice of `STYLE.md`, with one widget, or two if both help.
 - **The reader's own day,** only where the subject is light, sleep or seasons: in paragraphs you can write `{city}`, `{sunrise}`, `{sunset}`, `{day}` (length of daylight), `{latest}` and `{latestDay}` (time and date of the winter's latest sunrise). Kün fills them in. Put `{city}` in brackets, since its ending can't change. The `morning` widget lets readers compare their alarm with sunrise; use it at most once a week.
 - An article stays up for several days, so avoid "today" and "tomorrow" unless a token makes them true.
 - **Health:** general habits only, from public health bodies. No diagnoses, doses, supplements or treatments, and say when to see a doctor.
@@ -328,60 +328,15 @@ Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of th
 
 ## Writing
 
+**Read `STYLE.md` before you write anything, every time.** It is the strict standard for the format, the context and the Russian, and every article must pass its editor's pass. The check refuses an edition whose new texts break the rules it can recognise.
+
 - Bold headline, honest story. The headline may tease, but the article must fully support it.
-- **Write the Russian first,** from your notes, as described under “Russian first”. Then write the English from the same facts. Neither is a translation of the other: sentences, jokes and even the opening may differ, but the facts and numbers must match. Leave `kk` out for now.
+- **Write the Russian first,** from your notes, as described in `STYLE.md`. Then write the English from the same facts. Neither is a translation of the other: sentences, jokes and even the opening may differ, but the facts and numbers must match. Leave `kk` out for now.
 - Plain words, no officialese. Mix short and longer sentences; a row of clipped ones reads like a telegram. Two short paragraphs for each story in `brief` and `places`; exactly one sentence in `more`. Open and read the article for `more` too.
 - Use your own words and your own order. Never carry over a sentence, and don't quote.
 - Every figure, name and date must be in the article you link to.
 - Say who claims what: "auditors say", "the company denies". A suspect is not guilty, and a case is not a conviction.
 - Put the outlet in `by`. If it was quoting someone else, name them in `via`. Set `cc` only for primeminister.kz.
-
-### Voice
-
-Write like a sharp friend telling you the news over coffee: a men's magazine column, not a news agency. This is a tone to write in, not a site to copy from.
-
-- **Talk to one reader.** In Russian say «ты», in widgets too; in English say "you". Don't assume the reader is a man, and avoid past-tense verbs that would give «ты» a gender.
-- **Start from life.** Open with a situation the reader knows (the queue, the bill, the car that won't start), then bring in the news. The main fact still has to be in the first two sentences.
-- **Dry humour, one touch per story.** Irony about situations, habits and institutions. Never about victims, looks, nationality, faith or gender.
-- **Say why it matters.** Finish with what changes for the reader, what to do, or the question still open. No moral, no slogan.
-- **Headlines** can be a small twist, a question or a straight "how". Never promise what the article doesn't have.
-- **No filler.** Cut "it is worth noting", "in today's world" and any sentence that only repeats the one before.
-- **Drop the jokes and the chatty tone** for death, injury, illness, violence, disasters, children in trouble and accusations against a named person or company. Write those plainly.
-- The tone never bends a fact. A joke must not add a claim, a motive or a feeling that the source doesn't have.
-
-Example, on the vehicle tax:
-- Flat: «Владельцы автомобилей старше десяти лет получат скидку на налог.»
-- Ours: «Твоей машине больше десяти лет? Наконец-то от этого есть польза: налог за 2026 год будет меньше на 30 или 50%. Заплатить нужно до 1 апреля, и это не шутка.»
-
-### Russian first
-
-Most readers read the Russian, and readers have complained that it sounded translated. Correct grammar is not enough: it has to sound like something a person in Almaty would write to a friend.
-
-How to write it:
-1. Read the sources and write down the facts as a bare list. Close the sources.
-2. Tell the story in Russian from the list, as if aloud. Don't draft in English, not even in your head.
-3. Link the thoughts. Each sentence should follow from the one before: «поэтому», «зато», «при этом», «дело в том, что», «оказалось». If two sentences could swap places, the link is missing.
-4. Give the reader the context: who these people are, what the thing is, why it came up now, how it is here in Kazakhstan if the sources say so. Never refer to something you haven't introduced.
-5. Reread only the Russian, slowly, as a stranger. For each sentence ask: would I say this aloud? If not, don't repair it, say the thought again from scratch. Do this for titles, `line`, short texts and every word inside widgets.
-
-What gives a translation away:
-
-| Sounds translated | Sounds Russian |
-|---|---|
-| «Мозг просто плохо вёл записи» (an English metaphor carried over) | «Если дни похожи один на другой, вспомнить почти нечего» |
-| «Тест, который должен был остановить машины, теперь труднее для людей» | «Проверку придумали, чтобы остановить программы. Теперь они проходят её быстрее нас» |
-| «Опрос не нашёл прямой связи», «Работа видит скачок» (a thing acting like a person) | «Учёные опросили 404 человека и прямой связи не нашли» |
-| «Подъём раньше восхода — это старт, когда главный сигнал ещё не включили» | «Если ты просыпаешься раньше восхода, мозг ещё не получает главного сигнала» |
-| «Оговорка и к этой статье:», «Самое приятное:», «Теперь масштаб.» (a label instead of a sentence) | «У самих исследований тоже есть ограничения» |
-| «Без запинки. Это не поломка и не злой умысел.» (clipped fragments) | «Он не сломался и не пытается тебя обмануть» |
-| «Общались, а не влюбились: разница большая» | «Это не значит, что все они влюбились» |
-
-Also avoid:
-- a colon or dash in every other sentence, and a rhetorical question in every paragraph;
-- the same closing formula: «Что с этим делать?», «Что это значит для тебя?», «Так что…». At most one in five articles;
-- personified objects as a joke (the phone pretends, the cheque loses weight, the mountain sighs). One per edition is plenty;
-- wordplay that only works in English. If the joke needs explaining, drop it;
-- «это» and «он» when it isn't clear at once what they mean.
 
 ## Care
 

@@ -1,0 +1,127 @@
+# How every Kün article is written
+
+These rules are strict. They cover every word a reader sees: articles, headlines, cards, widgets and live updates. An article that breaks one of them is rewritten or left out, however good the story is. `npm run check` enforces what a program can recognise (marked ⚙). You enforce the rest.
+
+If two rules pull apart, this is the order: **true, then clear, then correct Russian, then lively.** Never give up an earlier one for a later one.
+
+## 1. The format
+
+Every article is a column in the manner of a good men's magazine: a sharp friend tells one reader a true story over coffee. It is never an agency report. This is a manner of writing, so never copy ideas, structure or sentences from a magazine.
+
+Every article has these parts, in this order:
+
+| Part | What it does | Rule |
+|---|---|---|
+| **Headline** | Says what happened, with a twist if there is one | Up to 60 characters, understandable alone, fully supported by the text |
+| **Opening** | A situation the reader knows, then the news | The main fact is in the first two sentences |
+| **Context** | Who, what, where, when, and why now | Before any detail or opinion |
+| **How it works** | The background, the mechanism, what came before | One thought per paragraph |
+| **The other side** | Who disagrees, what isn't known | Always there when somebody is criticised |
+| **Ending** | What changes for the reader, what to do, or what is still open | No moral, no slogan, no summary |
+
+- Speak to one reader as «ты», in widgets too ⚙. Never assume the reader is a man: no past-tense verbs or adjectives that give «ты» a gender («ты устал», «ты готов»).
+- One dry joke per article, about a situation, a habit or an institution. Never about victims, looks, nationality, faith or gender.
+- No quizzes, no tests, nothing the reader has to answer.
+
+**Grave stories are written plainly:** death, injury, illness, violence, disasters, children in trouble, an accusation against a named person or company. Keep every rule here except the joke, the «ты» and the scene from life. Open with the fact.
+
+## 2. Context
+
+A reader who has seen no other news today must understand the article alone. Before you finish, the text has to answer all of these, or say that the sources don't:
+
+1. **Who** is this? Introduce every person, company and body the first time: «Илья Суцкевер, один из основателей OpenAI», never just a surname.
+2. **What** is the thing? Explain a term, a law, an app or an abbreviation where it first appears, in the same sentence or the next.
+3. **Where and when?** A town with its region if it isn't widely known. A date, not «недавно» or «на днях».
+4. **Why now?** What made this news today.
+5. **Compared with what?** No bare number: what it was before, what is usual, or what it means for one person.
+6. **Who says so?** Every claim, estimate and accusation has an owner in the same sentence.
+7. **What does it change** for somebody in Kazakhstan? If nothing, don't pretend.
+
+Never refer to something you haven't introduced. If you had to read the source to understand your own sentence, the context is missing.
+
+## 3. Russian
+
+Write the Russian first, from a bare list of facts, with the sources closed. Don't draft in English, not even in your head. The English is then written from the same facts: it isn't a translation, but every fact and number matches.
+
+**Linked thoughts.** Each sentence follows from the one before: «поэтому», «зато», «при этом», «дело в том, что», «оказалось». If two sentences could swap places, the link is missing.
+
+**Grammar, checked one by one in every sentence:**
+
+- **Agreement:** the verb and adjectives match their noun in gender, number and case, also when words stand between them.
+- **Cases after numbers:** «два человека», «пять человек», «21 человек», «1,5 миллиона», «с 50 тысячами».
+- **Verbs and what they govern:** «согласно приказу», «оплатить проезд» but «заплатить за проезд», «по приезде».
+- **Participles:** «Открыв приложение, ты увидишь…», never «Открыв приложение, появится…».
+- **Aspect and tense:** one tense for one line of events. Finished actions are perfective.
+- **Pronouns:** «он», «она», «это», «они» point at one possible noun, and it is the nearest one.
+- **Commas:** around participle phrases and «который» clauses, before «что», «чтобы», «если», «потому что». None after «однако» meaning "but".
+- **Names:** decline them, and check the spelling in the source. Kazakh names keep their usual Russian form.
+- **Typography:** «ёлочки», never "straight" quotes ⚙; a long dash with spaces, never a hyphen in its place ⚙; no doubled words or spaces ⚙; no Latin letter inside a Russian word ⚙; no Chinese or other stray characters ⚙.
+- **Sentences** have a subject and a verb, and up to 30 words ⚙. A row of clipped fragments is not style.
+
+**Never write:**
+
+| Never | Because | Write |
+|---|---|---|
+| «данный», «является», «осуществляется», «в рамках», «в целях» ⚙ | officialese | «этот», «это», «делают», the plain verb |
+| «стоит отметить», «как известно», «не секрет, что», «в современном мире» ⚙ | says nothing | the next sentence |
+| «сообщает издание», «передаёт корреспондент» ⚙ | an agency's phrase; the source is linked below | say who knows it: «в полиции говорят» |
+| «Мозг просто плохо вёл записи» | an English metaphor carried over | «Если дни похожи один на другой, вспомнить почти нечего» |
+| «Опрос не нашёл связи», «Работа видит скачок» | a thing acting like a person | «Учёные опросили 404 человека и связи не нашли» |
+| «Самое приятное:», «Теперь масштаб.», «Оговорка:» | a label instead of a sentence | a full sentence |
+| «Общались, а не влюбились: разница большая» | clipped, and unclear who | «Это не значит, что все они влюбились» |
+| «Что с этим делать?», «Что это значит для тебя?» | the same closing formula | finish with the fact itself |
+
+- At most one exclamation mark in an article ⚙ and at most three questions ⚙.
+- Not a colon or a dash in every other sentence ⚙.
+- No joke that only works in English. If it needs explaining, drop it.
+
+## 4. Facts
+
+- Every number, name and date is on a page you opened and linked.
+- A joke never adds a claim, a motive or a feeling that the source doesn't have.
+- No quotes and no sentence carried over from the source ⚙.
+- An accusation says whose it is, in the headline too. Nobody is guilty before a court says so.
+- What isn't known is said plainly: «Причину пока не называют».
+
+## 5. The editor's pass
+
+Writing and editing are two separate jobs. After writing an article, stop. Then read it as an editor who has never seen the sources, and answer each question with yes or no:
+
+1. Is the main fact in the first two sentences?
+2. Can I say who everyone is, what happened, where, when and why now, from this text alone?
+3. Does each sentence follow from the one before?
+4. Would I say every sentence aloud to a friend in Almaty?
+5. Is every ending, case, comma and pronoun right?
+6. Is it clear who claims what?
+7. Does the ending give something, without a moral?
+8. Is it in the format above, and not an agency report? For a grave story: is it plain and calm?
+9. Does every number match the source?
+
+**One "no" means the passage is written again from the facts,** not patched. Then all nine questions are asked again. After three tries, leave the story out.
+
+## 6. The same news, twice
+
+**Not Kün:**
+
+> Стоит отметить, что в рамках поддержки населения владельцам транспортных средств старше десяти лет будет предоставлена скидка на налог. Данная мера позволит снизить нагрузку.
+
+It is officialese, it never says how much or until when, and nobody is spoken to.
+
+**Not Kün either:**
+
+> Твоя машина — пенсионерка? Налог худеет. И это не шутка: 30 или 50. Дедлайн близко!
+
+It is lively, but a reader can't tell which tax, 30 or 50 of what, or when. The joke has eaten the context.
+
+**Kün:**
+
+> Твоей машине больше десяти лет? Наконец-то от этого есть польза: налог на транспорт за 2026 год будет меньше на 30 или 50%. Скидка зависит от возраста машины, а заплатить нужно до 1 апреля.
+
+## 7. Live updates
+
+One update is one new fact, in one to three sentences and up to 280 characters.
+
+- The fact comes first, without «ты», without a joke and without a scene.
+- It must be clear to somebody who opens the story at this update: name the place and the thing again.
+- Say what is still unknown if readers will wonder.
+- Everything in Russian, Context and Facts above applies in full.

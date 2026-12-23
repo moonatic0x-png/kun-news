@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ART, checkEdition, outletOk, referenceOk, TOPICS } from './schema.ts';
 import type { Edition, Full, Story, Text } from './schema.ts';
+import { articleProblems, styleProblems } from './style.ts';
 
 /** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
 function widgetTexts(v: unknown, key = ''): Text[] {
@@ -141,6 +142,15 @@ export async function review(x: unknown, previous: Edition | null, today: string
     if (b.k === 'guess') fix.push(`“${safe(s.title.en)}” has a guess card. Kün no longer shows it: use another card, or put the number in the text.`);
     if ((b.k === 'pick' || b.k === 'calc' || b.k === 'morning') && [b.title, b.ask].some((t) => /\?/.test(t.en + t.ru))) fix.push(`The card “${safe(b.title.en)}” asks the reader a question. Say it as a statement in title and ask.`);
     if (b.k === 'order' && b.ask) fix.push(`The card “${safe(b.title.en)}” has an ask. Leave it out: the list is shown already in order.`);
+  }
+  // The written standard, STYLE.md. Texts that are already published are left alone: only what is new has to pass.
+  const passages = (v: unknown): string[] => (typeof v !== 'object' || v === null ? [] : Array.isArray(v) ? v.flatMap(passages) : typeof (v as Text).ru === 'string' ? [(v as Text).ru] : Object.values(v).flatMap(passages));
+  const known = new Set(passages(previous));
+  const paragraphs = (f: Full): string[] => f.blocks.flatMap((b) => (b.k === 'p' ? [b.text.ru] : []));
+  for (const s of [...everything, ...reads, ...sections]) {
+    const wrong = new Set(passages(s).filter((t) => !known.has(t)).flatMap(styleProblems));
+    if (s.full && paragraphs(s.full).some((t) => !known.has(t))) for (const w of articleProblems(paragraphs(s.full))) wrong.add(w);
+    for (const w of wrong) fix.push(`“${safe(s.title.ru)}” breaks STYLE.md: ${safe(w)}`);
   }
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();

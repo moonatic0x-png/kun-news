@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { checkEdition, outletOk } from './schema.ts';
 import type { Edition, Full } from './schema.ts';
 import { copied, numbersIn, pageText, review } from './check.ts';
+import { articleProblems, styleProblems } from './style.ts';
 
 const good = (): Edition => {
   const e = JSON.parse(readFileSync(new URL('./edition.json', import.meta.url), 'utf8')) as Edition;
@@ -162,5 +163,12 @@ await test('every story needs a known picture', async () => {
   } finally {
     globalThis.fetch = real;
   }
+});
+await test('the written standard is enforced', async () => {
+  for (const good of ['Твоей машине больше десяти лет? Налог будет меньше на 30 или 50%.', 'По данным полиции, людей вывели. Заявление «Мы являемся лидером» никто не проверял.', 'Новый iPhone 17 стоит дороже — это заметили все.', 'Автобусы ходят каждые 10–15 минут, а Wi-Fi есть в кафе.', 'Вывод простой: 3 : 1 в пользу хозяев поля.']) assert.deepEqual(styleProblems(good), [], good);
+  for (const bad of ['Данный закон приняли.', 'Он является врачом.', 'Стоит отметить, что цены выросли.', 'В рамках проверки нашли долг.', 'Вы можете оплатить счёт.', 'Это это важно.', 'Кoнцерт отменили.', 'Он 看 пришёл.', 'Клуб "Кайрат" выиграл.', 'Клуб «Кайрат выиграл.', 'Завтра - выходной.', 'Цены  выросли.', 'Цены выросли , но не все.', `${'слово и '.repeat(16)}конец.`]) assert.ok(styleProblems(bad).length, bad);
+  assert.equal(articleProblems(['Ура! Вот это да!']).length, 1);
+  assert.equal(articleProblems(['Кто? Где? Когда? Зачем?']).length, 1);
+  assert.deepEqual(articleProblems(['Цены выросли. Кто заметил? Почти все.']), []);
 });
 console.log(`${n} news desk tests passed`);
