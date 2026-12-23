@@ -80,7 +80,7 @@ The reader should want to tell someone about at least three of these stories.
 - **Sources:** read the whole page before you write. Look for a second source every time, and always use one for an accusation. List everything you used in `full.sources` (`by` is a short plain name, not `{en, ru}`).
 - **Length:** The Brief and the three sections: 300 to 450 Russian words. More stories and Near you: 200 to 300. The check notes anything under 180.
 - **Where length comes from:** the background, how the thing works, earlier events, the other side, what it changes for the reader, what is still unknown. All of it from pages you opened. Never stretch with repetition or guesses. If a short notice is all there is, write it short or choose another story.
-- **Shape:** 7 to 10 paragraphs of up to 480 characters. Open with a scene the reader knows, end with what it means for them. The voice below applies all the way through, not only to the first lines.
+- **Shape:** 7 to 10 paragraphs of up to 480 characters. Open with a scene the reader knows, and stop when the story is told. An ending may be useful, funny or just a fact, but don't give every article the same kind. The voice below applies all the way through, not only to the first lines.
 - **Echoes:** the check rejects a run of words copied from a source, names of organisations included. Turn the sentence around instead of swapping one word.
 - **Depth:** `d` says who sees a block. The `d: 0` blocks alone must read as a complete 30-second story. `d: 1` adds the explanation, `d: 2` the detail.
 - **Terms:** up to 3 words a reader may not know, in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
@@ -262,8 +262,8 @@ Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of th
 ## Writing
 
 - Bold headline, honest story. The headline may tease, but the article must fully support it.
-- Write `ru` and `en` separately, each as a native speaker would. Don't translate word for word. Leave `kk` out for now.
-- Short sentences, plain words, no officialese. Two short paragraphs for each story in `brief` and `places`; exactly one sentence in `more`. Open and read the article for `more` too.
+- **Write the Russian first,** from your notes, as described under “Russian first”. Then write the English from the same facts. Neither is a translation of the other: sentences, jokes and even the opening may differ, but the facts and numbers must match. Leave `kk` out for now.
+- Plain words, no officialese. Mix short and longer sentences; a row of clipped ones reads like a telegram. Two short paragraphs for each story in `brief` and `places`; exactly one sentence in `more`. Open and read the article for `more` too.
 - Use your own words and your own order. Never carry over a sentence, and don't quote.
 - Every figure, name and date must be in the article you link to.
 - Say who claims what: "auditors say", "the company denies". A suspect is not guilty, and a case is not a conviction.
@@ -285,6 +285,36 @@ Write like a sharp friend telling you the news over coffee: a men's magazine col
 Example, on the vehicle tax:
 - Flat: «Владельцы автомобилей старше десяти лет получат скидку на налог.»
 - Ours: «Твоей машине больше десяти лет? Наконец-то от этого есть польза: налог за 2026 год будет меньше на 30 или 50%. Заплатить нужно до 1 апреля, и это не шутка.»
+
+### Russian first
+
+Most readers read the Russian, and readers have complained that it sounded translated. Correct grammar is not enough: it has to sound like something a person in Almaty would write to a friend.
+
+How to write it:
+1. Read the sources and write down the facts as a bare list. Close the sources.
+2. Tell the story in Russian from the list, as if aloud. Don't draft in English, not even in your head.
+3. Link the thoughts. Each sentence should follow from the one before: «поэтому», «зато», «при этом», «дело в том, что», «оказалось». If two sentences could swap places, the link is missing.
+4. Give the reader the context: who these people are, what the thing is, why it came up now, how it is here in Kazakhstan if the sources say so. Never refer to something you haven't introduced.
+5. Reread only the Russian, slowly, as a stranger. For each sentence ask: would I say this aloud? If not, don't repair it, say the thought again from scratch. Do this for titles, `line`, short texts and every word inside widgets.
+
+What gives a translation away:
+
+| Sounds translated | Sounds Russian |
+|---|---|
+| «Мозг просто плохо вёл записи» (an English metaphor carried over) | «Если дни похожи один на другой, вспомнить почти нечего» |
+| «Тест, который должен был остановить машины, теперь труднее для людей» | «Проверку придумали, чтобы остановить программы. Теперь они проходят её быстрее нас» |
+| «Опрос не нашёл прямой связи», «Работа видит скачок» (a thing acting like a person) | «Учёные опросили 404 человека и прямой связи не нашли» |
+| «Подъём раньше восхода — это старт, когда главный сигнал ещё не включили» | «Если ты просыпаешься раньше восхода, мозг ещё не получает главного сигнала» |
+| «Оговорка и к этой статье:», «Самое приятное:», «Теперь масштаб.» (a label instead of a sentence) | «У самих исследований тоже есть ограничения» |
+| «Без запинки. Это не поломка и не злой умысел.» (clipped fragments) | «Он не сломался и не пытается тебя обмануть» |
+| «Общались, а не влюбились: разница большая» | «Это не значит, что все они влюбились» |
+
+Also avoid:
+- a colon or dash in every other sentence, and a rhetorical question in every paragraph;
+- the same closing formula: «Что с этим делать?», «Что это значит для тебя?», «Так что…». At most one in five articles;
+- personified objects as a joke (the phone pretends, the cheque loses weight, the mountain sighs). One per edition is plenty;
+- wordplay that only works in English. If the joke needs explaining, drop it;
+- «это» and «он» when it isn't clear at once what they mean.
 
 ## Care
 
