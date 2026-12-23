@@ -1853,6 +1853,316 @@
     {
       "topic": "money",
       "title": {
+        "ru": "Подарочный сертификат хотят разрешить менять на деньги",
+        "en": "Kazakhstan plans to let you swap gift cards for cash"
+      },
+      "art": "gift",
+      "line": {
+        "ru": "Если в магазине ничего не подошло, законопроект предлагает возвращать номинал сертификата деньгами даже без бумажного чека.",
+        "en": "A new bill would let you cash out a gift certificate if nothing in the store suits you, even without a paper receipt."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/podarochnyie-sertifikatyi-razreshat-obmenivat-dengi-615856/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Тебе подарили сертификат в магазин, а там нет ни одной нужной вещи — знакомая история перед праздниками. Министр торговли и интеграции Казахстана Арман Шаккалиев 23 декабря 2026 года рассказал, что в стране готовят закон, который разрешит обменивать такие сертификаты на деньги.",
+              "en": "Someone hands you a store gift certificate, and nothing on the shelves is worth taking home — a familiar holiday problem. On 23 December 2026, Kazakhstan’s Minister of Trade and Integration Arman Shakkaliyev said a new bill would let holders exchange such certificates for cash."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Сейчас оборот подарочных сертификатов в законах прописан не полностью, поэтому магазины часто диктуют свои условия. По словам Шаккалиева, новый законопроект в Курултае впервые закрепит понятие подарочного сертификата и привяжет его к точной сумме — номиналу.",
+              "en": "Right now, Kazakhstani law does not fully regulate gift certificates, leaving stores free to set their own terms. According to Shakkaliyev, the bill in the Kurultai defines a gift certificate in law for the first time and ties it directly to its face value."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Если сертификат купили на 50 тысяч тенге, ты получишь право на эту сумму — товаром или деньгами, когда ничего подходящего не нашлось. При этом права переходят к получателю подарка: обращаться в магазин и требовать возврат сможет именно он.",
+              "en": "If someone bought a 50,000-tenge certificate, you have a right to that exact amount — in goods or in cash if nothing suits you. Those rights pass to the person who received the gift, so you can deal with the store and ask for a refund yourself."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Бумажный чек для возврата больше не понадобится, пообещал министр. В споре с продавцом или в суде подойдут онлайн-оплата, скриншот, переписка и сам сертификат с номиналом, ведь он уже подтверждает покупку.",
+              "en": "You will not need a paper receipt to get your money back, the minister said. In a dispute with a store or in court, an online payment record, a screenshot, messages or the certificate showing its face value will count as proof of purchase."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Однако бессрочными сертификаты делать не собираются. Шаккалиев объяснил, что покупка годового сертификата означает согласие с этим сроком, и после его окончания право на использование сгорает. Зато гарантия качества на купленный товар продолжает действовать.",
+              "en": "Certificates will not last forever, though. Shakkaliyev explained that buying a one-year certificate means agreeing to that deadline, so once it expires the right to use it ends. Still, quality warranties continue to apply to anything you bought with it."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "На вопрос журналистов о сдаче — например, если при номинале в 50 тысяч тенге ты берёшь товар на 45 тысяч — министр посоветовал докупить на оставшиеся 5 тысяч флешку. Похоже, дома у всех всё ещё не хватает ровно одной флешки.",
+              "en": "When journalists asked about leftover change — say, spending 45,000 tenge on a 50,000-tenge certificate — the minister suggested buying a USB flash drive with the remaining 5,000. Apparently nobody’s drawer at home has quite enough spare flash drives yet."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Журналисты также спросили, можно ли ко второму чтению ввести единый трёхлетний срок действия для всех сертификатов, как у исковой давности. Прямого обещания менять этот пункт министр не дал.",
+              "en": "Journalists also asked whether lawmakers could add a single three-year validity period before the bill’s second reading, matching the statute of limitations. The minister did not commit to changing that rule."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Если закон примут, ненужный подарочный сертификат можно будет превратить в деньги, пока не вышел его срок. Правда, Tengrinews и Zakon.kz не уточняют, когда правила заработают и какой штраф грозит магазину за отказ вернуть сумму.",
+              "en": "If the bill passes, an unwanted gift certificate can be turned back into cash as long as it has not expired. Still, Tengrinews and Zakon.kz do not say when the rules would take effect or what fine a store would face for refusing a refund."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "ru": "номиналу",
+              "en": "face value"
+            },
+            "means": {
+              "ru": "Сумма, напечатанная на подарочном сертификате, за которую его купили.",
+              "en": "The fixed amount printed on a gift certificate when it was bought."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/podarochnyie-sertifikatyi-razreshat-obmenivat-dengi-615856/"
+          },
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/obshestvo/6543063-shakkaliev-obyasnil-pochemu-podarochnyy-sertifikat-nelzya-ispolzovat-bessrochno.html"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "tech",
+      "title": {
+        "ru": "В Казахстане предупредили о рисках для ЭЦП и QR-оплаты",
+        "en": "Kazakhstan warned of quantum risks to digital IDs and QR"
+      },
+      "art": "lock",
+      "line": {
+        "ru": "Депутат Курултая предложил защитить электронную подпись от квантовых угроз и подготовить запасной режим оплаты без интернета.",
+        "en": "A lawmaker urged stronger post-quantum protection for digital signatures and offline payment backups in case networks fail."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/osobenno-uyazvima-etsp-kazahstane-predupredili-buduschih-615860/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Ты подносишь телефон к терминалу в автобусе или аптеке, а QR-код не грузится, и наличных нет. Депутат Курултая Асхат Аймагамбетов 23 декабря 2026 года направил запрос премьер-министру с призывом защитить ЭЦП от квантовых технологий и подготовить запасной план на случай сбоев.",
+              "en": "You hold your phone up to a bus or pharmacy terminal, the QR code refuses to load, and you have no cash. On 23 December 2026, Kurultai lawmaker Askhat Aimagambetov asked the prime minister to shield digital signatures from quantum computing and prepare backup modes for digital outages."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "ЭЦП — это электронная цифровая подпись, через которую в Казахстане проходят почти все госуслуги и сделки. По словам Аймагамбетова, именно она особенно уязвима перед будущими квантовыми компьютерами, поэтому он предложил проверить криптозащиту и утвердить план перехода на постквантовые алгоритмы.",
+              "en": "Kazakhstan’s EDS — the electronic digital signature used for nearly all state services and legal transactions — is especially exposed to future quantum computers, Aimagambetov warned. He proposed auditing current encryption tools and setting a roadmap with firm deadlines to adopt post-quantum standards."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Зависимость от сети уже огромна: депутат сослался на статистику Национального банка, по которой казахстанцы ежедневно проводят больше тридцати девяти миллионов безналичных операций. При этом девяносто процентов этого объёма идёт через онлайн-сервисы и QR-коды.",
+              "en": "Daily reliance on networks is already massive: citing National Bank figures, the lawmaker noted that Kazakhstan processes over thirty-nine million cashless transactions every day. Fully ninety percent of that volume runs through online services and QR codes."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "По словам Аймагамбетова, за этот год специалисты отбили свыше 118 миллионов кибератак на государственные и ключевые системы. Он добавил, что искусственный интеллект помогает защите, но одновременно делает атаки сложнее.",
+              "en": "According to Aimagambetov, specialists have fended off more than 118 million cyberattacks on state and critical systems this year. He added that artificial intelligence helps defenders, but also makes attacks more sophisticated."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "К тому же сервисы падают не только из-за хакеров: хватает неудачного обновления, технической ошибки или отключения света. Выходит, к квантовым компьютерам будущего готовиться надо, но пока тебя способна остановить обычная розетка без тока.",
+              "en": "Services do not fail only because of hackers: a bad software update, a technical glitch or a power cut is enough. Preparing for quantum computers of the future makes sense, though for now a dead wall socket can still stop checkout."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Депутат предложил устраивать общие киберучения для энергетиков, операторов связи, госорганов и банков, моделируя сбои длительностью от суток. Вместе с Нацбанком он советует закрепить сроки восстановления платежей, сохранить доступность наличных и продвигать оплату без сети через цифровой тенге, который уже прошёл такие испытания.",
+              "en": "Aimagambetov proposed cross-sector drills for banks, telecoms, power grids and agencies to test outages lasting a day or more. Alongside the National Bank, he wants strict recovery deadlines, continued cash access and offline payments built on the digital tenge, which has already been tested without internet."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Он также попросил проверить резервные дата-центры, автономное питание в регионах и порядок работы больниц с аптеками без сети. Запрос вышел после указа президента Касым-Жомарта Токаева от 19 декабря о пятилетней программе кибербезопасности, платформе с ИИ и поправках в законы до первого июля 2027 года.",
+              "en": "He also asked officials to audit backup data centers, independent power in the regions and offline procedures for clinics and pharmacies. The request follows President Kassym-Jomart Tokayev’s 19 December decree ordering a five-year cybersecurity program, an AI monitoring platform and legislative amendments by July 2027."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Пока это только предложения депутата, а не готовые правила для банков и магазинов. Tengrinews и Informburo.kz не уточняют, когда правительство ответит на запрос и во сколько обойдётся запуск резервной инфраструктуры.",
+              "en": "For now, these are a lawmaker’s proposals rather than binding rules for banks and stores. Tengrinews and Informburo.kz do not say when the government will respond or how much building backup infrastructure would cost."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "ru": "ЭЦП",
+              "en": "EDS"
+            },
+            "means": {
+              "ru": "Электронная цифровая подпись — цифровой ключ, которым в Казахстане подписывают документы и получают госуслуги онлайн.",
+              "en": "Electronic digital signature — the digital key used in Kazakhstan to sign documents and access government services online."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/osobenno-uyazvima-etsp-kazahstane-predupredili-buduschih-615860/"
+          },
+          {
+            "by": "Informburo.kz",
+            "url": "https://informburo.kz/novosti/dlia-bankov-aptek-i-gosuslug-predlozili-predusmotret-rezervnyi-variant-raboty-pri-sboiax-v-kazaxstane"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "law",
+      "title": {
+        "ru": "На Бали задержали подозреваемого в афере на 362 млн тенге",
+        "en": "Kazakhstani suspect in 362M-tenge fraud detained on Bali"
+      },
+      "art": "cuffs",
+      "line": {
+        "ru": "44-летнего гражданина Казахстана, которого искали через Интерпол с мая 2026 года, взяли под стражу в Индонезии.",
+        "en": "A 44-year-old Kazakhstani citizen wanted through Interpol since May 2026 has been taken into custody in Indonesia."
+      },
+      "by": "Informburo.kz",
+      "url": "https://informburo.kz/novosti/na-bali-zaderzali-kazaxstanca-razyskivaemogo-za-mosennicestvo-na-362-mln-tenge",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "На индонезийском острове Бали задержали 44-летнего гражданина Казахстана, которого подозревают в мошенничестве в особо крупном размере на сумму свыше 362 миллионов тенге. О задержании 23 декабря 2026 года сообщило Министерство внутренних дел Казахстана.",
+              "en": "A 44-year-old Kazakhstani citizen suspected of large-scale fraud exceeding 362 million tenge has been detained on the Indonesian island of Bali. Kazakhstan’s Interior Ministry reported the detention on 23 December 2026."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "По информации МВД, операцию казахстанские полицейские провели вместе с коллегами из Индонезии. В международный розыск мужчину объявили в мае 2026 года по каналам Интерпола — международной организации уголовной полиции.",
+              "en": "According to the Interior Ministry, Kazakhstani police carried out the operation together with Indonesian counterparts. The man had been placed on an international wanted list in May 2026 through Interpol, the international criminal police organization."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Сейчас подозреваемого держат под стражей, а власти обеих стран обсуждают его отправку в Казахстан. Вину задержанного может установить только суд.",
+              "en": "The suspect remains in custody while authorities from both countries arrange his deportation to Kazakhstan. Only a court can determine guilt."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "По данным следствия, предполагаемая схема действовала с 2012 по 2025 год. Следователи считают, что мужчина обманом получал деньги и имущество граждан под предлогом выдачи займов, инвестиций и рефинансирования долгов.",
+              "en": "According to investigators, the alleged scheme ran from 2012 to 2025. Police say the man obtained money and property from citizens under the pretext of issuing loans, arranging investments and refinancing debts."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "В деле фигурируют восемь потерпевших, а общий ущерб следствие оценивает более чем в 362 миллиона тенге. Таким образом, речь идёт о крупном деле, которое охватывает многолетний период.",
+              "en": "Investigators list eight victims and put total alleged losses at more than 362 million tenge. The case spans more than a decade of alleged financial dealings."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Это уже не первое подобное задержание на Бали в декабре. По данным Tengrinews, 14 декабря 2026 года на этом же острове задержали гражданку Казахстана, которая также находилась в международном розыске по другому уголовному делу.",
+              "en": "This is not the first such detention on Bali this month. According to Tengrinews, on 14 December 2026 authorities on the same island detained a Kazakhstani woman who was also on an international wanted list in a separate criminal case."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Сейчас процедура передачи подозреваемого казахстанской стороне ещё не завершена. Informburo.kz и Tengrinews не приводят позицию самого задержанного или его защиты, а также не уточняют, в каком городе Казахстана расследуют дело и в какие сроки может пройти депортация.",
+              "en": "The handover to Kazakhstani authorities has not yet been completed. Informburo.kz and Tengrinews do not include a response from the suspect or his lawyers, nor do they say which Kazakhstani city is handling the investigation or when deportation might occur."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "ru": "Интерпола",
+              "en": "Interpol"
+            },
+            "means": {
+              "ru": "Международная организация уголовной полиции, через которую страны ищут подозреваемых за рубежом.",
+              "en": "The International Criminal Police Organization, through which countries coordinate searches for suspects abroad."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Informburo.kz",
+            "url": "https://informburo.kz/novosti/na-bali-zaderzali-kazaxstanca-razyskivaemogo-za-mosennicestvo-na-362-mln-tenge"
+          },
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/kazahstantsa-podozrevaemogo-moshennichestve-krupnuyu-summu-615836/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "money",
+      "title": {
         "en": "You can now send two million by phone number",
         "ru": "Теперь по номеру телефона можно отправить два миллиона"
       },
