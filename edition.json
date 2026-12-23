@@ -1543,6 +1543,24 @@
             }
           },
           {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Посадка на видео",
+              "en": "The landing on video"
+            },
+            "url": "https://x.com/SpaceX/status/2135491927021932996",
+            "who": "SpaceX",
+            "what": {
+              "ru": "Два коротких видео. На одном часть ракеты опускается к стартовой башне.",
+              "en": "Two short videos. In one, part of the rocket comes down to the launch tower."
+            },
+            "src": {
+              "ru": "Пост SpaceX в X, 23 декабря по времени Казахстана.",
+              "en": "X post by SpaceX, 23 December Kazakhstan time."
+            }
+          },
+          {
             "k": "steps",
             "d": 0,
             "title": {
@@ -1888,6 +1906,24 @@
             }
           },
           {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Как посыпали улицы",
+              "en": "How the streets were treated"
+            },
+            "url": "https://www.instagram.com/reel/DhN7MBtIM3T/",
+            "who": "almatykominfra",
+            "what": {
+              "ru": "Коммунальная машина едет по заснеженной улице и рассыпает смесь. Самих белых разводов в этом кадре нет.",
+              "en": "A municipal truck drives along a snowy street and scatters the blend. This shot does not show the white crust itself."
+            },
+            "src": {
+              "ru": "Видео коммунальных служб Алматы в Instagram. Его показал Tengrinews.",
+              "en": "Instagram video by Almaty’s municipal services, shown by Tengrinews."
+            }
+          },
+          {
             "k": "p",
             "d": 1,
             "text": {
@@ -1917,6 +1953,42 @@
             "text": {
               "ru": "Для сравнения: в феврале 2026 года Kazinform приводил норматив для дорог. На квадратный метр по нему расходуют от 30 до 200 граммов смеси, где 70–85% — отсев, а 15–30% — техническая соль.",
               "en": "For comparison, in February 2026 Kazinform cited a road standard. By it, each square metre gets between 30 and 200 grams of a blend that is 70–85% screenings and 15–30% technical salt."
+            }
+          },
+          {
+            "k": "levels",
+            "d": 2,
+            "title": {
+              "ru": "Что в смеси по нормативу",
+              "en": "What the standard blend holds"
+            },
+            "items": [
+              {
+                "name": {
+                  "ru": "Отсев, мелкая щебёнка",
+                  "en": "Screenings, crushed stone"
+                },
+                "fig": {
+                  "ru": "70–85%",
+                  "en": "70–85%"
+                },
+                "v": 77.5
+              },
+              {
+                "name": {
+                  "ru": "Техническая соль",
+                  "en": "Technical salt"
+                },
+                "fig": {
+                  "ru": "15–30%",
+                  "en": "15–30%"
+                },
+                "v": 22.5
+              }
+            ],
+            "src": {
+              "ru": "Норматив для дорог, Kazinform, февраль 2026. Состав нынешней смеси не назван.",
+              "en": "Road standard, Kazinform, February 2026. The make-up of the current blend has not been given."
             }
           },
           {
@@ -3451,6 +3523,24 @@
             }
           },
           {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Сам трейлер",
+              "en": "The trailer itself"
+            },
+            "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+            "who": "Nintendo of America",
+            "what": {
+              "ru": "Официальный трейлер фильма The Legend of Zelda на английском.",
+              "en": "The official trailer for The Legend of Zelda film, in English."
+            },
+            "src": {
+              "ru": "Канал Nintendo of America на YouTube.",
+              "en": "Nintendo of America on YouTube."
+            }
+          },
+          {
             "k": "p",
             "d": 1,
             "text": {
@@ -4866,6 +4956,24 @@
             "text": {
               "en": "That is the level of a vacuum cleaner a few steps away, or a packed pub in the evening. The difference is that pubs close. Guinness World Records has listed Donut as the loudest domestic cat.",
               "ru": "Это уровень пылесоса в паре шагов от тебя или переполненного паба вечером. Только паб закрывается, а кот нет. Книга рекордов Гиннесса внесла Доната в список как самого громкого домашнего кота."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Послушать Доната",
+              "en": "Hear Donut"
+            },
+            "url": "https://www.youtube.com/watch?v=kQeF8LnZTZ0",
+            "who": "Guinness World Records",
+            "what": {
+              "ru": "Видео о Донате и его рекордном «мяу». Звук лучше сначала убавить.",
+              "en": "A video about Donut and his record meow. Turn the sound down first."
+            },
+            "src": {
+              "ru": "Канал Книги рекордов Гиннесса на YouTube.",
+              "en": "Guinness World Records on YouTube."
             }
           },
           {
@@ -6576,6 +6684,24 @@
             "text": {
               "en": "Pandas do not wear their patches for looks. White hides them in snow, black in the shade. Without that, a cub is easy prey. But this one made it: new pictures show an adult male. The study appeared in the journal Ecology and Evolution.",
               "ru": "Пятна пандам нужны не для красоты. Белое прячет их в снегу, чёрное — в тени. Без этого малыша легко заметит хищник. Но он вырос: новые снимки показывают взрослого самца. Исследование вышло в журнале Ecology and Evolution."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Белая панда на видео",
+              "en": "The white panda on video"
+            },
+            "url": "https://x.com/NewsfromScience/status/2133510053411909814",
+            "who": "News from Science",
+            "what": {
+              "ru": "Лесная камера сняла, как почти белая панда идёт по опавшим листьям.",
+              "en": "A forest camera catches a nearly white panda walking over fallen leaves."
+            },
+            "src": {
+              "ru": "Пост новостной редакции журнала Science в X, 17 декабря.",
+              "en": "X post by the news team of the journal Science, 17 December."
             }
           },
           {
@@ -12654,6 +12780,24 @@
             }
           },
           {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Как её разбирали",
+              "en": "How it came down"
+            },
+            "url": "https://www.threads.com/@inlovewithlondonuk/post/DhRtbAqjp8-",
+            "who": "@inlovewithlondonuk",
+            "what": {
+              "ru": "Кран стоит у арок «Атакента» и снимает скульптуру. Видны закрученные потоки и яблоко.",
+              "en": "A crane by the arches of Atakent takes the sculpture down. You can see the twisted streams and the apple."
+            },
+            "src": {
+              "ru": "Пост в Threads, 22 декабря. Его показал «Курсив».",
+              "en": "Threads post, 22 December, shown by Kursiv."
+            }
+          },
+          {
             "k": "p",
             "d": 1,
             "text": {
@@ -13502,6 +13646,25 @@
             "text": {
               "en": "For days people in Atyrau have argued about an animal in a night-time photo: a real wolf or a picture made by AI. While social media works that out, the region is preparing to pay hunters for wolves and jackals again.",
               "ru": "В Атырау уже который день спорят, что за зверь на ночном снимке: настоящий волк или картинка от нейросети. Пока соцсети выясняют, область готовится снова платить охотникам за волков и шакалов."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Один из снимков",
+              "en": "One of the pictures"
+            },
+            "url": "https://www.threads.com/@salta._9009/post/DhOGGPOpNTk",
+            "who": "@salta._9009",
+            "what": {
+              "ru": "Ночная заснеженная улица. Вдалеке, под фонарями, стоит зверь, похожий на волка.",
+              "en": "A snowy street at night. Far off, under the street lamps, stands an animal that looks like a wolf."
+            },
+            "doubt": "unsure",
+            "src": {
+              "ru": "Пост в Threads, 21 декабря. Его показал «Курсив».",
+              "en": "Threads post, 21 December, shown by Kursiv."
             }
           },
           {
