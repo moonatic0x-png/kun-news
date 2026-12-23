@@ -1417,7 +1417,7 @@
     {
       "id": "drones",
       "topic": "tech",
-      "art": "robot",
+      "art": "drone",
       "title": {
         "en": "A drone brings groceries for 15,000. They promise 500",
         "ru": "Дрон несёт продукты за 15 тысяч. Обещают за 500 тенге"
@@ -2017,6 +2017,521 @@
     }
   ],
   "more": [
+    {
+      "topic": "ai",
+      "title": {
+        "en": "An AI put shredded papers back together",
+        "ru": "Нейросеть собрала бумаги после шредера"
+      },
+      "art": "fake",
+      "line": {
+        "en": "A developer showed it a photo of the scraps. Twenty minutes later he had his bill, his tax form and a portrait of a dog.",
+        "ru": "Разработчик показал ей фото обрывков. Через 20 минут у него снова были счёт, налоговая форма и портрет собаки."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The shredder always felt like a safe ending for any piece of paper. One developer decided to test that. They put four documents through an ordinary office machine, photographed the heap and showed the picture to OpenAI’s new model, GPT-6.3 Astra.",
+              "ru": "Шредер всегда казался надёжным концом для любой бумаги. Один разработчик решил проверить, так ли это: пропустил через офисную машинку четыре документа, сфотографировал кучу обрывков и показал снимок новой модели OpenAI, GPT-6.3 Astra."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The model was not told what the papers were or how many. About 20 minutes later it had rebuilt a bill, a tax form, a social security card and a photo of a dog. The dog, at least, is good news.",
+              "ru": "Что это были за бумаги и сколько их, модель не знала. Примерно через 20 минут она сложила из полосок счёт, налоговую форму, карту соцстрахования и фотографию собаки. За собаку, пожалуй, можно только порадоваться."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Then the internet got carried away. People claimed that Astra reads lips in silent video and guesses PIN codes. Journalists and specialists checked, and neither claim held up.",
+              "ru": "Дальше интернет понесло. Стали писать, что Astra читает по губам в немом видео и угадывает пин-коды. Журналисты и специалисты всё это перепроверили, и ни то ни другое не подтвердилось."
+            }
+          },
+          {
+            "k": "note",
+            "d": 1,
+            "title": {
+              "en": "What held up and what did not",
+              "ru": "Что подтвердилось, а что нет"
+            },
+            "items": [
+              {
+                "en": "Rebuilding shredded papers: a developer showed it working.",
+                "ru": "Собрать документы из обрывков: разработчик показал, что получается."
+              },
+              {
+                "en": "Reading a short phrase from a moving pen: sometimes it can.",
+                "ru": "Понять короткую фразу по движению ручки: иногда может."
+              },
+              {
+                "en": "Reading lips and guessing PINs: failed the checks.",
+                "ru": "Читать по губам и угадывать пин-коды: проверку не прошло."
+              }
+            ],
+            "src": {
+              "en": "Checks by journalists and experts, via NUR.KZ.",
+              "ru": "Проверки журналистов и экспертов, по NUR.KZ."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Something else did hold up. The model really can sometimes work out a short phrase from the movement of a pen alone, with the page out of shot.",
+              "ru": "Зато подтвердилось другое: короткую фразу модель действительно иногда угадывает по одному движению ручки, даже если листа в кадре нет."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "So the point security people make is less about panic and more about a new habit of mind: hidden from a person no longer means hidden. The shredder could clearly use a partner.",
+              "ru": "Поэтому специалисты по безопасности советуют не паниковать, а привыкать к новой мысли: если что-то не видно человеку, это ещё не значит, что оно спрятано. А шредеру теперь явно нужен напарник."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/internet/2469719-novaya-model-openai-gpt-6-3-astra-vosstanavlivaet-dokumenty-iz-shredera-za-20-minut/"
+          }
+        ]
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/internet/2469719-novaya-model-openai-gpt-6-3-astra-vosstanavlivaet-dokumenty-iz-shredera-za-20-minut/",
+      "lang": "ru",
+      "day": "2026-12-18"
+    },
+    {
+      "topic": "ai",
+      "title": {
+        "en": "OpenAI’s strongest AI is not for you",
+        "ru": "Самую сильную нейросеть OpenAI тебе не покажут"
+      },
+      "art": "crown",
+      "line": {
+        "en": "The new GPT-Ada is open only to members of a closed programme. Some contracts reportedly run to hundreds of millions of dollars.",
+        "ru": "Новая GPT-Ada доступна только по закрытой программе. Некоторые контракты, пишут журналисты, стоят сотни миллионов долларов."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Until now AI worked simply: a new version came out and anyone could try it, even if it cost money. OpenAI has chosen another way. It has opened a programme called Voyager for large companies and researchers, and ordinary users will not get its first model, GPT-Ada.",
+              "ru": "До сих пор с нейросетями было просто: вышла новая версия, и её могли попробовать все, пусть и за деньги. OpenAI решила сделать иначе. Она открыла программу Voyager для крупных компаний и учёных, и первую модель из неё, GPT-Ada, обычные пользователи не получат."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Its makers say GPT-Ada helps design chips, builds games and animation, and teaches robots to cope with tasks they have never met. That is hard to check from outside, because few people have seen it.",
+              "ru": "По словам разработчиков, GPT-Ada помогает проектировать чипы, делает игры и анимацию и учит роботов справляться с незнакомыми задачами. Проверить это со стороны пока трудно: модель видели немногие."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why shut the door? The company talks about hard scientific problems. Observers see something simpler: OpenAI is heading for the stock market and needs large revenue. Journalists report that clients are given a hint: if you do not buy, your rivals will.",
+              "ru": "Зачем закрывать дверь? В компании говорят о сложных научных задачах. Наблюдатели видят причину попроще: OpenAI готовится выйти на биржу, и ей нужны большие доходы. Журналисты пишут, что клиентам намекают: не купите вы, купят конкуренты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There really is not much to earn from ordinary people. According to Harvard, only 2.9% of Americans pay for AI. Companies, meanwhile, raised their spending fivefold in a year, to $177 billion.",
+              "ru": "С обычных людей и правда много не заработаешь. По данным Гарварда, за нейросети платят всего 2,9% американцев. А вот компании за год увеличили такие расходы в пять раз, до 177 миллиардов долларов."
+            }
+          },
+          {
+            "k": "share",
+            "d": 1,
+            "title": {
+              "en": "How many Americans pay for AI",
+              "ru": "Сколько американцев платят за ИИ"
+            },
+            "fig": {
+              "en": "2.9%",
+              "ru": "2,9%"
+            },
+            "n": 2.9,
+            "line": {
+              "en": "The share of Americans with a paid AI subscription. The rest make do with what is free.",
+              "ru": "Столько американцев оформили платную подписку на нейросети. Остальным хватает бесплатного."
+            },
+            "src": {
+              "en": "Harvard data, via NUR.KZ.",
+              "ru": "Данные Гарварда, по NUR.KZ."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Not everyone is pleased. Clément Delangue, who runs Hugging Face, argues that such power in the hands of a few corporations makes the world less safe and research harder for scientists without big budgets. OpenAI promises to open some of the features to everyone later, without saying when.",
+              "ru": "Понравилось это не всем. Глава Hugging Face Клеман Деланг считает, что, когда такая сила собрана у нескольких корпораций, мир становится опаснее, а учёным без больших денег труднее работать. OpenAI обещает со временем открыть часть возможностей для всех, но когда, не говорит."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/internet/2470821-openai-otkryla-dostup-k-samym-moshchnym-modelyam-gpt-tolko-dlya-izbrannyh/"
+          }
+        ]
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/internet/2470821-openai-otkryla-dostup-k-samym-moshchnym-modelyam-gpt-tolko-dlya-izbrannyh/",
+      "lang": "ru",
+      "day": "2026-12-22"
+    },
+    {
+      "topic": "tech",
+      "title": {
+        "en": "A battery you eat. It looks like a noodle",
+        "ru": "Батарейка, которую едят. На вид — лапша"
+      },
+      "art": "plate",
+      "line": {
+        "en": "Chinese scientists have found a way to power an implant without surgery: the patient just swallows a thin thread.",
+        "ru": "Китайские учёные придумали, как подзарядить имплант без операции: пациент просто глотает тонкую нить."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Medical implants have an awkward habit: their batteries run out, and changing one usually means surgery. Researchers at Fudan University in Shanghai have a tastier idea: swallow a new one.",
+              "ru": "У медицинских имплантов есть неприятная особенность: в них садится батарейка. А чтобы её заменить, обычно нужна операция. В Фуданьском университете в Шанхае предложили вариант повкуснее: проглотить новую."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It is called B-noodle and looks like a bit of spaghetti: five centimetres long and a millimetre thick. Tiny magnets at the ends let it latch on to an implant in the stomach by itself. In a laboratory model that worked 96% of the time.",
+              "ru": "Называется она B-noodle и похожа на кусочек спагетти: пять сантиметров в длину, миллиметр в толщину. На концах спрятаны крошечные магниты, которыми нить сама цепляется к импланту в желудке. В лабораторной модели это получалось в 96% случаев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There is zinc and gold inside and gelatine outside, and the fluids already in the stomach make the current flow. The thread works for about a day, then falls apart and leaves on its own. The shape, incidentally, was borrowed from tapeworms. Best not to think of that over lunch.",
+              "ru": "Внутри цинк и золото, снаружи желатин. Ток появляется благодаря жидкостям, которые и так есть в желудке. Нить работает около суток, а потом распадается и выходит сама. Форму учёные, кстати, подсмотрели у ленточных червей. Об этом за обедом лучше не вспоминать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There is power to spare: in a day the thread gives 18 times what a pacemaker needs. The authors reckon it would cost about 1.5 US cents.",
+              "ru": "Энергии хватает с запасом: за день нить даёт в 18 раз больше, чем нужно кардиостимулятору. А стоить она, по оценке авторов, будет около полутора центов."
+            }
+          },
+          {
+            "k": "levels",
+            "d": 1,
+            "title": {
+              "en": "The thread gives 18 times what is needed",
+              "ru": "Нить даёт в 18 раз больше, чем нужно"
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "what a pacemaker needs a day",
+                  "ru": "нужно кардиостимулятору на день"
+                },
+                "fig": {
+                  "en": "1",
+                  "ru": "1"
+                },
+                "v": 1
+              },
+              {
+                "name": {
+                  "en": "what one thread gives",
+                  "ru": "даёт одна нить"
+                },
+                "fig": {
+                  "en": "18",
+                  "ru": "18"
+                },
+                "v": 18
+              }
+            ],
+            "src": {
+              "en": "The journal Science, via NUR.KZ.",
+              "ru": "Журнал Science, по NUR.KZ."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "So far only rats, mice and pigs have tried the noodle. People are a long way off: scientists must first find out whether zinc builds up in the body, and run long trials.",
+              "ru": "Пока лапшу пробовали только крысы, мыши и свиньи. До людей ещё далеко: сначала нужно выяснить, не накапливается ли в организме цинк, и провести долгие испытания."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/devices/2470753-kitayskie-uchenye-sozdali-sedobnuyu-batareyku-lapshu-dlya-pitaniya-kardiostimulyatorov-i-implantov/"
+          }
+        ]
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/devices/2470753-kitayskie-uchenye-sozdali-sedobnuyu-batareyku-lapshu-dlya-pitaniya-kardiostimulyatorov-i-implantov/",
+      "lang": "ru",
+      "day": "2026-12-22"
+    },
+    {
+      "topic": "tech",
+      "title": {
+        "en": "Gaming laptops are slimming down, maybe losing a graphics card",
+        "ru": "Игровые ноутбуки похудеют. Возможно, вместе с видеокартой"
+      },
+      "art": "laptop",
+      "line": {
+        "en": "The 2027 models arrive in Las Vegas in January. They are thinner and last longer unplugged, but some muscle has to go.",
+        "ru": "В январе в Лас-Вегасе покажут новинки 2027 года. Они тоньше и дольше живут без розетки, но мощью придётся поделиться."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You can always spot a gaming laptop: thick, heavy and loud as a hairdryer. The breed seems to be changing. Slim models are expected at the CES 2027 show, and some may do without a separate graphics card.",
+              "ru": "Игровой ноутбук легко узнать: толстый, тяжёлый и гудит, как фен. Похоже, эта порода меняется. На выставке CES 2027 ждут тонкие модели, и часть из них может обойтись без отдельной видеокарты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Asus has already teased its light Zephyrus G14 and G16. Gigabyte has shown the Aorus Master 18: a huge 18-inch screen in a body about half as thick as before.",
+              "ru": "Asus уже подразнила публику лёгкими Zephyrus G14 и G16. Gigabyte показала Aorus Master 18: экран огромный, 18 дюймов, а корпус примерно вдвое тоньше, чем у прежних моделей."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It is not only about looks. Memory has become expensive and makers need to save. So there will be fewer new models, and the main processor will more often handle the graphics itself.",
+              "ru": "Дело не только в красоте. Память подорожала, и производителям приходится экономить. Поэтому новинок будет меньше, а графику всё чаще поручат самому процессору."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "If the leaks are right, for example, Lenovo’s Legion 7i will swap its RTX 5070 graphics card for a combined Nvidia chip, the N1X. The upside is long battery life. The downside is just as clear: such a chip falls short of a real graphics card.",
+              "ru": "Например, если верить утечкам, в Lenovo Legion 7i вместо видеокарты RTX 5070 поставят комбинированный чип Nvidia N1X. Плюс в том, что батареи хватит надолго. Минус тоже понятен: до настоящей видеокарты такой чип не дотягивает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Sadly, none of this means cheaper. Truly powerful models will still cost a great deal in 2027. If your old laptop roars but copes, be nice to it.",
+              "ru": "Дешевле, к сожалению, не станет. По-настоящему мощные модели и в 2027 году будут стоить очень дорого. Так что, если твой старый ноутбук гудит, но тянет, не спеши его обижать."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/devices/2470839-igrovye-noutbuki-2027-goda-stanut-tonshe-i-bolshe-no-mogut-ostatsya-bez-videokart/"
+          }
+        ]
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/devices/2470839-igrovye-noutbuki-2027-goda-stanut-tonshe-i-bolshe-no-mogut-ostatsya-bez-videokart/",
+      "lang": "ru",
+      "day": "2026-12-22"
+    },
+    {
+      "topic": "tech",
+      "title": {
+        "en": "A video call where the other person has depth",
+        "ru": "Видеозвонок, в котором собеседник объёмный"
+      },
+      "art": "goggles",
+      "line": {
+        "en": "South Korean researchers can now send a live hologram. It is only green for now, but there is hardly any delay.",
+        "ru": "В Южной Корее научились передавать живую голограмму. Пока она только зелёная, зато почти без задержки."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Science fiction has been promising us a hologram you can talk to for half a century. At KAIST in South Korea they have taken a real step towards it: the system films an object and at once shows it elsewhere in three dimensions.",
+              "ru": "Голограммой, с которой можно поговорить, фантасты кормят нас уже полвека. В корейском институте KAIST сделали к ней настоящий шаг: система снимает предмет и тут же показывает его объёмным в другом месте."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Ordinary “3D” is a trick: a computer guesses the shape of a thing and draws it. This is different. The device catches the light coming off the object and then recreates it. So you can look at what is near, then at what is far, and your eye refocuses as it does in life.",
+              "ru": "Обычное «3D» — это обман зрения: компьютер прикидывает форму предмета и рисует её. Здесь иначе. Прибор ловит сам свет, отражённый от предмета, и потом воссоздаёт его таким же. Поэтому можно посмотреть сначала на то, что ближе, потом на то, что дальше, и глаз сфокусируется сам, как в жизни."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It runs almost like normal video: about 28 frames a second, with a delay of roughly 50 milliseconds. Earlier rigs were upset by the slightest vibration, and the Korean team has managed without the fussiest part.",
+              "ru": "Работает это почти как обычное видео: около 28 кадров в секунду, а задержка — примерно 50 миллисекунд. Раньше таким установкам мешала любая вибрация, но корейцы обошлись без самой капризной части."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "It is too early to ring your grandmother this way. The prototype knows one colour, green, and its picture is noisy. The authors blame the equipment, not the idea, and plan to make it compact and full-colour.",
+              "ru": "Звонить так бабушке пока рано. Прототип знает один цвет, зелёный, и картинка у него шумит. Авторы уверяют, что виновато оборудование, а не сама идея, и обещают сделать систему цветной и компактной."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Doctors, teachers and anyone who works remotely could find a use for it. The catch is that a shirt alone will no longer do for a work call.",
+              "ru": "Пригодиться такая связь может врачам, учителям и всем, кто работает на расстоянии. Правда, тогда на созвон придётся надевать не только рубашку."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/internet/2470307-uchenye-sozdali-sistemu-golograficheskoy-svyazi-sposobnuyu-prevratit-videozvonki-v-realistichnye-3d-gologrammy/"
+          }
+        ]
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/internet/2470307-uchenye-sozdali-sistemu-golograficheskoy-svyazi-sposobnuyu-prevratit-videozvonki-v-realistichnye-3d-gologrammy/",
+      "lang": "ru",
+      "day": "2026-12-21"
+    },
+    {
+      "topic": "tech",
+      "title": {
+        "en": "A Pavlodar schoolboy built smart glasses for blind people",
+        "ru": "Школьник из Павлодара собрал умные очки для незрячих"
+      },
+      "art": "eye",
+      "line": {
+        "en": "Zhankeldy Darmenov started from nothing and spent three months learning. Now his glasses warn of obstacles and guide you through the city by voice.",
+        "ru": "Жанкельды Дарменов начал с нуля и потратил три месяца на учёбу. Теперь его очки предупреждают о препятствиях и ведут по городу голосом."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "In December 2024 Zhankeldy Darmenov read a news story: in the Almaty metro a blind young man had not sensed the edge of the platform and fell under a train. The Pavlodar schoolboy decided to invent something that would help people like him get around on their own.",
+              "ru": "В декабре 2024 года Жанкельды Дарменов прочитал новость: в алматинском метро под поезд попал незрячий парень: он не заметил, где кончается платформа. Школьник из Павлодара решил придумать то, что поможет таким людям ходить по городу самим."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "He talked to blind people and learned what was missing. A cane finds only what is at your feet. A guide dog is expensive to train and keep. And the big companies’ glasses often speak neither Russian nor Kazakh.",
+              "ru": "Он поговорил с незрячими и понял, чего им не хватает. Трость находит только то, что под ногами. Собаку-поводыря дорого обучать и содержать. А очки больших компаний часто не знают ни русского, ни казахского."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Zhankeldy could neither code nor build robots. He studied for three months, sensors burned out and the circuit had to be started again. Now the glasses sound a warning when something is ahead, and a camera with AI takes two or three seconds to suggest where to go. An app plans the route and reads signs aloud.",
+              "ru": "Ни программировать, ни собирать роботов Жанкельды не умел. Три месяца он учился, датчики горели, схему приходилось начинать заново. Сейчас очки подают сигнал, если впереди препятствие, а камера с ИИ за две-три секунды подсказывает, куда идти. Приложение прокладывает маршрут и читает вывески."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Gulnara Adamzhanova from Pavlodar, who has no sight at all, helped to test them. She had time to avoid the obstacles. Open pits are still not detected reliably, and the inventor says so plainly.",
+              "ru": "Проверять очки помогала Гульнара Адамжанова из Павлодара, которая совсем не видит. Она успевала обойти препятствия. Но открытые ямы очки пока распознают ненадёжно, и автор честно об этом говорит."
+            }
+          },
+          {
+            "k": "levels",
+            "d": 1,
+            "title": {
+              "en": "What the glasses cost",
+              "ru": "Сколько стоят очки"
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "to make one pair",
+                  "ru": "собрать одну пару"
+                },
+                "fig": {
+                  "en": "15,000 ₸",
+                  "ru": "15 тыс. ₸"
+                },
+                "v": 15
+              },
+              {
+                "name": {
+                  "en": "to buy, at most",
+                  "ru": "купить, самое большее"
+                },
+                "fig": {
+                  "en": "45,000 ₸",
+                  "ru": "45 тыс. ₸"
+                },
+                "v": 45
+              }
+            ],
+            "src": {
+              "en": "The inventor’s plans, via Digital Business.",
+              "ru": "Планы автора, по Digital Business."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "One pair costs 15,000 tenge to make, and he planned to sell it for 40,000–45,000. What he wants most is for people to get the glasses free, as social support. He has already raised more than a million tenge to improve them.",
+              "ru": "Собрать одну пару стоит 15 тысяч тенге, продавать её он думал за 40–45 тысяч. Но больше всего Жанкельды хочет, чтобы такие очки люди получали бесплатно, как социальную помощь. На доработку он уже собрал больше миллиона тенге."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-21/kazahstanskiy-shkolnik-pridumal-umnie-ochki-dlya-lyudey-s-narusheniem-zreniya/"
+          }
+        ]
+      },
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-21/kazahstanskiy-shkolnik-pridumal-umnie-ochki-dlya-lyudey-s-narusheniem-zreniya/",
+      "lang": "ru",
+      "day": "2026-12-21"
+    },
     {
       "topic": "money",
       "title": {
@@ -3410,7 +3925,7 @@
         "en": "Why a single day drags while a whole year vanishes, and how to make the next one feel longer.",
         "ru": "Почему скучный день тянется бесконечно, а год из таких дней пролетает незаметно. И что с этим можно сделать."
       },
-      "art": "clock",
+      "art": "hourglass",
       "full": {
         "blocks": [
           {
@@ -3959,7 +4474,7 @@
         "en": "In early January Earth is five million kilometres nearer the Sun than in July. It does not stop you freezing.",
         "ru": "Зимой Земля на пять миллионов километров ближе к Солнцу, чем летом. Теплее от этого не становится, и вот почему."
       },
-      "art": "cold",
+      "art": "sun",
       "full": {
         "blocks": [
           {
@@ -4079,7 +4594,7 @@
         "en": "How long a rest really lasts once you are back, and why the happiest days often come before it.",
         "ru": "Сколько на самом деле длится эффект от отдыха и почему ждать его иногда приятнее, чем отдыхать."
       },
-      "art": "gift",
+      "art": "suitcase",
       "full": {
         "blocks": [
           {
@@ -4189,7 +4704,7 @@
         "en": "Ads seem to guess what you talked about, and the truth is less comfortable than a hidden microphone.",
         "ru": "Реклама угадывает, о чём ты говоришь, без всякого микрофона. И это, пожалуй, даже неприятнее."
       },
-      "art": "phone",
+      "art": "eye",
       "full": {
         "blocks": [
           {
@@ -4357,7 +4872,7 @@
         "en": "Thousands of people tried, and what helped was not instinct but a few extra seconds.",
         "ru": "Тысячи людей пробовали отличить настоящие снимки от сгенерированных. Помогло не чутьё, а лишние несколько секунд."
       },
-      "art": "film",
+      "art": "camera",
       "full": {
         "blocks": [
           {
@@ -4487,7 +5002,7 @@
         "en": "It always replies, never argues and charges a subscription.",
         "ru": "Он всегда на связи, никогда не спорит и во всём тебя поддерживает. В этом и проблема."
       },
-      "art": "heart",
+      "art": "couple",
       "full": {
         "blocks": [
           {
@@ -4621,7 +5136,7 @@
         "en": "Less than you’d think, as long as the question is short. Then it gets interesting.",
         "ru": "Если вопрос короткий — меньше, чем кажется. Но бывают и совсем другие запросы."
       },
-      "art": "bulb",
+      "art": "power",
       "full": {
         "blocks": [
           {
@@ -4779,7 +5294,7 @@
         "en": "Ten years ago it looked like the end of an ancient game. It went the other way.",
         "ru": "Десять лет назад казалось, что древней игре пришёл конец. Вышло наоборот."
       },
-      "art": "gamepad",
+      "art": "chess",
       "full": {
         "blocks": [
           {
@@ -4907,7 +5422,7 @@
         "en": "A test meant to stop machines is now harder on people.",
         "ru": "Проверку придумали, чтобы остановить программы. Теперь они проходят её быстрее нас."
       },
-      "art": "lock",
+      "art": "robot",
       "full": {
         "blocks": [
           {
@@ -5073,7 +5588,7 @@
         "en": "Prices in tenge confuse things. Years of work are more honest.",
         "ru": "Миллионы тенге мало о чём говорят. Другое дело — годы работы."
       },
-      "art": "city",
+      "art": "key",
       "full": {
         "blocks": [
           {
@@ -5288,7 +5803,7 @@
         "en": "It behaves like a student in an exam where a blank answer scores zero.",
         "ru": "Он ведёт себя как студент на экзамене: лучше сказать хоть что-нибудь, чем промолчать."
       },
-      "art": "cap",
+      "art": "chatbot",
       "full": {
         "blocks": [
           {
@@ -5617,7 +6132,7 @@
         "en": "It said 40%, then went black. The charge has not gone anywhere.",
         "ru": "Было 40%, и вдруг чёрный экран. Хотя заряд на самом деле никуда не делся."
       },
-      "art": "chip",
+      "art": "battery",
       "full": {
         "blocks": [
           {
@@ -5735,7 +6250,7 @@
         "en": "Your brain is looking for a tiger in the grass. It finds a news feed.",
         "ru": "Мозг привык следить за опасностью. Раньше это был тигр, а теперь — лента новостей."
       },
-      "art": "megaphone",
+      "art": "magnet",
       "full": {
         "blocks": [
           {
@@ -6035,7 +6550,7 @@
         "en": "Sticky tunes have things in common. They also have a weak spot.",
         "ru": "У приставучих мелодий много общего, и справиться с ними можно."
       },
-      "art": "guitar",
+      "art": "headphones",
       "full": {
         "blocks": [
           {
@@ -6189,7 +6704,7 @@
         "en": "A voice no longer proves anything. But there is a trick that costs nothing.",
         "ru": "Подделать голос теперь может кто угодно. Защититься помогает простая договорённость с близкими."
       },
-      "art": "lock",
+      "art": "fake",
       "full": {
         "blocks": [
           {
@@ -6322,7 +6837,7 @@
         "en": "You expect it to be awkward. You are probably wrong.",
         "ru": "Кажется, что это будет неловко. Но другой человек, скорее всего, обрадуется сильнее, чем ты думаешь."
       },
-      "art": "phone",
+      "art": "letter",
       "full": {
         "blocks": [
           {
@@ -6468,7 +6983,7 @@
         "en": "The news talks about speed, the till about the total. Both are right.",
         "ru": "В новостях говорят, что инфляция замедлилась, а в магазине этого не видно. И никакого обмана здесь нет."
       },
-      "art": "bag",
+      "art": "calculator",
       "full": {
         "blocks": [
           {
@@ -6630,7 +7145,7 @@
         "en": "Every job is made of tasks, and that changes the question.",
         "ru": "Скорее всего, она изменится, а не исчезнет. Но новичкам может прийтись труднее."
       },
-      "art": "robot",
+      "art": "coworker",
       "full": {
         "blocks": [
           {
@@ -6954,7 +7469,7 @@
         "en": "Your brain has a clock of its own, and it doesn’t check your phone.",
         "ru": "Мозг просыпается не от будильника, а от света. А его зимой по утрам как раз и нет."
       },
-      "art": "bulb",
+      "art": "sleep",
       "full": {
         "blocks": [
           {
