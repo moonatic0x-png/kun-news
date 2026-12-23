@@ -9563,6 +9563,555 @@
   },
   "places": [
     {
+      "topic": "travel",
+      "art": "gift",
+      "title": {
+        "en": "Where to skate for free in Astana with your own skates",
+        "ru": "Где в Астане кататься бесплатно, если есть свои коньки"
+      },
+      "text": [
+        {
+          "en": "Are last winter’s skates still on the balcony? Time to get them out: Astana has opened its rinks and slides, and many are free if you bring your own gear.",
+          "ru": "Коньки с прошлой зимы ещё лежат на балконе? Пора доставать: в Астане открылись катки и горки, и на многие пускают бесплатно, если инвентарь свой."
+        },
+        {
+          "en": "By the Astana Arena there is a whole winter town with a Hogwarts Express and a slide 8.5 metres high.",
+          "ru": "А у стадиона «Астана Арена» построили целый городок с Хогвартс-экспрессом и горкой высотой 8,5 метра."
+        }
+      ],
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/hogvarts-ekspress-skazochnyie-gorodki-gigantskie-lki-615780/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "If last winter’s skates are on the balcony, now is the time to see whether they still fit. All six districts of Astana have opened winter grounds, and many cost nothing as long as the skates or the sledge are yours.",
+              "ru": "Если коньки с прошлой зимы лежат на балконе, самое время проверить, не малы ли они. Во всех шести районах Астаны открылись зимние площадки, и на многих платить не нужно, лишь бы коньки или ватрушка были свои."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The rink by the Qazaq Eli monument, for example, is free. The ice is artificial, and beside it stands a tree as tall as a ten-storey building, thirty metres. From Monday to Thursday it is open from noon to ten in the evening, and at weekends from ten in the morning to midnight.",
+              "ru": "Например, бесплатно пускают на каток у монумента «Қазақ елі». Лёд там искусственный, а рядом стоит ёлка высотой с десятиэтажный дом, тридцать метров. С понедельника по четверг он работает с полудня до десяти вечера, а в выходные с десяти утра до полуночи."
+            }
+          },
+          {
+            "k": "note",
+            "d": 0,
+            "title": {
+              "en": "Where to take your own skates",
+              "ru": "Куда со своими коньками"
+            },
+            "src": {
+              "en": "From Tengrinews and Digital Business. Hours are provisional, so check before you go.",
+              "ru": "По данным Tengrinews и Digital Business. График предварительный, перед выходом лучше проверить."
+            },
+            "items": [
+              {
+                "en": "The square by the Qazaq Eli monument",
+                "ru": "Площадь у монумента «Қазақ елі»"
+              },
+              {
+                "en": "The Yesil embankment, daily from 10:00 to 22:00",
+                "ru": "Набережная Есиля, каждый день с 10:00 до 22:00"
+              },
+              {
+                "en": "Koktal park, same hours",
+                "ru": "Парк «Коктал», те же часы"
+              },
+              {
+                "en": "By the Schoolchildren’s Palace, same hours",
+                "ru": "Возле Дворца школьников, те же часы"
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "For scale, go to the Linear Park. The Astana Winter Park rink runs for 1.4 kilometres there and holds up to three thousand people at once. The ice is kept cold by a special system, so a thaw will not ruin it.",
+              "ru": "За размахом стоит идти в Линейный парк. Каток Astana Winter Park тянется там на 1,4 километра и вмещает до трёх тысяч человек сразу. Лёд охлаждают специально, так что оттепель ему не страшна."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "With children, the place to be is near the Astana Arena. The Wonderland Astana town has a King’s Cross station and a Hogwarts Express. Its biggest slide is 8.5 metres high, and the ride down is over fifty.",
+              "ru": "С детьми интереснее возле «Астана Арены». В городке Wonderland Astana устроили вокзал Кингс-Кросс и поставили Хогвартс-экспресс. Самая большая горка там 8,5 метра в высоту, а ехать с неё больше пятидесяти."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "EXPO is worth a stop for a single photo: the tree there is wrapped in twelve kilometres of lights in the colours of the northern lights.",
+              "ru": "На EXPO ради одной фотографии можно и просто заехать: ёлку там обмотали двенадцатью километрами гирлянд, а подсветка напоминает северное сияние."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Neither article says what the paid slides and rides cost. So look up the place before you set off, and pack spare mittens.",
+              "ru": "Сколько стоят платные горки и аттракционы, в обеих статьях не пишут. Поэтому перед поездкой загляни на страницу нужного места, а варежки возьми с запасом."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/hogvarts-ekspress-skazochnyie-gorodki-gigantskie-lki-615780/"
+          },
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-22/v-astane-mozhno-prokatitsya-na-hogvarts-ekspresse-i-ledovoy-gorke-gde-eto-nahoditsya/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Astana",
+        "ru": "Астана"
+      },
+      "lon": 71.43,
+      "lat": 51.13
+    },
+    {
+      "topic": "auto",
+      "art": "camera",
+      "title": {
+        "en": "AI will look for a free parking space in Almaty",
+        "ru": "Свободную парковку в Алматы будет искать нейросеть"
+      },
+      "text": [
+        {
+          "en": "Your third lap of the block and still nowhere to stop. Almaty is putting up cameras and teaching an AI to spot empty spaces, so drivers can see them before setting off.",
+          "ru": "Третий круг вокруг квартала, а встать негде. В Алматы ставят камеры и учат нейросеть замечать пустые места, чтобы показать их водителю ещё до выезда."
+        },
+        {
+          "en": "It is a trial for now. If it works, free spaces will appear in map apps in 2027.",
+          "ru": "Пока это испытание. Если всё получится, свободные места появятся в картах в 2027 году."
+        }
+      ],
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-23/voditeli-almati-smogut-besplatno-nahodit-svobodnuyu-parkovku-eshche-do-poezdki/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You are a hundred metres from where you need to be, but the next twenty minutes will go on circling the streets nearby. Almaty wants to fix that: the city is testing an AI that uses cameras to work out where there is a free space.",
+              "ru": "До места осталось сто метров, но ещё минут двадцать ты кружишь по соседним улицам. В Алматы хотят это исправить: город испытывает нейросеть, которая по камерам определяет, где есть свободное место."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Cameras are going up on the streets, and the model is learning to tell an empty space from a taken one. If the trial goes well, the data will go to map services in 2027. Then you could see where to park before you leave home.",
+              "ru": "Камеры уже ставят на улицах, а модель учат отличать пустое место от занятого. Если испытание пройдёт удачно, в 2027 году эти данные передадут картографическим сервисам. Тогда посмотреть, где встать, можно будет ещё дома."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 1,
+            "title": {
+              "en": "Paid parking spaces in Almaty",
+              "ru": "Платных мест в Алматы"
+            },
+            "src": {
+              "en": "Almaty Parking figures for 2026, from NUR.KZ.",
+              "ru": "Данные «Алматы Паркинг» за 2026 год, по материалу NUR.KZ."
+            },
+            "from": {
+              "tag": {
+                "en": "Before",
+                "ru": "Было"
+              },
+              "fig": {
+                "en": "17",
+                "ru": "17"
+              },
+              "line": {
+                "en": "thousand spaces",
+                "ru": "тысяч мест"
+              },
+              "v": 17000
+            },
+            "to": {
+              "tag": {
+                "en": "Now",
+                "ru": "Стало"
+              },
+              "fig": {
+                "en": "24",
+                "ru": "24"
+              },
+              "line": {
+                "en": "thousand spaces",
+                "ru": "тысяч мест"
+              },
+              "v": 24000
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There really are more spaces than a year ago: 24,000 now, up from 17,000. Since October an hour has cost more: it used to be 100 tenge and is now 100 to 200, depending on the zone. But Almaty Parking says the new spaces are not due to the price, and that it is too early to judge whether the rise has helped.",
+              "ru": "Мест за год и правда стало больше: было 17 тысяч, теперь 24. С октября час стоянки подорожал: раньше он стоил 100 тенге, а теперь от 100 до 200 в зависимости от района. Но в «Алматы Паркинг» говорят, что новые места появились не из-за цены, а судить о пользе повышения пока рано."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "People who live near paid parking get some relief. You can choose one city car park within 500 metres of home and use it for free. Almost two thousand drivers already have the permit; about one in five applications has not been approved.",
+              "ru": "Тем, кто живёт рядом с платной парковкой, полагается поблажка. Можно выбрать одну городскую стоянку не дальше 500 метров от дома и пользоваться ею бесплатно. Разрешение дали уже почти двум тысячам водителей, а примерно пятую часть заявлений пока не одобрили."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The same cameras are meant to help in another way: if somebody scratches a parked car, a recording makes it easier to find out who. The city’s digital department says no budget money is being spent on the trial. The article does not say who is paying.",
+              "ru": "Те же камеры обещают использовать и для другого: если машину на стоянке поцарапали, по записи проще найти виновника. Деньги из бюджета на испытание, по словам управления цифровизации, не тратят. Кто за него платит, в статье не сказано."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-23/voditeli-almati-smogut-besplatno-nahodit-svobodnuyu-parkovku-eshche-do-poezdki/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2470863-stalo-li-bolshe-parkovochnyh-mest-posle-podnyatiya-tarifov-na-parkovku-v-almaty/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Almaty",
+        "ru": "Алматы"
+      },
+      "lon": 76.93,
+      "lat": 43.24
+    },
+    {
+      "topic": "tech",
+      "art": "idea",
+      "title": {
+        "en": "A ninth-grader built a fridge that runs on sunlight",
+        "ru": "Девятиклассник собрал холодильник, которому хватает солнца"
+      },
+      "text": [
+        {
+          "en": "A barbecue trip, a hot day, and the meat in a bag with one bottle of ice. A schoolboy from the Aktobe region has thought up a fridge for days like that, with no socket needed.",
+          "ru": "Поездка на шашлыки, жара, а мясо в сумке с одной бутылкой льда. Школьник из Актюбинской области придумал для таких дней холодильник без розетки."
+        },
+        {
+          "en": "It runs on a solar panel and a battery. It is only a model so far, but it has won a prize at a national contest.",
+          "ru": "Работает он от солнечной панели и аккумулятора. Пока это модель, зато с наградой республиканского конкурса."
+        }
+      ],
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-22/aktyubinskiy-shkolnik-razrabotal-ustroystvo-kotoroe-letom-otsenyat-lyubiteli-shashlikov-i-ohoti/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Anyone who has taken meat to a summer barbecue knows the feeling: the river is still an hour away and the ice in the bottle has already melted. A ninth-grader from the Aktobe region decided the cold should travel with you and built a model of a portable fridge.",
+              "ru": "Все, кто летом вёз мясо на шашлыки, знают это чувство: до речки ещё час, а лёд в бутылке уже растаял. Девятиклассник из Актюбинской области решил, что холод должен ездить с тобой, и собрал модель переносного холодильника."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It needs no socket. A solar panel powers it by day, and a battery stores some for later. The work won the regional Grand Prix and second place nationally in the Zerde contest.",
+              "ru": "Розетка ему не нужна. Днём он получает энергию от солнечной панели, а запас хранит в аккумуляторе. За эту работу школьник взял Гран-при области и второе место в республике на конкурсе «Зерде»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There is no compressor like the one humming in your kitchen. The cold comes from a Peltier element, a thin plate: pass a current through it and one side cools while the other heats up. There is little in it to break, but it does not make much cold either. So its author looked for ways to get more out of it.",
+              "ru": "Внутри нет компрессора, который гудит на кухне. Холод даёт элемент Пельтье, тонкая пластинка: если пустить через неё ток, одна сторона остывает, а другая греется. Ломаться там почти нечему, но и холода выходит немного. Поэтому автор отдельно искал, как выжать из неё побольше."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Camping fridges are already sold abroad. Most of them do use a compressor. One model, the GoSun Chillest, holds 45 litres and also runs on its own battery.",
+              "ru": "Холодильники для походов уже продаются за границей. Обычно в них стоит как раз компрессор. Например, модель GoSun Chillest вмещает 45 литров и тоже работает от своей батареи."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The article does not say how cold the school model gets or how long it lasts. Nor is it known whether it will ever reach a shop. Then again, summer is six months away, so there is time to work on it.",
+              "ru": "Насколько сильно охлаждает школьная модель и сколько она держит холод, в статье не говорится. Неизвестно и то, появится ли она когда-нибудь в магазине. До лета, впрочем, ещё полгода, время доработать есть."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "Peltier element",
+              "ru": "элемент Пельтье"
+            },
+            "means": {
+              "en": "A plate made of two different semiconductors. With a current running, one side gets cold and the other hot.",
+              "ru": "Пластинка из двух разных полупроводников. Под током одна её сторона холодеет, а другая нагревается."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-22/aktyubinskiy-shkolnik-razrabotal-ustroystvo-kotoroe-letom-otsenyat-lyubiteli-shashlikov-i-ohoti/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Aktobe region",
+        "ru": "Актюбинская область"
+      },
+      "lon": 57.8,
+      "lat": 49.6
+    },
+    {
+      "topic": "law",
+      "art": "mic",
+      "title": {
+        "en": "The concert was cancelled. Refunds took a court",
+        "ru": "Концерт отменили, а деньги пришлось возвращать через суд"
+      },
+      "text": [
+        {
+          "en": "In October 2025 a concert by the singer Akmal’ in Kostanay was cancelled, and part of the audience was left with neither songs nor money.",
+          "ru": "В октябре 2025 года в Костанае отменили концерт певца Akmal’, и часть зрителей осталась и без песен, и без денег."
+        },
+        {
+          "en": "A court has ordered the organiser to return 5.38 million tenge to 136 buyers.",
+          "ru": "Суд велел организатору вернуть 136 покупателям 5,38 млн тенге."
+        }
+      ],
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/curious/otmenennyiy-kontsert-akmal-obernulsya-millionnyimi-615782/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The ticket is bought, the evening is free, and the concert is called off. Annoying, but at least you get your money back. In Kostanay not everybody did, and it ended up in court.",
+              "ru": "Билет куплен, вечер свободен, а концерт отменяют. Неприятно, но хотя бы деньги вернут. В Костанае вернули не всем, и дело дошло до суда."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It was a show by the Russian singer Akmal’, due on 25 October 2025. Bulat Tanabergenov, head of the consumer protection committee, says some ticket holders got nothing back and others only part.",
+              "ru": "Речь о выступлении российского певца Akmal’, которое должно было пройти 25 октября 2025 года. По словам главы комитета по защите прав потребителей Булата Танабергенова, одни зрители не получили за билеты ничего, а другие только часть."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "From cancellation to the ruling",
+              "ru": "От отмены до решения суда"
+            },
+            "src": {
+              "en": "From Tengrinews. The article does not say whether the money has been paid.",
+              "ru": "По данным Tengrinews. Получили ли зрители деньги, в статье не сказано."
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "25 October 2025",
+                  "ru": "25 октября 2025"
+                },
+                "text": {
+                  "en": "The Kostanay concert does not take place.",
+                  "ru": "Концерт в Костанае не состоялся."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "December 2025",
+                  "ru": "Декабрь 2025"
+                },
+                "text": {
+                  "en": "Officials receive over a hundred complaints and demand refunds.",
+                  "ru": "Чиновники получают больше ста жалоб и требуют вернуть деньги."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "8 April 2026",
+                  "ru": "8 апреля 2026"
+                },
+                "text": {
+                  "en": "The ruling is made public: the court sides with the audience.",
+                  "ru": "Становится известно решение: суд на стороне зрителей."
+                },
+                "done": true
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "By December there were more than a hundred complaints. The organiser is registered in Petropavl, so it was the neighbours who stood up for the people of Kostanay: the North Kazakhstan department sued on behalf of 136 people at once.",
+              "ru": "К декабрю жалоб набралось больше сотни. Организатор зарегистрирован в Петропавловске, поэтому людей из Костаная защищали уже соседи: иск подал департамент Северо-Казахстанской области, сразу за 136 человек."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The court agreed to everything and awarded 5,380,126 tenge. Split evenly, that is almost 40,000 each. The article carries no explanation from the organiser.",
+              "ru": "Суд согласился со всеми требованиями и взыскал 5 380 126 тенге. Если поделить поровну, выйдет почти 40 тысяч на человека. Объяснений самого организатора в статье нет."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "One thing here is useful to you: these people did not have to sue one by one. They complained to the consumer protection department, and officials spoke for them from there. Keep your ticket and receipt until the show is over.",
+              "ru": "Для тебя тут полезно одно: этим людям не пришлось судиться поодиночке. Они пожаловались в департамент по защите прав потребителей, и дальше за них говорили чиновники. Билет и чек до концерта лучше не выбрасывать."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/curious/otmenennyiy-kontsert-akmal-obernulsya-millionnyimi-615782/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Kostanay",
+        "ru": "Костанай"
+      },
+      "lon": 63.63,
+      "lat": 53.21
+    },
+    {
+      "topic": "law",
+      "art": "hourglass",
+      "title": {
+        "en": "A childhood theft haunted a job search twenty years on",
+        "ru": "Кража в детстве двадцать лет мешала найти работу"
+      },
+      "text": [
+        {
+          "en": "In 2005 three children in North Kazakhstan stole from a grocery shop. The case was closed, but with the wrong wording, and that stayed on file.",
+          "ru": "В 2005 году трое детей в Северном Казахстане украли что-то из продуктового магазина. Дело закрыли, но с неправильной формулировкой, и она осталась в архиве."
+        },
+        {
+          "en": "Because of it one of them, now an adult, could not get a job. Prosecutors have admitted the mistake.",
+          "ru": "Из-за неё один из них, уже взрослый, не мог устроиться на работу. Прокуратура признала ошибку."
+        }
+      ],
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/society/2471313-krazha-iz-magazina-v-detstve-isportila-vzrosluyu-zhizn-troim-zhitelyam-sko/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Almost everyone has a childhood story they would rather forget. A man in North Kazakhstan was reminded of his while looking for work: the records held details of an old criminal case.",
+              "ru": "Почти у каждого есть детская история, которую не хочется вспоминать. Жителю Северного Казахстана о ней напомнили, когда он искал работу: в базе нашлись сведения о старом уголовном деле."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "In 2005 he and two other children stole from a grocery shop in the Zhambyl district. They were too young to answer for it under criminal law. But the case was closed as if some guilt remained.",
+              "ru": "В 2005 году он и ещё двое детей украли что-то из продуктового магазина в Жамбылском районе. Отвечать по уголовному закону они не могли, потому что были слишком малы. Но дело закрыли так, будто вина за ними всё же есть."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The difference was hidden in one line. A criminal case can be closed in different ways. Sometimes it means the person is cleared and has a right to rehabilitation. Sometimes there are no more claims, but the record remains. The children got the second kind.",
+              "ru": "Разница спряталась в одной строчке. Уголовное дело можно прекратить по-разному. Иногда это значит, что человек чист, и тогда он имеет право на реабилитацию. А иногда претензий больше нет, но запись остаётся. Детям записали второе."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "When one of the three complained, prosecutors went to the archive and found the old decision unlawful. It was cancelled, and the case was closed again, this time because there had been no crime. All three had their rights restored.",
+              "ru": "Когда один из троих пожаловался, прокуроры подняли архив и признали старое решение незаконным. Его отменили, а дело прекратили заново, теперь потому, что преступления в нём не было. Права восстановили всем троим."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Prosecutors did not say whether he got the job afterwards. They gave no names either, which is probably right: the story has lasted twenty years as it is.",
+              "ru": "Взял ли его после этого работодатель, прокуратура не рассказала. Имён она тоже не назвала, и это, пожалуй, правильно: истории и так хватило двадцати лет."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "rehabilitation",
+              "ru": "реабилитацию"
+            },
+            "means": {
+              "en": "An official statement that someone was prosecuted wrongly, with their rights restored.",
+              "ru": "Официальное признание, что человека преследовали зря, и восстановление его прав."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2471313-krazha-iz-magazina-v-detstve-isportila-vzrosluyu-zhizn-troim-zhitelyam-sko/"
+          }
+        ]
+      },
+      "at": {
+        "en": "North Kazakhstan",
+        "ru": "Северный Казахстан"
+      },
+      "lon": 69.0,
+      "lat": 54.3
+    },
+    {
       "topic": "money",
       "art": "calculator",
       "title": {
