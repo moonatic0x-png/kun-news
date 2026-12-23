@@ -2,6 +2,1040 @@
   "edition": "2026-12-23",
   "brief": [
     {
+      "id": "eastwood",
+      "topic": "stars",
+      "art": "film",
+      "title": {
+        "en": "Clint Eastwood has died at 96",
+        "ru": "Умер Клинт Иствуд. Ему было 96 лет"
+      },
+      "fig": {
+        "en": "96",
+        "ru": "96"
+      },
+      "unit": {
+        "en": "years Clint Eastwood lived",
+        "ru": "лет прожил Клинт Иствуд"
+      },
+      "tint": "night",
+      "text": [
+        {
+          "en": "Clint Eastwood died on Tuesday at home in Carmel, California. He acted for almost seventy years, and for much of that time he directed as well.",
+          "ru": "Клинт Иствуд умер во вторник у себя дома в Кармеле, в Калифорнии. Почти семьдесят лет он снимался в кино, а большую часть этого времени ещё и снимал его сам."
+        },
+        {
+          "en": "Colleagues remember not only the squinting cowboy but a calm man on set. He released his last film at 94.",
+          "ru": "Коллеги вспоминают не только ковбоя с прищуром, но и спокойного человека на съёмочной площадке. Последний фильм он выпустил в 94 года."
+        }
+      ],
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/world_news/umer-legendarnyiy-akter-klint-istvud-simvol-gollivuda-615834/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Clint Eastwood, the actor and director known even to people who have never watched a western, died in California on Tuesday. He was 96. He died at home in Carmel, a small town by the ocean.",
+              "ru": "Во вторник в Калифорнии умер Клинт Иствуд, актёр и режиссёр, которого знают даже те, кто никогда не смотрел вестерны. Ему было 96 лет. Он скончался у себя дома в Кармеле, небольшом городе на берегу океана."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "He acted in more than sixty films and directed about forty. He had four Oscars, all of them for two pictures: Unforgiven and Million Dollar Baby.",
+              "ru": "За свою жизнь он сыграл больше чем в шестидесяти фильмах и ещё около сорока поставил как режиссёр. У него было четыре «Оскара», и все они достались двум картинам: «Непрощённому» и «Малышке на миллион»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Eastwood was born in San Francisco in 1930. Viewers first got to know him in the series Rawhide, which began in 1959. Then the Italian director Sergio Leone cast him in his westerns, and a silent hero with no name made him famous everywhere.",
+              "ru": "Иствуд родился в Сан-Франциско в 1930 году. Зрители запомнили его по сериалу «Сыромятная плеть», который шёл с 1959 года. А потом итальянец Серджо Леоне позвал его в свои вестерны, и молчаливый герой без имени сделал актёра знаменитым на весь мир."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "en": "Almost seventy years in film",
+              "ru": "Почти семьдесят лет в кино"
+            },
+            "src": {
+              "en": "From Kursiv and Tengrinews.",
+              "ru": "По данным «Курсива» и Tengrinews."
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "1959: a series",
+                  "ru": "1959: сериал"
+                },
+                "text": {
+                  "en": "Rawhide begins, and America gets to know him.",
+                  "ru": "Начинается «Сыромятная плеть», и Иствуда узнаёт Америка."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "1986: a mayor",
+                  "ru": "1986: мэр"
+                },
+                "text": {
+                  "en": "The people of Carmel elect him to run their town.",
+                  "ru": "Жители Кармела выбирают его главой своего города."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "1992: Unforgiven",
+                  "ru": "1992: «Непрощённый»"
+                },
+                "text": {
+                  "en": "The western that brought him his first Oscars.",
+                  "ru": "Вестерн, который принёс ему первые «Оскары»."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "2004: Million Dollar Baby",
+                  "ru": "2004: «Малышка на миллион»"
+                },
+                "text": {
+                  "en": "A boxing drama, and more Oscars.",
+                  "ru": "Драма о боксе, и снова «Оскары»."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "2024: the last film",
+                  "ru": "2024: последний фильм"
+                },
+                "text": {
+                  "en": "Juror No. 2 comes out. Its director is 94.",
+                  "ru": "Выходит «Присяжный № 2». Режиссёру 94 года."
+                },
+                "done": true
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Film was apparently not enough for him. In 1986 he became mayor of Carmel, the town where he had his home. He also wrote music: his score for Million Dollar Baby was nominated for a Grammy.",
+              "ru": "Кино ему, похоже, было мало. В 1986 году он стал мэром того самого Кармела, где у него был дом. А ещё писал музыку: за мелодии к «Малышке на миллион» его номинировали на «Грэмми»."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Arnold Schwarzenegger said that as a teenager in Austria he wanted to be the next Eastwood. They later became friends and went skiing together for years, until Eastwood turned ninety.",
+              "ru": "Арнольд Шварценеггер рассказал, что ещё подростком в Австрии хотел стать вторым Иствудом. Позже они подружились и много лет вместе катались на лыжах, пока Иствуду не исполнилось девяносто."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Morgan Freeman remembered their work on Invictus as one of the dearest experiences of his life. Emmy Rossum, who acted for him in Mystic River, thanked him for his kindness and humour on set.",
+              "ru": "Морган Фримен вспомнил их общую работу над «Непокорённым» как одну из самых дорогих в жизни. Эмми Россум, которая играла у него в «Таинственной реке», поблагодарила за доброту и чувство юмора на площадке."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Eastwood last appeared on screen in 2021, in Cry Macho. If you want to remember him, Unforgiven is a good place to start: he both acts in it and directs it.",
+              "ru": "В последний раз Иствуд вышел на экран в 2021 году, в фильме «Мужские слёзы». Если захочется его вспомнить, можно начать с «Непрощённого»: там он и играет, и снимает."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/world_news/umer-legendarnyiy-akter-klint-istvud-simvol-gollivuda-615834/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-23/nvbr-umer-legenda-mirovogo-kino-klint-istvud-emu-bylo-96-let/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/showbiz/incidents/2471184-zvezdy-gollivuda-proshchayutsya-s-klintom-istvudom-shvarcenegger-frimen-i-devis-podelilis-vospominaniyami-ob-aktere/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfers",
+      "topic": "money",
+      "art": "card",
+      "title": {
+        "en": "You can now send two million by phone number",
+        "ru": "Теперь по номеру телефона можно отправить два миллиона"
+      },
+      "fig": {
+        "en": "₸2m",
+        "ru": "2 млн ₸"
+      },
+      "unit": {
+        "en": "cap on one transfer to another bank",
+        "ru": "предел одного перевода в другой банк"
+      },
+      "tint": "moss",
+      "text": [
+        {
+          "en": "Chipping in for a family party or paying for repairs? Until now you could send no more than a million tenge at a time to another bank by phone number. From 22 December the cap has doubled.",
+          "ru": "Скидываешься с роднёй на той или отдаёшь за ремонт? Раньше в другой банк по номеру телефона уходило не больше миллиона тенге за раз. С 22 декабря предел вырос вдвое."
+        },
+        {
+          "en": "Your own app may not have changed, though: each bank can still set its own cap to protect customers from fraud.",
+          "ru": "Но в твоём приложении он мог и не измениться: каждый банк по-прежнему вправе ставить свой предел, чтобы защитить клиентов от мошенников."
+        }
+      ],
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-22/lngr-bank-transfers-new-limit/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You may know this one: the repairs are done, the builder uses another bank, and you have to send the money in two parts because a single transfer stops at a million. From 22 December the cap is two million tenge.",
+              "ru": "Знакомая история: мастер закончил ремонт, у него другой банк, и деньги приходится отправлять двумя частями, потому что одним переводом больше миллиона не проходит. С 22 декабря этот предел подняли до двух миллионов тенге."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "This is about transfers between people with accounts at different banks, where you type in a phone number instead of a card number. They go through the interbank mobile payment system, and the National Bank writes its rules.",
+              "ru": "Речь о переводах между людьми, у которых счета в разных банках, когда вместо номера карты вводишь номер телефона. За них отвечает межбанковская система мобильных платежей, а правила для неё пишет Национальный банк."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 0,
+            "title": {
+              "en": "One transfer to another bank",
+              "ru": "Один перевод в другой банк"
+            },
+            "src": {
+              "en": "National Bank rules, from Kursiv and Tengrinews.",
+              "ru": "Правила Нацбанка, по данным «Курсива» и Tengrinews."
+            },
+            "from": {
+              "tag": {
+                "en": "Before",
+                "ru": "Раньше"
+              },
+              "fig": {
+                "en": "1m",
+                "ru": "1 млн"
+              },
+              "line": {
+                "en": "tenge in one go",
+                "ru": "тенге за одну операцию"
+              },
+              "v": 1
+            },
+            "to": {
+              "tag": {
+                "en": "From 22 Dec",
+                "ru": "С 22 декабря"
+              },
+              "fig": {
+                "en": "2m",
+                "ru": "2 млн"
+              },
+              "line": {
+                "en": "tenge in one go",
+                "ru": "тенге за одну операцию"
+              },
+              "v": 2
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Two million is the ceiling for one transfer, not for a day or a month. It does not apply to QR payments, which never had such a cap in this system.",
+              "ru": "Два миллиона — это потолок для одной операции, а не для всего дня или месяца. На оплату по QR-коду правило не распространяется: там такого предела в этой системе и не было."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Your bank does not have to give you the full amount at once. It can keep a lower cap if it thinks that is safer. What it can no longer do is treat these transfers more strictly than similar ones, such as card to card.",
+              "ru": "При этом банк не обязан сразу открыть тебе всю сумму. Он может оставить предел пониже, если считает, что так безопаснее. Зато теперь ему нельзя держать для этих переводов более строгие условия, чем для похожих, например с карты на карту."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Fees work in a similar way. Banks set their own, but they cannot charge more for this transfer than for the same one through another system.",
+              "ru": "С комиссией похожая история. Тарифы банки назначают сами, но брать за такой перевод больше, чем за такой же через другую систему, нельзя."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "If many different people send you money, keep the tax office in mind. A bank passes on your details only when two things are true together: a hundred or more people pay you in each of three months in a row, and the total for that time is over 1.557 million tenge. A transfer from your mum does not count.",
+              "ru": "Если часто получаешь деньги от разных людей, полезно помнить и о налоговой. Банк передаст ей сведения, только если совпадут два условия: три месяца подряд тебе платят по сто и больше человек, а общая сумма за это время выше 1,557 млн тенге. Перевод от мамы под это не попадает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The new cap was expected in October, but the document was only adopted on the last day of November. The easiest way to see whether it works for you is to look at the limits in your bank app.",
+              "ru": "Новый предел ждали ещё в октябре, но документ приняли только в последний день ноября. Проверить, действует ли он у тебя, проще всего в приложении: посмотри лимиты в разделе переводов."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/lngr-bank-transfers-new-limit/"
+          },
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/money/v-kazahstane-izmenili-pravila-mobilnyih-perevodov-615665/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "starship",
+      "topic": "science",
+      "art": "rocket",
+      "title": {
+        "en": "Starship flew to space and came back whole for the first time",
+        "ru": "Starship слетал в космос и впервые вернулся целиком"
+      },
+      "fig": {
+        "en": "22 h",
+        "ru": "22 ч"
+      },
+      "unit": {
+        "en": "is how long Starship spent in orbit",
+        "ru": "провёл Starship на орбите"
+      },
+      "tint": "night",
+      "text": [
+        {
+          "en": "A rocket usually flies once: part of it burns up and part falls into the ocean. SpaceX has now caught the world’s tallest rocket on its way back, both parts of it.",
+          "ru": "Обычно ракета летает один раз: что-то сгорает, что-то падает в океан. А самую высокую ракету в мире SpaceX теперь поймала обратно, причём обе её части."
+        },
+        {
+          "en": "In 22 hours the ship put 24 satellites into orbit. Whether it flies again will be decided after an inspection.",
+          "ru": "За 22 часа корабль успел вывести на орбиту 24 спутника. Полетит ли он снова, решат после осмотра."
+        }
+      ],
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-23/raketa-maska-vpervie-vernulas-tselikom-teper-on-hochet-otpravlyat-lyudey-na-mars/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Imagine scrapping an aeroplane after every flight and building a new one. A ticket would cost as much as a flat. Big rockets worked much like that for a long time, but on 22 December SpaceX brought Starship back to Earth in one piece.",
+              "ru": "Представь, что после каждого рейса самолёт отправляют на свалку и строят новый. Билет стоил бы как квартира. С большими ракетами долго примерно так и было, но 22 декабря компания SpaceX вернула Starship на Землю целиком."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Well, in two. The rocket is made of a booster, which lifts it off the ground, and a ship, which flies on. Both came down to the launch tower in Texas, where huge mechanical arms caught them.",
+              "ru": "Точнее, в двух. Ракета состоит из ускорителя, который поднимает её с земли, и корабля, который летит дальше. Обе части опустились к стартовой башне в Техасе, и там их поймали огромные механические руки."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "en": "How the flight went",
+              "ru": "Как прошёл полёт"
+            },
+            "src": {
+              "en": "From Digital Business and inbusiness.kz.",
+              "ru": "По данным Digital Business и inbusiness.kz."
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "21 December: launch",
+                  "ru": "21 декабря: старт"
+                },
+                "text": {
+                  "en": "Starship lifts off from Texas on its sixteenth test flight.",
+                  "ru": "Starship взлетает с космодрома в Техасе. Это его шестнадцатый испытательный полёт."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "About 22 hours in orbit",
+                  "ru": "Около 22 часов на орбите"
+                },
+                "text": {
+                  "en": "The ship releases 24 satellites for Starlink internet.",
+                  "ru": "Корабль выпускает 24 спутника для интернета Starlink."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "22 December: landing",
+                  "ru": "22 декабря: посадка"
+                },
+                "text": {
+                  "en": "The tower catches the ship. It had caught the booster the day before, minutes after launch.",
+                  "ru": "Башня ловит корабль. Ускоритель она поймала ещё накануне, через несколько минут после старта."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "Inspection",
+                  "ru": "Осмотр"
+                },
+                "text": {
+                  "en": "Engineers will check how the heat shield coped and decide what to repair.",
+                  "ru": "Инженеры проверят, как защита перенесла жар, и решат, что чинить."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "The next launch",
+                  "ru": "Следующий старт"
+                },
+                "text": {
+                  "en": "The seventeenth flight is due to leave from Florida.",
+                  "ru": "Семнадцатый полёт обещают уже с площадки во Флориде."
+                },
+                "done": false
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The parts had been caught separately before. In November, for example, the tower took the ship but the booster fell into the ocean. This is the first time both came back from one flight. NASA thinks a rocket that can be fully reused will change what space costs.",
+              "ru": "По отдельности части уже ловили. В ноябре, например, башня приняла корабль, зато ускоритель упал в океан. Вместе за один полёт это получилось впервые. NASA считает, что ракета, которую можно использовать целиком много раз, изменит цену космоса."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Scale matters here. Starship stands over 120 metres, about the height of a forty-storey building, and it was made for trips to the Moon and Mars. NASA has already chosen a version of it for its lunar programme.",
+              "ru": "Масштаб тут важен. Starship выше 120 метров, это примерно сорокаэтажный дом, и сделан он ради полётов к Луне и Марсу. Одну из его версий NASA уже выбрало для своей лунной программы."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Coming back is still not the same as being ready to go again. The ship gets extremely hot as it enters the atmosphere, so the tiles that protect it will be checked first. Elon Musk says both parts are in good shape.",
+              "ru": "Вернуться и быть готовым к новому старту всё-таки не одно и то же. При входе в атмосферу корабль раскаляется, поэтому сначала проверят плитки, которые защищают его от жара. Илон Маск говорит, что обе части в хорошем состоянии."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Ten of the sixteen test flights are counted as successes. Passengers to Mars are a long way off, but throwing the rocket away every time may soon be unnecessary.",
+              "ru": "Из шестнадцати испытательных полётов успешными считают десять. До пассажиров на Марс ещё далеко, но выбрасывать ракету после каждого раза, похоже, скоро будет не обязательно."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-23/raketa-maska-vpervie-vernulas-tselikom-teper-on-hochet-otpravlyat-lyudey-na-mars/"
+          },
+          {
+            "by": "inbusiness.kz",
+            "url": "https://inbusiness.kz/ru/last/spacex-vpervye-vernula-starship-posle-orbitalnogo-poleta-bez-povrezhdenij"
+          }
+        ]
+      }
+    },
+    {
+      "id": "old-id",
+      "topic": "country",
+      "art": "phone",
+      "title": {
+        "en": "You will soon be able to swap an old ID by phone",
+        "ru": "Старое удостоверение можно будет сменить с телефона"
+      },
+      "fig": {
+        "en": "500k",
+        "ru": "500 тыс"
+      },
+      "unit": {
+        "en": "people still carry a laminated ID",
+        "ru": "человек ещё ходят со старым документом"
+      },
+      "tint": "steel",
+      "text": [
+        {
+          "en": "Do your parents carry an ID photo in which they are younger than you? From 1 January it can be replaced through eGov, even if it has not expired. That covers cards issued before 8 September 2009.",
+          "ru": "У твоих родителей удостоверение, на котором они моложе тебя? С 1 января его можно будет поменять через eGov, даже если срок ещё не вышел. Подходят документы, выданные до 8 сентября 2009 года."
+        },
+        {
+          "en": "Nobody has to: the old card stays valid. But the new one must still be picked up in person, and a power of attorney will not do.",
+          "ru": "Менять не обязательно: старый документ остаётся законным. Но забирать новый всё равно придётся лично, доверенность не поможет."
+        }
+      ],
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-22/v-kazahstane-razreshat-menyat-starie-udostovereniya-onlayn/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "There is probably one in your family: laminated, worn, and valid until 2050. The photo shows a nineties haircut and every cashier looks twice. At the end of August, the Interior Ministry says, about 500,000 people in Kazakhstan still carried one.",
+              "ru": "Наверняка в семье есть такой документ: ламинированный, потёртый, а срок действия у него до 2050-го. На фото человек с причёской из девяностых, и кассир каждый раз вглядывается дважды. По данным МВД на конец августа, с такими ходят около 500 тысяч казахстанцев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "From 1 January 2027 you can apply for a replacement on eGov.kz or in the app. No reason is needed, only the wish. The card just has to be the old type, issued before 8 September 2009.",
+              "ru": "С 1 января 2027 года подать на замену можно будет через портал eGov.kz или приложение. Причина не нужна, достаточно желания. Главное, чтобы карточку выдали до 8 сентября 2009 года: такие и считаются старыми."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 0,
+            "title": {
+              "en": "Who can swap",
+              "ru": "Кому можно поменять"
+            },
+            "ask": {
+              "en": "Different situations with an ID",
+              "ru": "Разные случаи с удостоверением"
+            },
+            "options": [
+              {
+                "label": {
+                  "en": "Old type, before 2009",
+                  "ru": "Старый образец, до 2009"
+                },
+                "fig": {
+                  "en": "Online",
+                  "ru": "Онлайн"
+                },
+                "text": {
+                  "en": "From 1 January you can apply from your phone. The fee is 0.2 of the MCI.",
+                  "ru": "С 1 января можно подать заявку с телефона. Пошлина 0,2 МРП."
+                }
+              },
+              {
+                "label": {
+                  "en": "About to expire",
+                  "ru": "Скоро истекает"
+                },
+                "fig": {
+                  "en": "Online",
+                  "ru": "Онлайн"
+                },
+                "text": {
+                  "en": "You can already do it now if 30 days or fewer are left.",
+                  "ru": "Можно уже сейчас, если осталось 30 дней или меньше."
+                }
+              },
+              {
+                "label": {
+                  "en": "Recently expired",
+                  "ru": "Истекло недавно"
+                },
+                "fig": {
+                  "en": "10 days",
+                  "ru": "10 дней"
+                },
+                "text": {
+                  "en": "Online works for up to ten days after expiry. Later than that, go to a service centre.",
+                  "ru": "Онлайн примут, если прошло не больше десяти дней. Позже — только в ЦОН."
+                }
+              },
+              {
+                "label": {
+                  "en": "New surname",
+                  "ru": "Смена фамилии"
+                },
+                "fig": {
+                  "en": "In person",
+                  "ru": "ЦОН"
+                },
+                "text": {
+                  "en": "Any change to your details has to be handled in person.",
+                  "ru": "Любые изменения в данных оформляют только лично."
+                }
+              },
+              {
+                "label": {
+                  "en": "I am abroad",
+                  "ru": "Живу за границей"
+                },
+                "fig": {
+                  "en": "No",
+                  "ru": "Нельзя"
+                },
+                "text": {
+                  "en": "The system checks whether you are in the country. If not, it turns you down.",
+                  "ru": "Система проверит, в стране ли ты. Если нет, заявку не примет."
+                }
+              }
+            ],
+            "src": {
+              "en": "Interior Ministry order of 15 December, via Digital Business, Kursiv and Zakon.kz.",
+              "ru": "Приказ МВД от 15 декабря по публикациям Digital Business, Kursiv и Zakon.kz."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why change it at all if it works? There are two everyday reasons. After twenty years you no longer look like your photo. And you can now apply from the sofa, when a voluntary replacement used to mean a trip to a service centre.",
+              "ru": "Зачем вообще менять, если всё работает? Причин две, и обе житейские. Человек с фото двадцатилетней давности перестаёт быть похож на себя. А подать заявку теперь можно с дивана, раньше за добровольной заменой нужно было ехать в ЦОН."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Where did forty-year terms come from? They used to depend on age. After 45 you were given a card for life or for a very long time, which is why the everlasting ones mostly belong to pensioners.",
+              "ru": "Откуда взялись сроки в сорок лет? Раньше они зависели от возраста. После 45 документ давали пожизненно или очень надолго, поэтому вечные удостоверения чаще всего у пенсионеров."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Artificial intelligence will check whether the photo is good enough for a document. Then you pay a fee of 0.2 of the MCI and wait. The usual time for a voluntary replacement is 15 working days.",
+              "ru": "Фотографию проверит искусственный интеллект: подходит ли она для документа. Потом пошлина, 0,2 МРП, а дальше ожидание. Обычный срок изготовления при добровольной замене — 15 рабочих дней."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "You still cannot avoid the trip entirely: you must collect the card yourself and hand in the old one. The new one shows up among your digital documents only after that.",
+              "ru": "Без похода всё же не обойтись: за готовым документом нужно прийти самому и сдать старый. В приложении с цифровыми документами новый появится только после этого."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "It is still a trial, not a permanent service. Online replacement began in May 2025, and the ministry has now extended it to 31 December 2027.",
+              "ru": "Это по-прежнему эксперимент, а не постоянная услуга. Онлайн-замену запустили в мае 2025 года, и теперь МВД продлило её до 31 декабря 2027-го."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "There is no need to panic or queue: a valid old card is still a valid card. But do pass this on to a parent or grandparent with a lifetime one. Help with the photo and half the work is done.",
+              "ru": "Паниковать и бежать в очередь не нужно: действующий старый документ никто не отменял. А вот маме или деду с пожизненной карточкой ссылку переслать стоит. Поможешь с фотографией, и половина дела сделана."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "MCI",
+              "ru": "МРП"
+            },
+            "means": {
+              "en": "The monthly calculation index, used to work out fees and fines. From January 2027 it is 4,693 tenge.",
+              "ru": "Расчётный показатель, в котором считают пошлины и штрафы. С января 2027 года это 4 693 тенге."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-22/v-kazahstane-razreshat-menyat-starie-udostovereniya-onlayn/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/rlzh-zamenu-udostoverenii-onlain-prodlili-na-2027-god-chto-vazhno-znat/"
+          },
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/pravo/6542885-v-kazakhstane-zapuskayut-pilotnyy-proekt-po-vydache-udostovereniy-lichnosti-v-onlayn-formate.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "age-103",
+      "topic": "tech",
+      "art": "computer",
+      "title": {
+        "en": "He is 103. The computer thinks he is three",
+        "ru": "Ему 103 года, а компьютер думает, что три"
+      },
+      "fig": {
+        "en": "103",
+        "ru": "103"
+      },
+      "unit": {
+        "en": "is his age. The system says three",
+        "ru": "года пассажиру. По версии системы — три"
+      },
+      "tint": "plum",
+      "text": [
+        {
+          "en": "A British man born in 1923 tried to check in for a flight to the US. The system refused: three-year-olds cannot fly without an adult.",
+          "ru": "Британец родился в 1923 году и хотел зарегистрироваться на рейс в США. Система отказала: трёхлетним нельзя летать без взрослых."
+        },
+        {
+          "en": "It kept only the last two digits of the year and decided he was born in 2023. Computers once saved memory this way, and old databases are still expensive to fix.",
+          "ru": "Она запомнила только две последние цифры года и решила, что он родился в 2023-м. Так когда-то экономили память, а переделать старые базы до сих пор дорого."
+        }
+      ],
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/kaleidoscope/2471265-kompyutery-postoyanno-prinimayut-103-letnego-muzhchinu-za-trehletnego-rebenka-v-velikobritanii/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "When you are over a hundred, you might expect people to let you go first at the airport. Instead, a check-in system did not want to let a man from Somerset, England, fly to the US at all. It decided he was three and too young to travel alone.",
+              "ru": "Когда тебе за сто, логично ждать, что в аэропорту уступят место в очереди. А жителя английского графства Сомерсет система регистрации вообще не хотела пускать в самолёт до США. Она решила, что ему три года и лететь одному рано."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "He is in fact 103. He was born in 1923, but many online forms keep only the last two digits of a birth year. The computer sees “23”, adds the current century and gets a toddler born in 2023.",
+              "ru": "На самом деле ему 103. Он родился в 1923 году, но многие онлайн-формы хранят от года рождения только две последние цифры. Компьютер видит «23», подставляет наш век, и получается малыш 2023 года рождения."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 0,
+            "title": {
+              "en": "The same passenger",
+              "ru": "Один и тот же пассажир"
+            },
+            "src": {
+              "en": "Worked out from the year of birth, NUR.KZ.",
+              "ru": "Расчёт по году рождения, NUR.KZ."
+            },
+            "from": {
+              "tag": {
+                "en": "In the system",
+                "ru": "В системе"
+              },
+              "fig": {
+                "en": "3",
+                "ru": "3"
+              },
+              "line": {
+                "en": "years: “23” read as 2023",
+                "ru": "года: «23» прочитали как 2023"
+              },
+              "v": 3
+            },
+            "to": {
+              "tag": {
+                "en": "In his passport",
+                "ru": "В паспорте"
+              },
+              "fig": {
+                "en": "103",
+                "ru": "103"
+              },
+              "line": {
+                "en": "years: he was born in 1923",
+                "ru": "года: он родился в 1923-м"
+              },
+              "v": 103
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "This keeps happening to him, because the trouble is not one airline. When computers were new, memory was expensive and programmers saved on everything, digits included. The next century was a long way off, and nobody missed the “19”.",
+              "ru": "Такая ошибка появляется у него не в первый раз, потому что дело не в одной авиакомпании. Когда компьютеры только появились, память стоила дорого, и программисты экономили на всём, даже на цифрах. До нового века было далеко, и две лишние единицы никого не смущали."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The same habit once had the whole world waiting for the “Y2K problem”: people feared that after New Year’s Eve computers would think it was 1900 again.",
+              "ru": "Из-за той же привычки весь мир когда-то ждал «проблему 2000 года»: боялись, что после новогодней ночи компьютеры решат, будто снова наступил 1900-й."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Memory has become cheap since then, but the old databases are still here. So much depends on them that rewriting them is slow and costly, and it is easier to act as if hundred-year-old passengers did not exist.",
+              "ru": "С тех пор память подешевела, а старые базы остались. На них держится столько всего, что переписывать их долго и дорого, поэтому проще сделать вид, что столетних пассажиров не бывает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "There are more and more of them, though. In 2025 about 16,400 people over a hundred lived in the UK, and the longer we live, the more often forms will mix up great-grandfathers and great-grandchildren.",
+              "ru": "Только их становится больше. В 2025 году в Великобритании жило примерно 16 400 человек старше ста лет, и чем дольше мы живём, тем чаще формы будут путать прадедушек с правнуками."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "Y2K problem",
+              "ru": "проблему 2000 года"
+            },
+            "means": {
+              "en": "A worry of the late 1990s: programs that store a year in two digits would lose count after 1999.",
+              "ru": "Опасение конца 1990-х: программы, которые хранят год двумя цифрами, после 1999-го собьются со счёта."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/kaleidoscope/2471265-kompyutery-postoyanno-prinimayut-103-letnego-muzhchinu-za-trehletnego-rebenka-v-velikobritanii/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-job",
+      "topic": "politics",
+      "art": "scales",
+      "title": {
+        "en": "Auditors: a subsidised loan asked for just one new job",
+        "ru": "Аудиторы: за льготный кредит просили одно рабочее место"
+      },
+      "fig": {
+        "en": "+1",
+        "ru": "+1"
+      },
+      "unit": {
+        "en": "job asked for in return, auditors say",
+        "ru": "место просили взамен, говорят аудиторы"
+      },
+      "tint": "steel",
+      "text": [
+        {
+          "en": "The Supreme Audit Chamber looked at what companies promise in return for budget support. One example is the Rixos Water World Aktau resort: a 36.9 billion tenge loan with part of the interest paid by the state.",
+          "ru": "Высшая аудиторская палата проверила, что бизнес обещает взамен за помощь из бюджета. Среди примеров — курорт Rixos Water World Aktau: кредит на 36,9 млрд тенге, часть ставки платит государство."
+        },
+        {
+          "en": "Besides paying more tax, the project had to raise its headcount by one person. The chamber calls such targets easy to reach. The report carries no reply from the company.",
+          "ru": "Кроме роста налогов, от проекта требовали увеличить число работников на одного человека. Палата называет такие цели легкодостижимыми. Ответа компании в публикации нет."
+        }
+      ],
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-22/rixos-water-world-aktau-vap-subsidii/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "Supreme Audit Chamber",
+        "ru": "Высшая аудиторская палата"
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Imagine a bank cutting your interest rate and asking for something useful in return. Watering a plant, say. According to the Supreme Audit Chamber, that is roughly how some conditions for state support of business have looked.",
+              "ru": "Представь, что банк снижает тебе ставку, а взамен просит пообещать что-нибудь полезное. Например, полить цветок. Примерно так, если верить Высшей аудиторской палате, иногда выглядели условия поддержки бизнеса за счёт бюджета."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The chamber’s report gives an example: the first stage of the hotel complex in Aktau known as Rixos Water World. The company Aktau Tourism City borrowed 36.9 billion tenge from the Development Bank at 13%. The state covered 7 percentage points of that.",
+              "ru": "В заключении палаты приведён пример: первая очередь гостиничного комплекса в Актау, известного как Rixos Water World. Компания Aktau Tourism City получила от Банка развития 36,9 млрд тенге под 13%. Из них 7 процентных пунктов оплачивало государство."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "In return the project was to pay more tax and employ more people. How many more? According to the auditors, the average yearly headcount had to rise by one worker. The chamber puts this among targets that are too easy to meet.",
+              "ru": "Взамен проект должен был платить больше налогов и нанять больше людей. Насколько больше? По данным аудиторов, среднегодовую численность требовалось поднять на одного работника. Палата относит это к целям, которых слишком просто достичь."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 1,
+            "title": {
+              "en": "One worker or hundreds?",
+              "ru": "Один работник или сотни?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "Auditors, 2026",
+                  "ru": "Аудиторы, 2026"
+                },
+                "says": {
+                  "en": "The jobs commitment in this project is easy to meet: adding one person is enough. A target like that tests nothing.",
+                  "ru": "Обязательство по рабочим местам в этом проекте легко выполнить: достаточно прибавить одного человека. Так цель ничего не проверяет."
+                }
+              },
+              {
+                "who": {
+                  "en": "Development Bank, 2020",
+                  "ru": "Банк развития, 2020"
+                },
+                "says": {
+                  "en": "At the opening the bank’s head said the resort had created 700 new jobs. Staff numbers were to run from 500 to 700, depending on the season.",
+                  "ru": "На открытии глава банка говорил, что курорт дал 700 новых мест. Работать там должны были от 500 до 700 человек, смотря по сезону."
+                }
+              }
+            ],
+            "src": {
+              "en": "Kursiv, 22 December 2026 and 9 September 2020. Retold, not quoted.",
+              "ru": "Kursiv, 22 декабря 2026 и 9 сентября 2020. Пересказ, не цитаты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Both can be right. The bank says the resort employs a lot of people. The auditors are asking something else: why write one into the conditions if hundreds are expected? A target like that cannot show whether the help worked.",
+              "ru": "Обе стороны могут быть правы. Людей на курорте, по словам банка, работает много. Вопрос аудиторов в другом: зачем записывать в условия одного, если на деле ожидают сотни? По такой цели нельзя понять, сработала ли помощь."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "How does this kind of help work? A business takes an ordinary loan, but the budget pays part of the interest. In exchange it promises a result: more tax, more jobs. If the promise asks for almost nothing, there is later no way to check what the money achieved.",
+              "ru": "Как устроена такая помощь? Предприниматель берёт обычный кредит, но часть процентов вместо него платит бюджет. В обмен он обещает результат: больше налогов, больше мест. Если обещание почти ничего не требует, проверить пользу от этих денег потом уже нечем."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The sums are large. From 2022 to 2025 the national budget spent 839.4 billion tenge on interest subsidies and loan guarantees for business. And the return, the chamber says, is falling.",
+              "ru": "Речь о больших деньгах. С 2022 по 2025 год на субсидии по ставкам и гарантии для предпринимателей из республиканского бюджета ушло 839,4 млрд тенге. А отдача, считает палата, падает."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 1,
+            "title": {
+              "en": "Tax paid for each tenge of subsidy",
+              "ru": "Налогов на один тенге субсидий"
+            },
+            "from": {
+              "tag": {
+                "en": "2020",
+                "ru": "2020 год"
+              },
+              "fig": {
+                "en": "₸5.2",
+                "ru": "5,2 ₸"
+              },
+              "line": {
+                "en": "came back as tax",
+                "ru": "вернулось налогами"
+              },
+              "v": 5.2
+            },
+            "to": {
+              "tag": {
+                "en": "2024",
+                "ru": "2024 год"
+              },
+              "fig": {
+                "en": "₸3",
+                "ru": "3 ₸"
+              },
+              "line": {
+                "en": "came back as tax",
+                "ru": "вернулось налогами"
+              },
+              "v": 3
+            },
+            "src": {
+              "en": "Supreme Audit Chamber, as reported by Kursiv.",
+              "ru": "Высшая аудиторская палата, по публикации Kursiv."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "In the autumn the same chamber said the state has no single exact figure for its help to business: sources differed by more than 1.8 trillion tenge. Nothing in the report says the resort broke any law.",
+              "ru": "Осенью та же палата сообщала, что единой точной цифры всей помощи бизнесу у государства нет: данные разных источников расходились больше чем на 1,8 трлн тенге. О нарушении закона курортом в публикации не сказано ни слова."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Whether the company or the bank has an explanation is not known: the report gives none. You have a reason to ask, though. This is the budget, your taxes included, and it would be good to know what was promised for them.",
+              "ru": "Есть ли у компании или банка объяснение, пока неизвестно: в публикации его нет. А спросить тебе есть о чём. Это бюджет, то есть и твои налоги, и хорошо бы знать, что за них обещали."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/rixos-water-world-aktau-vap-subsidii/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2020-09-09/v-aktau-otkryli-otel-mezhdunarodnogo-urovnya/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/nurfin/economy/2451504-trilliony-gosposhchi-poteryali-chto-pokazal-otchet-vysshey-auditorskoy-palaty-kazahstana/"
+          }
+        ]
+      }
+    },
+    {
       "id": "supermoon",
       "topic": "science",
       "art": "planet",
@@ -222,6 +1256,224 @@
       }
     },
     {
+      "id": "doctor",
+      "topic": "health",
+      "art": "heart",
+      "title": {
+        "en": "A doctor fainted, came round and saved his patient",
+        "ru": "Врач потерял сознание, очнулся и спас пациента"
+      },
+      "fig": {
+        "en": "30 min",
+        "ru": "30 мин"
+      },
+      "unit": {
+        "en": "spent bringing a patient back to life",
+        "ru": "врач возвращал пациента к жизни"
+      },
+      "tint": "ember",
+      "text": [
+        {
+          "en": "Six in the morning at a district hospital in eastern Kazakhstan. A crash victim’s heart had stopped, and the doctor trying to save him felt ill himself and collapsed.",
+          "ru": "Шесть утра, районная больница на востоке Казахстана. У человека после аварии остановилось сердце, а врачу, который его спасал, самому стало плохо, и он упал."
+        },
+        {
+          "en": "When he came round he carried on, with colleagues holding him up. The patient is alive and stable.",
+          "ru": "Очнувшись, он продолжил, а коллеги поддерживали его, чтобы не упал снова. Пациент жив, его состояние стабильное."
+        }
+      ],
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/society/2471247-upal-v-obmorok-spasaya-pacienta-glava-minzdrava-otreagirovala-na-postupok-vracha-v-vko/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "At about six in the morning a crash victim was brought to the Tarbagatai district hospital in East Kazakhstan. His heart had stopped. The intensive care doctor began to revive him and, in the middle of it, lost consciousness himself.",
+              "ru": "Около шести утра в Тарбагатайскую районную больницу, это Восточный Казахстан, привезли человека после аварии. У него остановилось сердце. Реаниматолог начал его спасать и посреди работы сам потерял сознание."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "After a while the doctor came round, asked how the patient was and went back to him. The revival took half an hour in all, and the heart started again.",
+              "ru": "Через некоторое время врач пришёл в себя, спросил, что с пациентом, и вернулся к нему. Всего реанимация заняла полчаса, и сердце заработало."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "There was almost nobody to take over. Few people are at the hospital at that hour, and only a nurse finishing her night shift and a junior colleague were nearby. While the doctor worked, they literally held him up.",
+              "ru": "Помочь было почти некому. В такой час в больнице мало людей, и рядом оказались только медсестра, которая заканчивала ночную смену, и младшая сотрудница. Пока врач работал, они буквально держали его на ногах."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "People found out thanks to a security camera. The hospital posted the recording on Instagram and thanked its colleague, and the video spread across the country.",
+              "ru": "Узнали об этом благодаря камере наблюдения. Больница выложила запись в Instagram и поблагодарила коллегу, после чего видео разошлось по всей стране."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The patient was moved to Ust-Kamenogorsk, where treatment continues. The doctor was examined too, and his condition is satisfactory. The reports do not say why he fell ill.",
+              "ru": "Пациента перевезли в Усть-Каменогорск, где его продолжают лечить. Врача тоже осмотрели, его состояние удовлетворительное. Почему ему стало плохо, в сообщениях не говорится."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Health minister Akmaral Alnazarova said the doctor had shown a big heart and thanked him for being true to his profession.",
+              "ru": "Министр здравоохранения Акмарал Альназарова сказала, что врач показал большое сердце,, и поблагодарила его за верность профессии."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2471247-upal-v-obmorok-spasaya-pacienta-glava-minzdrava-otreagirovala-na-postupok-vracha-v-vko/"
+          },
+          {
+            "by": "Tengri Health",
+            "url": "https://tengrihealth.kz/health/padal-obmorok-spas-patsienta-vrach-vko-porazil-kazahstantsev-615824/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "robots",
+      "topic": "ai",
+      "art": "robotarm",
+      "title": {
+        "en": "Robots have started building robots. People are still nearby",
+        "ru": "Роботы начали собирать роботов. Люди пока рядом"
+      },
+      "fig": {
+        "en": "1,000",
+        "ru": "1000"
+      },
+      "unit": {
+        "en": "robots promised to universities in 2027",
+        "ru": "роботов обещают университетам в 2027 году"
+      },
+      "tint": "steel",
+      "text": [
+        {
+          "en": "In Beijing humanoid robots have been put to work assembling others like them. They connect wires, drive screws and fit small batteries.",
+          "ru": "В Пекине человекоподобных роботов поставили на сборку других таких же. Они подключают провода, крутят винты и ставят маленькие аккумуляторы."
+        },
+        {
+          "en": "The company does not plan to replace people on the line entirely for now. It says robots will make assembly more efficient.",
+          "ru": "Полностью заменять людей на линии компания пока не собирается. Она говорит, что с роботами сборка пойдёт быстрее."
+        }
+      ],
+      "by": "inbusiness.kz",
+      "url": "https://inbusiness.kz/ru/last/v-kitae-roboty-nachali-sobirat-drugih-robotov",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "If you have ever put a wardrobe together from instructions, you will appreciate this: in Beijing humanoid robots are now assembling other humanoid robots. The Tianyi 2.0 model works on the Tiangong 3.0.",
+              "ru": "Если тебе хоть раз приходилось собирать шкаф по инструкции, оцени задачу: в Пекине человекоподобные роботы теперь собирают других человекоподобных роботов. Модель Tianyi 2.0 трудится над моделью Tiangong 3.0."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The work is simple so far, but real: join the wires, drive the screws, fit a small battery. Reports from China say humanoids had not been used for this kind of assembly before.",
+              "ru": "Работа у них пока несложная, но настоящая: соединить провода, закрутить винты электроотвёрткой, поставить небольшой аккумулятор. По сообщениям из Китая, раньше андроидов к такой сборке не привлекали."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Behind the project is X-Humanoid, a group of companies backed by the Chinese authorities and by Baidu and Xiaomi. Its technical director, Tang Jian, expects robots to make the line more efficient. There is no plan yet to take people off it completely.",
+              "ru": "За проектом стоит X-Humanoid, объединение компаний, которому помогают китайские власти, а также Baidu и Xiaomi. Его технический директор Тан Цзянь рассчитывает, что с роботами линия будет работать эффективнее. Людей с неё полностью убирать пока не собираются."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 1,
+            "title": {
+              "en": "The plan and what has been done",
+              "ru": "Планы и то, что уже сделано"
+            },
+            "src": {
+              "en": "X-Humanoid figures, from inbusiness.kz. Slightly more than ten have gone abroad.",
+              "ru": "Данные X-Humanoid, по материалу inbusiness.kz. За границу отправили чуть больше десяти."
+            },
+            "from": {
+              "tag": {
+                "en": "Abroad so far",
+                "ru": "За границей"
+              },
+              "fig": {
+                "en": "10+",
+                "ru": "10+"
+              },
+              "line": {
+                "en": "robots already sent",
+                "ru": "роботов уже отправили"
+              },
+              "v": 11
+            },
+            "to": {
+              "tag": {
+                "en": "Plan for 2027",
+                "ru": "План на 2027"
+              },
+              "fig": {
+                "en": "1,000",
+                "ru": "1000"
+              },
+              "line": {
+                "en": "robots for the world’s universities",
+                "ru": "роботов для вузов мира"
+              },
+              "v": 1000
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The group has big plans. In 2027 it wants to send about a thousand robots to universities around the world. Slightly more than ten have left China so far, so it has some catching up to do.",
+              "ru": "Планы у объединения большие. В 2027 году оно хочет отправить около тысячи роботов в университеты разных стран. Сейчас за пределами Китая их чуть больше десяти, так что разогнаться придётся как следует."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Its robots do know how to run, though. Another model, Tiangong Ultra, ran a hundred metres faster than Usain Bolt at a competition for humanoids. Stopping went less well: after the finish it hit the mats and caught fire.",
+              "ru": "Разгоняться его роботы, впрочем, умеют. Другая модель, Tiangong Ultra, на соревнованиях андроидов пробежала сто метров быстрее Усейна Болта. С торможением вышло хуже: после финиша робот влетел в маты и загорелся."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "inbusiness.kz",
+            "url": "https://inbusiness.kz/ru/last/v-kitae-roboty-nachali-sobirat-drugih-robotov"
+          }
+        ]
+      }
+    },
+    {
       "id": "parcels",
       "topic": "money",
       "art": "bag",
@@ -395,498 +1647,6 @@
       }
     },
     {
-      "id": "ai-diploma",
-      "topic": "ai",
-      "art": "cap",
-      "title": {
-        "en": "An AI finished university. A human got the degree",
-        "ru": "ИИ окончил университет. Диплом получил человек"
-      },
-      "fig": {
-        "en": "$1,500",
-        "ru": "$1500"
-      },
-      "unit": {
-        "en": "for a degree that an AI studied for",
-        "ru": "стоил диплом, за который учился ИИ"
-      },
-      "tint": "plum",
-      "text": [
-        {
-          "en": "Riley Walz, an American, enrolled in an online university and put an AI agent to work. It did the assignments and fed him answers live during the oral exams.",
-          "ru": "Американец Райли Уолц поступил в онлайн-университет и посадил за учёбу ИИ-агента. Тот делал задания, а на устных экзаменах подсказывал ответы прямо во время разговора."
-        },
-        {
-          "en": "In September Walz got his degree and admitted he had learned nothing. The university says he broke its rules and will review the case.",
-          "ru": "В сентябре Уолц получил диплом и признался, что не выучил ничего. Университет говорит, что правила нарушены, и готовит разбор."
-        }
-      ],
-      "by": "NUR.KZ",
-      "url": "https://www.nur.kz/technologies/internet/2470359-ii-agent-poluchil-diplom-kolledzha-vmesto-cheloveka/",
-      "lang": "ru",
-      "day": "2026-12-21",
-      "via": {
-        "en": "Gizmodo",
-        "ru": "Gizmodo"
-      },
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Anyone who has sat an exam on someone else’s notes knows the feeling: please, no follow-up questions. Riley Walz of San Francisco could be asked anything at all. It was not him answering.",
-              "ru": "Любой, кто сдавал экзамен по чужому конспекту, знает это чувство: только бы не спросили лишнего. Райли Уолцу из Сан-Франциско спрашивать могли что угодно. Отвечал всё равно не он."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "In May 2025 he signed up at Newlane University, an accredited online school in Utah. The course cost $1,500. The assignments were done by an AI agent that Walz gave his own name. In September the human was handed a degree in the humanities. Before that he passed 22 oral exams with the program prompting him.",
-              "ru": "В мае 2025 года он записался в Newlane University, аккредитованный онлайн-университет в штате Юта. Учёба стоила 1500 долларов. Задания выполнял ИИ-агент, которого Уолц назвал своим же именем. В сентябре человеку выдали диплом по гуманитарным наукам. До этого он сдал 22 устных экзамена с подсказками программы."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "A chatbot writing a student’s essay surprises nobody any more. The new part is the talking. A spoken exam was supposed to be the safe one: a live person, a live question. It turns out software can hear the question and produce an answer while the examiner waits.",
-              "ru": "Письменную работу за студента нейросеть напишет давно, этим никого не удивить. Новое здесь — устная часть. Её считали защитой от списывания: живой человек, живой вопрос. Оказалось, программа успевает услышать вопрос и выдать ответ, пока собеседник ждёт."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Walz used to work at OpenAI and is known for internet pranks. He says he wanted to show how easily online education can be fooled. After graduating he was frank about it: he had learned nothing whatsoever.",
-              "ru": "Сам Уолц раньше работал в OpenAI и известен розыгрышами в интернете. По его словам, он хотел показать, как просто обмануть онлайн-обучение. После выпуска он честно сказал, что не выучил вообще ничего."
-            }
-          },
-          {
-            "k": "sides",
-            "d": 1,
-            "title": {
-              "en": "A prank or a fraud?",
-              "ru": "Шутка или обман?"
-            },
-            "sides": [
-              {
-                "who": {
-                  "en": "Riley Walz",
-                  "ru": "Райли Уолц"
-                },
-                "says": {
-                  "en": "It was an experiment. If one person with a program can get round the system, better to find out now, and from him.",
-                  "ru": "Это был опыт. Если систему обходит один человек с программой, лучше узнать об этом сейчас и от него самого."
-                }
-              },
-              {
-                "who": {
-                  "en": "The university",
-                  "ru": "Университет"
-                },
-                "says": {
-                  "en": "President Ben Blair says academic rules were broken. The academic board will look into the case.",
-                  "ru": "Президент Бен Блэр считает, что правила учёбы нарушены. Случай разберёт учебный совет."
-                }
-              },
-              {
-                "who": {
-                  "en": "A teacher",
-                  "ru": "Преподавательница"
-                },
-                "says": {
-                  "en": "Amy Flynn-Curran had praised the work for its human voice. She calls the stunt unethical and says it solves none of the real problems with AI in teaching.",
-                  "ru": "Эми Флинн-Карран хвалила эти работы за живой голос. Трюк она называет неэтичным: настоящих проблем с ИИ в учёбе он не решает."
-                }
-              }
-            ],
-            "src": {
-              "en": "Positions retold from the NUR.KZ report; these are not quotations.",
-              "ru": "Пересказ позиций по публикации NUR.KZ, это не цитаты."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "How it ends is unclear. The report does not say whether Walz will lose the degree. Nor does anyone know how many other students have done the same and kept quiet.",
-              "ru": "Чем всё закончится, пока не ясно. Лишат ли Уолца диплома, в публикации не говорится. Неизвестно и сколько ещё студентов сделали то же самое, но промолчали."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Which leaves you a question for dinner. If you can earn a degree knowing nothing, what does it prove? Employers may have to hand people a task and watch. Preferably without earphones.",
-              "ru": "А тебе остаётся вопрос на вечер. Если диплом можно получить, ничего не зная, что он тогда доказывает? Работодателю, возможно, придётся просто дать человеку задачу и посмотреть. Желательно без наушников."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "AI agent",
-              "ru": "ИИ-агент"
-            },
-            "means": {
-              "en": "A program built on an AI model that is given a goal and then picks and carries out the steps itself.",
-              "ru": "Программа на основе нейросети, которой дают цель, а шаги к ней она выбирает и делает сама."
-            }
-          }
-        ],
-        "sources": [
-          {
-            "by": "NUR.KZ",
-            "url": "https://www.nur.kz/technologies/internet/2470359-ii-agent-poluchil-diplom-kolledzha-vmesto-cheloveka/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "one-job",
-      "topic": "politics",
-      "art": "scales",
-      "title": {
-        "en": "Auditors: a subsidised loan asked for just one new job",
-        "ru": "Аудиторы: за льготный кредит просили одно рабочее место"
-      },
-      "fig": {
-        "en": "+1",
-        "ru": "+1"
-      },
-      "unit": {
-        "en": "job asked for in return, auditors say",
-        "ru": "место просили взамен, говорят аудиторы"
-      },
-      "tint": "steel",
-      "text": [
-        {
-          "en": "The Supreme Audit Chamber looked at what companies promise in return for budget support. One example is the Rixos Water World Aktau resort: a 36.9 billion tenge loan with part of the interest paid by the state.",
-          "ru": "Высшая аудиторская палата проверила, что бизнес обещает взамен за помощь из бюджета. Среди примеров — курорт Rixos Water World Aktau: кредит на 36,9 млрд тенге, часть ставки платит государство."
-        },
-        {
-          "en": "Besides paying more tax, the project had to raise its headcount by one person. The chamber calls such targets easy to reach. The report carries no reply from the company.",
-          "ru": "Кроме роста налогов, от проекта требовали увеличить число работников на одного человека. Палата называет такие цели легкодостижимыми. Ответа компании в публикации нет."
-        }
-      ],
-      "by": "Kursiv",
-      "url": "https://kz.kursiv.media/2026-12-22/rixos-water-world-aktau-vap-subsidii/",
-      "lang": "ru",
-      "day": "2026-12-22",
-      "via": {
-        "en": "Supreme Audit Chamber",
-        "ru": "Высшая аудиторская палата"
-      },
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Imagine a bank cutting your interest rate and asking for something useful in return. Watering a plant, say. According to the Supreme Audit Chamber, that is roughly how some conditions for state support of business have looked.",
-              "ru": "Представь, что банк снижает тебе ставку, а взамен просит пообещать что-нибудь полезное. Например, полить цветок. Примерно так, если верить Высшей аудиторской палате, иногда выглядели условия поддержки бизнеса за счёт бюджета."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "The chamber’s report gives an example: the first stage of the hotel complex in Aktau known as Rixos Water World. The company Aktau Tourism City borrowed 36.9 billion tenge from the Development Bank at 13%. The state covered 7 percentage points of that.",
-              "ru": "В заключении палаты приведён пример: первая очередь гостиничного комплекса в Актау, известного как Rixos Water World. Компания Aktau Tourism City получила от Банка развития 36,9 млрд тенге под 13%. Из них 7 процентных пунктов оплачивало государство."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "In return the project was to pay more tax and employ more people. How many more? According to the auditors, the average yearly headcount had to rise by one worker. The chamber puts this among targets that are too easy to meet.",
-              "ru": "Взамен проект должен был платить больше налогов и нанять больше людей. Насколько больше? По данным аудиторов, среднегодовую численность требовалось поднять на одного работника. Палата относит это к целям, которых слишком просто достичь."
-            }
-          },
-          {
-            "k": "sides",
-            "d": 1,
-            "title": {
-              "en": "One worker or hundreds?",
-              "ru": "Один работник или сотни?"
-            },
-            "sides": [
-              {
-                "who": {
-                  "en": "Auditors, 2026",
-                  "ru": "Аудиторы, 2026"
-                },
-                "says": {
-                  "en": "The jobs commitment in this project is easy to meet: adding one person is enough. A target like that tests nothing.",
-                  "ru": "Обязательство по рабочим местам в этом проекте легко выполнить: достаточно прибавить одного человека. Так цель ничего не проверяет."
-                }
-              },
-              {
-                "who": {
-                  "en": "Development Bank, 2020",
-                  "ru": "Банк развития, 2020"
-                },
-                "says": {
-                  "en": "At the opening the bank’s head said the resort had created 700 new jobs. Staff numbers were to run from 500 to 700, depending on the season.",
-                  "ru": "На открытии глава банка говорил, что курорт дал 700 новых мест. Работать там должны были от 500 до 700 человек, смотря по сезону."
-                }
-              }
-            ],
-            "src": {
-              "en": "Kursiv, 22 December 2026 and 9 September 2020. Retold, not quoted.",
-              "ru": "Kursiv, 22 декабря 2026 и 9 сентября 2020. Пересказ, не цитаты."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Both can be right. The bank says the resort employs a lot of people. The auditors are asking something else: why write one into the conditions if hundreds are expected? A target like that cannot show whether the help worked.",
-              "ru": "Обе стороны могут быть правы. Людей на курорте, по словам банка, работает много. Вопрос аудиторов в другом: зачем записывать в условия одного, если на деле ожидают сотни? По такой цели нельзя понять, сработала ли помощь."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "How does this kind of help work? A business takes an ordinary loan, but the budget pays part of the interest. In exchange it promises a result: more tax, more jobs. If the promise asks for almost nothing, there is later no way to check what the money achieved.",
-              "ru": "Как устроена такая помощь? Предприниматель берёт обычный кредит, но часть процентов вместо него платит бюджет. В обмен он обещает результат: больше налогов, больше мест. Если обещание почти ничего не требует, проверить пользу от этих денег потом уже нечем."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The sums are large. From 2022 to 2025 the national budget spent 839.4 billion tenge on interest subsidies and loan guarantees for business. And the return, the chamber says, is falling.",
-              "ru": "Речь о больших деньгах. С 2022 по 2025 год на субсидии по ставкам и гарантии для предпринимателей из республиканского бюджета ушло 839,4 млрд тенге. А отдача, считает палата, падает."
-            }
-          },
-          {
-            "k": "compare",
-            "d": 1,
-            "title": {
-              "en": "Tax paid for each tenge of subsidy",
-              "ru": "Налогов на один тенге субсидий"
-            },
-            "from": {
-              "tag": {
-                "en": "2020",
-                "ru": "2020 год"
-              },
-              "fig": {
-                "en": "₸5.2",
-                "ru": "5,2 ₸"
-              },
-              "line": {
-                "en": "came back as tax",
-                "ru": "вернулось налогами"
-              },
-              "v": 5.2
-            },
-            "to": {
-              "tag": {
-                "en": "2024",
-                "ru": "2024 год"
-              },
-              "fig": {
-                "en": "₸3",
-                "ru": "3 ₸"
-              },
-              "line": {
-                "en": "came back as tax",
-                "ru": "вернулось налогами"
-              },
-              "v": 3
-            },
-            "src": {
-              "en": "Supreme Audit Chamber, as reported by Kursiv.",
-              "ru": "Высшая аудиторская палата, по публикации Kursiv."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "In the autumn the same chamber said the state has no single exact figure for its help to business: sources differed by more than 1.8 trillion tenge. Nothing in the report says the resort broke any law.",
-              "ru": "Осенью та же палата сообщала, что единой точной цифры всей помощи бизнесу у государства нет: данные разных источников расходились больше чем на 1,8 трлн тенге. О нарушении закона курортом в публикации не сказано ни слова."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Whether the company or the bank has an explanation is not known: the report gives none. You have a reason to ask, though. This is the budget, your taxes included, and it would be good to know what was promised for them.",
-              "ru": "Есть ли у компании или банка объяснение, пока неизвестно: в публикации его нет. А спросить тебе есть о чём. Это бюджет, то есть и твои налоги, и хорошо бы знать, что за них обещали."
-            }
-          }
-        ],
-        "sources": [
-          {
-            "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2026-12-22/rixos-water-world-aktau-vap-subsidii/"
-          },
-          {
-            "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2020-09-09/v-aktau-otkryli-otel-mezhdunarodnogo-urovnya/"
-          },
-          {
-            "by": "NUR.KZ",
-            "url": "https://www.nur.kz/nurfin/economy/2451504-trilliony-gosposhchi-poteryali-chto-pokazal-otchet-vysshey-auditorskoy-palaty-kazahstana/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ps6",
-      "topic": "games",
-      "art": "gamepad",
-      "title": {
-        "en": "Waiting for PlayStation 6? Sony seems in no hurry",
-        "ru": "Ждёшь PlayStation 6? Sony, похоже, не спешит"
-      },
-      "fig": {
-        "en": "2029",
-        "ru": "2029"
-      },
-      "unit": {
-        "en": "the year PS6 may not arrive before",
-        "ru": "год, раньше которого PS6 могут не показать"
-      },
-      "tint": "dusk",
-      "text": [
-        {
-          "en": "Sony chief Hiroki Totoki says there is no need to push players on to a new console. Journalists drew their conclusion: PlayStation 6 may slip to 2029 or beyond.",
-          "ru": "Глава Sony Хироки Тотоки сказал, что подталкивать игроков к новой приставке незачем. Журналисты сделали вывод: PlayStation 6 может задержаться до 2029 года, а то и дольше."
-        },
-        {
-          "en": "Blame memory chips, which have shot up in price. Even a PS5 without a disc drive now costs $600, up $200 since launch. Sony itself has named no date.",
-          "ru": "Виновата память, она сильно подорожала. Даже PS5 без дисковода теперь стоит 600 долларов. На старте было на 200 меньше. Самой даты Sony не называла."
-        }
-      ],
-      "by": "NUR.KZ",
-      "url": "https://www.nur.kz/technologies/devices/2470833-vyhod-playstation-6-mozhet-zaderzhatsya-do-2029-goda-ili-dolshe/",
-      "lang": "ru",
-      "day": "2026-12-22",
-      "via": {
-        "en": "Gizmodo",
-        "ru": "Gizmodo"
-      },
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Some things are supposed to get cheaper with age: an old phone, last year’s television, a console that has been around for years. The console did not get the memo. PlayStation 5 has gone up in price, and its successor seems in no rush to reach the shelf.",
-              "ru": "Есть вещи, которые со временем должны дешеветь: старый телефон, прошлогодний телевизор, приставка, которой уже много лет. С приставкой не вышло. PlayStation 5 подорожала, а её сменщица, судя по всему, не торопится на полку."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Sony president Hiroki Totoki told an interviewer that the company has no need to drive players hard towards the next generation. Gizmodo read that as a hint not to expect PlayStation 6, or the rumoured handheld, before 2029.",
-              "ru": "Президент Sony Хироки Тотоки объяснил в интервью, что компании не нужно агрессивно вести игроков к следующему поколению. Издание Gizmodo поняло это так: PlayStation 6 и карманную приставку, о которой ходят слухи, можно не ждать раньше 2029 года."
-            }
-          },
-          {
-            "k": "compare",
-            "d": 0,
-            "title": {
-              "en": "A PS5 without a disc drive",
-              "ru": "PS5 без дисковода"
-            },
-            "from": {
-              "tag": {
-                "en": "At launch",
-                "ru": "На старте"
-              },
-              "fig": {
-                "en": "$400",
-                "ru": "$400"
-              },
-              "line": {
-                "en": "the price when sales began",
-                "ru": "столько просили в начале продаж"
-              },
-              "v": 400
-            },
-            "to": {
-              "tag": {
-                "en": "Now",
-                "ru": "Сейчас"
-              },
-              "fig": {
-                "en": "$600",
-                "ru": "$600"
-              },
-              "line": {
-                "en": "the same model years later",
-                "ru": "та же модель спустя годы"
-              },
-              "v": 600
-            },
-            "src": {
-              "en": "NUR.KZ, citing Gizmodo: $600 now, which is $200 more than at the start.",
-              "ru": "NUR.KZ со ссылкой на Gizmodo: сейчас 600 долларов, это на 200 больше, чем в начале."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Why? Memory has become expensive, and without it you can build neither a console nor a phone. Launch something new now and the price might scare people off. It is easier to sell what already exists and earn on games. Since GTA VI came out, consoles have at times been hard to find anyway.",
-              "ru": "Почему так? Подорожала память, а без неё не соберёшь ни приставку, ни телефон. Если выпускать новинку сейчас, цена может отпугнуть. Проще продавать то, что уже умеют делать, и зарабатывать на играх. Тем более после выхода GTA VI приставок порой не хватает."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Accessories have suffered as well. The Pulse Elevate speakers and Pulse Edge headset have been put off with no new date. Orders for the FlexStrike arcade controller are being cancelled. And Sony will skip January’s CES show, for the first time since 1967 according to the report.",
-              "ru": "Пострадали и аксессуары. Колонки Pulse Elevate и гарнитуру Pulse Edge отложили без новой даты. Заказы на аркадный контроллер FlexStrike начали отменять. А на январскую выставку CES компания не поедет: по данным издания, впервые с 1967 года."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "There is another view, mind you. In June a well-known insider who goes by KeplerL2 answered a question about a delay with a plain no. The argument: Sony already has a chip deal and a stock of memory, and with interest in the PS5 fading, waiting would cost it.",
-              "ru": "Впрочем, есть и другое мнение. В июне известный инсайдер под ником KeplerL2 на вопрос о переносе ответил коротким «нет». Довод такой: у Sony уже есть договор на выпуск чипов и запас памяти, а интерес к PS5 постепенно падает, так что тянуть невыгодно."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Only Sony can say who guessed right. Officially it has announced no year, no price and not even what the new console looks like. Everything else is guesswork, however educated.",
-              "ru": "Кто угадал, скажет только сама Sony. Официально она не объявляла ни года, ни цены, ни даже облика новой приставки. Всё остальное пока догадки, пусть и образованные."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "For you the message is a calm one. If there is a PS5 under your television, it looks set to stay for a few more years. And if you are holding off for the new model, the wait may be longer than you think.",
-              "ru": "Для тебя вывод спокойный. Если PS5 уже стоит под телевизором, она явно задержится там ещё на несколько лет. А если ты откладываешь покупку в ожидании новой модели, ждать, возможно, придётся дольше, чем кажется."
-            }
-          }
-        ],
-        "sources": [
-          {
-            "by": "NUR.KZ",
-            "url": "https://www.nur.kz/technologies/devices/2470833-vyhod-playstation-6-mozhet-zaderzhatsya-do-2029-goda-ili-dolshe/"
-          },
-          {
-            "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2026-06-23/assm-insayder-nazval-novuyu-datu-vykhoda-playstation-6-posle-slukhov-o-perenose/"
-          }
-        ]
-      }
-    },
-    {
       "id": "car-refund",
       "topic": "law",
       "art": "car",
@@ -1047,246 +1807,370 @@
       }
     },
     {
-      "id": "old-id",
-      "topic": "country",
-      "art": "phone",
+      "id": "owl",
+      "topic": "nature",
+      "art": "paw",
       "title": {
-        "en": "You will soon be able to swap an old ID by phone",
-        "ru": "Старое удостоверение можно будет сменить с телефона"
+        "en": "An owl went for a chihuahua and got stuck in a car",
+        "ru": "Сова охотилась на чихуахуа и застряла в машине"
       },
       "fig": {
-        "en": "500k",
-        "ru": "500 тыс"
+        "en": "0",
+        "ru": "0"
       },
       "unit": {
-        "en": "people still carry a laminated ID",
-        "ru": "человек ещё ходят со старым документом"
+        "en": "scratches on the chihuahua",
+        "ru": "царапин у чихуахуа"
       },
-      "tint": "steel",
+      "tint": "moss",
       "text": [
         {
-          "en": "Do your parents carry an ID photo in which they are younger than you? From 1 January it can be replaced through eGov, even if it has not expired. That covers cards issued before 8 September 2009.",
-          "ru": "У твоих родителей удостоверение, на котором они моложе тебя? С 1 января его можно будет поменять через eGov, даже если срок ещё не вышел. Подходят документы, выданные до 8 сентября 2009 года."
+          "en": "In Newnan, in the US, an owl picked a chihuahua for dinner, missed and flew headfirst into the grille of a parked car.",
+          "ru": "В американском городе Ньюнан сова решила поужинать чихуахуа, промахнулась и на полном ходу влетела головой в решётку стоящей машины."
         },
         {
-          "en": "Nobody has to: the old card stays valid. But the new one must still be picked up in person, and a power of attorney will not do.",
-          "ru": "Менять не обязательно: старый документ остаётся законным. Но забирать новый всё равно придётся лично, доверенность не поможет."
+          "en": "Rescuers and firefighters got the bird out, and part of the grille had to be cut away. The dog was unhurt.",
+          "ru": "Птицу вытаскивали спасатели и пожарные, а часть решётки пришлось вырезать. Собака не пострадала."
         }
       ],
-      "by": "Digital Business",
-      "url": "https://digitalbusiness.kz/2026-12-22/v-kazahstane-razreshat-menyat-starie-udostovereniya-onlayn/",
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/kaleidoscope/2471288-sova-pytalas-shvatit-chihuahua-no-promahnulas-i-zastryala-v-reshetke-avtomobilya/",
       "lang": "ru",
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "full": {
         "blocks": [
           {
             "k": "p",
             "d": 0,
             "text": {
-              "en": "There is probably one in your family: laminated, worn, and valid until 2050. The photo shows a nineties haircut and every cashier looks twice. At the end of August, the Interior Ministry says, about 500,000 people in Kazakhstan still carried one.",
-              "ru": "Наверняка в семье есть такой документ: ламинированный, потёртый, а срок действия у него до 2050-го. На фото человек с причёской из девяностых, и кассир каждый раз вглядывается дважды. По данным МВД на конец августа, с такими ходят около 500 тысяч казахстанцев."
+              "en": "A small dog was out by the house and probably had no idea it had been chosen for dinner. An owl dived straight at it, missed and flew headfirst into the grille of a car parked nearby.",
+              "ru": "Маленькая собака гуляла возле дома и, скорее всего, не догадывалась, что её уже выбрали на ужин. Сова спикировала прямо на неё, промахнулась и влетела головой в решётку машины, которая стояла рядом."
             }
           },
           {
             "k": "p",
             "d": 0,
             "text": {
-              "en": "From 1 January 2027 you can apply for a replacement on eGov.kz or in the app. No reason is needed, only the wish. The card just has to be the old type, issued before 8 September 2009.",
-              "ru": "С 1 января 2027 года подать на замену можно будет через портал eGov.kz или приложение. Причина не нужна, достаточно желания. Главное, чтобы карточку выдали до 8 сентября 2009 года: такие и считаются старыми."
-            }
-          },
-          {
-            "k": "pick",
-            "d": 0,
-            "title": {
-              "en": "Who can swap",
-              "ru": "Кому можно поменять"
-            },
-            "ask": {
-              "en": "Different situations with an ID",
-              "ru": "Разные случаи с удостоверением"
-            },
-            "options": [
-              {
-                "label": {
-                  "en": "Old type, before 2009",
-                  "ru": "Старый образец, до 2009"
-                },
-                "fig": {
-                  "en": "Online",
-                  "ru": "Онлайн"
-                },
-                "text": {
-                  "en": "From 1 January you can apply from your phone. The fee is 0.2 of the MCI.",
-                  "ru": "С 1 января можно подать заявку с телефона. Пошлина 0,2 МРП."
-                }
-              },
-              {
-                "label": {
-                  "en": "About to expire",
-                  "ru": "Скоро истекает"
-                },
-                "fig": {
-                  "en": "Online",
-                  "ru": "Онлайн"
-                },
-                "text": {
-                  "en": "You can already do it now if 30 days or fewer are left.",
-                  "ru": "Можно уже сейчас, если осталось 30 дней или меньше."
-                }
-              },
-              {
-                "label": {
-                  "en": "Recently expired",
-                  "ru": "Истекло недавно"
-                },
-                "fig": {
-                  "en": "10 days",
-                  "ru": "10 дней"
-                },
-                "text": {
-                  "en": "Online works for up to ten days after expiry. Later than that, go to a service centre.",
-                  "ru": "Онлайн примут, если прошло не больше десяти дней. Позже — только в ЦОН."
-                }
-              },
-              {
-                "label": {
-                  "en": "New surname",
-                  "ru": "Смена фамилии"
-                },
-                "fig": {
-                  "en": "In person",
-                  "ru": "ЦОН"
-                },
-                "text": {
-                  "en": "Any change to your details has to be handled in person.",
-                  "ru": "Любые изменения в данных оформляют только лично."
-                }
-              },
-              {
-                "label": {
-                  "en": "I am abroad",
-                  "ru": "Живу за границей"
-                },
-                "fig": {
-                  "en": "No",
-                  "ru": "Нельзя"
-                },
-                "text": {
-                  "en": "The system checks whether you are in the country. If not, it turns you down.",
-                  "ru": "Система проверит, в стране ли ты. Если нет, заявку не примет."
-                }
-              }
-            ],
-            "src": {
-              "en": "Interior Ministry order of 15 December, via Digital Business, Kursiv and Zakon.kz.",
-              "ru": "Приказ МВД от 15 декабря по публикациям Digital Business, Kursiv и Zakon.kz."
+              "en": "It happened in Newnan, in the US state of Georgia. The chihuahua escaped without a scratch. The owl was stuck fast and could not get out by itself.",
+              "ru": "Случилось это в городе Ньюнан, в американском штате Джорджия. Чихуахуа отделалась испугом, на ней ни царапины. А вот сова застряла намертво и сама выбраться не могла."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "en": "Why change it at all if it works? There are two everyday reasons. After twenty years you no longer look like your photo. And you can now apply from the sofa, when a voluntary replacement used to mean a trip to a service centre.",
-              "ru": "Зачем вообще менять, если всё работает? Причин две, и обе житейские. Человек с фото двадцатилетней давности перестаёт быть похож на себя. А подать заявку теперь можно с дивана, раньше за добровольной заменой нужно было ехать в ЦОН."
+              "en": "Rescuers came to help, and firefighters with them. The bird could not be eased out, so a piece of the grille was cut away. What the car’s owner said about that is not recorded.",
+              "ru": "На помощь приехали спасатели, а с ними пожарные. Осторожно вытянуть птицу не вышло, и кусок решётки просто вырезали. Что сказал на это владелец машины, история умалчивает."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "en": "Where did forty-year terms come from? They used to depend on age. After 45 you were given a card for life or for a very long time, which is why the everlasting ones mostly belong to pensioners.",
-              "ru": "Откуда взялись сроки в сорок лет? Раньше они зависели от возраста. После 45 документ давали пожизненно или очень надолго, поэтому вечные удостоверения чаще всего у пенсионеров."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Artificial intelligence will check whether the photo is good enough for a document. Then you pay a fee of 0.2 of the MCI and wait. The usual time for a voluntary replacement is 15 working days.",
-              "ru": "Фотографию проверит искусственный интеллект: подходит ли она для документа. Потом пошлина, 0,2 МРП, а дальше ожидание. Обычный срок изготовления при добровольной замене — 15 рабочих дней."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "You still cannot avoid the trip entirely: you must collect the card yourself and hand in the old one. The new one shows up among your digital documents only after that.",
-              "ru": "Без похода всё же не обойтись: за готовым документом нужно прийти самому и сдать старый. В приложении с цифровыми документами новый появится только после этого."
+              "en": "A volunteer then drove the owl to a wildlife centre in the city of Columbus. There is no word yet on how badly it was hurt.",
+              "ru": "Потом волонтёр отвезла сову в соседний город Колумбус, в центр, где лечат диких животных. Насколько сильно она ушиблась, пока не сообщают."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "en": "It is still a trial, not a permanent service. Online replacement began in May 2025, and the ministry has now extended it to 31 December 2027.",
-              "ru": "Это по-прежнему эксперимент, а не постоянная услуга. Онлайн-замену запустили в мае 2025 года, и теперь МВД продлило её до 31 декабря 2027-го."
+              "en": "It was a barred owl. Owls do end up in car grilles, but usually on the road, when the car is moving. Hitting a parked one takes a special kind of aim.",
+              "ru": "Это была пёстрая неясыть. Такие совы попадают в решётки и раньше, но обычно на дороге, когда машина едет навстречу. Врезаться в стоящую сумела, кажется, только эта."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Animal rescuers reminded owners to keep an eye on small dogs outdoors. Especially if something is flying over the yard very quietly.",
+              "ru": "Защитники животных напомнили, что за маленькими собаками на улице лучше присматривать. Особенно если над двором кто-то подозрительно тихо летает."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/kaleidoscope/2471288-sova-pytalas-shvatit-chihuahua-no-promahnulas-i-zastryala-v-reshetke-avtomobilya/"
+          }
+        ]
+      }
+    }
+  ],
+  "more": [
+    {
+      "topic": "ai",
+      "art": "cap",
+      "title": {
+        "en": "An AI finished university. A human got the degree",
+        "ru": "ИИ окончил университет. Диплом получил человек"
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/internet/2470359-ii-agent-poluchil-diplom-kolledzha-vmesto-cheloveka/",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "via": {
+        "en": "Gizmodo",
+        "ru": "Gizmodo"
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Anyone who has sat an exam on someone else’s notes knows the feeling: please, no follow-up questions. Riley Walz of San Francisco could be asked anything at all. It was not him answering.",
+              "ru": "Любой, кто сдавал экзамен по чужому конспекту, знает это чувство: только бы не спросили лишнего. Райли Уолцу из Сан-Франциско спрашивать могли что угодно. Отвечал всё равно не он."
             }
           },
           {
             "k": "p",
             "d": 0,
             "text": {
-              "en": "There is no need to panic or queue: a valid old card is still a valid card. But do pass this on to a parent or grandparent with a lifetime one. Help with the photo and half the work is done.",
-              "ru": "Паниковать и бежать в очередь не нужно: действующий старый документ никто не отменял. А вот маме или деду с пожизненной карточкой ссылку переслать стоит. Поможешь с фотографией, и половина дела сделана."
+              "en": "In May 2025 he signed up at Newlane University, an accredited online school in Utah. The course cost $1,500. The assignments were done by an AI agent that Walz gave his own name. In September the human was handed a degree in the humanities. Before that he passed 22 oral exams with the program prompting him.",
+              "ru": "В мае 2025 года он записался в Newlane University, аккредитованный онлайн-университет в штате Юта. Учёба стоила 1500 долларов. Задания выполнял ИИ-агент, которого Уолц назвал своим же именем. В сентябре человеку выдали диплом по гуманитарным наукам. До этого он сдал 22 устных экзамена с подсказками программы."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "A chatbot writing a student’s essay surprises nobody any more. The new part is the talking. A spoken exam was supposed to be the safe one: a live person, a live question. It turns out software can hear the question and produce an answer while the examiner waits.",
+              "ru": "Письменную работу за студента нейросеть напишет давно, этим никого не удивить. Новое здесь — устная часть. Её считали защитой от списывания: живой человек, живой вопрос. Оказалось, программа успевает услышать вопрос и выдать ответ, пока собеседник ждёт."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Walz used to work at OpenAI and is known for internet pranks. He says he wanted to show how easily online education can be fooled. After graduating he was frank about it: he had learned nothing whatsoever.",
+              "ru": "Сам Уолц раньше работал в OpenAI и известен розыгрышами в интернете. По его словам, он хотел показать, как просто обмануть онлайн-обучение. После выпуска он честно сказал, что не выучил вообще ничего."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 1,
+            "title": {
+              "en": "A prank or a fraud?",
+              "ru": "Шутка или обман?"
+            },
+            "sides": [
+              {
+                "who": {
+                  "en": "Riley Walz",
+                  "ru": "Райли Уолц"
+                },
+                "says": {
+                  "en": "It was an experiment. If one person with a program can get round the system, better to find out now, and from him.",
+                  "ru": "Это был опыт. Если систему обходит один человек с программой, лучше узнать об этом сейчас и от него самого."
+                }
+              },
+              {
+                "who": {
+                  "en": "The university",
+                  "ru": "Университет"
+                },
+                "says": {
+                  "en": "President Ben Blair says academic rules were broken. The academic board will look into the case.",
+                  "ru": "Президент Бен Блэр считает, что правила учёбы нарушены. Случай разберёт учебный совет."
+                }
+              },
+              {
+                "who": {
+                  "en": "A teacher",
+                  "ru": "Преподавательница"
+                },
+                "says": {
+                  "en": "Amy Flynn-Curran had praised the work for its human voice. She calls the stunt unethical and says it solves none of the real problems with AI in teaching.",
+                  "ru": "Эми Флинн-Карран хвалила эти работы за живой голос. Трюк она называет неэтичным: настоящих проблем с ИИ в учёбе он не решает."
+                }
+              }
+            ],
+            "src": {
+              "en": "Positions retold from the NUR.KZ report; these are not quotations.",
+              "ru": "Пересказ позиций по публикации NUR.KZ, это не цитаты."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "How it ends is unclear. The report does not say whether Walz will lose the degree. Nor does anyone know how many other students have done the same and kept quiet.",
+              "ru": "Чем всё закончится, пока не ясно. Лишат ли Уолца диплома, в публикации не говорится. Неизвестно и сколько ещё студентов сделали то же самое, но промолчали."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Which leaves you a question for dinner. If you can earn a degree knowing nothing, what does it prove? Employers may have to hand people a task and watch. Preferably without earphones.",
+              "ru": "А тебе остаётся вопрос на вечер. Если диплом можно получить, ничего не зная, что он тогда доказывает? Работодателю, возможно, придётся просто дать человеку задачу и посмотреть. Желательно без наушников."
             }
           }
         ],
         "terms": [
           {
             "word": {
-              "en": "MCI",
-              "ru": "МРП"
+              "en": "AI agent",
+              "ru": "ИИ-агент"
             },
             "means": {
-              "en": "The monthly calculation index, used to work out fees and fines. From January 2027 it is 4,693 tenge.",
-              "ru": "Расчётный показатель, в котором считают пошлины и штрафы. С января 2027 года это 4 693 тенге."
+              "en": "A program built on an AI model that is given a goal and then picks and carries out the steps itself.",
+              "ru": "Программа на основе нейросети, которой дают цель, а шаги к ней она выбирает и делает сама."
             }
           }
         ],
         "sources": [
           {
-            "by": "Digital Business",
-            "url": "https://digitalbusiness.kz/2026-12-22/v-kazahstane-razreshat-menyat-starie-udostovereniya-onlayn/"
-          },
-          {
-            "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2026-12-22/rlzh-zamenu-udostoverenii-onlain-prodlili-na-2027-god-chto-vazhno-znat/"
-          },
-          {
-            "by": "Zakon.kz",
-            "url": "https://www.zakon.kz/pravo/6542885-v-kazakhstane-zapuskayut-pilotnyy-proekt-po-vydache-udostovereniy-lichnosti-v-onlayn-formate.html"
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/internet/2470359-ii-agent-poluchil-diplom-kolledzha-vmesto-cheloveka/"
           }
         ]
+      },
+      "line": {
+        "en": "A program took the whole course and the exams, but a person received the diploma.",
+        "ru": "Программа прошла весь курс и сдала экзамены, но диплом получил живой студент."
       }
     },
     {
-      "id": "iran-riders",
+      "topic": "games",
+      "art": "gamepad",
+      "title": {
+        "en": "Waiting for PlayStation 6? Sony seems in no hurry",
+        "ru": "Ждёшь PlayStation 6? Sony, похоже, не спешит"
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/technologies/devices/2470833-vyhod-playstation-6-mozhet-zaderzhatsya-do-2029-goda-ili-dolshe/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "via": {
+        "en": "Gizmodo",
+        "ru": "Gizmodo"
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Some things are supposed to get cheaper with age: an old phone, last year’s television, a console that has been around for years. The console did not get the memo. PlayStation 5 has gone up in price, and its successor seems in no rush to reach the shelf.",
+              "ru": "Есть вещи, которые со временем должны дешеветь: старый телефон, прошлогодний телевизор, приставка, которой уже много лет. С приставкой не вышло. PlayStation 5 подорожала, а её сменщица, судя по всему, не торопится на полку."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Sony president Hiroki Totoki told an interviewer that the company has no need to drive players hard towards the next generation. Gizmodo read that as a hint not to expect PlayStation 6, or the rumoured handheld, before 2029.",
+              "ru": "Президент Sony Хироки Тотоки объяснил в интервью, что компании не нужно агрессивно вести игроков к следующему поколению. Издание Gizmodo поняло это так: PlayStation 6 и карманную приставку, о которой ходят слухи, можно не ждать раньше 2029 года."
+            }
+          },
+          {
+            "k": "compare",
+            "d": 0,
+            "title": {
+              "en": "A PS5 without a disc drive",
+              "ru": "PS5 без дисковода"
+            },
+            "from": {
+              "tag": {
+                "en": "At launch",
+                "ru": "На старте"
+              },
+              "fig": {
+                "en": "$400",
+                "ru": "$400"
+              },
+              "line": {
+                "en": "the price when sales began",
+                "ru": "столько просили в начале продаж"
+              },
+              "v": 400
+            },
+            "to": {
+              "tag": {
+                "en": "Now",
+                "ru": "Сейчас"
+              },
+              "fig": {
+                "en": "$600",
+                "ru": "$600"
+              },
+              "line": {
+                "en": "the same model years later",
+                "ru": "та же модель спустя годы"
+              },
+              "v": 600
+            },
+            "src": {
+              "en": "NUR.KZ, citing Gizmodo: $600 now, which is $200 more than at the start.",
+              "ru": "NUR.KZ со ссылкой на Gizmodo: сейчас 600 долларов, это на 200 больше, чем в начале."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Why? Memory has become expensive, and without it you can build neither a console nor a phone. Launch something new now and the price might scare people off. It is easier to sell what already exists and earn on games. Since GTA VI came out, consoles have at times been hard to find anyway.",
+              "ru": "Почему так? Подорожала память, а без неё не соберёшь ни приставку, ни телефон. Если выпускать новинку сейчас, цена может отпугнуть. Проще продавать то, что уже умеют делать, и зарабатывать на играх. Тем более после выхода GTA VI приставок порой не хватает."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Accessories have suffered as well. The Pulse Elevate speakers and Pulse Edge headset have been put off with no new date. Orders for the FlexStrike arcade controller are being cancelled. And Sony will skip January’s CES show, for the first time since 1967 according to the report.",
+              "ru": "Пострадали и аксессуары. Колонки Pulse Elevate и гарнитуру Pulse Edge отложили без новой даты. Заказы на аркадный контроллер FlexStrike начали отменять. А на январскую выставку CES компания не поедет: по данным издания, впервые с 1967 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "There is another view, mind you. In June a well-known insider who goes by KeplerL2 answered a question about a delay with a plain no. The argument: Sony already has a chip deal and a stock of memory, and with interest in the PS5 fading, waiting would cost it.",
+              "ru": "Впрочем, есть и другое мнение. В июне известный инсайдер под ником KeplerL2 на вопрос о переносе ответил коротким «нет». Довод такой: у Sony уже есть договор на выпуск чипов и запас памяти, а интерес к PS5 постепенно падает, так что тянуть невыгодно."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Only Sony can say who guessed right. Officially it has announced no year, no price and not even what the new console looks like. Everything else is guesswork, however educated.",
+              "ru": "Кто угадал, скажет только сама Sony. Официально она не объявляла ни года, ни цены, ни даже облика новой приставки. Всё остальное пока догадки, пусть и образованные."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "For you the message is a calm one. If there is a PS5 under your television, it looks set to stay for a few more years. And if you are holding off for the new model, the wait may be longer than you think.",
+              "ru": "Для тебя вывод спокойный. Если PS5 уже стоит под телевизором, она явно задержится там ещё на несколько лет. А если ты откладываешь покупку в ожидании новой модели, ждать, возможно, придётся дольше, чем кажется."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/technologies/devices/2470833-vyhod-playstation-6-mozhet-zaderzhatsya-do-2029-goda-ili-dolshe/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-06-23/assm-insayder-nazval-novuyu-datu-vykhoda-playstation-6-posle-slukhov-o-perenose/"
+          }
+        ]
+      },
+      "line": {
+        "en": "Judging by what Sony says, the new console is not coming before 2029.",
+        "ru": "Новую приставку, судя по словам Sony, стоит ждать не раньше 2029 года."
+      }
+    },
+    {
       "topic": "world",
       "art": "globe",
       "title": {
         "en": "Iranian women already rode motorbikes. Now they get licences",
         "ru": "Иранки давно ездили на мотоциклах. Теперь дали права"
       },
-      "fig": {
-        "en": "70 cc",
-        "ru": "70 см³"
-      },
-      "unit": {
-        "en": "the biggest engine most will be allowed",
-        "ru": "предел мотора, с которым пустят на дорогу"
-      },
-      "tint": "ember",
-      "text": [
-        {
-          "en": "Iran is issuing motorcycle licences to women for the first time. Riding was never expressly banned, but without a licence any accident meant trouble with the insurance.",
-          "ru": "В Иране женщинам впервые выдают права на мотоцикл. Ездить им и раньше прямо не запрещали, но без документа при аварии начинались проблемы со страховкой."
-        },
-        {
-          "en": "There are conditions: a hijab at the handlebars and a small engine, up to 70 cc for most. One MP objected so harshly that the speaker of parliament reprimanded him.",
-          "ru": "Условия есть: хиджаб за рулём и небольшой мотор, для большинства до 70 кубиков. Один депутат возмутился так резко, что его отчитал спикер парламента."
-        }
-      ],
       "by": "Tengrinews",
       "url": "https://tengrinews.kz/near_east/irane-vpervyie-nachali-vyidavat-prava-vojdenie-mototsikla-615830/",
       "lang": "ru",
@@ -1412,35 +2296,19 @@
             "url": "https://inbusiness.kz/ru/last/v-irane-zhenshinam-pozvolili-upravlyat-motociklami"
           }
         ]
+      },
+      "line": {
+        "en": "Iran has begun giving women motorcycle licences, though many were riding already.",
+        "ru": "В Иране женщинам начали выдавать мотоциклетные права, хотя ездили они и без них."
       }
     },
     {
-      "id": "drones",
       "topic": "tech",
       "art": "drone",
       "title": {
         "en": "A drone brings groceries for 15,000. They promise 500",
         "ru": "Дрон несёт продукты за 15 тысяч. Обещают за 500 тенге"
       },
-      "fig": {
-        "en": "₸500",
-        "ru": "500 ₸"
-      },
-      "unit": {
-        "en": "target per drone delivery; now 15–18k",
-        "ru": "цель за доставку дроном. Сейчас 15–18 тыс"
-      },
-      "tint": "dusk",
-      "text": [
-        {
-          "en": "In Almaty groceries already travel by air. Each flight costs the company Freedom 15,000 to 18,000 tenge, its manager says, which can be more than the shopping itself.",
-          "ru": "В Алматы продукты уже возят по воздуху. Каждый такой полёт обходится компании Freedom в 15–18 тысяч тенге, говорит её менеджер, то есть иногда дороже самого пакета."
-        },
-        {
-          "en": "The plan is bold: 20 drones instead of three, then flights without an operator and a cost of about 500 tenge. For now it is a promise, and in winter the drones stop at 4 pm.",
-          "ru": "Дальше план смелый: 20 дронов вместо трёх, потом полёты без оператора и цена около 500 тенге. Пока это обещание, а зимой дроны летают только до 16:00."
-        }
-      ],
       "by": "Forbes.kz",
       "url": "https://forbes.kz/articles/freedom-hochet-maksimalno-snizit-stoimost-dostavki-dronami-v-kazahstane",
       "lang": "ru",
@@ -1580,35 +2448,19 @@
             "url": "https://forbes.kz/articles/freedom-hochet-maksimalno-snizit-stoimost-dostavki-dronami-v-kazahstane"
           }
         ]
+      },
+      "line": {
+        "en": "A flight costs the company 15,000 to 18,000 tenge for now, and in winter drones work only by day.",
+        "ru": "Полёт пока обходится компании в 15–18 тысяч тенге, а зимой дроны работают только днём."
       }
     },
     {
-      "id": "no-host",
       "topic": "country",
       "art": "mic",
       "title": {
         "en": "A party with no host: families cut the toastmaster",
         "ru": "Той без тамады: на празднике экономят на ведущем"
       },
-      "fig": {
-        "en": "400k",
-        "ru": "400 тыс"
-      },
-      "unit": {
-        "en": "tenge a night is what one host charges",
-        "ru": "тенге за вечер просит ведущий Бабенко"
-      },
-      "tint": "plum",
-      "text": [
-        {
-          "en": "The food costs more, the guest list never shrinks, and someone asks: do we really need a host? Some families now say no, according to host Dmitry Babenko.",
-          "ru": "Стол дорожает, гости не убывают, и кто-то в семье спрашивает: а ведущий нам точно нужен? По словам ведущего Дмитрия Бабенко, некоторые семьи уже отвечают «нет»."
-        },
-        {
-          "en": "He charges 400,000 tenge himself. On social media other hosts describe a December without a single booking, and some have started driving taxis.",
-          "ru": "Сам он берёт 400 тысяч тенге. В соцсетях его коллеги рассказывают о декабре без единого заказа, а кто-то ушёл работать в такси."
-        }
-      ],
       "by": "Digital Business",
       "url": "https://digitalbusiness.kz/2026-12-22/kazahstantsi-nashli-sposob-sekonomit-do-500-tisyach-tenge-na-toyah-ubrav-odnogo-cheloveka/",
       "lang": "ru",
@@ -1736,35 +2588,19 @@
             "url": "https://digitalbusiness.kz/2026-12-22/kazahstantsi-nashli-sposob-sekonomit-do-500-tisyach-tenge-na-toyah-ubrav-odnogo-cheloveka/"
           }
         ]
+      },
+      "line": {
+        "en": "Hosts complain of an empty December, and some families celebrate without one.",
+        "ru": "Ведущие жалуются на пустой декабрь, а некоторые семьи празднуют совсем без них."
       }
     },
     {
-      "id": "iss-cooling",
       "topic": "science",
       "art": "satellite",
       "title": {
         "en": "The space station’s cooling is half down. Time for a spacewalk?",
         "ru": "На МКС сломался «холодильник». Ремонт — в открытом космосе?"
       },
-      "fig": {
-        "en": "1 of 2",
-        "ru": "1 из 2"
-      },
-      "unit": {
-        "en": "cooling loops on the ISS has shut down",
-        "ru": "контуров охлаждения МКС отключился"
-      },
-      "tint": "night",
-      "text": [
-        {
-          "en": "On 21 December one of the two outside cooling loops on the International Space Station shut itself down. Attempts to restart it from the ground failed. NASA says the crew is safe.",
-          "ru": "21 декабря на Международной космической станции сам собой отключился один из двух внешних контуров охлаждения. Запустить его с Земли не вышло. NASA говорит, что экипаж в безопасности."
-        },
-        {
-          "en": "Some equipment has been switched off to keep the station from heating up. If the pump has to be replaced, astronauts will go outside to do it.",
-          "ru": "Часть приборов выключили, чтобы станция меньше грелась. Если насос придётся менять, астронавты выйдут за ним наружу."
-        }
-      ],
       "by": "Zakon.kz",
       "url": "https://www.zakon.kz/nauka/6542999-na-mks-otkazala-odna-iz-sistem-astronavty-gotovyatsya-vyyti-v-otkrytyy-kosmos.html",
       "lang": "ru",
@@ -1911,35 +2747,19 @@
             "url": "https://www.zakon.kz/nauka/6542999-na-mks-otkazala-odna-iz-sistem-astronavty-gotovyatsya-vyyti-v-otkrytyy-kosmos.html"
           }
         ]
+      },
+      "line": {
+        "en": "One of the station’s two cooling loops failed, and fixing it may mean a spacewalk.",
+        "ru": "На станции отказал один из двух контуров охлаждения, и чинить его, возможно, придётся снаружи."
       }
     },
     {
-      "id": "loud-cat",
       "topic": "nature",
       "art": "paw",
       "title": {
         "en": "The world’s loudest cat cannot hear himself",
         "ru": "Самый громкий кот в мире сам себя не слышит"
       },
-      "fig": {
-        "en": "82.7",
-        "ru": "82,7"
-      },
-      "unit": {
-        "en": "decibels: the loudest miaow in the world",
-        "ru": "децибела: самое громкое «мяу» в мире"
-      },
-      "tint": "moss",
-      "text": [
-        {
-          "en": "Donut, a deaf cat from Nottingham in England, miaows at 82.7 decibels. That is about as loud as a vacuum cleaner beside you. Guinness World Records agrees: no pet cat is louder.",
-          "ru": "Глухой кот Донат из английского Ноттингема мяукает на 82,7 децибела. Примерно так шумит пылесос рядом с тобой. Книга рекордов Гиннесса признала: громче домашних котов нет."
-        },
-        {
-          "en": "When an official came to measure him, the cat suddenly turned polite and went quiet. He let rip later, with no strangers around.",
-          "ru": "Когда рекорд приехала измерять судья, кот вдруг стал вежливым и притих. Заорал он позже, без посторонних."
-        }
-      ],
       "by": "NUR.KZ",
       "url": "https://www.nur.kz/kaleidoscope/2470282-gluhoy-kot-popal-v-knigu-rekordov-ginnessa-za-samoe-gromkoe-myaukane-v-mire/",
       "lang": "ru",
@@ -2013,10 +2833,645 @@
             "url": "https://www.nur.kz/kaleidoscope/2470282-gluhoy-kot-popal-v-knigu-rekordov-ginnessa-za-samoe-gromkoe-myaukane-v-mire/"
           }
         ]
+      },
+      "line": {
+        "en": "Donut from Nottingham meows louder than a vacuum cleaner but cannot hear it, because he is deaf.",
+        "ru": "Донат из Ноттингема мяукает громче пылесоса, но сам этого не слышит, потому что глухой."
       }
-    }
-  ],
-  "more": [
+    },
+    {
+      "topic": "money",
+      "art": "scissors",
+      "title": {
+        "en": "Seven lenders lost their licences. The debts remain",
+        "ru": "Семь МФО лишили лицензий. Долги при этом остаются"
+      },
+      "line": {
+        "en": "The regulator has barred seven companies from new microloans, but old ones still have to be repaid.",
+        "ru": "Регулятор закрыл семи компаниям дорогу к новым микрокредитам, но платить по старым всё равно нужно."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/money/sem-mfo-lishilis-litsenziy-kazahstane-teper-s-zamschikami-615807/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "If the company you borrowed from until payday suddenly loses its licence, the first thought is easy to guess: maybe you need not pay it back? You do. Kazakhstan’s financial regulator has withdrawn the licences of seven microlenders and pointed out that the debts still stand.",
+              "ru": "Если компания, у которой ты берёшь деньги до зарплаты, вдруг лишилась лицензии, первая мысль понятна: может, и возвращать уже не надо? Надо. Финансовый регулятор Казахстана отозвал лицензии сразу у семи МФО и отдельно напомнил, что долги никуда не делись."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The regulator says all seven kept breaking the rules and harming their customers’ rights. The statement does not say what each one did. The orders came out on 22 December after inspections.",
+              "ru": "По данным регулятора, все семь постоянно нарушали правила и ущемляли права клиентов. В чём именно это выражалось у каждой, в сообщении не уточняют. Приказы вышли 22 декабря после проверок."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "See if yours is among them: CashCapital, Zhenil Aqsha, Regent Capital, Express Zaim, Fast Finance Link, Credit Sun and Finance Solutions. They may no longer issue new microloans.",
+              "ru": "Проверь, нет ли среди них твоей: CashCapital, «Жеңіл Ақша», Regent Capital, «Экспресс Займ», Fast Finance Link, Credit Sun и Finance Solutions. Выдавать новые микрокредиты им больше нельзя."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Old contracts, however, stay in force. You pay on the same dates and the same amounts as your contract says.",
+              "ru": "Старые договоры при этом продолжают действовать. Платить нужно в те же сроки и столько же, сколько записано в твоём договоре."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "en": "What happens to these companies",
+              "ru": "Что дальше с этими компаниями"
+            },
+            "src": {
+              "en": "From the regulator, via Tengrinews and Kursiv.",
+              "ru": "По данным регулятора, Tengrinews и «Курсив»."
+            },
+            "steps": [
+              {
+                "head": {
+                  "en": "Licence withdrawn",
+                  "ru": "Лицензия отозвана"
+                },
+                "text": {
+                  "en": "New microloans are banned from 22 December.",
+                  "ru": "Новые микрокредиты под запретом с 22 декабря."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "en": "30 days to change the name",
+                  "ru": "30 дней на смену имени"
+                },
+                "text": {
+                  "en": "The letters MFO must leave the name, and the firm must register again.",
+                  "ru": "Из названия нужно убрать буквы МФО и пройти перерегистрацию."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "en": "Or closing down",
+                  "ru": "Или закрытие"
+                },
+                "text": {
+                  "en": "A firm that does not register again must announce a reorganisation or close.",
+                  "ru": "Кто не перерегистрируется, должен объявить о реорганизации или ликвидации."
+                },
+                "done": false
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "Losing a licence does not stop everyone. The regulator says two other companies, EL QAZYNA and Umit Finance, went on lending after they had lost the right to. The articles carry no reply from the companies.",
+              "ru": "Лишение лицензии останавливает не всех. Регулятор говорит, что две другие компании, EL QAZYNA и «Умит Финанс», продолжали раздавать займы и после того, как потеряли право это делать. Ответа самих компаний в статьях нет."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "microlenders",
+              "ru": "МФО"
+            },
+            "means": {
+              "en": "Companies that give small loans. They are not banks.",
+              "ru": "Микрофинансовая организация. Не банк, а компания, которая выдаёт небольшие займы."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/money/sem-mfo-lishilis-litsenziy-kazahstane-teper-s-zamschikami-615807/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/lngr-mfos-license-revocations/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "tech",
+      "art": "eye",
+      "title": {
+        "en": "Musk: a chip for blind people is ready. Permission is not",
+        "ru": "Маск: чип для незрячих готов. Разрешения ещё нет"
+      },
+      "line": {
+        "en": "The Blindsight implant sends a picture straight to the brain, but tests on people are not approved yet.",
+        "ru": "Имплант Blindsight передаёт картинку сразу в мозг, но испытывать его на людях пока не разрешили."
+      },
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-23/nvbr-ilon-mask-anonsiroval-operacziyu-po-vzhivleniyu-zritelnogo-chipa-blindsight/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Eyes alone are not enough to see: the brain puts the picture together. That is the idea behind Blindsight, an implant from Neuralink. It goes around the eyes and speaks directly to the part of the brain that handles sight.",
+              "ru": "Чтобы видеть, одних глаз мало: картинку собирает мозг. На этом и построен имплант Blindsight компании Neuralink. Он обходит глаза и обращается прямо к той части мозга, которая отвечает за зрение."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Elon Musk, who owns the company, wrote on X that the device is technically ready for its first human operation. But Neuralink cannot go ahead, because it is waiting for the US regulator’s permission. For now it is only signing up volunteers.",
+              "ru": "Илон Маск, которому принадлежит компания, написал в X, что устройство технически готово к операции на первом человеке. Но начать её Neuralink не может, потому что ждёт разрешения американского регулятора. Пока там только записывают добровольцев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Musk says the chip has been working in monkeys for five years. In theory it could help people who have lost both eyes or have never seen. Ordinary retinal implants are no use in those cases, since they need at least a working optic nerve.",
+              "ru": "По словам Маска, у обезьян такой чип работает уже пять лет. В теории он поможет и тем, кто потерял оба глаза или не видел с рождения. Обычные протезы сетчатки в таких случаях бесполезны, ведь им нужен хотя бы живой зрительный нерв."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Nobody is promising ordinary sight at first. The picture will be rough, like an old 8-bit game where the hero is made of squares. The company hopes to sharpen it later.",
+              "ru": "Обычного зрения сначала никто не обещает. Картинка будет грубой, как в старых восьмибитных играх, где герой состоит из квадратиков. Потом разрешение надеются повысить."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "All this is still the company’s own word, and the report has no independent data. Another of its chips has got further: the US has allowed a study for patients with severe paralysis. That one helps people control a computer by thought.",
+              "ru": "Всё это пока слова самой компании, и независимых данных в сообщении нет. Другой её чип ушёл дальше: в США разрешили исследование для пациентов с тяжёлым параличом. Он помогает управлять компьютером силой мысли."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-23/nvbr-ilon-mask-anonsiroval-operacziyu-po-vzhivleniyu-zritelnogo-chipa-blindsight/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "law",
+      "art": "gavel",
+      "title": {
+        "en": "A court finds medics guilty over Maradona’s death",
+        "ru": "Суд признал медиков виновными в смерти Марадоны"
+      },
+      "line": {
+        "en": "An Argentine court gave sentences of up to ten years. The verdict is not final, and appeals are planned.",
+        "ru": "Аргентинский суд назначил сроки до десяти лет. Приговор ещё не вступил в силу, и его собираются обжаловать."
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/incident/crime/2471294-shest-vrachey-diego-maradony-poluchili-sroki-do-10-let-za-ego-smert/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "A court in Argentina has found six medical workers guilty over the death of the footballer Diego Maradona. The longest sentence, ten years, went to the neurosurgeon who was his personal doctor.",
+              "ru": "В Аргентине суд признал шестерых медиков виновными в смерти футболиста Диего Марадоны. Самый большой срок, десять лет, получил нейрохирург, который был его личным врачом."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Maradona died on 25 November 2020, aged 60. He was recovering at a house near Buenos Aires after brain surgery. The judges decided that his care there had been grossly negligent.",
+              "ru": "Марадона умер 25 ноября 2020 года, ему было 60 лет. Он восстанавливался дома под Буэнос-Айресом после операции на мозге. Судьи решили, что лечили его там с грубой небрежностью."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The psychiatrist was sentenced to nine years the care coordinator to eight and the psychologist to four. Two nurses received three-year suspended sentences.",
+              "ru": "Психиатра приговорили к девяти годам, координатора лечения — к восьми, психолога — к четырём. Двое медбратьев получили по три года условно."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Nobody was taken into custody after the hearing. The verdict is not final yet, and the defence lawyers said they would challenge it.",
+              "ru": "Под стражу после заседания никого не взяли. Приговор пока не окончательный, и адвокаты сказали, что будут его оспаривать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "This was the second trial. The first was cancelled in 2025, when it emerged that one of the judges had been secretly filming the hearings for a documentary about herself. So in April 2026 it all began again with different judges.",
+              "ru": "Это был уже второй процесс. Первый отменили в 2025 году: оказалось, что одна из судей тайно снимала заседания для документального фильма о себе. Поэтому в апреле 2026 года всё начали заново с другими судьями."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The footballer’s daughter Dalma said the family was glad of the decision, although it would not bring her father back.",
+              "ru": "Дочь футболиста Дальма сказала, что семья рада решению, хотя отца оно не вернёт."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/incident/crime/2471294-shest-vrachey-diego-maradony-poluchili-sroki-do-10-let-za-ego-smert/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-23/sud-san-isidro-vynes-prigovor-vracham-legendarnogo-diego-maradony/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "country",
+      "art": "maze",
+      "title": {
+        "en": "No more folding the pram on a full bus",
+        "ru": "Складывать коляску в полном автобусе больше не нужно"
+      },
+      "line": {
+        "en": "From 28 December a line that worried parents on crowded buses disappears from the rules.",
+        "ru": "С 28 декабря из правил уберут строчку, из-за которой родителям приходилось спорить с водителями."
+      },
+      "by": "Digital Business",
+      "url": "https://digitalbusiness.kz/2026-12-21/v-avtobusah-kazahstana-pomenyayutsya-pravila-cherez-nedelyu/",
+      "lang": "ru",
+      "day": "2026-12-21",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The bus is full, you have a child in one arm and a pram in the other, and somehow you have to fold it. From 28 December you can forget about that: the line about folded prams is leaving the transport rules.",
+              "ru": "Автобус полный, на руках ребёнок, в другой руке коляска, и её ещё надо как-то сложить. С 28 декабря об этом можно не думать: строчку про сложенные коляски из правил перевозок убирают."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It appeared only recently, on 29 September. It said that a pram may be carried folded when the bus is full. Officials apparently meant it as permission, but parents read an order: fold it or get off.",
+              "ru": "Появилась она совсем недавно, 29 сентября. Там говорилось, что в заполненном автобусе коляску разрешено везти в сложенном виде. Чиновники, видимо, имели в виду разрешение, а родители прочитали приказ: складывай или выходи."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The complaints reached the transport minister, Assel Zhanassova. In November she said nobody should make a mother or father fold a pram or leave because of a small child, and asked for the rules to be rewritten.",
+              "ru": "Жалобы дошли до министра транспорта Асел Жанасовой. В ноябре она сказала, что никто не должен заставлять маму или папу складывать коляску или выходить из-за маленького ребёнка, и попросила правила переписать."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Prams were never banned, although some posts on social media said so. The disputed sentence has simply been crossed out.",
+              "ru": "Коляски при этом никто не запрещал, хотя в соцсетях писали и такое. Спорную фразу просто вычеркнули."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "There is a catch. The change covers city, village and suburban buses across the country except in Astana, Almaty and Shymkent. Those three have rules of their own, so check with the carrier there.",
+              "ru": "Есть и нюанс. Поправка действует для городских, сельских и пригородных автобусов по всей стране, кроме Астаны, Алматы и Шымкента. У этих трёх городов свои правила, так что там лучше уточнить у перевозчика."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "You can also still carry one bag for free, up to 60 by 40 by 20 centimetres, if it weighs no more than twenty kilograms.",
+              "ru": "Бесплатно по-прежнему можно провезти и одну сумку размером до 60 на 40 на 20 сантиметров, если она не тяжелее двадцати килограммов."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Digital Business",
+            "url": "https://digitalbusiness.kz/2026-12-21/v-avtobusah-kazahstana-pomenyayutsya-pravila-cherez-nedelyu/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "law",
+      "art": "bag",
+      "title": {
+        "en": "A plan to let you return a phone to the shop",
+        "ru": "Телефон хотят разрешить возвращать в магазин"
+      },
+      "line": {
+        "en": "Mobile phones are on the list of goods that shops do not take back. There is a plan to shorten it.",
+        "ru": "Сейчас мобильные телефоны входят в список товаров, которые обратно не принимают. Его собираются сократить."
+      },
+      "by": "Kapital.kz",
+      "url": "https://kapital.kz/economic/157204/kazahstancam-razreshat-vozvrashat-smartfony-i-medizdeliya-posle-pokupki.html",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You can return a jacket within two weeks if it does not suit you. That will not work with a phone: by law it is on the same list as medicines, underwear and animals, which shops do not take back. There is a plan to change that list.",
+              "ru": "Купленную куртку можно вернуть в течение двух недель, если она не подошла. С телефоном такой номер не пройдёт: по закону он в одном списке с лекарствами, бельём и животными, которых обратно не принимают. Этот список хотят изменить."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The amendments were described by Bulat Tanabergenov, head of the consumer protection committee. If the law passes, you will be able to ask for an exchange or a refund for smartphones and medical devices, under certain conditions. What those will be has not been explained yet.",
+              "ru": "О поправках рассказал глава комитета по защите прав потребителей Булат Танабергенов. Если закон примут, требовать обмен или деньги назад можно будет и за смартфон, и за медицинские изделия, но при определённых условиях. Какими они будут, пока не объяснили."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Contracts signed without reading get attention too. If a shop has slipped in a term that breaks your rights, it will have no force, even with your signature at the bottom.",
+              "ru": "Договоры, которые подписывают не глядя, тоже не забыли. Если магазин вписал туда условие, которое нарушает твои права, оно не будет иметь силы, даже если внизу стоит твоя подпись."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Foreign marketplaces may be told to open an office in Kazakhstan, so that there is somebody to complain to. Limits on instalment plans and bigger fines for misleading customers are also being discussed.",
+              "ru": "Зарубежным маркетплейсам могут велеть открыть представительство в Казахстане, чтобы было к кому прийти с жалобой. Ещё обсуждают ограничения на рассрочку и более высокие штрафы для тех, кто обманывает покупателей."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "All of this is still a draft. Until then, check a phone in the shop: turn it on, make a call, open the camera. For now you cannot return it just because you have gone off the colour.",
+              "ru": "Всё это пока проект. До тех пор проверяй телефон прямо в магазине: включи, позвони, открой камеру. Сдать его просто потому, что разонравился цвет, сейчас нельзя."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kapital.kz",
+            "url": "https://kapital.kz/economic/157204/kazahstancam-razreshat-vozvrashat-smartfony-i-medizdeliya-posle-pokupki.html"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "science",
+      "art": "dna",
+      "title": {
+        "en": "Scientists find a cancer that spreads from fish to fish",
+        "ru": "У сомов нашли рак, который передаётся от рыбы к рыбе"
+      },
+      "by": "NUR.KZ",
+      "url": "https://www.nur.kz/health/medical-conditions/2471195-uchenye-obnaruzhili-v-ozerah-ssha-i-kanady-zaraznyy-rak-kotoryy-peredaetsya-napryamuyu-ot-odnoy-ryby-k-drugoy/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You cannot catch cancer the way you catch a cold. That holds for people, but nature has an exception: in lakes along the border between the US and Canada, catfish pass a tumour to one another.",
+              "ru": "Раком нельзя заразиться, как простудой. Это правило работает для людей, но у природы нашлось исключение: в озёрах на границе США и Канады живут сомы, которые передают опухоль друг другу."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Researchers at the University of Vermont made the discovery. It is melanoma, a form of skin cancer. The important part first: it is no threat to people, because the fish’s tumour cells cannot settle in another species.",
+              "ru": "Обнаружили её исследователи из Университета Вермонта. Речь о меланоме, одной из форм рака кожи. Сразу важное: человеку она не угрожает, потому что опухолевые клетки рыбы не могут поселиться в организме другого вида."
+            }
+          },
+          {
+            "k": "share",
+            "d": 0,
+            "title": {
+              "en": "How far it spread",
+              "ru": "Как быстро она разошлась"
+            },
+            "src": {
+              "en": "Lake Memphremagog, 2014, from NUR.KZ. The source says “almost a third”.",
+              "ru": "Озеро Мемфремейгог, 2014 год, по материалу NUR.KZ. Источник пишет «почти треть»."
+            },
+            "fig": {
+              "en": "almost 1/3",
+              "ru": "почти треть"
+            },
+            "n": 32,
+            "line": {
+              "en": "That share of the lake’s fish were ill two years after the first finds.",
+              "ru": "Столько рыб в озере болели через два года после первых находок."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The first sick fish were noticed in 2012. To find out where the disease came from, scientists read the DNA of the tumours and compared it with the DNA of the catfish. The tumours of different fish turned out to be more like each other than like their hosts.",
+              "ru": "Первых больных рыб заметили в 2012 году. Чтобы понять, откуда болезнь берётся, учёные прочитали ДНК опухолей и сравнили её с ДНК самих сомов. Оказалось, что опухоли разных рыб похожи друг на друга больше, чем на своих хозяев."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "So each fish does not fall ill on its own but picks up somebody else’s diseased cells. How exactly is still a guess: perhaps during spawning, or from the mud on the lake bed. Catfish have no scales, so their skin has less protection.",
+              "ru": "Значит, каждая рыба не заболевает сама по себе, а получает чужие больные клетки. Как именно, пока только предполагают: возможно, во время нереста или через ил на дне. Чешуи у сомов нет, и кожа защищена слабее."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "No freshwater animal was known to have such a cancer before. It has since turned up in other clean lakes, and the tumours held a lot of natural arsenic. The article does not say what part it plays.",
+              "ru": "Среди пресноводных животных такой рак раньше не встречали. Позже его нашли и в других чистых озёрах, а в самих опухолях оказалось много природного мышьяка. Какую роль он играет, в статье не говорится."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The disease may not be new at all. Back in 1852 the writer Henry Thoreau noted in his diary that he had seen black spots on catfish.",
+              "ru": "Возможно, болезнь совсем не новая. Писатель Генри Торо ещё в 1852 году записал в дневнике, что видел на сомах чёрные пятна."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/health/medical-conditions/2471195-uchenye-obnaruzhili-v-ozerah-ssha-i-kanady-zaraznyy-rak-kotoryy-peredaetsya-napryamuyu-ot-odnoy-ryby-k-drugoy/"
+          }
+        ]
+      },
+      "line": {
+        "en": "A tumour passes from catfish to catfish. It is no danger to people and only the fourth such case known.",
+        "ru": "Опухоль переходит от сома к сому. Для людей она не опасна, а в науке это лишь четвёртый такой случай."
+      }
+    },
+    {
+      "topic": "culture",
+      "art": "ring",
+      "title": {
+        "en": "A bride was given her own weight in coins",
+        "ru": "Невесте подарили столько монет, сколько она весит"
+      },
+      "line": {
+        "en": "At a wedding in Bangladesh there were big scales: the bride on one side, 57 kilograms of money on the other.",
+        "ru": "На свадьбе в Бангладеш поставили большие весы: на одну чашу села невеста, на другую сложили 57 килограммов денег."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/curious/vmesto-buketa-ukrasheniy-jenih-podaril-neveste-57-615781/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Wedding money usually comes in an envelope that fits into a handbag. In Bangladesh no envelope was needed: the groom’s family brought scales and gave the bride 57 kilograms of money, exactly what she weighs herself.",
+              "ru": "Обычно на свадьбе деньги дарят в конверте, и он помещается в сумочку. В Бангладеш конверт не понадобился: семья жениха принесла весы и подарила невесте 57 килограммов денег, ровно столько, сколько весит она сама."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It sounds like a fortune, but these were coins. Their face value is 49,999 Bangladeshi taka, or about 185,000 tenge.",
+              "ru": "Звучит как состояние, но это монеты. По номиналу там 49 999 местных так, то есть примерно 185 тысяч тенге."
+            }
+          },
+          {
+            "k": "levels",
+            "d": 0,
+            "title": {
+              "en": "What 57 kilograms of coins are worth",
+              "ru": "Сколько стоят 57 килограммов монет"
+            },
+            "src": {
+              "en": "Tengrinews’ sums, based on the weight of Kazakhstan’s coins.",
+              "ru": "Расчёт Tengrinews по весу казахстанских монет."
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "In 1-tenge coins",
+                  "ru": "Монетами по 1 тенге"
+                },
+                "fig": {
+                  "en": "₸35k",
+                  "ru": "35 тыс ₸"
+                },
+                "v": 35000
+              },
+              {
+                "name": {
+                  "en": "The gift in Bangladesh",
+                  "ru": "Подарок из Бангладеш"
+                },
+                "fig": {
+                  "en": "₸185k",
+                  "ru": "185 тыс ₸"
+                },
+                "v": 185000
+              },
+              {
+                "name": {
+                  "en": "In 100-tenge coins",
+                  "ru": "Монетами по 100 тенге"
+                },
+                "fig": {
+                  "en": "₸884k",
+                  "ru": "884 тыс ₸"
+                },
+                "v": 883700
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "A gift like this is called a mahr. In a Muslim marriage the groom gives the bride something that stays her own property. It comes in many forms, and this family wanted one people would remember.",
+              "ru": "Такой подарок называется махр. При мусульманском браке жених обязательно что-то дарит невесте, и это остаётся только её собственностью. Размер бывает любым, вот семья и решила сделать его запоминающимся."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Tengrinews worked out what the same gift would come to here. Fifty-seven kilograms of one-tenge coins is almost 35,000 pieces and the same number of tenge. In hundred-tenge coins it comes to about 884,000.",
+              "ru": "Журналисты Tengrinews посчитали, что вышло бы у нас. Если насыпать 57 килограммов монет по одному тенге, получится почти 35 тысяч штук и столько же тенге. А если взять сотенные, выйдет около 884 тысяч."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "So if you want to try it, choose bigger coins. And make a deal beforehand with whoever will carry the gift to the car.",
+              "ru": "Так что если захочешь повторить, выбирай монеты покрупнее. И заранее договорись с теми, кто понесёт подарок до машины."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "mahr",
+              "ru": "махр"
+            },
+            "means": {
+              "en": "The groom’s required gift to the bride in a Muslim marriage. It belongs to her alone.",
+              "ru": "Обязательный подарок жениха невесте при мусульманском браке. Принадлежит только ей."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/curious/vmesto-buketa-ukrasheniy-jenih-podaril-neveste-57-615781/"
+          }
+        ]
+      }
+    },
     {
       "topic": "ai",
       "title": {
@@ -8107,6 +9562,260 @@
     }
   },
   "places": [
+    {
+      "topic": "money",
+      "art": "calculator",
+      "title": {
+        "en": "Shymkent bus fares may rise for the first time in ten years",
+        "ru": "Автобус в Шымкенте может подорожать впервые за 10 лет"
+      },
+      "text": [
+        {
+          "en": "A ride in Shymkent has cost 70 tenge since 2016. The city now proposes 100 tenge when you pay without cash.",
+          "ru": "С 2016 года поездка в Шымкенте стоит 70 тенге. Теперь город предлагает 100 тенге при безналичной оплате."
+        },
+        {
+          "en": "Nothing is decided yet. People can comment until 11 January.",
+          "ru": "Решение ещё не принято. Высказаться о нём можно до 11 января."
+        }
+      ],
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-22/aina-v-shymkente-planiruyut-povysit-oplatu-za-proezd-pochti-na-tret/",
+      "lang": "ru",
+      "day": "2026-12-22",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Think what bread cost in 2016 and compare it with the price today. A bus ride in Shymkent has not gone up by a single tenge since then: it still costs 70. That may be about to end.",
+              "ru": "Вспомни, сколько в 2016 году стоил хлеб, и сравни с нынешним ценником. А проезд в автобусах Шымкента с тех пор не подорожал ни на тенге: он всё ещё стоит 70. Похоже, скоро это закончится."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "The city has published a draft under which a ride will cost 100 tenge if you pay without cash. That is 30 tenge more than now.",
+              "ru": "Город опубликовал проект, по которому поездка будет стоить 100 тенге, если платить без наличных. Это на 30 тенге больше, чем сейчас."
+            }
+          },
+          {
+            "k": "calc",
+            "d": 0,
+            "title": {
+              "en": "A month of rides at the new price",
+              "ru": "Проезд за месяц по новой цене"
+            },
+            "src": {
+              "en": "Rides × 100 tenge, and rides × the 30-tenge difference. Cashless payment.",
+              "ru": "Поездки × 100 тенге и поездки × 30 тенге разницы. Считается безналичная оплата."
+            },
+            "ask": {
+              "en": "Rides a month",
+              "ru": "Поездок в месяц"
+            },
+            "unit": {
+              "en": "rides",
+              "ru": "поездок"
+            },
+            "min": 2,
+            "max": 120,
+            "step": 2,
+            "start": 44,
+            "outs": [
+              {
+                "label": {
+                  "en": "Will cost",
+                  "ru": "Будет стоить"
+                },
+                "unit": {
+                  "en": "₸",
+                  "ru": "₸"
+                },
+                "mul": 100,
+                "digits": 0
+              },
+              {
+                "label": {
+                  "en": "More than now",
+                  "ru": "Дороже, чем сейчас"
+                },
+                "unit": {
+                  "en": "₸",
+                  "ru": "₸"
+                },
+                "mul": 30,
+                "digits": 0
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "The mayor, Gabit Syzdykbekov, had warned about it. He says carrying passengers has become more expensive and the old price can no longer be held.",
+              "ru": "Аким Габит Сыздыкбеков предупреждал об этом заранее. Он объясняет, что возить людей стало дороже и удержать прежнюю цену уже не получается."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Fare dodgers got a mention too. When only half of a hundred passengers pay, the system thinks the bus is half empty, and no extra buses are added. So everybody is squeezed, including those who paid.",
+              "ru": "Досталось и «зайцам». Когда из ста пассажиров платит половина, система считает автобус полупустым, и новых машин на маршрут не добавляют. В итоге тесно всем, включая тех, кто заплатил."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "It is only a draft for now. It is open for comment until 11 January 2027, and the article does not say when the price could change.",
+              "ru": "Пока это только проект. Его обсуждают до 11 января 2027 года, а когда может вырасти цена, в статье не сказано."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/aina-v-shymkente-planiruyut-povysit-oplatu-za-proezd-pochti-na-tret/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Shymkent",
+        "ru": "Шымкент"
+      },
+      "lon": 69.59,
+      "lat": 42.32
+    },
+    {
+      "topic": "nature",
+      "art": "compass",
+      "title": {
+        "en": "Atyrau plans to pay hunters for wolves again",
+        "ru": "За волков под Атырау снова собираются платить охотникам"
+      },
+      "text": [
+        {
+          "en": "Officials want to set aside 8 million tenge for 2027: people in five settlements say they have seen predators near their homes.",
+          "ru": "На выплаты в 2027 году хотят выделить 8 миллионов тенге: жители пяти посёлков жалуются, что видят хищников рядом с домами."
+        },
+        {
+          "en": "A search with drones found no wolves among the houses.",
+          "ru": "Проверка с дронами волков среди домов не нашла."
+        }
+      ],
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/volki-shakalyi-podbirayutsya-slam-otstrel-hischnikov-615826/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "For days people in Atyrau have argued about an animal in a night-time photo: a real wolf or a picture made by AI. While social media works that out, the region is preparing to pay hunters for wolves and jackals again.",
+              "ru": "В Атырау уже который день спорят, что за зверь на ночном снимке: настоящий волк или картинка от нейросети. Пока соцсети выясняют, область готовится снова платить охотникам за волков и шакалов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "It wants to set aside 8 million tenge for 2027. The reason is reports from five settlements where predators were noticed not far from houses.",
+              "ru": "На 2027 год для этого хотят выделить 8 миллионов тенге. Поводом стали обращения из пяти посёлков, где хищников замечали недалеко от домов."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "Not everything was confirmed. Three teams searched the area with drones and thermal cameras and, says Arman Muldashev, head of the natural resources department, found no wolves among the houses. In a video said to show an attack on a woman with children, he says the animals are dogs.",
+              "ru": "Подтвердить удалось не всё. Три группы осмотрели местность с дронами и тепловизорами, и, по словам главы управления природных ресурсов Армана Мулдашева, среди домов волков не нашли. На видео, где звери будто бы напали на женщину с детьми, он разглядел обычных собак."
+            }
+          },
+          {
+            "k": "levels",
+            "d": 1,
+            "title": {
+              "en": "Predators in the region",
+              "ru": "Сколько хищников в области"
+            },
+            "src": {
+              "en": "Winter count of 2026, from Tengrinews.",
+              "ru": "Зимний учёт 2026 года, по данным Tengrinews."
+            },
+            "items": [
+              {
+                "name": {
+                  "en": "Wolves",
+                  "ru": "Волки"
+                },
+                "fig": {
+                  "en": "2,151",
+                  "ru": "2151"
+                },
+                "v": 2151
+              },
+              {
+                "name": {
+                  "en": "Jackals",
+                  "ru": "Шакалы"
+                },
+                "fig": {
+                  "en": "3,877",
+                  "ru": "3877"
+                },
+                "v": 3877
+              }
+            ]
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "They do live in the steppe, and in good numbers. The winter count found 2,151 wolves and 3,877 jackals. In 2024 a wolf attacked a man near the settlement of Yeltai, and his colleagues saved him.",
+              "ru": "В степи они при этом есть, и немало. Зимой насчитали 2151 волка и 3877 шакалов. В 2024 году волк напал на мужчину возле посёлка Елтай, его спасли коллеги."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "The hunting money has a past. The budget once held 20 million, but environmental prosecutors had it returned. How many animals may be taken in 2027 will be decided after a new study.",
+              "ru": "С деньгами на отстрел уже была история. Раньше в бюджете закладывали 20 миллионов, но природоохранная прокуратура заставила вернуть их обратно. Сколько зверей разрешат добыть в 2027 году, решат после нового исследования."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "If you meet a wolf, specialists say not to approach it, feed it or tease it. For a good shot, your phone has a zoom.",
+              "ru": "Если встретишь волка, специалисты советуют не подходить к нему, не кормить и не дразнить. Для удачного кадра у телефона есть приближение."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/volki-shakalyi-podbirayutsya-slam-otstrel-hischnikov-615826/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/zhki-volki-ili-neyroset-v-atyrau-obsuzhdayut-nochnye-foto-zhivotnyh-na-ulicah/"
+          }
+        ]
+      },
+      "at": {
+        "en": "Atyrau region",
+        "ru": "Атырауская область"
+      },
+      "lon": 51.9,
+      "lat": 47.1
+    },
     {
       "topic": "culture",
       "art": "city",
