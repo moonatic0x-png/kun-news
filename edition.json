@@ -443,33 +443,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "In May 2025 he signed up at Newlane University, an accredited online school in Utah. The course cost $1,500. The assignments were done by an AI agent that Walz gave his own name. In September the human was handed a degree in the humanities.",
-              "ru": "В мае 2025 года он записался в Newlane University, аккредитованный онлайн-университет в штате Юта. Учёба стоила 1500 долларов. Задания выполнял ИИ-агент, которого Уолц назвал своим же именем. В сентябре человеку выдали диплом по гуманитарным наукам."
-            }
-          },
-          {
-            "k": "guess",
-            "d": 0,
-            "title": {
-              "en": "How many times nobody noticed",
-              "ru": "Сколько раз никто не заметил"
-            },
-            "ask": {
-              "en": "How many oral exams did Walz pass with AI prompting him?",
-              "ru": "Сколько устных экзаменов сдал Уолц с подсказками ИИ?"
-            },
-            "min": 1,
-            "max": 40,
-            "step": 1,
-            "digits": 0,
-            "answer": 22,
-            "reveal": {
-              "en": "Twenty-two conversations with teachers. He switched on the camera and spoke the lines the program wrote.",
-              "ru": "Двадцать два разговора с преподавателями. Он включал камеру и произносил то, что сочиняла программа."
-            },
-            "src": {
-              "en": "As reported by NUR.KZ, citing Gizmodo.",
-              "ru": "По данным NUR.KZ со ссылкой на Gizmodo."
+              "en": "In May 2025 he signed up at Newlane University, an accredited online school in Utah. The course cost $1,500. The assignments were done by an AI agent that Walz gave his own name. In September the human was handed a degree in the humanities. Before that he passed 22 oral exams with the program prompting him.",
+              "ru": "В мае 2025 года он записался в Newlane University, аккредитованный онлайн-университет в штате Юта. Учёба стоила 1500 долларов. Задания выполнял ИИ-агент, которого Уолц назвал своим же именем. В сентябре человеку выдали диплом по гуманитарным наукам. До этого он сдал 22 устных экзамена с подсказками программы."
             }
           },
           {
@@ -1124,12 +1099,12 @@
             "k": "pick",
             "d": 0,
             "title": {
-              "en": "Does your case qualify?",
-              "ru": "Твой случай подойдёт?"
+              "en": "Who can swap",
+              "ru": "Кому можно поменять"
             },
             "ask": {
-              "en": "What is the situation with your ID?",
-              "ru": "Что у тебя с удостоверением?"
+              "en": "Different situations with an ID",
+              "ru": "Разные случаи с удостоверением"
             },
             "options": [
               {
@@ -1492,12 +1467,8 @@
             "k": "order",
             "d": 0,
             "title": {
-              "en": "The price of a flight",
-              "ru": "Почём полёт"
-            },
-            "ask": {
-              "en": "Put them in order, cheapest first: what one flight has cost or should cost",
-              "ru": "Расставь от дешёвого к дорогому: сколько стоил или будет стоить один вылет?"
+              "en": "The price of one drone flight",
+              "ru": "Сколько стоит один полёт дрона"
             },
             "items": [
               {
@@ -1664,12 +1635,8 @@
             "k": "order",
             "d": 0,
             "title": {
-              "en": "What a person with a microphone costs",
-              "ru": "Сколько стоит человек с микрофоном"
-            },
-            "ask": {
-              "en": "Put these fees for one evening in order, cheapest first",
-              "ru": "Расставь от дешёвого к дорогому: расценки за один вечер"
+              "en": "What hosts charge for an evening",
+              "ru": "Сколько берут ведущие за вечер"
             },
             "items": [
               {
@@ -2091,8 +2058,8 @@
               "ru": "Когда ждать денег"
             },
             "ask": {
-              "en": "On which date are you usually paid?",
-              "ru": "Какого числа тебе обычно платят?"
+              "en": "By the usual payday",
+              "ru": "По обычной дате зарплаты"
             },
             "options": [
               {
@@ -2247,8 +2214,8 @@
               "ru": "Что изменится с 1 января"
             },
             "ask": {
-              "en": "Which payment concerns you?",
-              "ru": "Какая выплата тебя касается?"
+              "en": "By type of payment",
+              "ru": "По видам выплат"
             },
             "options": [
               {
@@ -2917,12 +2884,8 @@
             "k": "order",
             "d": 0,
             "title": {
-              "en": "Who is higher on the blitz list",
-              "ru": "Кто выше в списке на блиц"
-            },
-            "ask": {
-              "en": "Order them by rating, lowest first",
-              "ru": "Расставь по рейтингу, начиная с меньшего"
+              "en": "Blitz ratings",
+              "ru": "Рейтинг в блице"
             },
             "items": [
               {
@@ -3726,12 +3689,12 @@
             "k": "pick",
             "d": 0,
             "title": {
-              "en": "Catch the trick yourself",
-              "ru": "Проверь на себе"
+              "en": "Ways to see the trick",
+              "ru": "Как увидеть обман своими глазами"
             },
             "ask": {
-              "en": "Wait for the Moon to rise and choose a method",
-              "ru": "Дождись, когда взойдёт Луна, и выбери способ"
+              "en": "Four simple ways, once the Moon is up",
+              "ru": "Четыре простых способа, когда взойдёт Луна"
             },
             "options": [
               {
@@ -3873,25 +3836,47 @@
             }
           },
           {
-            "k": "guess",
+            "k": "levels",
             "d": 0,
             "title": {
-              "en": "So how many is enough?",
-              "ru": "Сколько шагов достаточно?"
+              "en": "How many steps it really takes",
+              "ru": "Сколько шагов нужно на самом деле"
             },
-            "ask": {
-              "en": "After how many daily steps does the health benefit begin to level off?",
-              "ru": "Сколько шагов в день нужно пройти, чтобы получить большую часть пользы?"
-            },
-            "min": 1000,
-            "max": 15000,
-            "step": 500,
-            "digits": 0,
-            "answer": 7000,
-            "reveal": {
-              "en": "About seven thousand. Beyond that the benefit still grows, but only a little.",
-              "ru": "Около семи тысяч. Ходить больше тоже полезно, но разница уже не такая заметная."
-            },
+            "items": [
+              {
+                "name": {
+                  "en": "the comparison",
+                  "ru": "с этим сравнивали"
+                },
+                "fig": {
+                  "en": "2,000",
+                  "ru": "2000"
+                },
+                "v": 2000
+              },
+              {
+                "name": {
+                  "en": "most of the benefit",
+                  "ru": "большая часть пользы"
+                },
+                "fig": {
+                  "en": "7,000",
+                  "ru": "7000"
+                },
+                "v": 7000
+              },
+              {
+                "name": {
+                  "en": "the sales pitch",
+                  "ru": "придумали продавцы"
+                },
+                "fig": {
+                  "en": "10,000",
+                  "ru": "10 000"
+                },
+                "v": 10000
+              }
+            ],
             "src": {
               "en": "A review of 57 studies with more than 160,000 adults, via The Conversation.",
               "ru": "Обзор 57 исследований, больше 160 тысяч взрослых, по The Conversation."
@@ -3994,29 +3979,36 @@
             }
           },
           {
-            "k": "guess",
+            "k": "levels",
             "d": 0,
             "title": {
-              "en": "How much extra comes free",
-              "ru": "Сколько тепла нам добавляет январь"
+              "en": "How much solar energy Earth receives",
+              "ru": "Сколько солнечной энергии получает Земля"
             },
-            "ask": {
-              "en": "How much more solar energy does Earth receive in January than in July, in per cent?",
-              "ru": "На сколько процентов больше солнечной энергии Земля получает в январе по сравнению с июлем?"
-            },
-            "unit": {
-              "en": "%",
-              "ru": "%"
-            },
-            "min": 0,
-            "max": 30,
-            "step": 0.1,
-            "digits": 1,
-            "answer": 6.8,
-            "reveal": {
-              "en": "Only 6.8%. Noticeable for the planet as a whole, but it will not warm your street.",
-              "ru": "На 6,8%. Для планеты это заметно, но морозов на твоей улице не отменит."
-            },
+            "items": [
+              {
+                "name": {
+                  "en": "in July",
+                  "ru": "в июле"
+                },
+                "fig": {
+                  "en": "100%",
+                  "ru": "100%"
+                },
+                "v": 100
+              },
+              {
+                "name": {
+                  "en": "in January, nearly the same",
+                  "ru": "в январе, почти столько же"
+                },
+                "fig": {
+                  "en": "106.8%",
+                  "ru": "106,8%"
+                },
+                "v": 106.8
+              }
+            ],
             "src": {
               "en": "NASA figures.",
               "ru": "Данные NASA."
@@ -4102,33 +4094,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "One study followed people before, during and after a holiday. Their wellbeing climbed quickly and reached a peak, and then they went back to work. Within the first working week it was back where it started.",
-              "ru": "В одном исследовании за самочувствием людей следили до отпуска, во время него и после. Стоило начать отдыхать, как настроение и силы быстро росли. А потом участники вернулись на работу, и уже за первую неделю всё стало как прежде."
-            }
-          },
-          {
-            "k": "guess",
-            "d": 0,
-            "title": {
-              "en": "When rest is at its best",
-              "ru": "Когда отдыхать лучше всего"
-            },
-            "ask": {
-              "en": "On which day of the holiday did wellbeing peak in the study?",
-              "ru": "На какой день отпуска люди чувствовали себя лучше всего?"
-            },
-            "min": 1,
-            "max": 21,
-            "step": 1,
-            "digits": 0,
-            "answer": 8,
-            "reveal": {
-              "en": "The eighth. A long holiday is pleasant, but the peak comes sooner than you might expect.",
-              "ru": "На восьмой. Так что для хорошего отдыха месяц не обязателен."
-            },
-            "src": {
-              "en": "A study cited by The Conversation.",
-              "ru": "Исследование, которое приводит The Conversation."
+              "en": "One study followed people before, during and after a holiday. Their wellbeing climbed quickly and reached a peak, and then they went back to work. Within the first working week it was back where it started. People felt best on the eighth day, so a good rest does not have to last a month.",
+              "ru": "В одном исследовании за самочувствием людей следили до отпуска, во время него и после. Стоило начать отдыхать, как настроение и силы быстро росли. А потом участники вернулись на работу, и уже за первую неделю всё стало как прежде. Лучше всего люди чувствовали себя на восьмой день, так что для хорошего отдыха месяц не обязателен."
             }
           },
           {
@@ -4169,6 +4136,32 @@
             "text": {
               "en": "Feeling flat in the first week is normal. If a month has gone by and the thought of work still makes you miserable, the holiday may not be the problem. Then it is worth talking to your boss, to someone close or to a professional.",
               "ru": "Если в первую неделю тоскливо, это нормально и скоро пройдёт. А вот если прошёл месяц, а от мыслей о работе всё ещё тошно, дело, скорее всего, не в праздниках. Тогда об этом стоит поговорить: с начальником, с близкими или с психологом."
+            }
+          },
+          {
+            "k": "note",
+            "d": 1,
+            "title": {
+              "en": "Making the rest last",
+              "ru": "Чтобы отдыха хватило надолго"
+            },
+            "items": [
+              {
+                "en": "Split your holiday: several short breaks beat one big one.",
+                "ru": "Дели отпуск на части: короткий отдых радует чаще, чем один большой."
+              },
+              {
+                "en": "Always have something nice ahead.",
+                "ru": "Пусть впереди всегда будет что-то приятное."
+              },
+              {
+                "en": "Keep hard tasks off your first day back.",
+                "ru": "Не назначай трудные дела на первый день после праздников."
+              }
+            ],
+            "src": {
+              "en": "In short, from this article.",
+              "ru": "Коротко из этой статьи."
             }
           }
         ],
@@ -4219,12 +4212,12 @@
             "k": "pick",
             "d": 0,
             "title": {
-              "en": "What gave you away",
+              "en": "How ads learn about you",
               "ru": "Как реклама о тебе узнаёт"
             },
             "ask": {
-              "en": "Which of these did you do last week?",
-              "ru": "Что из этого случалось с тобой на прошлой неделе?"
+              "en": "Three common ways",
+              "ru": "Три обычных способа"
             },
             "options": [
               {
@@ -4357,8 +4350,8 @@
       "day": "2026-12-22",
       "series": "how",
       "title": {
-        "en": "Can you tell a photo from an AI picture?",
-        "ru": "Фото или нейросеть? Угадать сложнее, чем кажется"
+        "en": "Why AI pictures are so hard to tell from photos",
+        "ru": "Почему картинки ИИ так трудно отличить от фото"
       },
       "line": {
         "en": "Thousands of people tried, and what helped was not instinct but a few extra seconds.",
@@ -4379,33 +4372,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "People at Microsoft turned the question into a game. In one week in the summer of 2024 about 12,500 people around the world played it. Each saw fifteen pictures one by one and had to decide: photographed, or made by a machine?",
-              "ru": "В Microsoft решили это проверить и сделали игру. Летом 2024 года за одну неделю в неё сыграли около 12 500 человек из разных стран. Каждому показывали пятнадцать картинок, и про каждую нужно было решить, фотография это или работа нейросети."
-            }
-          },
-          {
-            "k": "guess",
-            "d": 0,
-            "title": {
-              "en": "How sharp are our eyes?",
-              "ru": "Насколько хорошо мы угадываем"
-            },
-            "ask": {
-              "en": "How many answers in 100 were right? Pure guessing gives about 50.",
-              "ru": "Сколько ответов из 100 были правильными? Если отвечать наугад, получится около 50."
-            },
-            "min": 0,
-            "max": 100,
-            "step": 1,
-            "digits": 0,
-            "answer": 62,
-            "reveal": {
-              "en": "62. Better than a coin toss, but not by much: more than a third of the answers were wrong.",
-              "ru": "62. Это лучше, чем угадывать, но ненамного: ошибкой был каждый третий ответ с лишним."
-            },
-            "src": {
-              "en": "Microsoft AI for Good Lab, about 287,000 answers, August 2024.",
-              "ru": "Microsoft AI for Good Lab, около 287 тысяч ответов, август 2024 года."
+              "en": "People at Microsoft turned the question into a game. In one week in the summer of 2024 about 12,500 people around the world played it. Each saw fifteen pictures one by one and had to decide: photographed, or made by a machine? Of every 100 answers, 62 were right.",
+              "ru": "В Microsoft решили это проверить и сделали игру. Летом 2024 года за одну неделю в неё сыграли около 12 500 человек из разных стран. Каждому показывали пятнадцать картинок, и про каждую нужно было решить, фотография это или работа нейросети. Верными оказались 62 ответа из 100."
             }
           },
           {
@@ -4454,6 +4422,32 @@
             "text": {
               "en": "Hence a habit that costs nothing: before you forward it, count to ten. And don’t trust your eyes when money or someone’s reputation is at stake. Finding out who posted the picture first is safer than studying the fingers.",
               "ru": "Отсюда простое правило: прежде чем переслать картинку, посмотри на неё хотя бы десять секунд. А если от неё зависят деньги или чья-то репутация, на глаз лучше не полагаться вовсе. Поищи, кто и где опубликовал снимок первым: это надёжнее, чем пересчитывать пальцы на руках."
+            }
+          },
+          {
+            "k": "note",
+            "d": 1,
+            "title": {
+              "en": "Before you pass a picture on",
+              "ru": "Прежде чем переслать картинку"
+            },
+            "items": [
+              {
+                "en": "Look at it for at least ten seconds.",
+                "ru": "Посмотри на неё хотя бы десять секунд."
+              },
+              {
+                "en": "Find out who posted it first.",
+                "ru": "Поищи, кто опубликовал её первым."
+              },
+              {
+                "en": "If money or a reputation depends on it, do not trust your eyes alone.",
+                "ru": "Если от неё зависят деньги или чья-то репутация, не полагайся на глаз."
+              }
+            ],
+            "src": {
+              "en": "In short, from this article.",
+              "ru": "Коротко из этой статьи."
             }
           }
         ],
@@ -4654,8 +4648,8 @@
               "ru": "Если перевести в секунды телевизора"
             },
             "ask": {
-              "en": "How many short questions do you ask AI in a day?",
-              "ru": "Сколько коротких вопросов ты задаёшь ИИ за день?"
+              "en": "Short questions to AI in a day",
+              "ru": "Коротких вопросов к ИИ за день"
             },
             "min": 1,
             "max": 100,
@@ -4808,33 +4802,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "en": "The symbol of it was move 37 in the second game. An experienced player would not have made it. The program itself put the chance of a human choosing it at one in ten thousand. And it turned out to be strong.",
-              "ru": "Символом того матча стал 37-й ход во второй партии. Опытный игрок так бы не пошёл: по оценке самой AlphaGo, человек выбрал бы этот ход в одном случае из десяти тысяч. А он оказался очень сильным."
-            }
-          },
-          {
-            "k": "guess",
-            "d": 0,
-            "title": {
-              "en": "A pupil that never sleeps",
-              "ru": "Сколько нужно тренироваться"
-            },
-            "ask": {
-              "en": "AlphaGo Zero learned by playing itself. How many million games did it play in three days?",
-              "ru": "Следующая версия, AlphaGo Zero, училась, играя сама с собой. Сколько миллионов партий она сыграла за три дня?"
-            },
-            "min": 0,
-            "max": 10,
-            "step": 0.1,
-            "digits": 1,
-            "answer": 4.9,
-            "reveal": {
-              "en": "4.9 million. By then it played better than any human.",
-              "ru": "4,9 миллиона. После этого ни один человек уже не мог с ней сравниться."
-            },
-            "src": {
-              "en": "The review “Machine Culture”, Nature Human Behaviour, 2023.",
-              "ru": "Обзор «Machine Culture», Nature Human Behaviour, 2023 год."
+              "en": "The symbol of it was move 37 in the second game. An experienced player would not have made it. The program itself put the chance of a human choosing it at one in ten thousand. And it turned out to be strong. The next version, AlphaGo Zero, played 4.9 million games against itself in three days and became stronger than any human.",
+              "ru": "Символом того матча стал 37-й ход во второй партии. Опытный игрок так бы не пошёл: по оценке самой AlphaGo, человек выбрал бы этот ход в одном случае из десяти тысяч. А он оказался очень сильным. А следующая версия, AlphaGo Zero, за три дня сыграла сама с собой 4,9 миллиона партий и стала сильнее любого человека."
             }
           },
           {
@@ -4867,6 +4836,28 @@
             "text": {
               "en": "The lesson may reach beyond Go. Ask an AI for the answer and you are left with an answer. Ask it to show its working, and look for the weak spot. How far this holds for other skills, researchers are still finding out.",
               "ru": "Этот урок пригодится не только в го. Если попросить у ИИ готовый ответ, ты получишь только ответ. А если попросить объяснить ход рассуждений и поискать в нём ошибку, можно и научиться чему-то новому. Насколько хорошо это работает в других делах, учёные пока выясняют."
+            }
+          },
+          {
+            "k": "note",
+            "d": 1,
+            "title": {
+              "en": "How to learn with AI",
+              "ru": "Как учиться с помощью ИИ"
+            },
+            "items": [
+              {
+                "en": "Ask for the reasoning, not just the answer.",
+                "ru": "Проси не готовый ответ, а ход рассуждений."
+              },
+              {
+                "en": "Look for its weak spot.",
+                "ru": "Ищи в нём слабое место."
+              }
+            ],
+            "src": {
+              "en": "In short, from this article.",
+              "ru": "Коротко из этой статьи."
             }
           }
         ],
@@ -4931,12 +4922,8 @@
             "k": "order",
             "d": 0,
             "title": {
-              "en": "How we proved we were alive",
+              "en": "How the test has changed",
               "ru": "Как менялась проверка"
-            },
-            "ask": {
-              "en": "Put the tests in order, oldest first.",
-              "ru": "Расставь проверки по порядку, начиная с самой старой."
             },
             "items": [
               {
@@ -5105,8 +5092,8 @@
               "ru": "Сколько лет копить"
             },
             "ask": {
-              "en": "How much space do you need?",
-              "ru": "Квартира какой площади тебе нужна?"
+              "en": "Size of the flat",
+              "ru": "Площадь квартиры"
             },
             "unit": {
               "en": "m²",
@@ -5179,12 +5166,8 @@
             "k": "order",
             "d": 1,
             "title": {
-              "en": "Where does a flat take longest to earn?",
-              "ru": "Где на квартиру работают дольше?"
-            },
-            "ask": {
-              "en": "Put the cities in order, from the shortest time to the longest.",
-              "ru": "Расставь города по порядку, начиная с самого короткого срока."
+              "en": "Years of pay for a flat",
+              "ru": "Сколько лет работать на квартиру"
             },
             "items": [
               {
@@ -5260,8 +5243,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. And in the city game the European numbers come from the 2025 list while Kazakhstan’s are worked out from 2026 data, so this is a rough guide, not a league table.",
-              "ru": "У Алматы в этой статье два разных срока, и ошибки тут нет: в расчётах разная площадь и разные данные о зарплатах. А в игре с городами европейские цифры взяты из рейтинга за 2025 год, а казахстанские — за 2026-й. Поэтому сравнение получается примерным."
+              "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. And in the list of cities the European numbers come from the 2025 list while Kazakhstan’s are worked out from 2026 data, so this is a rough guide, not a league table.",
+              "ru": "У Алматы в этой статье два разных срока, и ошибки тут нет: в расчётах разная площадь и разные данные о зарплатах. А в списке городов европейские цифры взяты из рейтинга за 2025 год, а казахстанские — за 2026-й. Поэтому сравнение получается примерным."
             }
           },
           {
@@ -5332,8 +5315,8 @@
               "ru": "Экзамен для чат-бота"
             },
             "ask": {
-              "en": "How many questions can’t it answer?",
-              "ru": "На сколько вопросов он не знает ответа?"
+              "en": "Questions it cannot answer",
+              "ru": "Вопросы, на которые он не знает ответа"
             },
             "unit": {
               "en": "questions",
@@ -5499,29 +5482,47 @@
             }
           },
           {
-            "k": "guess",
+            "k": "levels",
             "d": 0,
             "title": {
-              "en": "How warm could the ocean get?",
-              "ru": "Насколько может нагреться океан?"
+              "en": "How far above normal the water gets",
+              "ru": "Насколько вода теплее обычного"
             },
-            "ask": {
-              "en": "How many degrees above normal was the water there expected to be by the winter of 2026–2027?",
-              "ru": "На сколько градусов теплее обычного, по прогнозу, могла стать там вода к зиме 2026–2027 годов?"
-            },
-            "unit": {
-              "en": "°C",
-              "ru": "°C"
-            },
-            "min": 0,
-            "max": 5,
-            "step": 0.1,
-            "digits": 1,
-            "answer": 3.8,
-            "reveal": {
-              "en": "Up to 3.8. Earlier strong El Niños were around 3 degrees, and the whole world felt them.",
-              "ru": "До 3,8 градуса. При прежних сильных Эль-Ниньо было около 3, и последствия чувствовал весь мир."
-            },
+            "items": [
+              {
+                "name": {
+                  "en": "counts as El Niño",
+                  "ru": "уже Эль‑Ниньо"
+                },
+                "fig": {
+                  "en": "0.5°",
+                  "ru": "0,5°"
+                },
+                "v": 0.5
+              },
+              {
+                "name": {
+                  "en": "earlier strong ones",
+                  "ru": "прежние сильные"
+                },
+                "fig": {
+                  "en": "about 3°",
+                  "ru": "около 3°"
+                },
+                "v": 3
+              },
+              {
+                "name": {
+                  "en": "forecast this winter",
+                  "ru": "прогноз на эту зиму"
+                },
+                "fig": {
+                  "en": "up to 3.8°",
+                  "ru": "до 3,8°"
+                },
+                "v": 3.8
+              }
+            ],
             "src": {
               "en": "WMO forecast for November 2026 to January 2027, via UN News, October 2026.",
               "ru": "Прогноз ВМО на ноябрь 2026 – январь 2027 года, по UN News, октябрь 2026 года."
@@ -6065,12 +6066,8 @@
             "k": "order",
             "d": 1,
             "title": {
-              "en": "The champions of getting stuck",
+              "en": "The stickiest songs",
               "ru": "Самые прилипчивые песни"
-            },
-            "ask": {
-              "en": "Put the songs in order, starting with the one that got stuck most often.",
-              "ru": "Расставь песни по местам, начиная с той, что застревала чаще всего."
             },
             "items": [
               {
@@ -6204,24 +6201,20 @@
             }
           },
           {
-            "k": "guess",
+            "k": "share",
             "d": 0,
             "title": {
-              "en": "Test your confidence",
-              "ru": "Легко ли обмануться?"
+              "en": "A copy easily passes for the person",
+              "ru": "Копию легко принять за человека"
             },
-            "ask": {
-              "en": "People heard a real voice and its AI copy. How many times in 100 did they decide it was one person?",
-              "ru": "Людям включали настоящий голос и его ИИ-копию. Сколько раз из 100 они решали, что это один человек?"
+            "fig": {
+              "en": "80 in 100",
+              "ru": "80 из 100"
             },
-            "min": 0,
-            "max": 100,
-            "step": 1,
-            "digits": 0,
-            "answer": 80,
-            "reveal": {
-              "en": "About 80. Asked directly whether a voice was fake, they spotted it only about 60 times in 100.",
-              "ru": "Примерно 80. А когда их прямо спрашивали, где подделка, правильно отвечали лишь примерно в 60 случаях из 100."
+            "n": 80,
+            "line": {
+              "en": "How often people took a real voice and its AI copy for the same person.",
+              "ru": "Столько раз люди решали, что настоящий голос и его ИИ-копия принадлежат одному человеку."
             },
             "src": {
               "en": "University of California, Berkeley, arXiv preprint, 2025. The listeners did not know the speakers.",
@@ -6232,8 +6225,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "en": "That experiment had 604 listeners, and the voices were strangers to them. It did not test whether you would catch a fake of your own brother. Still, relying on your ear is risky: the copy supplies the tone, and your worry fills in the rest.",
-              "ru": "В этом эксперименте участвовали 604 человека, и голоса были им незнакомы. Можно ли так же обмануться, если звонит твой собственный брат, учёные не проверяли. Но полагаться только на слух рискованно: когда страшно за близкого, мелкие странности в голосе легко не заметить."
+              "en": "That experiment had 604 listeners, and the voices were strangers to them. It did not test whether you would catch a fake of your own brother. Still, relying on your ear is risky: the copy supplies the tone, and your worry fills in the rest. Asked directly whether a voice was fake, they got it right only about 60 times in 100.",
+              "ru": "В этом эксперименте участвовали 604 человека, и голоса были им незнакомы. Можно ли так же обмануться, если звонит твой собственный брат, учёные не проверяли. Но полагаться только на слух рискованно: когда страшно за близкого, мелкие странности в голосе легко не заметить. Когда их прямо спрашивали, где подделка, правильно отвечали лишь примерно в 60 случаях из 100."
             }
           },
           {
@@ -6502,8 +6495,8 @@
               "ru": "Как изменился твой чек за три года"
             },
             "ask": {
-              "en": "What did your shopping cost in January 2023?",
-              "ru": "На какую сумму была покупка в январе 2023 года?"
+              "en": "Cost of the shopping in January 2023",
+              "ru": "Сумма покупки в январе 2023 года"
             },
             "unit": {
               "en": "tenge",
@@ -6649,28 +6642,32 @@
             }
           },
           {
-            "k": "guess",
+            "k": "share",
             "d": 0,
             "title": {
-              "en": "Who does this touch at all?",
-              "ru": "Скольких это коснётся?"
+              "en": "How many jobs this touches",
+              "ru": "Скольких рабочих мест это коснётся"
             },
-            "ask": {
-              "en": "Take 100 jobs around the world. How many could AI touch?",
-              "ru": "Представь 100 рабочих мест в мире. Сколько из них может затронуть ИИ?"
+            "fig": {
+              "en": "25 in 100",
+              "ru": "25 из 100"
             },
-            "min": 0,
-            "max": 100,
-            "step": 1,
-            "digits": 0,
-            "answer": 25,
-            "reveal": {
-              "en": "About 25, or one in four. In rich countries it is 34, in poor ones 11. “Touch” here does not mean “take”.",
-              "ru": "Примерно 25, то есть каждое четвёртое. В богатых странах — 34, в бедных — 11. Но «затронуть» ещё не значит «отнять»."
+            "n": 25,
+            "line": {
+              "en": "Jobs worldwide that AI could change. That does not mean take away.",
+              "ru": "Столько рабочих мест в мире ИИ может изменить. Это ещё не значит «отнять»."
             },
             "src": {
               "en": "Estimate by the ILO and Poland’s NASK institute, 2025, via UN News.",
               "ru": "Оценка МОТ и польского института NASK, 2025 год, по UN News."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "In rich countries more jobs are within AI’s reach, 34 in 100. In poor ones it is only 11.",
+              "ru": "В богатых странах под влияние ИИ попадает больше рабочих мест — 34 из 100, а в бедных — только 11."
             }
           },
           {
@@ -6837,12 +6834,8 @@
             "k": "order",
             "d": 1,
             "title": {
-              "en": "Three turning points of one winter",
+              "en": "What comes when",
               "ru": "Что за чем наступает"
-            },
-            "ask": {
-              "en": "Which comes first? Tap from earliest to latest.",
-              "ru": "Расставь по порядку: что наступает раньше?"
             },
             "items": [
               {
@@ -6984,12 +6977,12 @@
             "k": "morning",
             "d": 0,
             "title": {
-              "en": "Your alarm against the sun",
-              "ru": "Кто встаёт раньше: ты или солнце?"
+              "en": "Your alarm and the sunrise",
+              "ru": "Будильник и восход"
             },
             "ask": {
-              "en": "What time do you get up?",
-              "ru": "Во сколько ты встаёшь?"
+              "en": "Wake-up time",
+              "ru": "Время подъёма"
             },
             "src": {
               "en": "Calculated by Kün for the city you chose.",
@@ -7942,12 +7935,12 @@
             "k": "pick",
             "d": 1,
             "title": {
-              "en": "Allowed or not?",
-              "ru": "Можно или нет?"
+              "en": "What is allowed",
+              "ru": "Что можно, а что нельзя"
             },
             "ask": {
-              "en": "What are you planning to do in the national park?",
-              "ru": "Что ты собираешься делать в нацпарке?"
+              "en": "National park rules",
+              "ru": "Правила нацпарка"
             },
             "options": [
               {
