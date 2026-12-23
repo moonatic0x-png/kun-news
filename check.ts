@@ -136,6 +136,12 @@ export async function review(x: unknown, previous: Edition | null, today: string
     const words = s.full.blocks.reduce((n, b) => n + (b.k === 'p' ? b.text.ru.trim().split(/\s+/).length : 0), 0);
     if (words < 180) look.push(`The full article “${safe(s.title.en)}” is short: ${words} Russian words. Aim for 200 or more.`);
   }
+  // Reading should be restful: a card tells, it never tests the reader.
+  for (const s of long) for (const b of s.full.blocks) {
+    if (b.k === 'guess') fix.push(`“${safe(s.title.en)}” has a guess card. Kün no longer shows it: use another card, or put the number in the text.`);
+    if ((b.k === 'pick' || b.k === 'calc' || b.k === 'morning') && [b.title, b.ask].some((t) => /\?/.test(t.en + t.ru))) fix.push(`The card “${safe(b.title.en)}” asks the reader a question. Say it as a statement in title and ask.`);
+    if (b.k === 'order' && b.ask) fix.push(`The card “${safe(b.title.en)}” has an ask. Leave it out: the list is shown already in order.`);
+  }
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
   // A few at a time, to be polite to the outlets.

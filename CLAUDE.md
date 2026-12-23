@@ -90,10 +90,14 @@ The reader should want to tell someone about at least three of these stories.
 
 Give most articles one, at most three. Choose by what the story is, and don't use the same kind more than six times in an edition. Leave it out if nothing fits.
 
+**No quizzes.** Readers come to relax, not to take a test. Never ask them to guess, sort, answer or prove anything, and never hide a fact behind a button. A card shows something at a glance or works out the reader's own number. The old `guess` card is gone and the check refuses it. In `pick`, `calc` and `morning`, `title` and `ask` are plain labels («Площадь квартиры», «Правила нацпарка»), never questions. Don't write “test yourself”, “can you tell” or “guess” to the reader anywhere, headlines included.
+
 | `k` | Use it when | Take care |
 |---|---|---|
-| `guess` | One number will surprise people | Leave `unit` out for things you count, since Russian endings change with the number (4 поля, 5 полей); name them in `ask`. Never put the answer in the title, the short version or an earlier paragraph |
-| `order` | 3 to 6 things can be ranked | Smallest `v` first. The order must be clear from the source |
+| `share` | A part of a hundred says it all | A glass fills to `n` (0 to 100). `fig` is the words on it («80 из 100»), `line` a full sentence that says what it counts |
+| `levels` | 2 to 4 amounts of the same thing look striking side by side | Drawn to scale as hills, so `v` holds the real amounts in one unit. Put them in a natural order: time, or small to large |
+| `note` | The article gives advice worth keeping | A pinned paper note of 2 to 4 short lines. Only advice the article already gives. Usually the last block. Not for accusations, deaths or other grave stories |
+| `order` | 3 to 6 things can be ranked. Kün shows a plain list with the figures | Smallest `v` first. The title says what is being ranked; leave `ask` out. The order must be clear from the source |
 | `sides` | People disagree | 2 or 3 sides with equal room. Retell, never invent a quote, and say so in `src` |
 | `steps` | Something happens in stages, or is not finished | `done` is true only for what has happened |
 | `dots` | A number is too big to picture, or is part of a whole | Groups add up: the second figure includes the first. Only when one really is part of the other |
@@ -153,7 +157,7 @@ Every story in `brief`, `more` and `places` needs a `topic`. Readers filter the 
 
 ## Not news: every topic, every day
 
-Kün shows these in their own tab, **Интересное** (Discover). A playable widget (`guess`, `order`, `pick` or `calc`) may also appear there on its own, so it has to make sense without the article around it.
+Kün shows these in their own tab, **Интересное** (Discover). A card (`order`, `pick`, `calc`, `share`, `levels` or `note`) may also appear there on its own, so it has to make sense without the article around it.
 
 `reads` holds articles that aren't news. Put the new ones first, then keep the newest forty from `previous.json` unchanged; older ones stay in the archive on their own.
 

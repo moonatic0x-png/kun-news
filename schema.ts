@@ -40,7 +40,10 @@ export type Block =
   /** A rate that runs while the reader watches. `beat` makes it pulse once per count. */
   | { k: 'live'; d: Depth; title: Text; unit: Text; perMinute: number; digits: number; beat?: boolean; note: Text; src: Text }
   /** Things to put in order, smallest first. */
-  | { k: 'order'; d: Depth; title: Text; ask: Text; items: { name: Text; fig: Text; v: number }[]; src: Text }
+  | { k: 'share'; d: Depth; title: Text; fig: Text; n: number; line: Text; src: Text }
+  | { k: 'levels'; d: Depth; title: Text; items: { name: Text; fig: Text; v: number }[]; src: Text }
+  | { k: 'note'; d: Depth; title: Text; items: Text[]; src: Text }
+  | { k: 'order'; d: Depth; title: Text; ask?: Text; items: { name: Text; fig: Text; v: number }[]; src: Text }
   /** Pick the case that is yours. */
   | { k: 'pick'; d: Depth; title: Text; ask: Text; options: { label: Text; fig: Text; text: Text }[]; src: Text }
   /** The reader sets the time they get up; Kün compares it with sunrise where they live. */
@@ -307,8 +310,21 @@ function check(x: unknown, filed: boolean): string[] {
         if (o.beat !== undefined && typeof o.beat !== 'boolean') bad.push(`${b}.beat: must be true or left out`);
         // Anything faster than this flashes too quickly to be safe or readable.
         if (o.beat === true && Number(o.perMinute) > 150) bad.push(`${b}.perMinute: a beat can be 150 a minute at most`);
+      } else if (o.k === 'share') {
+        text(o.fig, `${b}.fig`, 14);
+        text(o.line, `${b}.line`, 110);
+        if (typeof o.n !== 'number' || !(o.n >= 0) || !(o.n <= 100)) bad.push(`${b}.n: must be a share from 0 to 100`);
+      } else if (o.k === 'levels') {
+        list(o.items, `${b}.items`, 2, 4, (p, c) => {
+          text(p.name, `${c}.name`, 34);
+          text(p.fig, `${c}.fig`, 10);
+          if (typeof p.v !== 'number' || !(p.v > 0) || !Number.isFinite(p.v)) bad.push(`${c}.v: must be above zero`);
+        });
+      } else if (o.k === 'note') {
+        if (!Array.isArray(o.items) || o.items.length < 2 || o.items.length > 4) bad.push(`${b}.items: needs 2 to 4 lines`);
+        else o.items.forEach((x, n) => text(x, `${b}.items[${n}]`, 110));
       } else if (o.k === 'order') {
-        text(o.ask, `${b}.ask`, 120);
+        if (o.ask !== undefined) text(o.ask, `${b}.ask`, 120);
         list(o.items, `${b}.items`, 3, 6, (p, c) => {
           text(p.name, `${c}.name`, 40);
           text(p.fig, `${c}.fig`, 14);

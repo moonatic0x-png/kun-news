@@ -74,6 +74,14 @@ await test('each new widget is checked', () => {
   assert.match(withBlock({ k: 'sides', sides: [{ who: t, says: t }] }), /2 to 3 items/);
   assert.match(withBlock({ k: 'order', ask: t, items: [] }), /3 to 6 items/);
   assert.match(withBlock({ k: 'pick', ask: t, options: [] }), /2 to 6 items/);
+  const three = [1, 2, 3].map((v) => ({ name: t, fig: t, v }));
+  assert.equal(withBlock({ k: 'order', items: three }), '');
+  assert.equal(withBlock({ k: 'levels', items: three }), '');
+  assert.match(withBlock({ k: 'levels', items: [{ name: t, fig: t, v: 0 }, three[0]] }), /above zero/);
+  assert.equal(withBlock({ k: 'share', fig: t, line: t, n: 80 }), '');
+  assert.match(withBlock({ k: 'share', fig: t, line: t, n: 180 }), /0 to 100/);
+  assert.equal(withBlock({ k: 'note', items: [t, t] }), '');
+  assert.match(withBlock({ k: 'note', items: [t] }), /2 to 4 lines/);
 });
 await test('a section without a full article is refused', async () => {
   const e = good();
