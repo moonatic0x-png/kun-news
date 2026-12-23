@@ -61,6 +61,7 @@ The reader should want to tell someone about at least three of these stories.
 - **Look for:** money that went missing, power held to account, strange technology, things that touch daily life, records, science, culture, sport, one story from the wider world.
 - **Skip:** ministry visits, meetings, routine statistics, snow clearing, press releases with no news in them.
 - **Every topic, every day.** By the evening each of the sixteen topics below has at least one story, and the morning edition covers at least twelve. Search for the empty ones on purpose: open the outlet's own section for it (sport, cars, health, science) instead of waiting for the feed. If a topic has nothing true and interesting in 48 hours, leave it empty. A dull or doubtful story is worse than none.
+- **What is new in tech, every edition.** Интересное has a row called “What’s new: AI and tech”. It shows every story with the topic `ai` or `tech`, newest first, so each edition carries **at least six** of them: two or three about AI, the rest about gadgets, apps, science that became a device, games hardware or the people who build things here in Kazakhstan. At least four are from the wider world. Look for what somebody can now do, buy, lose or laugh at. Skip funding rounds, press releases and small version updates. Good places to look are the technology sections of nur.kz, zakon.kz and tengrinews.kz, and digitalbusiness.kz. Say when something is a leak, a prototype or a company’s own claim. If there are fewer than six true and interesting ones, publish fewer.
 - No outlet has more than a third of the stories.
 - In the morning, don't repeat a story from `previous.json` unless something new happened.
 
@@ -208,7 +209,7 @@ Write about anything in the world that people are talking about, worried by or c
 
 ## Pictures
 
-Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of the drawn picture shown above it. Choose by what the story is about, not by a word in it. Spread them out: in The Brief don't repeat a picture within twelve stories, and across the edition use each at most twice (more only when there are over 40 stories; the check gives the number). A picture must never say more than the story does: `cuffs` is only for an arrest or a sentence that has happened.
+Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of the drawn picture shown above it. Choose by what the story is about, not by a word in it. There are 112, so look through the whole list and take the closest one, not the first that will do. Spread them out: in The Brief don't repeat a picture within twelve stories, and across the edition use each at most twice (more only when there are over 40 stories; the check gives the number). A picture must never say more than the story does: `cuffs` is only for an arrest or a sentence that has happened.
 
 | `art` | Suits |
 |---|---|
@@ -262,6 +263,68 @@ Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of th
 | `clock` | time, deadlines, working hours |
 | `gift` | holidays and good news |
 | `bag` | shops, prices, brands |
+| `idea` | a clever idea, a discovery, an invention by one person |
+| `chatbot` | chatbots, voice assistants, talking to AI |
+| `deadline` | deadlines, being late, overwork |
+| `scrolling` | social networks, endless feeds, screen time |
+| `couple` | love, dating, relationships |
+| `abroad` | living, studying or moving abroad |
+| `crowd` | people as a mass, population, fashion for one thing |
+| `coworker` | AI or robots at work, jobs |
+| `goggles` | virtual reality, holograms, new screens |
+| `alone` | loneliness, silence, a walk by yourself |
+| `laptop` | computers, programming, remote work |
+| `server` | data centres, cloud services, the insides of the internet |
+| `brain` | the brain, memory, thinking |
+| `thinking` | how AI thinks, neural networks as science |
+| `computer` | old computers, the history of tech, a failure or a bug |
+| `fake` | deepfakes, impostors, fake news |
+| `drone` | drones, deliveries by air |
+| `battery` | batteries, charging |
+| `headphones` | listening to music, podcasts, noise |
+| `camera` | photos, privacy on camera |
+| `signal` | Wi-Fi, mobile internet, outages |
+| `robotarm` | factory robots, automation |
+| `screen` | television, watching the news |
+| `power` | sockets, how much electricity something uses |
+| `balloon` | a journey for pleasure, lightness, a dream |
+| `hourglass` | time passing, waiting, age |
+| `eye` | sight, being watched, attention |
+| `magnifier` | an investigation, a search, a close look |
+| `key` | buying a home, access, a solution |
+| `letter` | letters, mail, messages between friends |
+| `maze` | bureaucracy, a hard choice, confusion |
+| `chess` | chess, strategy, a contest of minds |
+| `dice` | luck, risk, odds |
+| `domino` | one thing setting off another |
+| `magnet` | attraction, habits, things that stick |
+| `ladder` | a career, a climb, progress |
+| `chair` | a vacancy, a resignation, an empty place |
+| `suitcase` | luggage, holidays, packing |
+| `coffee` | coffee, breaks, mornings |
+| `sleep` | sleep, dreams, insomnia |
+| `summit` | a goal reached, mountains, climbing |
+| `volcano` | volcanoes, eruptions, a sudden outburst |
+| `ship` | the sea, shipping, the ocean |
+| `compass` | choosing a direction, routes |
+| `telescope` | observatories, distant stars, asteroids |
+| `dna` | genes, heredity |
+| `flask` | chemistry, experiments |
+| `dumbbell` | the gym, strength, training |
+| `bike` | cycling, city transport without a car |
+| `burger` | fast food, calories |
+| `plate` | dinner, restaurants, cooking |
+| `ring` | weddings, engagements, jewellery |
+| `pen` | writing, signing, contracts |
+| `vinyl` | old music, a hit, a tune in your head |
+| `puzzle` | a mystery, a missing part |
+| `bowl` | pets at home, memory jokes, a small closed world |
+| `candle` | quiet evenings, a power cut, never a death |
+| `crown` | the best or richest, monarchy, privilege |
+| `scissors` | cuts in budgets or staff, haircuts |
+| `calculator` | sums, prices compared, tariffs |
+| `piggy` | savings, spending less |
+| `sun` | the Sun, daylight, heat, summer |
 
 ## Writing
 

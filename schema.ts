@@ -62,11 +62,18 @@ export interface Full {
 }
 /** Pictures drawn for Kün, one per subject. CLAUDE.md says what each one suits. */
 export const ART = [
-  'coins', 'card', 'chart', 'factory', 'oil', 'crane', 'scales', 'gavel', 'cuffs', 'lock',
-  'parliament', 'ballot', 'megaphone', 'globe', 'helmet', 'phone', 'chip', 'robot', 'satellite', 'rocket',
-  'planet', 'pills', 'syringe', 'heart', 'microscope', 'train', 'car', 'plane', 'traffic', 'mic',
-  'film', 'book', 'guitar', 'trophy', 'football', 'gamepad', 'pyramid', 'tree', 'flame', 'umbrella',
-  'cold', 'paw', 'city', 'bulb', 'tap', 'apple', 'cap', 'clock', 'gift', 'bag',
+  'coins', 'card', 'chart', 'factory', 'oil', 'scales', 'gavel', 'cuffs', 'lock', 'parliament',
+  'ballot', 'megaphone', 'globe', 'helmet', 'phone', 'chip', 'robot', 'satellite', 'rocket', 'planet',
+  'pills', 'syringe', 'heart', 'microscope', 'train', 'car', 'plane', 'traffic', 'mic', 'film',
+  'book', 'guitar', 'trophy', 'football', 'gamepad', 'pyramid', 'tree', 'flame', 'umbrella', 'cold',
+  'paw', 'city', 'crane', 'bulb', 'tap', 'apple', 'cap', 'clock', 'gift', 'bag',
+  'idea', 'chatbot', 'deadline', 'scrolling', 'couple', 'abroad', 'crowd', 'coworker', 'goggles', 'alone',
+  'laptop', 'server', 'brain', 'thinking', 'computer', 'fake', 'drone', 'battery', 'headphones', 'camera',
+  'signal', 'robotarm', 'screen', 'power', 'balloon', 'hourglass', 'eye', 'magnifier', 'key', 'letter',
+  'maze', 'chess', 'dice', 'domino', 'magnet', 'ladder', 'chair', 'suitcase', 'coffee', 'sleep',
+  'summit', 'volcano', 'ship', 'compass', 'telescope', 'dna', 'flask', 'dumbbell', 'bike', 'burger',
+  'plate', 'ring', 'pen', 'vinyl', 'puzzle', 'bowl', 'candle', 'crown', 'scissors', 'calculator',
+  'piggy', 'sun',
 ] as const;
 export type ArtId = (typeof ART)[number];
 /** What a news story is about. Readers filter the whole edition by it. */
