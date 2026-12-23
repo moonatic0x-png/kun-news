@@ -1853,6 +1853,154 @@
     {
       "topic": "money",
       "title": {
+        "en": "Installment markups break the law without a warning",
+        "ru": "Наценка за рассрочку незаконна, если о ней не предупредили"
+      },
+      "art": "scales",
+      "line": {
+        "en": "If a seller adds interest above the tag price at checkout without warning you first, you can complain.",
+        "ru": "Если на кассе добавили проценты сверх ценника и не предупредили тебя заранее, это повод пожаловаться."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/tsena-vyirosla-oformlenii-rassrochki-prodavets-narushaet-615876/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "You’re at the checkout, the sign promises zero-interest installments, and the cashier suddenly asks for an extra 16%. On 23 December 2026, Erkebulan Tagashev, head of Astana’s trade and consumer rights department, explained that such a markup breaks the law when nobody warned you beforehand.",
+              "ru": "Ты стоишь у кассы, витрина обещает рассрочку без процентов, а продавец вдруг просит доплатить ещё 16%. Глава столичного департамента торговли и защиты прав потребителей Еркебулан Тагашев 23 декабря 2026 года объяснил, что такая наценка незаконна, если тебя о ней не предупредили."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "Reporters raised the issue at a briefing in Astana, pointing to street markets and service providers. Tagashev said not every surcharge is automatically unlawful, because installments still run through credit arrangements where banks charge interest. Apparently the interest in these “interest-free” deals is real enough — it just shows up via the bank.",
+              "ru": "Об этом его спросили журналисты на брифинге в Астане, приведя в пример рынки и услуги. Тагашев ответил, что любую доплату сразу не запретишь, ведь покупка идёт через кредит с банковскими процентами. Выходит, проценты в «беспроцентной» истории вполне настоящие — просто приходят от банка."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "en": "According to Tagashev, the line gets crossed when a seller quietly tacks interest onto the shelf price, or when the checkout total doesn’t match the tag. In Astana, you can file a complaint with his department — including in person — and staff will call the seller in to deal with it.",
+              "ru": "По словам Тагашева, нарушение начинается, когда продавец молча добавляет проценты к ценнику или цена на кассе не совпадает с полкой. В Астане с такой историей можно пожаловаться в департамент, в том числе лично, и тогда продавца вызовут на разговор."
+            }
+          },
+          {
+            "k": "calc",
+            "d": 0,
+            "title": {
+              "en": "What 16% adds to your price tag",
+              "ru": "Сколько добавляют 16% к твоему ценнику"
+            },
+            "ask": {
+              "en": "Price on the tag",
+              "ru": "Цена на ценнике"
+            },
+            "unit": {
+              "en": "k tenge",
+              "ru": "тыс. тенге"
+            },
+            "min": 50,
+            "max": 1000,
+            "step": 50,
+            "start": 200,
+            "outs": [
+              {
+                "label": {
+                  "en": "Extra 16% fee",
+                  "ru": "Доплата 16%"
+                },
+                "unit": {
+                  "en": "k tenge",
+                  "ru": "тыс. тенге"
+                },
+                "mul": 0.16,
+                "digits": 1
+              },
+              {
+                "label": {
+                  "en": "Total at checkout",
+                  "ru": "Итого к оплате"
+                },
+                "unit": {
+                  "en": "k tenge",
+                  "ru": "тыс. тенге"
+                },
+                "mul": 1.16,
+                "digits": 1
+              }
+            ],
+            "src": {
+              "en": "Arithmetic: price × 0.16 and price × 1.16, using the 16% surcharge reporters cited on 23 December 2026.",
+              "ru": "Расчёт: цена × 0,16 и цена × 1,16. Ставку 16% назвали журналисты на брифинге 23 декабря 2026 года."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "To keep checkout surprises from happening, Kazakhstan introduced a two-price-tag rule on 10 October 2025. Vice-Minister of Trade and Integration Aizhan Bizhanova explained then that sellers funding their own installments must list both the upfront price and the installment total. That way you can tell what you’re paying for the item itself and what you’re paying to split the bill.",
+              "ru": "От таких сюрпризов в Казахстане с 10 октября 2025 года защищает правило двух ценников. Вице-министр торговли и интеграции Айжан Бижанова тогда объяснила: если продавец даёт рассрочку из своих денег, нужны две цены — сразу и частями. Так тебе ясно, сколько стоит товар, а сколько сама рассрочка."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "en": "According to the Trade Ministry, the rule mostly covers big-ticket goods sold directly, such as cars, appliances, jewelry, furs and massage chairs. Marketplace plans backed by banks are exempt, because they’re loan agreements you sign with the bank. Those contracts fall under ARDFM, Kazakhstan’s financial market regulator.",
+              "ru": "В Минторговли уточнили, что это касается в первую очередь дорогих покупок вроде машин, техники, украшений, шуб и массажных кресел. Банковские рассрочки на маркетплейсах сюда не входят, ведь ты подписываешь договор займа с банком. Такие договоры контролирует АРРФР — агентство, которое регулирует финансовый рынок."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "It was journalists at the briefing who pointed out that big stores often charge the same price however you pay, unlike market stalls asking for extra. Tagashev replied that his office regularly walks vendors and market managers through the rules, though state bodies can’t step into a private deal without legal grounds.",
+              "ru": "При этом именно журналисты на брифинге заметили, что в крупных магазинах цена часто одна при любом способе оплаты, а на рынках просят доплатить. Тагашев ответил, что его сотрудники объясняют правила торговцам и администрациям рынков, но вмешиваться в сделку без оснований госорганы не могут."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "en": "So if the bill jumps at checkout without advance warning, you have grounds to complain, and in Astana the department will call the seller in. Still, the article doesn’t say what fines apply, how long a review takes, or how many complaints have reached the department so far.",
+              "ru": "Если сумма выросла у кассы без предупреждения, у тебя есть право пожаловаться, а продавцу в Астане придётся объясняться в департаменте. Правда, в статье не сказано, какие штрафы за это грозят, сколько длится проверка и сколько жалоб уже дошло до разбора."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "en": "ARDFM",
+              "ru": "АРРФР"
+            },
+            "means": {
+              "en": "Agency for Regulation and Development of the Financial Market, the body that supervises banks and consumer loans in Kazakhstan.",
+              "ru": "Агентство по регулированию и развитию финансового рынка — госорган, который контролирует банки и их кредиты в Казахстане."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/tsena-vyirosla-oformlenii-rassrochki-prodavets-narushaet-615876/"
+          },
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/tsennika-odnom-tovare-novoe-pravilo-magazinov-razyyasnili-583914/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "money",
+      "title": {
         "en": "You can now send two million by phone number",
         "ru": "Теперь по номеру телефона можно отправить два миллиона"
       },
