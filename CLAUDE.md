@@ -107,6 +107,33 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 | `compare` | One amount before and after | `v` holds the real amounts, since the circles are drawn to scale |
 | `calc` | The reader can try their own number | Only plain arithmetic on facts from the sources, with the formula in `src` |
 | `chart` | A real series over time | The last choice, not the first |
+| `post` | The story is about a post or video | See “Posts and photographs” |
+| `photo` | The reader has to see the real thing | See “Posts and photographs” |
+
+### Posts and photographs
+
+Every article has at least one card: a widget, a post or a photo. The check stops a new article that is only text. Only a grave court or crime story may go without.
+
+Before you write each story, ask: **would a friend say “show me”?** If the story is about how something looks, or about a post, a video or a trailer, it needs a card. A strange statue, a white animal, streets turned white, a photo people argue about: words alone leave the reader guessing.
+
+Open the source page and look at the posts it shows. The check lists them too, under “shows no post, but its sources do”. Go through every such line. Other stories need no card: the drawn picture sets the mood.
+
+| The story | What to do |
+|---|---|
+| Makes sense in words | No `post` and no `photo`. Say in a sentence what the picture shows |
+| Is about a post, a video or how something looks, and the source shows a post | `post` from Instagram, Threads, X, TikTok or YouTube |
+| Needs the real thing: a space picture, a discovery, a building, an animal | `photo` from Wikimedia Commons |
+| Can't be understood without a picture we may not use | Leave the story out |
+
+1. **The article must make sense without it.** Posts get deleted. The text says what it shows before the card does.
+2. **A post only if an outlet has already reported on it,** and that outlet is in `full.sources`. Open the post yourself: `who` is the author's name or handle as the platform shows it, `what` says what is seen, not what to think of it, `src` who reported on it.
+3. **Never a private person's post** in a story about crime, illness, accidents, children, family or humiliation. Never one that shows a victim, a child's face, violence or somebody's address.
+4. **Look at the picture, not only at its caption.** Jokes, collages and AI pictures travel with real news. In the story about the Almaty sculpture, some of the posts in the source showed jokes about it and not the sculpture. Choose the post that shows the real thing, best of all from the people or the body the story is about.
+5. **Say when it may be false.** `doubt: "ai"` when the sources say it was made with AI, `"unsure"` when nobody has confirmed it. The text says so too, before the card.
+6. **A photo only from Commons,** with `file`, `w`, `h`, `author` and `licence` copied exactly from its page. The licence must be Public domain, CC0, CC BY or CC BY-SA. The check compares them. `alt` describes the picture for somebody who can't see it; `src` says where and when it was taken.
+7. **A photo shows the thing itself.** Never use a picture of another fire, another crash or another person “as an example”. If it is from the archive, `src` says so.
+8. **Never** copy a photo from an outlet or a social network, make a screenshot, or create a realistic image. Credit is not permission.
+9. At most two in an article, and in no more than a quarter of an edition's stories. They count towards the three widgets.
 
 ## The 12 main cards
 

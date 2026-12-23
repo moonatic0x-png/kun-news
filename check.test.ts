@@ -2,8 +2,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { checkEdition, outletOk } from './schema.ts';
 import type { Edition, Full } from './schema.ts';
-import { copied, numbersIn, pageText, review } from './check.ts';
+import { copied, numbersIn, pageText, review, postsIn } from './check.ts';
 import { articleProblems, styleProblems } from './style.ts';
+import { mediaProblems } from './media.ts';
+import { LICENCE, postOf } from './schema.ts';
 
 const good = (): Edition => {
   const e = JSON.parse(readFileSync(new URL('./edition.json', import.meta.url), 'utf8')) as Edition;
@@ -170,5 +172,42 @@ await test('the written standard is enforced', async () => {
   assert.equal(articleProblems(['Ура! Вот это да!']).length, 1);
   assert.equal(articleProblems(['Кто? Где? Когда? Зачем?']).length, 1);
   assert.deepEqual(articleProblems(['Цены выросли. Кто заметил? Почти все.']), []);
+});
+await test('only plain addresses of single posts are accepted', () => {
+  for (const u of ['https://www.instagram.com/p/CUbHfhpswxt/', 'https://www.instagram.com/reel/CUbHfhpswxt/', 'https://www.tiktok.com/@scout2015/video/6718335390845095173', 'https://www.youtube.com/watch?v=aqz-KE-bpKQ', 'https://youtu.be/aqz-KE-bpKQ', 'https://www.youtube.com/shorts/aqz-KE-bpKQ', 'https://www.threads.com/@salta._9009/post/DhOGGPOpNTk', 'https://x.com/SpaceX/status/2135491927021932996']) assert.ok(postOf(u), u);
+  for (const u of ['http://www.instagram.com/p/CUbHfhpswxt/', 'https://www.instagram.com/nasa/', 'https://www.threads.com/@a', 'https://x.com/SpaceX', 'https://x.com/a/status/2135491927021932996?s=20', 'https://instagram.com.evil.kz/p/CUbHfhpswxt/', 'https://www.tiktok.com/@a/video/1"onload=x', 'https://www.youtube.com/watch?v=aqz-KE-bpKQ&list=x', 'javascript:alert(1)', 5]) assert.equal(postOf(u), null, String(u));
+});
+await test('only free licences are accepted', () => {
+  for (const l of ['Public domain', 'CC0', 'CC BY 4.0', 'CC BY-SA 3.0', 'CC BY-SA 2.0 de']) assert.ok(LICENCE.test(l), l);
+  for (const l of ['CC BY-NC 4.0', 'CC BY-ND 4.0', 'Fair use', '© Reuters', 'All rights reserved']) assert.ok(!LICENCE.test(l), l);
+});
+await test('posts and photos are checked with their sites', async () => {
+  const T = { en: 'a', ru: 'а' };
+  const say = (status: number, json: unknown) => async () => ({ status, json });
+  const post = { k: 'post', d: 0, title: T, url: 'https://youtu.be/aqz-KE-bpKQ', who: 'Blender', what: T, src: T } as const;
+  assert.deepEqual(await mediaProblems(post, say(200, { author_name: 'Blender' })), { fix: [], look: [] });
+  assert.equal((await mediaProblems(post, say(200, { author_name: 'Somebody' }))).fix.length, 1);
+  assert.equal((await mediaProblems(post, say(404, null))).fix.length, 1);
+  assert.equal((await mediaProblems(post, say(503, null))).look.length, 1);
+  const tik = { ...post, url: 'https://www.tiktok.com/@scout2015/video/6718335390845095173', who: '@scout2015' } as const;
+  const same = say(200, { embed_product_id: '6718335390845095173' });
+  assert.deepEqual([(await mediaProblems(tik, same)).fix.length, (await mediaProblems(tik, same)).look.length], [0, 1]);
+  assert.equal((await mediaProblems({ ...tik, who: 'Somebody' }, same)).fix.length, 1);
+  assert.equal((await mediaProblems(tik, say(400, null))).fix.length, 1);
+  const tweet = { ...post, url: 'https://x.com/SpaceX/status/2135491927021932996', who: '@SpaceX' } as const;
+  assert.deepEqual(await mediaProblems(tweet, say(200, { author_name: 'Space Exploration', author_url: 'https://x.com/SpaceX' })), { fix: [], look: [] });
+  assert.equal((await mediaProblems(tweet, say(200, { author_name: 'Fan', author_url: 'https://x.com/fan' }))).fix.length, 1);
+  const thread = { ...post, url: 'https://www.threads.com/@abc/post/DhOGGPOpNTk', who: '@abc' } as const;
+  assert.deepEqual([(await mediaProblems(thread, say(200, null))).fix.length, (await mediaProblems({ ...thread, who: 'Nobody' }, say(200, null))).fix.length], [0, 1]);
+  const photo = { k: 'photo', d: 0, title: T, file: 'A.jpg', w: 1500, h: 1000, alt: T, author: 'Jane Doe', licence: 'CC BY 4.0', src: T } as const;
+  const wiki = (l: string, a: string, w = 3000) => say(200, { query: { pages: [{ imageinfo: [{ width: w, height: 2000, extmetadata: { LicenseShortName: { value: l }, Artist: { value: `<a href="x">${a}</a>` } } }] }] } });
+  assert.deepEqual(await mediaProblems(photo, wiki('CC BY 4.0', 'Jane Doe')), { fix: [], look: [] });
+  assert.equal((await mediaProblems(photo, wiki('CC BY-NC 4.0', 'Jane Doe'))).fix.length, 1);
+  assert.equal((await mediaProblems(photo, wiki('CC BY 4.0', 'John Roe'))).fix.length, 1);
+  assert.equal((await mediaProblems(photo, wiki('CC BY 4.0', 'Jane Doe', 2000))).fix.length, 1);
+  assert.equal((await mediaProblems(photo, say(200, { query: { pages: [{ missing: true }] } }))).fix.length, 1);
+});
+await test('posts shown by a source are found', () => {
+  assert.deepEqual(postsIn('<a href="https://www.threads.net/@a.b/post/DhOGGPOpNTk?x=1"> "https:\\/\\/twitter.com\\/SpaceX\\/status\\/2135491927021932996" <iframe src="https://www.youtube.com/embed/nij2SeF120M?rel=0"> https://www.instagram.com/nasa/'), ['https://www.threads.com/@a.b/post/DhOGGPOpNTk', 'https://x.com/SpaceX/status/2135491927021932996', 'https://www.youtube.com/watch?v=nij2SeF120M']);
 });
 console.log(`${n} news desk tests passed`);

@@ -11,6 +11,8 @@ import { pathToFileURL } from 'node:url';
 import { ART, checkEdition, outletOk, referenceOk, TOPICS } from './schema.ts';
 import type { Edition, Full, Story, Text } from './schema.ts';
 import { articleProblems, styleProblems } from './style.ts';
+import { mediaProblems } from './media.ts';
+import { postOf } from './schema.ts';
 
 /** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
 function widgetTexts(v: unknown, key = ''): Text[] {
@@ -70,14 +72,22 @@ export function copied(ours: string, source: string, n = 8): string | null {
   return null;
 }
 
-type Page = { ok: true; text: string } | { ok: false; dead: boolean; why: string };
+/** The posts a page shows inside its own article. */
+export function postsIn(page: string): string[] {
+  const found = page.replace(/\\\//g, '/').match(/https:\/\/(?:www\.)?(?:instagram\.com\/(?:p|reel)\/[\w-]+|threads\.(?:com|net)\/@[\w.]+\/post\/[\w-]+|(?:x|twitter)\.com\/\w+\/status\/\d+|tiktok\.com\/@[\w.]+\/video\/\d+|youtube(?:-nocookie)?\.com\/embed\/[\w-]{11})/g) ?? [];
+  const plain = found.map((u) => u.replace(/\/\/(www\.)?threads\.(com|net)/, '//www.threads.com').replace(/\/\/(www\.)?(x|twitter)\.com/, '//x.com').replace(/\/\/(www\.)?instagram/, '//www.instagram').replace(/\/\/(www\.)?tiktok/, '//www.tiktok').replace(/\/\/(www\.)?youtube(-nocookie)?\.com\/embed\//, '//www.youtube.com/watch?v='));
+  return [...new Set(plain)].filter((u) => postOf(u));
+}
+
+type Page = { ok: true; text: string; posts: string[] } | { ok: false; dead: boolean; why: string };
 async function open(url: string): Promise<Page> {
   try {
     const r = await fetch(url, { headers: { 'user-agent': 'NewsDeskCheck/1.0', accept: 'text/html' }, signal: AbortSignal.timeout(20_000) });
     if (!(outletOk(url) ? outletOk : referenceOk)(r.url)) return { ok: false, dead: true, why: 'the link leads away from the approved sites' };
     if (r.status === 404 || r.status === 410) return { ok: false, dead: true, why: 'the page does not exist' };
     if (!r.ok) return { ok: false, dead: false, why: `the site answered ${r.status}` };
-    return { ok: true, text: pageText(await r.text()) };
+    const raw = await r.text();
+    return { ok: true, text: pageText(raw), posts: postsIn(raw) };
   } catch {
     return { ok: false, dead: false, why: 'the site did not answer' };
   }
@@ -143,6 +153,17 @@ export async function review(x: unknown, previous: Edition | null, today: string
     if ((b.k === 'pick' || b.k === 'calc' || b.k === 'morning') && [b.title, b.ask].some((t) => /\?/.test(t.en + t.ru))) fix.push(`The card “${safe(b.title.en)}” asks the reader a question. Say it as a statement in title and ask.`);
     if (b.k === 'order' && b.ask) fix.push(`The card “${safe(b.title.en)}” has an ask. Leave it out: the list is shown already in order.`);
   }
+  // Posts and photographs: at most two in an article, and each is checked with the site it comes from.
+  await Promise.all(long.map(async (s) => {
+    const media = s.full.blocks.filter((b) => b.k === 'post' || b.k === 'photo');
+    if (media.length > 2) fix.push(`“${safe(s.title.en)}” has ${media.length} posts and photos, the limit is 2`);
+    if (media.some((b) => b.k === 'post') && (s as Partial<Story>).topic === 'law') look.push(`“${safe(s.title.en)}” shows a post in a story about crime or courts. Take it out if it shows a private person, a victim or a child.`);
+    for (const b of media) {
+      const r = await mediaProblems(b);
+      fix.push(...r.fix.map((w) => `“${safe(s.title.en)}”: ${safe(w)}`));
+      look.push(...r.look.map((w) => `“${safe(s.title.en)}”: ${safe(w)}`));
+    }
+  }));
   // The written standard, STYLE.md. Texts that are already published are left alone: only what is new has to pass.
   const passages = (v: unknown): string[] => (typeof v !== 'object' || v === null ? [] : Array.isArray(v) ? v.flatMap(passages) : typeof (v as Text).ru === 'string' ? [(v as Text).ru] : Object.values(v).flatMap(passages));
   const known = new Set(passages(previous));
@@ -151,6 +172,12 @@ export async function review(x: unknown, previous: Edition | null, today: string
     const wrong = new Set(passages(s).filter((t) => !known.has(t)).flatMap(styleProblems));
     if (s.full && paragraphs(s.full).some((t) => !known.has(t))) for (const w of articleProblems(paragraphs(s.full))) wrong.add(w);
     for (const w of wrong) fix.push(`“${safe(s.title.ru)}” breaks STYLE.md: ${safe(w)}`);
+  }
+  // An article is never only text, except a grave one that no card would suit.
+  for (const s of long) {
+    if (s.full.blocks.some((b) => b.k !== 'p') || paragraphs(s.full).every((t) => known.has(t))) continue;
+    const say = `“${safe(s.title.en)}” is text only. Add the card that fits it best: a widget with a fact from its sources, a post or a photo.`;
+    ((s as Partial<Story>).topic === 'law' ? look : fix).push(say);
   }
   const urls = [...new Set([...parts.map((p) => p.url), ...long.flatMap((s) => s.full.sources.map((x) => x.url)), ...ed.number.sources.map((s) => s.url)])];
   const pages = new Map<string, Page>();
@@ -185,6 +212,12 @@ export async function review(x: unknown, previous: Edition | null, today: string
     const miss = [...new Set(texts.flatMap((t) => [...numbersIn(t.ru)]))].filter((n) => Number(n) > 9 && !have.has(n));
     if (miss.length) look.push(`${name}: could not find ${miss.join(', ')} in its sources. Check by eye.`);
   };
+  // A story can turn on something the reader has to see, and its source often shows the post itself.
+  for (const s of long) {
+    if (s.full.blocks.some((b) => b.k === 'post' || b.k === 'photo') || paragraphs(s.full).every((t) => known.has(t))) continue;
+    const posts = [...new Set(s.full.sources.flatMap((x) => { const p = pages.get(x.url)!; return p.ok ? p.posts : []; }))];
+    if (posts.length) look.push(`“${safe(s.title.en)}” shows no post, but its sources do: ${posts.slice(0, 6).join(' ')}. Open them. If the story is about how something looks, or about the post itself, add a post card.`);
+  }
   for (const s of long) {
     const { facts, all } = fullTexts(s.full);
     const from = s.full.sources.map((x) => x.url);

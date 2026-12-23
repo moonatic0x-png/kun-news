@@ -47,7 +47,11 @@ export type Block =
   /** Pick the case that is yours. */
   | { k: 'pick'; d: Depth; title: Text; ask: Text; options: { label: Text; fig: Text; text: Text }[]; src: Text }
   /** The reader sets the time they get up; Kün compares it with sunrise where they live. */
-  | { k: 'morning'; d: Depth; title: Text; ask: Text; src: Text };
+  | { k: 'morning'; d: Depth; title: Text; ask: Text; src: Text }
+  /** Somebody's public post. The platform's own copy loads only when the reader taps; `what` says what it shows. */
+  | { k: 'post'; d: Depth; title: Text; url: string; who: string; what: Text; doubt?: 'ai' | 'unsure'; src: Text }
+  /** A photograph from Wikimedia Commons under a free licence. `alt` says what is in it, `src` where and when it was taken. */
+  | { k: 'photo'; d: Depth; title: Text; file: string; w: number; h: number; alt: Text; author: string; licence: string; src: Text };
 export interface Side {
   tag: Text;
   fig: Text;
@@ -143,6 +147,29 @@ export const OUTLETS = [
 
 /** Where articles that are not news may take their facts from, besides the outlets. */
 export const REFERENCE = ['nih.gov', 'nhs.uk', 'who.int', 'nasa.gov', 'noaa.gov', 'esa.int', 'rmg.co.uk', 'arxiv.org', 'nobelprize.org', 'un.org', 'unesco.org', 'worldbank.org', 'imf.org', 'oecd.org', 'europa.eu', 'ourworldindata.org', 'nature.com', 'science.org', 'theconversation.com', 'smithsonianmag.com', 'si.edu', 'loc.gov', 'bbc.com', 'bbc.co.uk', 'reuters.com', 'apnews.com', 'webarchive.library.unt.edu'];
+
+export interface Post { site: 'Instagram' | 'TikTok' | 'YouTube' | 'Threads' | 'X'; id: string; /** Null when the platform won't play its posts on other sites. */ embed: string | null; tall: boolean }
+/** The post behind a link, or null when it isn't one Kün can show. */
+export function postOf(url: unknown): Post | null {
+  if (typeof url !== 'string') return null;
+  const yt = url.match(/^https:\/\/(?:www\.youtube\.com\/(watch\?v=|shorts\/)|youtu\.be\/)([\w-]{11})$/);
+  if (yt) return { site: 'YouTube', id: yt[2]!, embed: `https://www.youtube-nocookie.com/embed/${yt[2]}?playsinline=1&rel=0`, tall: yt[1] === 'shorts/' };
+  const ig = url.match(/^https:\/\/www\.instagram\.com\/(p|reel)\/([\w-]{5,40})\/?$/);
+  if (ig) return { site: 'Instagram', id: ig[2]!, embed: `https://www.instagram.com/${ig[1]}/${ig[2]}/embed/captioned/`, tall: true };
+  const th = url.match(/^https:\/\/www\.threads\.com\/@([\w.]{1,30})\/post\/([\w-]{5,40})$/);
+  if (th) return { site: 'Threads', id: th[2]!, embed: `https://www.threads.com/@${th[1]}/post/${th[2]}/embed`, tall: true };
+  const x = url.match(/^https:\/\/x\.com\/\w{1,15}\/status\/(\d{10,22})$/);
+  // `dnt` asks X not to use the visit for advertising.
+  if (x) return { site: 'X', id: x[1]!, embed: `https://platform.twitter.com/embed/Tweet.html?dnt=true&id=${x[1]}`, tall: true };
+  const tt = url.match(/^https:\/\/www\.tiktok\.com\/@[\w.]{2,30}\/video\/(\d{15,22})$/);
+  if (tt) return { site: 'TikTok', id: tt[1]!, embed: null, tall: true };
+  return null;
+}
+/** Licences that let anyone show a picture as long as its author is named. */
+export const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY(-SA)? [1-4]\.[05]( [a-z]{2,4})?)$/i;
+const FILE = /^[^/\\?#<>[\]{}|]{3,200}\.(jpe?g|png|webp)$/i;
+export const photoUrl = (file: string): string => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=960`;
+export const photoPage = (file: string): string => `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(file.replace(/ /g, '_'))}`;
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -346,6 +373,17 @@ function check(x: unknown, filed: boolean): string[] {
         });
       } else if (o.k === 'morning') {
         text(o.ask, `${b}.ask`, 60);
+      } else if (o.k === 'post') {
+        if (!postOf(o.url)) bad.push(`${b}.url: must be the plain address of one Instagram, Threads, X, TikTok or YouTube post`);
+        str(o.who, `${b}.who`, 40);
+        text(o.what, `${b}.what`, 240);
+        if (o.doubt !== undefined && o.doubt !== 'ai' && o.doubt !== 'unsure') bad.push(`${b}.doubt: must be ai, unsure or left out`);
+      } else if (o.k === 'photo') {
+        if (typeof o.file !== 'string' || !FILE.test(o.file)) bad.push(`${b}.file: must be the name of a picture on Wikimedia Commons, without “File:”`);
+        for (const n of ['w', 'h']) if (!Number.isInteger(o[n]) || Number(o[n]) < 300) bad.push(`${b}.${n}: must be the picture's size in pixels, at least 300`);
+        text(o.alt, `${b}.alt`, 200);
+        str(o.author, `${b}.author`, 80);
+        if (typeof o.licence !== 'string' || !LICENCE.test(o.licence)) bad.push(`${b}.licence: must be a free licence, such as CC BY-SA 4.0 or Public domain`);
       } else bad.push(`${b}.k: is not a block Kün knows`);
     });
     if (!first) bad.push(`${at}: needs a paragraph with d 0`);
