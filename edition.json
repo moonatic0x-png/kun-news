@@ -20,12 +20,12 @@
       "tint": "night",
       "text": [
         {
-          "en": "Look out of a north-east window this evening. A full Moon is coming up that has not been this close in almost nine years: 356,740 kilometres away.",
-          "ru": "Выгляни вечером в окно на северо-восток. Взойдёт полная Луна, которая не подходила к нам так близко почти девять лет: до неё останется 356 740 километров."
+          "en": "As it gets dark, look north-east or east. Low in the sky hangs a full Moon that has not been this close in almost nine years: 356,740 kilometres away.",
+          "ru": "Когда начнёт темнеть, посмотри на северо-восток или восток. Там невысоко висит полная Луна, которая не подходила к нам так близко почти девять лет: до неё останется 356 740 километров."
         },
         {
-          "en": "You need no telescope and no alarm. It looks best right after it rises, low over the rooftops. The next one like it comes in February 2028.",
-          "ru": "Телескоп не нужен, будильник тоже. Красивее всего она у самого горизонта, сразу после восхода. Следующая такая будет в феврале 2028-го."
+          "en": "You need no telescope and no alarm. It rises while it is still light, at 14:51 in Astana and 15:14 in Almaty. At dusk it is still low, and that is the time to look. The next one like it comes in February 2028.",
+          "ru": "Телескоп не нужен, будильник тоже. Взойдёт она ещё засветло: в Астане в 14:51, в Алматы в 15:14. К сумеркам будет ещё низко, это лучшее время. Следующая такая будет в феврале 2028-го."
         }
       ],
       "by": "Kursiv",
@@ -38,8 +38,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "Most of the time you notice the Moon by accident, on the way back from the shop. Tonight it is worth looking up on purpose. On the evening of 23 December the closest full Moon since January 2018 rises over Kazakhstan.",
-              "ru": "Обычно Луну замечаешь случайно: вышел за хлебом, поднял голову. Сегодня стоит поднять её нарочно. Вечером 23 декабря над Казахстаном взойдёт самая близкая полная Луна с января 2018 года."
+              "en": "Most of the time you notice the Moon by accident, on the way back from the shop. Tonight it is worth looking up on purpose. On the afternoon of 23 December, while it is still light, the closest full Moon since January 2018 rises over Kazakhstan. Dusk is the time to look: it will be low in the north-east to east.",
+              "ru": "Обычно Луну замечаешь случайно: вышел за хлебом, поднял голову. Сегодня стоит поднять её нарочно. Днём 23 декабря, ещё при свете, над Казахстаном взойдёт самая близкая полная Луна с января 2018 года. Смотреть лучше в сумерках: она будет невысоко на северо-востоке или востоке."
             }
           },
           {
@@ -3909,8 +3909,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "en": "The nicest part is that the beginning helps most. Going from two thousand to four already makes a clear difference. And people over 60 got nearly everything walking has to offer from 6,000 to 8,000.",
-              "ru": "Самое приятное: сильнее всего помогает начало. Подняться с двух тысяч до четырёх — уже заметная разница. А людям старше 60 хватало 6–8 тысяч, чтобы получить почти всё, что даёт ходьба."
+              "en": "The nicest part is that the beginning helps most. Going from two thousand to four already makes a clear difference. After that, age matters. One account says people over 60 get the most from 6,000 to 8,000 steps, while those under 60 need 8,000 to 10,000 for the same protection. Seven thousand is where the gain levels off overall, which is why the sources put it a little differently.",
+              "ru": "Самое приятное: сильнее всего помогает начало. Подняться с двух тысяч до четырёх — уже заметная разница. А дальше важен возраст. По одному из разборов, людям старше 60 хватает 6–8 тысяч, а тем, кто моложе, для той же защиты нужно 8–10 тысяч. Семь тысяч — точка, где польза замедляется в среднем по всем, поэтому источники называют чуть разные числа."
             }
           },
           {
@@ -3933,8 +3933,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "en": "So in frost and ice, stop at seven thousand with a clear conscience, or even at four. If you have a heart or joint condition, decide with your doctor how much to walk. And leave the kitchen in peace.",
-              "ru": "Так что в мороз и гололёд с чистой совестью остановись на семи тысячах, а то и на четырёх. Если есть болезнь сердца или суставов, сколько ходить, решай с врачом. А кухню можно оставить в покое."
+              "en": "So in frost and ice, do not scold yourself for falling short: some is better than none, and more still helps. Seven thousand is a good goal, and if you are under 60 and have the energy, keep going. If you have a heart or joint condition, decide with your doctor how much to walk. And leave the kitchen in peace.",
+              "ru": "Так что в мороз и гололёд не ругай себя за недобор: немного лучше, чем ничего, а больше всё равно полезнее. Семь тысяч — хорошая цель, а если тебе нет 60 и силы есть, иди дальше. Если есть болезнь сердца или суставов, сколько ходить, решай с врачом. А кухню можно оставить в покое."
             }
           }
         ],
