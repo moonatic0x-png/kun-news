@@ -6831,6 +6831,1374 @@
   "reads": [
     {
       "day": "2026-12-24",
+      "id": "two-sleeps",
+      "series": "health",
+      "art": "candle",
+      "title": {
+        "ru": "Раньше люди спали дважды за ночь",
+        "en": "People used to sleep twice a night"
+      },
+      "line": {
+        "ru": "Проснуться в три часа ночи когда-то было обычным делом. Для этого времени даже находились занятия.",
+        "en": "Waking at three in the morning was once perfectly ordinary. People even had things to do."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Три часа ночи. Ты смотришь в потолок, считаешь, сколько осталось до будильника, и думаешь, что со сном что-то не так. Лет триста назад на твоём месте спокойно встали бы, подбросили дров в печь и пошли поболтать с соседом. Сосед, скорее всего, тоже не спал.",
+              "en": "Three in the morning. You look at the ceiling, count the hours until the alarm and decide something is wrong with your sleep. Three hundred years ago you might have got up calmly, put wood on the fire and gone for a chat with a neighbour. The neighbour was probably awake too."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "До того как города осветили, многие спали в два захода. Ложились часа через два после темноты, спали несколько часов, потом час или два бодрствовали и засыпали снова, уже до рассвета. Эти части так и называли: первый сон и второй сон.",
+              "en": "Before towns were lit, many people slept in two goes. They went to bed a couple of hours after dark, slept for a few hours, stayed up for an hour or two and then slept again until dawn. The two parts had plain names: first sleep and second sleep."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 0,
+            "title": {
+              "ru": "Ночь без электричества",
+              "en": "A night without electricity"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "Стемнело",
+                  "en": "Dark falls"
+                },
+                "text": {
+                  "ru": "Ещё пара часов на ужин и дела при свете огня.",
+                  "en": "A couple more hours for supper and chores by the fire."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Первый сон",
+                  "en": "First sleep"
+                },
+                "text": {
+                  "ru": "Несколько часов, примерно до полуночи.",
+                  "en": "A few hours, until about midnight."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Перерыв",
+                  "en": "The gap"
+                },
+                "text": {
+                  "ru": "Час или два без сна посреди ночи. Никто не паникует.",
+                  "en": "An hour or two awake in the middle of the night. Nobody panics."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Второй сон",
+                  "en": "Second sleep"
+                },
+                "text": {
+                  "ru": "До самого рассвета, который и был будильником.",
+                  "en": "Until daybreak, which was the alarm clock."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "ru": "По книге историка Роджера Экирча в пересказе The Conversation. Так спали многие, но не все.",
+              "en": "From historian A. Roger Ekirch’s book, as retold by The Conversation. Many slept this way, not everyone."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Собрал эти свидетельства американский историк Роджер Экирч. Он искал упоминания о ночи в дневниках, медицинских книгах и судебных протоколах. Выражение «первый сон» попадалось так буднично, словно его незачем было объяснять. Мы ведь тоже не уточняем, что такое обеденный перерыв. Похожие выражения нашлись и далеко от Европы, у народов Африки и Южной Америки.",
+              "en": "The evidence was gathered by the historian A. Roger Ekirch, who looked for the night in diaries, medical books and court records. “First sleep” kept turning up as casually as if it needed no explaining. We don’t stop to define a lunch break either. Similar expressions turned up far from Europe too, among peoples of Africa and South America."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Следы есть и у писателей. О часе, когда кончается первый сон, упоминали ещё Гомер и Вергилий. А у Чарльза Диккенса в романе «Барнаби Радж» герой в ужасе вскакивает от первого сна и распахивает окно. Читателю 1840 года сноска не требовалась.",
+              "en": "Writers left traces as well. Homer and Virgil already mention the hour when the first sleep ends. In Charles Dickens’s Barnaby Rudge a man starts up from his first sleep in horror and throws the window open. Readers in 1840 needed no footnote."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Ночной перерыв не пропадал зря. В это время топили печь, проверяли скотину, шили, молились, читали при луне или масляной лампе. Пары оставались наедине, пока дети спали. Кто-то просто лежал и вспоминал, что ему снилось.",
+              "en": "The gap was not wasted. People fed the fire, checked the animals, sewed, prayed, or read by the moon or an oil lamp. Couples had time to themselves. Some simply lay there and went back over their dreams."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 1,
+            "title": {
+              "ru": "Чем занимали ночной перерыв",
+              "en": "How the gap was spent"
+            },
+            "ask": {
+              "ru": "Занятие",
+              "en": "What people did"
+            },
+            "options": [
+              {
+                "label": {
+                  "ru": "Хозяйство",
+                  "en": "Chores"
+                },
+                "fig": {
+                  "ru": "у печки",
+                  "en": "by the fire"
+                },
+                "text": {
+                  "ru": "Подбросить дров, проверить животных, зашить дыру. Мессенджеров не было, поэтому успевали.",
+                  "en": "Add some wood, look in on the animals, mend a hole. There were no messengers, so it all got done."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Чтение и письма",
+                  "en": "Reading and letters"
+                },
+                "fig": {
+                  "ru": "при лампе",
+                  "en": "by a lamp"
+                },
+                "text": {
+                  "ru": "Свет давали луна или масляная лампа. О таких часах люди сами писали в дневниках.",
+                  "en": "The light came from the moon or an oil lamp. People described these hours in their own diaries."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Разговоры",
+                  "en": "Talk"
+                },
+                "fig": {
+                  "ru": "вполголоса",
+                  "en": "in low voices"
+                },
+                "text": {
+                  "ru": "С семьёй или с соседями, которые тоже проснулись.",
+                  "en": "With the family, or with neighbours who were awake as well."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Сны и молитва",
+                  "en": "Dreams and prayer"
+                },
+                "fig": {
+                  "ru": "не вставая",
+                  "en": "under a blanket"
+                },
+                "text": {
+                  "ru": "Можно было остаться под одеялом, помолиться или обдумать сон, пока он не забылся.",
+                  "en": "You could stay under the blanket, pray, or think a dream over before it faded."
+                }
+              }
+            ],
+            "src": {
+              "ru": "По двум статьям The Conversation об истории сна",
+              "en": "From two articles on the history of sleep in The Conversation"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Потом ночь стала короче. Сначала появились масляные фонари, за ними газ, за газом электричество, и ложиться вскоре после заката стало скучно. Упоминания о двух снах пошли на убыль уже в конце XVII века: первыми от них отвыкли богатые семьи на севере Европы.",
+              "en": "Then the night grew shorter. First came oil lamps, then gas, then electricity, and going to bed soon after sunset became dull. Mentions of two sleeps began to fade in the late 17th century, first among wealthy families in northern Europe."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Остальных переучила фабрика. Смена начинается по часам, и спать стало удобнее одним куском. К началу XX века восемь часов без перерыва уже считались правилом. Примерно тогда же врачи стали чаще описывать новую жалобу: человек просыпается среди ночи и не может уснуть. Возможно, связь здесь прямая: раньше такое пробуждение просто не считали бедой.",
+              "en": "The factory retrained everyone else. A shift starts by the clock, so one block of sleep was handier. By the early 20th century eight unbroken hours had become the rule. Around the same period a new complaint appeared in medical writing: waking in the night and not getting back to sleep. Perhaps the two are connected: earlier, nobody had thought of such waking as a problem."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "В начале 1990-х психиатр Томас Вер решил проверить, что будет, если вернуть человеку длинную ночь. Добровольцы месяц проводили в темноте по 14 часов в сутки. К четвёртой неделе их сон сам распался на две части по четыре часа, а между ними выходило от часа до трёх спокойного бодрствования.",
+              "en": "In the early 1990s the psychiatrist Thomas Wehr tested what happens when people get the long night back. For a month volunteers spent 14 hours a day in darkness. By the fourth week their sleep had split by itself into two parts of four hours, with one to three waking hours between them."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Похожую ночь застали и в наши дни. В 2017 году вышло исследование о земледельцах с Мадагаскара, которые живут без электричества. Спят они чаще всего в два приёма, а встают около полуночи. Правда, судить по этому обо всех предках нельзя: старые тексты не говорят, сколько именно людей так жили.",
+              "en": "Such nights still exist. A study published in 2017 described farmers in Madagascar who live without electricity. They mostly sleep in two parts and get up at about midnight. It doesn’t prove that all our ancestors did the same: old texts don’t say how many people lived that way."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Возвращаться к двум снам никто не призывает, ведь работу к ним не подстроишь. Для бодрости по-прежнему советуют 7–9 часов, лучше подряд. Но короткие пробуждения ночью бывают у всех, и сами по себе они не поломка. Да и привычка дремать после обеда никуда не делась. Внутренние часы в это время сами сбавляют ход, и сиеста им только подыгрывает.",
+              "en": "Nobody suggests going back to two sleeps, since work won’t bend to fit them. The usual advice for feeling rested is still 7–9 hours, preferably in one go. But everyone wakes briefly at night, and by itself that is not a fault. The afternoon nap hasn’t gone anywhere either. Our body clock slows down by itself at that hour, and the siesta simply plays along."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Хуже делает не само пробуждение, а подсчёт минут. В тишине и темноте время тянется медленнее, и двадцать минут легко сойдут за час. Так что часы лучше отвернуть к стене. Они и без тебя справятся.",
+              "en": "What makes it worse is counting the minutes. In the quiet and the dark, time stretches, and twenty minutes easily pass for an hour. So turn the clock to the wall. It will manage without you."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Это даже проверяли. Людям надевали очки виртуальной реальности и показывали двухминутные сцены: одни днём, другие вечером. Вечерние две минуты казались длиннее. Сильнее всего ошибались те, у кого и так было невесёлое настроение. Так что в три часа ночи время врёт, и мысли, честно говоря, тоже.",
+              "en": "This has been tested. People wore virtual reality headsets and watched two-minute scenes, some set by day, others in the evening. The evening ones seemed to last longer, most of all to those already feeling low. So at three in the morning time tells lies, and thoughts, frankly, do too."
+            }
+          },
+          {
+            "k": "note",
+            "d": 2,
+            "title": {
+              "ru": "Если не спится в три часа",
+              "en": "Awake at three"
+            },
+            "items": [
+              {
+                "ru": "Не смотреть на часы и не считать, сколько осталось.",
+                "en": "Don’t look at the clock or count what is left."
+              },
+              {
+                "ru": "Минут через двадцать встать и почитать при слабом свете.",
+                "en": "After about twenty minutes, get up and read in dim light."
+              },
+              {
+                "ru": "Вернуться в постель, когда снова потянет в сон.",
+                "en": "Go back to bed when you feel sleepy again."
+              },
+              {
+                "ru": "Если бессонница не проходит неделями, поговорить с врачом.",
+                "en": "If it goes on for weeks, talk to a doctor."
+              }
+            ],
+            "src": {
+              "ru": "Советы из статьи The Conversation о сне; про врача добавил Kün",
+              "en": "Advice from The Conversation’s article on sleep; the line about a doctor is Kün’s"
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Сегодня в твоём городе ({city}) солнце садится в {sunset}, а светло будет всего {day}. Ночь длинная, хватит и на два сна, и на одну главу между ними.",
+              "en": "Where you are ({city}) the sun sets at {sunset}, with only {day} of daylight. The night is long enough for two sleeps and a chapter in between."
+            }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Сон",
+            "en": "Sleep"
+          },
+          {
+            "ru": "История",
+            "en": "History"
+          },
+          {
+            "ru": "Привычки",
+            "en": "Habits"
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation: два сна",
+            "url": "https://theconversation.com/did-we-used-to-have-two-sleeps-rather-than-one-should-we-again-57806"
+          },
+          {
+            "by": "The Conversation: время ночью",
+            "url": "https://theconversation.com/why-we-used-to-sleep-in-two-segments-and-how-the-modern-shift-changed-our-sense-of-time-267909"
+          }
+        ]
+      }
+    },
+    {
+      "day": "2026-12-24",
+      "id": "how-animals-sleep",
+      "series": "nature",
+      "art": "bowl",
+      "title": {
+        "ru": "Рыба спит в пузыре, а страус — с открытыми глазами",
+        "en": "A fish sleeps in a bubble, an ostrich with its eyes open"
+      },
+      "line": {
+        "ru": "Кто засыпает на лету, кто стоя, а кто выключает мозг по половинам.",
+        "en": "Some doze in flight, some standing up, and some switch off half a brain at a time."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Пока ты устраиваешь подушку, на коралловом рифе рыба-попугай шьёт себе спальный мешок. Материал она берёт свой: это слизь. Рыба окутывает себя прозрачным коконом и спит в нём до утра, а следующим вечером делает новый. Застилать постель не нужно.",
+              "en": "While you arrange your pillow, a parrotfish on a coral reef is making itself a sleeping bag. The material is its own: mucus. The fish wraps itself in a clear cocoon, sleeps there until morning and makes a new one the next evening. No bed to make."
+            }
+          },
+          {
+            "k": "photo",
+            "d": 0,
+            "title": {
+              "ru": "Рыба-попугай в своём пузыре",
+              "en": "A parrotfish in its bubble"
+            },
+            "file": "Scarus zelindae.jpg",
+            "w": 1102,
+            "h": 827,
+            "alt": {
+              "ru": "Пёстрая рыба с жёлтыми щеками лежит под кораллами. Вокруг тела видна прозрачная плёнка с прилипшими песчинками.",
+              "en": "A colourful fish with yellow cheeks lies under corals. A clear film with specks of sand on it surrounds its body."
+            },
+            "author": "Igor Cristino Silva Cruz",
+            "licence": "CC BY-SA 4.0",
+            "src": {
+              "ru": "Снято 23 августа 2012 года, Wikimedia Commons",
+              "en": "Taken on 23 August 2012, Wikimedia Commons"
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Кокон защищает от хищников и паразитов. Но странности на этом не кончаются. Спят, похоже, почти все животные, даже черви и медузы. Но задачу каждый решает по-своему: нужно отключиться и при этом не утонуть, не упасть и не стать чьим-то ужином.",
+              "en": "The cocoon keeps off predators and parasites. And that is only the start. Nearly every animal seems to sleep, even worms and jellyfish, but each solves the same problem in its own way: how to switch off without drowning, falling or becoming somebody’s supper."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Как вообще понять, что животное спит, а не задумалось? У учёных есть приметы. Спящий почти не двигается и не замечает мелочей вокруг, но если его потревожить, быстро просыпается. А если не дать ему выспаться, потом он спит дольше и крепче. По этим приметам легко узнать и себя в субботу.",
+              "en": "How do you tell a sleeping animal from a thoughtful one? Scientists have a few signs. A sleeper hardly moves and misses small things around it, but wakes quickly if disturbed. If it is kept from sleeping, it later sleeps longer and more deeply. By those signs you may recognise yourself on a Saturday."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "У большинства рыб нет век, поэтому глаза они не закрывают. Понять, что аквариумная рыбка уснула, можно по другому признаку. Она зависает на месте, а жабры двигаются реже. Так проходит от 7 до 12 часов в сутки, и будильник её не интересует. Спать они предпочитают у дна, втиснувшись между камнями или растениями, чтобы не унесло течением. Угри и скаты часто живут наоборот: днём отдыхают, ночью гуляют.",
+              "en": "Most fish have no eyelids, so their eyes stay open. There is another way to tell that an aquarium fish is asleep: it hangs still and its gills move less. That goes on for 7 to 12 hours a day, and no alarm clock is involved. They like to sleep near the bottom, wedged between stones or plants so that the current won’t carry them off. Many eels and rays do it the other way round: they rest by day and go out at night."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Сложнее большой белой акуле. Чтобы дышать, ей нужно всё время плыть, и лечь на дно она не может. Поэтому такие акулы замедляются или встают против течения и как будто дремлют на ходу. Вокруг себя они в это время замечают меньше. Впрочем, проверять это лично не стоит.",
+              "en": "A great white shark has it harder. It has to keep swimming to breathe, so lying on the bottom is out. Such sharks slow down or face into a current and seem to doze on the move. They notice less of what is around them. Still, there is no need to check in person."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Зато есть акула, которая устроилась с комфортом. По-английски её имя значит «доска для шашек». Она умеет дышать, не двигаясь, поэтому спокойно лежит на дне. Длиной она около метра, голова у неё плоская, и учёные уже заставали её спящей. Подушка такой фигуре, пожалуй, и не нужна.",
+              "en": "The draughtsboard shark has made itself more comfortable. It can breathe without moving, so it simply lies on the bottom. It is about a metre long with a flat head, and scientists have caught it sleeping. With that shape, a pillow would be wasted."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Дельфинам и китам нужен воздух, а он наверху. Если бы они засыпали так же крепко, как мы, то утонули бы. Поэтому мозг у них отдыхает по очереди. Одна половина спит, а вторая помнит, что пора всплыть и вдохнуть, и заодно следит, нет ли рядом опасности.",
+              "en": "Dolphins and whales need air, and the air is at the top. If they slept as soundly as we do, they would drown. So the brain rests in turns. One half sleeps while the other remembers to rise and breathe, and keeps an eye out for danger."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 1,
+            "title": {
+              "ru": "Спальные привычки",
+              "en": "Sleeping habits"
+            },
+            "ask": {
+              "ru": "Животное",
+              "en": "Animal"
+            },
+            "options": [
+              {
+                "label": {
+                  "ru": "Корова",
+                  "en": "Cow"
+                },
+                "fig": {
+                  "ru": "стоя",
+                  "en": "standing"
+                },
+                "text": {
+                  "ru": "Может спать на ногах и при этом жевать жвачку. Ужин и сон одновременно.",
+                  "en": "It can sleep on its feet while chewing the cud. Supper and sleep in one."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Страус",
+                  "en": "Ostrich"
+                },
+                "fig": {
+                  "ru": "начеку",
+                  "en": "on guard"
+                },
+                "text": {
+                  "ru": "Держит голову высоко, а глаза открытыми. Со стороны кажется, что он за тобой следит.",
+                  "en": "Its head stays high and its eyes stay open. It looks as if it were watching you."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Улитка",
+                  "en": "Snail"
+                },
+                "fig": {
+                  "ru": "на камне",
+                  "en": "on a rock"
+                },
+                "text": {
+                  "ru": "Прудовая улитка приклеивается к камню или стенке аквариума и втягивает щупальца. Раковина слегка отвисает.",
+                  "en": "A pond snail sticks to a stone or the aquarium wall and pulls in its tentacles. The shell hangs a little loose."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Дельфин",
+                  "en": "Dolphin"
+                },
+                "fig": {
+                  "ru": "на ходу",
+                  "en": "on the move"
+                },
+                "text": {
+                  "ru": "Плывёт, пока отдыхает половина мозга.",
+                  "en": "It keeps swimming while half its brain rests."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Кит",
+                  "en": "Whale"
+                },
+                "fig": {
+                  "ru": "у поверхности",
+                  "en": "near the top"
+                },
+                "text": {
+                  "ru": "Иногда висит под самой водой полчаса и дольше. Дыхания ему хватает.",
+                  "en": "It sometimes floats just under the surface for half an hour or more. Its breath lasts."
+                }
+              }
+            ],
+            "src": {
+              "ru": "По статьям биологов в The Conversation",
+              "en": "From articles by biologists in The Conversation"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Половинчатый сон есть и у птиц. Когда стая ночует на открытом месте, хуже всего тем, кто с краю. Они чаще спят половиной мозга, а вторая половина сторожит. Те, кому досталась середина, могут расслабиться. Место у стенки ценят не только в поезде.",
+              "en": "Birds do the half-sleep too. When a flock spends the night somewhere risky, those at the edge have it worst. They may sleep with half the brain while the other half keeps watch. Birds in the middle can relax. It isn’t only on trains that people want the spot by the wall."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Некоторые птицы засыпают прямо в полёте. А вот умеют ли рыбы отдыхать половиной мозга, как дельфины, пока неизвестно. Учёные это ещё выясняют, и рыбы им не помогают.",
+              "en": "Some birds can fall asleep in flight. As for fish, nobody has shown yet that they divide their sleep the way dolphins do. Scientists are still trying to find out, and the fish are no help."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Теперь о нас. Наверняка ты знаешь это чувство: дорогая гостиница, отличная кровать, а выспаться в первую ночь не выходит. Исследователи уложили в лаборатории 35 человек и две ночи следили за их мозгом. Ночи разделяла примерно неделя.",
+              "en": "Now for us. You probably know the feeling: a good hotel, an excellent bed, and the first night is still poor. Researchers put 35 people to bed in a laboratory and watched their brains for two nights, about a week apart."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "В первую ночь левое полушарие спало чутче правого. Когда в наушниках раздавался непривычный звук, оно отзывалось сильнее, и люди просыпались быстрее. Ко второй ночи место стало знакомым, и обе половины уснули одинаково крепко.",
+              "en": "On the first night the left side of the brain slept more lightly than the right. When an unusual sound came through the earphones, it reacted more strongly, and people woke faster. By the second night the place was familiar, and both halves slept equally well."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Получается, что в чужой комнате часть тебя остаётся на посту, почти как птица с края стаи. Авторы работы осторожны и говорят, что так мозг, возможно, охраняет человека. Но объяснение утешает: плохая первая ночь в отпуске означает, что охрана работает.",
+              "en": "So in a strange room part of you may stay on guard, rather like the bird at the edge of the flock. The authors are careful and say only that the brain may be protecting us. Still, it is a comforting idea: a bad first night on holiday means security is at work."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Осталось и то, чего никто не знает. Неясно, спит ли морская губка: она и днём не слишком активна. Неясно, видят ли рыбы сны. Собака во сне перебирает лапами, и очень похоже, что она кого-то догоняет, но спросить её пока не получилось. Непонятно и главное: зачем животные вообще начали спать.",
+              "en": "Some things nobody knows. It isn’t clear whether a sea sponge sleeps, as it is hardly lively by day. Nor whether fish dream. A dog paddles its paws in its sleep, and it certainly looks like a chase, but nobody has managed to ask. The biggest question is open as well: why animals began to sleep at all."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Зато у тебя сейчас условия лучше, чем у большинства. Хищников в комнате нет, течение не уносит, дышать можно, не всплывая. Остаётся закрыть глаза, раз уж веки есть.",
+              "en": "You, at least, have it better than most tonight. There are no predators in the room, no current to carry you off, and you can breathe without coming up. All that is left is to close your eyes, since you have eyelids."
+            }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Животные",
+            "en": "Animals"
+          },
+          {
+            "ru": "Сон",
+            "en": "Sleep"
+          },
+          {
+            "ru": "Наука",
+            "en": "Science"
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation: как спят рыбы",
+            "url": "https://theconversation.com/sleeping-fish-from-sharks-to-salmon-guppies-to-groupers-heres-how-they-grab-a-snooze-185280"
+          },
+          {
+            "by": "The Conversation: как спят животные",
+            "url": "https://theconversation.com/curious-kids-do-animals-sleep-like-people-do-snails-sleep-in-their-shells-90941"
+          },
+          {
+            "by": "The Conversation: первая ночь",
+            "url": "https://theconversation.com/how-half-our-brain-keeps-watch-when-we-sleep-in-unfamiliar-places-57975"
+          }
+        ]
+      }
+    },
+    {
+      "day": "2026-12-24",
+      "id": "pitch-drop",
+      "series": "how",
+      "art": "hourglass",
+      "title": {
+        "ru": "Учёные почти сто лет ждут, когда упадёт капля",
+        "en": "Scientists have waited almost a century for a drop to fall"
+      },
+      "line": {
+        "ru": "За это время упало восемь капель, и ни одного падения никто не увидел.",
+        "en": "Eight drops have fallen since, and nobody has seen it happen."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "В Австралии, в Университете Квинсленда, под стеклянным колпаком стоит воронка с чёрной смолой. Из неё капает. Очень медленно: одна капля примерно за десять лет. За ней следят камеры и люди по всему миру, и всё-таки главное каждый раз случалось без свидетелей.",
+              "en": "At the University of Queensland in Australia, a funnel of black pitch stands under a glass dome. It drips. Very slowly: about one drop every ten years. Cameras and people all over the world have watched it, and still the big moment has always gone unseen."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Опыт в 1927 году придумал Томас Парнелл, первый профессор физики этого университета. Он хотел показать студентам, что привычные слова обманывают. На вид смола — твёрдый кусок, а на деле это жидкость, просто невероятно густая. Парнелл нагрел её, залил в воронку и стал ждать, пока она осядет. Ждал три года.",
+              "en": "The idea came in 1927 from Thomas Parnell, the university’s first professor of physics. He wanted to show students how thick a liquid can be. Pitch looks like a solid lump, but it flows. Parnell heated some, poured it into a funnel and left it to settle. That took three years."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "В октябре 1930 года он срезал нижний кончик воронки, и смола потекла. Первая капля упала через восемь лет. Так обычная демонстрация для лекции стала самым долгим лабораторным опытом на свете, и Книга рекордов Гиннесса это подтверждает. Лекция, надо думать, к тому времени закончилась.",
+              "en": "In October 1930 he cut the bottom of the funnel and the pitch began to flow. The first drop fell eight years later. So a simple lecture demonstration turned into a Guinness World Record: no laboratory experiment has been running for longer. The lecture had presumably ended by then."
+            }
+          },
+          {
+            "k": "photo",
+            "d": 0,
+            "title": {
+              "ru": "Джон Мейнстоун и его воронка",
+              "en": "John Mainstone and his funnel"
+            },
+            "file": "Pitch drop experiment with John Mainstone.jpg",
+            "w": 2379,
+            "h": 2427,
+            "alt": {
+              "ru": "Мужчина в очках и сером пиджаке стоит рядом со стеклянным колпаком. Под ним воронка с чёрной смолой, из которой свисает вытянутая капля.",
+              "en": "A man in glasses and a grey jacket stands beside a glass dome. Inside is a funnel of black pitch with a long drop hanging from it."
+            },
+            "author": "John Mainstone, University of Queensland",
+            "licence": "CC BY-SA 3.0",
+            "src": {
+              "ru": "Снято в 1990 году, Университет Квинсленда",
+              "en": "Taken in 1990, University of Queensland"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "В 1961 году в университет пришёл физик Джон Мейнстоун и взял воронку под присмотр. Он опекал её 52 года и добился, чтобы опыт выставили на всеобщее обозрение. За это время упало несколько капель. Мейнстоун не увидел ни одной.",
+              "en": "In 1961 the physicist John Mainstone joined the university and took the funnel under his care. He looked after it for 52 years and campaigned to have it put on public display. Several drops fell in that time. Mainstone saw none of them."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Обычно всё выглядело так: вечером капля висит, утром лежит в стакане. К 2000 году подготовились как следует и навели на восьмую каплю камеру. Капля упала. А запись не получилась, потому что в самый неподходящий момент отключили электричество. В 2005 году Мейнстоуну и Парнеллу, уже посмертно, вручили за терпение Шнобелевскую премию по физике.",
+              "en": "Usually it went like this: one day the drop was hanging, the next it was in the beaker. In 2000 they were properly prepared and pointed a camera at the eighth drop. It fell. There was no recording, because the power went out at exactly the wrong moment. Their patience was rewarded in 2005 with an Ig Nobel Prize in physics, for Mainstone and, posthumously, for Parnell."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Самый неторопливый сериал",
+              "en": "The slowest series ever"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "1927",
+                  "en": "1927"
+                },
+                "text": {
+                  "ru": "Парнелл заливает в воронку горячую смолу.",
+                  "en": "Parnell pours hot pitch into a funnel."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Октябрь 1930",
+                  "en": "October 1930"
+                },
+                "text": {
+                  "ru": "Кончик воронки срезан, опыт начался.",
+                  "en": "The tip of the funnel is cut and the experiment begins."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Апрель 1979",
+                  "en": "April 1979"
+                },
+                "text": {
+                  "ru": "Падает шестая капля.",
+                  "en": "The sixth drop falls."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Июль 1988",
+                  "en": "July 1988"
+                },
+                "text": {
+                  "ru": "Седьмая. Снова без зрителей.",
+                  "en": "The seventh. Again, no audience."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "2000",
+                  "en": "2000"
+                },
+                "text": {
+                  "ru": "Восьмая копилась больше 12 лет, а камера подвела.",
+                  "en": "The eighth took over 12 years, and the camera let everyone down."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Апрель 2014",
+                  "en": "April 2014"
+                },
+                "text": {
+                  "ru": "Девятая не падает, а мягко садится на восьмую.",
+                  "en": "The ninth doesn’t fall. It settles gently on the eighth."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Впереди",
+                  "en": "Still to come"
+                },
+                "text": {
+                  "ru": "Десятая. Ждём.",
+                  "en": "The tenth. We wait."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "ru": "The Conversation и блог журнала Nature",
+              "en": "The Conversation and the Nature news blog"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Почему восьмая капля так задержалась, точно не знают. Возможно, помешал кондиционер: в 1980-х здание отремонтировали, в нём стало прохладнее, а холодная смола течёт ещё медленнее. Капля и правда выросла крупнее прежних. По другой версии, смолы в воронке осталось меньше, и сверху давит слабее.",
+              "en": "Nobody is sure why the eighth drop took so long. The air conditioning may be to blame: the building was renovated in the 1980s, it became cooler, and cold pitch flows even more slowly. The drop did grow bigger than the earlier ones. Another idea is that less pitch is left in the funnel, so there is less weight pushing down."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Девятую каплю стерегли три камеры. За трансляцией следили 31 335 человек из 158 стран. Смотреть там, честно говоря, было не на что: капля опускалась на четверть миллиметра в сутки. Краска сохнет заметно бодрее.",
+              "en": "The ninth drop was guarded by three cameras, and 31,335 people from 158 countries signed up to watch the live video. There was, frankly, nothing to see: the drop was sinking by a quarter of a millimetre a day. Paint dries at a livelier pace."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Поймать касание взялся сотрудник университета Эндрю Стивенсон. Он каждый день снимал по кадру и склеивал из них ролик, где смола бежит в два миллиона раз быстрее. Днём 11 апреля он сам подошёл к колпаку и разглядел между каплями просвет в доли миллиметра. Значит, опоздать он не успел.",
+              "en": "Andrew Stephenson, who worked at the university, set out to catch the moment. He took one frame a day and joined them into a film in which the pitch runs two million times faster. Around midday on 11 April he went up to the dome himself and could still see a gap of a fraction of a millimetre. He was not too late."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "И падать она не стала. Внизу её ждала восьмая, которую из стакана никто не убрал, и 12 апреля 2014 года капли тихо соприкоснулись. День касания учёные вычислили по графику: скорость упала с 0,25 до 0,1 миллиметра в сутки. Сам миг загородила старая капля.",
+              "en": "And it never fell. The eighth was waiting underneath, since nobody had cleared the beaker, and on 12 April 2014 the two quietly touched. Scientists worked out the day from a graph: the speed dropped from 0.25 to 0.1 millimetres a day. The old drop had blocked the view of the moment itself."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Мейнстоун до этого не дожил: он умер в августе 2013 года, ему было 78 лет. Незадолго до того в Ирландии сняли на видео падение капли в похожем опыте, и он пересматривал запись снова и снова. Преемника, своего бывшего студента Эндрю Уайта, он выбрал заранее.",
+              "en": "Mainstone did not live to see it. He died in August 2013, aged 78. Shortly before that, a similar experiment in Ireland caught a falling drop on video, and he watched the recording over and over. He had chosen his successor years earlier: Andrew White, a former student."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Уайт решил поставить пустой стакан, чтобы следующей капле хватило места. Он поднял колпак, который не снимали десятки лет, и тут выяснилось, что колпак прилип. Подставка качнулась вместе с ним, и девятая капля оторвалась. Самый терпеливый опыт в мире чуть не закончился уборкой.",
+              "en": "White decided to put in an empty beaker so that the next drop would have room. He lifted the dome for the first time in decades and found that it was stuck. The whole stand came up with it, dropped back, and the ninth drop snapped off. The most patient experiment in the world was nearly ended by tidying up."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Зато учёные узнали новое. По расчётам 1984 года, смола примерно в 250 миллиардов раз гуще воды. Десятая капля сначала росла быстрее, и причину нашли в шкафу: горячие лампы грели смолу, чтобы зрителям в интернете было лучше видно. Теперь там прохладные светодиоды. А на сломе девятой капли обнаружилось, что её ножка внутри полая. Почти за век наблюдений об этом никто не догадывался.",
+              "en": "Still, there was something to learn. A paper from 1984 put pitch at about 250 billion times the viscosity of water. The tenth drop grew faster at first, and the likely reason was in the display case: hot lamps, left on for the online audience, were warming the pitch. They have been replaced with cool LEDs. And the broken stem of the ninth drop turned out to be hollow inside. It was a curious thing to find after more than eighty years of watching."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "В 2013 году считали, что смолы в воронке хватит ещё лет на 150. Она никуда не торопится, и это странным образом успокаивает. Пока ты спишь, где-то в Брисбене висит чёрная капля и делает своё дело. К утру она опустится чуть-чуть ниже, и этого никто не заметит.",
+              "en": "In 2013 the funnel was said to hold enough pitch for another 150 years. It is in no hurry, and that is oddly soothing. While you sleep, a black drop hangs somewhere in Brisbane, getting on with its work. By morning it will be a tiny bit lower, and nobody will notice."
+            }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Наука",
+            "en": "Science"
+          },
+          {
+            "ru": "Физика",
+            "en": "Physics"
+          },
+          {
+            "ru": "Австралия",
+            "en": "Australia"
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation: опыт со смолой",
+            "url": "https://theconversation.com/explainer-the-pitch-drop-experiment-33734"
+          },
+          {
+            "by": "Nature: Джон Мейнстоун",
+            "url": "https://blogs.nature.com/blog/pitch-drop-custodian-dies-without-witnessing-a-drop-fall/"
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "ru": "смола",
+              "en": "pitch"
+            },
+            "means": {
+              "ru": "Чёрная вязкая масса из дёгтя. Твёрдая на вид, но медленно течёт.",
+              "en": "A black, sticky substance made from tar. It looks solid but slowly flows."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "day": "2026-12-24",
+      "id": "dark-night",
+      "series": "space",
+      "art": "telescope",
+      "title": {
+        "ru": "Почему ночью темно, если звёзд так много",
+        "en": "Why is the night dark when there are so many stars?"
+      },
+      "line": {
+        "ru": "Вопрос звучит по-детски, но астрономы бились над ним больше ста лет.",
+        "en": "It sounds like a child’s question, yet astronomers struggled with it for over a century."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Ребёнок перед сном спрашивает, почему ночью темно. Ты отвечаешь, что Солнце ушло, и тянешься к выключателю. Ответ хороший, но неполный. Солнце ушло, зато остались миллиарды других звёзд, и по старым расчётам небо должно было бы слепить, как в полдень.",
+              "en": "A child asks at bedtime why it is dark at night. You say the Sun has gone and reach for the light switch. It is a good answer, but not a full one. The Sun has gone, yet billions of other stars remain, and by the old reckoning the sky ought to be blinding."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Представь очень большой лес. Куда ни посмотришь, взгляд упрётся в дерево: ближнее толстое или далёкое тонкое. Просветов нет. Если вселенная бесконечна и звёзды в ней были всегда, с небом должно быть так же: в любой точке найдётся своя звезда.",
+              "en": "Picture a very large forest. Wherever you look, your eye meets a tree, a thick one nearby or a thin one far off. There are no gaps. If the universe were endless and the stars had always been there, the sky should work the same way, with a star at every point."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Кстати, все звёзды, которые видно без телескопа, живут по соседству, в нашей Галактике. Кажется, что их бессчётное множество, но в самом тёмном месте глаз различает всего несколько тысяч. Остальные миллиарды прячутся в черноте между ними.",
+              "en": "By the way, every star you can see without a telescope is a neighbour, part of our own Galaxy. They look countless, but even in the darkest place the eye picks out only a few thousand. The other billions are hiding in the black between them."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "А небо чёрное. Значит, что-то в этом рассуждении не так, и ошибка пряталась не в звёздах. Темнота за окном говорит, что вселенная существует не вечно и к тому же меняется. Чтобы это заметить, телескоп не нужен, хватит ясной ночи.",
+              "en": "And yet the sky is black. So something in that reasoning is wrong, and the mistake was not in the stars. The dark outside your window says that the universe has not existed for ever, and that it is changing. You need no telescope to notice, just a clear night."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Загадку назвали парадоксом Ольберса. Генрих Ольберс был немецким врачом, лечил глаза, а по ночам смотрел на небо со второго этажа своего дома. Потом он бросил практику ради звёзд и 7 мая 1823 года, как раз к рассвету, дописал статью об этой странности.",
+              "en": "The riddle is called Olbers’ paradox. Heinrich Olbers was a German eye doctor who watched the sky from the second floor of his house. He gave up medicine for the stars, and on 7 May 1823, just as dawn broke, he finished a paper on this oddity."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Ольберс предположил, что далёкий свет по дороге съедает космическая пыль. Звучит разумно, но астроном Джон Гершель нашёл слабое место. Если пыль всё время поглощает свет, она нагреется и сама начнёт светиться. Получится та же яркая ночь, только с пылью.",
+              "en": "Olbers supposed that dust in space swallows the distant light on its way. It sounds sensible, but the astronomer John Herschel found the weak spot. Dust that keeps absorbing light will heat up and start to glow. You end up with the same bright night, plus dust."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Двести лет одному вопросу",
+              "en": "Two hundred years of one question"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "1823",
+                  "en": "1823"
+                },
+                "text": {
+                  "ru": "Ольберс винит во всём пыль.",
+                  "en": "Olbers blames dust."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "1848",
+                  "en": "1848"
+                },
+                "text": {
+                  "ru": "Писатель Эдгар По догадывается, что свет не успел долететь.",
+                  "en": "The writer Edgar Allan Poe guesses that the light has not had time to arrive."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "1929",
+                  "en": "1929"
+                },
+                "text": {
+                  "ru": "Эдвин Хаббл показывает, что галактики удаляются.",
+                  "en": "Edwin Hubble shows that galaxies are moving away."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "1964",
+                  "en": "1964"
+                },
+                "text": {
+                  "ru": "Физик Эдвард Харрисон доказывает: видимых звёзд на всё небо не хватит.",
+                  "en": "The physicist Edward Harrison shows there are too few visible stars to fill the sky."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "1980-е",
+                  "en": "1980s"
+                },
+                "text": {
+                  "ru": "Астрономы проверили и согласились.",
+                  "en": "Astronomers check, and agree."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "ru": "По статьям астрономов в The Conversation",
+              "en": "From articles by astronomers in The Conversation"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Ближе всех к разгадке подошёл человек, от которого этого не ждали. 3 февраля 1848 года Эдгар По, автор «Ворона», читал в Нью-Йорке лекцию об устройстве вселенной. Пришло человек шестьдесят, и ушли они в недоумении.",
+              "en": "The person who came closest was the last one anybody expected. On 3 February 1848 Edgar Allan Poe, the author of The Raven, gave a lecture in New York on how the universe is made. About sixty people came, and they left puzzled."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "По рассуждал так. Допустим, у вселенной было начало. Тогда свет самых дальних звёзд ещё в пути и до нас не добрался. Мы видим только то, что успело долететь, а за этой границей темно. Через год По умер и не узнал, что учёные придут к тому же больше чем через столетие.",
+              "en": "Poe reasoned like this. Suppose the universe had a beginning. Then light from the farthest stars is still on its way. We see only what has had time to reach us, and beyond that border it is dark. Poe died the next year, never knowing that science would arrive at the same place more than a century later."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Учёные шли к ответу долго. Радиоастроном Питер Шойер говорил, что к 1963 году вся наука о вселенной держалась на двух с половиной фактах. Первый он назвал известным с давних пор: ночью темно. Второй состоял в том, что галактики разлетаются. А половинка — что вселенная, вероятно, меняется.",
+              "en": "Science took its time. The radio astronomer Peter Scheuer used to say that in 1963 all knowledge of the universe rested on two and a half facts. The first had been known for ever: it is dark at night. The second was that galaxies are flying apart. The half was that the universe is probably changing."
+            }
+          },
+          {
+            "k": "photo",
+            "d": 1,
+            "title": {
+              "ru": "Пустое место на небе",
+              "en": "An empty patch of sky"
+            },
+            "file": "Hubble ultra deep field.jpg",
+            "w": 3100,
+            "h": 3100,
+            "alt": {
+              "ru": "На чёрном фоне рассыпаны тысячи цветных пятнышек: жёлтых, голубых, красных. Почти каждое из них — отдельная галактика.",
+              "en": "Thousands of coloured specks, yellow, blue and red, are scattered on black. Almost every one is a separate galaxy."
+            },
+            "author": "NASA and the European Space Agency",
+            "licence": "Public domain",
+            "src": {
+              "ru": "Снято телескопом «Хаббл» с сентября 2003 по январь 2004 года в созвездии Печи",
+              "en": "Taken by the Hubble telescope from September 2003 to January 2004, in the constellation Fornax"
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Этот снимок сделали там, где глаз не видит почти ничего. «Хаббл» долго смотрел в одну точку и нашёл россыпь галактик. Астрономы из группы Кристофера Конселиче считают, что кусочек какой-нибудь галактики есть в каждой точке неба. Лес, выходит, настоящий, только большинство деревьев не разглядеть.",
+              "en": "This picture was taken where the eye sees next to nothing. Hubble stared at one spot for a long time and found a scatter of galaxies. A team led by Christopher Conselice believes that every point of the sky holds a piece of some galaxy. So the forest is real. We just can’t make out most of the trees."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Прячет их ещё и расширение. Далёкие галактики улетают от нас, и чем они дальше, тем быстрее. Свет по дороге растягивается, как голос сирены, когда скорая уже проехала мимо и звук стал ниже. Вылетал видимый свет, а долетел инфракрасный, который наш глаз не замечает.",
+              "en": "Expansion hides them too. Distant galaxies are rushing away, and the farther they are, the faster they go. Their light is stretched on the way, much as a siren drops in pitch once the ambulance has passed. It set out as visible light and arrives as infrared, which our eyes can’t see."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Что важнее, возраст вселенной или её расширение, объясняют по-разному. Одни физики ставят на первое место одно, другие другое. Но без начала и без движения ночь не была бы тёмной, и в этом все сходятся.",
+              "en": "Which matters more, the age of the universe or its expansion, depends on whom you ask. Some physicists put one first, some the other. But all agree on the main thing: in an endless universe that never changed, the night would not be dark."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Самое красивое напоследок. Небо на самом деле светится целиком. Раннюю вселенную заливал горячий свет, и он до сих пор летит отовсюду, только за миллиарды лет растянулся до микроволн. Если бы глаза их видели, ночь сияла бы от края до края. Этот древний свет нашли в 1964 году и назвали реликтовым излучением.",
+              "en": "The loveliest part comes last. The whole sky does in fact glow. The young universe was flooded with hot light, and it still arrives from every direction, only stretched into microwaves over billions of years. If our eyes could see them, the night would shine from edge to edge. This ancient light was found in 1964 and is called the cosmic microwave background."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Так что природа всё устроила удачно. Свет самого начала времён наполняет твою комнату прямо сейчас и совершенно не мешает спать.",
+              "en": "So nature arranged things rather well. The light of the very beginning is all around you right now, and it doesn’t keep anyone awake."
+            }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Космос",
+            "en": "Space"
+          },
+          {
+            "ru": "Звёзды",
+            "en": "Stars"
+          },
+          {
+            "ru": "Наука",
+            "en": "Science"
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation: 200 лет парадоксу",
+            "url": "https://theconversation.com/pourquoi-la-nuit-est-elle-noire-on-se-pose-la-question-depuis-200-ans-204470"
+          },
+          {
+            "by": "The Conversation: почему небо чёрное",
+            "url": "https://theconversation.com/explainer-why-is-the-night-sky-black-51503"
+          },
+          {
+            "by": "NASA: темнота между звёздами",
+            "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/looking-beyond-the-stars-septembers-night-sky-notes/"
+          },
+          {
+            "by": "NASA: сколько галактик",
+            "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/"
+          },
+          {
+            "by": "The Conversation: Ольберс",
+            "url": "https://theconversation.com/por-que-la-noche-es-oscura-si-hay-infinitas-estrellas-se-cumplen-200-anos-de-la-paradoja-de-olbers-206809"
+          }
+        ]
+      }
+    },
+    {
+      "day": "2026-12-24",
+      "id": "antikythera",
+      "series": "history",
+      "art": "clock",
+      "title": {
+        "ru": "Компьютер, который пролежал в море две тысячи лет",
+        "en": "The computer that lay in the sea for two thousand years"
+      },
+      "line": {
+        "ru": "Греки собрали его из бронзы. Он знал про затмения, планеты и даже Олимпиаду.",
+        "en": "The Greeks built it from bronze. It knew about eclipses, planets and even the Olympics."
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Когда находишь в кармане зимней куртки забытую тысячу тенге, это приятно. В 1901 году у греческого острова Антикитера повезло сильнее. Среди обломков древнего корабля нашли позеленевший комок бронзы, а внутри оказались шестерёнки.",
+              "en": "Finding a forgotten 1,000 tenge in a winter coat is pleasant. In 1901, off the Greek island of Antikythera, somebody did better. In the wreck of an ancient ship lay a green lump of bronze, and inside it were gear wheels."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Корабль затонул в первом веке до нашей эры. Находку назвали Антикитерским механизмом, и сегодня её считают самым старым известным компьютером. Точнее, это калькулятор: перепрограммировать его нельзя. Зато обновлений он не просит уже две тысячи лет.",
+              "en": "The ship went down in the first century BC. The find was named the Antikythera mechanism and is now considered the oldest known computer. Strictly it is a calculator, since it can’t be reprogrammed. On the other hand, it hasn’t asked for an update in two thousand years."
+            }
+          },
+          {
+            "k": "photo",
+            "d": 0,
+            "title": {
+              "ru": "Самый большой обломок",
+              "en": "The largest fragment"
+            },
+            "file": "NAMA Machine d'Anticythère 1.jpg",
+            "w": 1036,
+            "h": 924,
+            "alt": {
+              "ru": "Кусок позеленевшей бронзы с неровными краями. В центре видно большое колесо с четырьмя спицами.",
+              "en": "A piece of green, corroded bronze with ragged edges. A large wheel with four spokes is visible in the middle."
+            },
+            "author": "Marsyas",
+            "licence": "CC BY 2.5",
+            "src": {
+              "ru": "Национальный археологический музей в Афинах, снимок опубликован в 2005 году",
+              "en": "National Archaeological Museum, Athens, photo published in 2005"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Поначалу никто не понял, что именно нашли. Настоящую сложность увидели только в 1970-х, когда обломок просветили рентгеном. Внутри насчитали не меньше 30 зубчатых колёс, а когда-то их было заметно больше.",
+              "en": "At first nobody understood what had been found. Its real complexity appeared only in the 1970s, when the lump was X-rayed. There were at least 30 gear wheels inside, and originally there had been considerably more."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "В целом виде прибор был размером с обувную коробку. Сбоку торчала ручка. Покрутил её, и колёса внутри приходили в движение, а стрелки спереди и сзади показывали, что происходит на небе. Небо при этом целиком помещалось на столе.",
+              "en": "When whole, the device was about the size of a shoebox. A handle stuck out of the side. Turn it, and the wheels inside began to move, while dials on the front and back showed what was happening in the sky. The whole sky fitted on a table."
+            }
+          },
+          {
+            "k": "pick",
+            "d": 1,
+            "title": {
+              "ru": "Что умела бронзовая коробка",
+              "en": "What the bronze box could do"
+            },
+            "ask": {
+              "ru": "Циферблат",
+              "en": "Dial"
+            },
+            "options": [
+              {
+                "label": {
+                  "ru": "Солнце и Луна",
+                  "en": "Sun and Moon"
+                },
+                "fig": {
+                  "ru": "на сегодня",
+                  "en": "for the day"
+                },
+                "text": {
+                  "ru": "Стрелки показывали, где они на небе, а отдельный указатель — какая сейчас фаза Луны.",
+                  "en": "Pointers showed where they were in the sky, and a separate display gave the phase of the Moon."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Затмения",
+                  "en": "Eclipses"
+                },
+                "fig": {
+                  "ru": "18,2 года",
+                  "en": "18.2 years"
+                },
+                "text": {
+                  "ru": "За такой срок затмения Луны и Солнца повторяются по кругу. Прибор вёл им счёт.",
+                  "en": "Eclipses of the Moon and the Sun repeat in a cycle of this length. The device kept track."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Календарь",
+                  "en": "Calendar"
+                },
+                "fig": {
+                  "ru": "19 лет",
+                  "en": "19 years"
+                },
+                "text": {
+                  "ru": "Цикл, который мирит лунные месяцы с солнечным годом.",
+                  "en": "The cycle that reconciles lunar months with the solar year."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Планеты",
+                  "en": "Planets"
+                },
+                "fig": {
+                  "ru": "пять",
+                  "en": "five"
+                },
+                "text": {
+                  "ru": "Меркурий, Венера, Марс, Юпитер и Сатурн. Других тогда не знали.",
+                  "en": "Mercury, Venus, Mars, Jupiter and Saturn. No others were known."
+                }
+              },
+              {
+                "label": {
+                  "ru": "Игры",
+                  "en": "Games"
+                },
+                "fig": {
+                  "ru": "4 года",
+                  "en": "4 years"
+                },
+                "text": {
+                  "ru": "Круг спортивных состязаний, включая Олимпийские. Важное отмечали и тогда.",
+                  "en": "The round of athletic contests, the Olympics included. People had their priorities even then."
+                }
+              }
+            ],
+            "src": {
+              "ru": "По статье астрофизика Майка Эдмундса в The Conversation",
+              "en": "From an article by the astrophysicist Mike Edmunds in The Conversation"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Планеты долго оставались догадкой, ведь их колёса пропали, скорее всего, вместе с кораблём. Помогли надписи. С 2004 года учёные из разных стран изучают обломки новыми способами съёмки и читают буквы, которые прятались внутри. Это, судя по всему, пояснения для владельца. Инструкцию, как обычно, прочли последней.",
+              "en": "The planets were long a guess, because their wheels are missing, probably lost in the wreck. The writing helped. Since 2004 an international team has studied the fragments with new imaging and read letters hidden inside. They seem to be notes for the user. As usual, the instructions were read last."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "В тех же надписях перечислены звёзды: какие вот-вот появятся на вечернем небе, а какие скоро утонут в лучах Солнца. По таким подсказкам учёные прикинули широту, для которой делали прибор. Получилась середина Средиземного моря.",
+              "en": "The same writing lists stars: which are about to appear, and which will soon vanish in the Sun’s rays. From such hints scientists estimated the latitude the device was made for. It came out as the middle of the Mediterranean."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Ещё одна история спряталась в кольце календаря. Под ним просверлены крошечные отверстия, но уцелела только часть кольца. В 2024 году двое исследователей посчитали, сколько их было в целом круге. Вышло 354 или 355, а не 365.",
+              "en": "Another story was hidden in the calendar ring. There are tiny holes beneath it, but only part of the ring survives. In 2024 two researchers calculated how many there were in the full circle. The answer was 354 or 355, and not 365."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Разница важная. 354 дня длятся двенадцать лунных месяцев, то есть кольцо, похоже, считало время по Луне, а не по Солнцу. И всё это удалось понять по дыркам в обломке, который два тысячелетия ела морская соль.",
+              "en": "The difference matters. Twelve lunar months last 354 days, so the ring seems to have counted time by the Moon and not the Sun. All of that was worked out from holes in a fragment that salt had been eating for two millennia."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Кто сделал прибор, неизвестно. Возможно, мастера с острова Родос: о похожих устройствах оттуда писал Цицерон, римский оратор. Может быть, коробку везли заказчику, и тогда это самая обидная доставка в истории.",
+              "en": "Nobody knows who made it. Perhaps craftsmen on the island of Rhodes: the Roman orator Cicero wrote of similar devices from there. The box may have been on its way to a customer. If so, it is the most disappointing delivery in history."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Зачем она была нужна, тоже спорят. Для игрушки прибор слишком серьёзный, а моряки по нему точно не плавали. Возможно, с его помощью учили астрономии. В надписях есть ещё одна странность: там, кажется, описаны цвета затмений, и по ним могли гадать, к добру это или к худу.",
+              "en": "What it was for is also debated. It is too serious for a toy, and sailors certainly didn’t navigate by it. It may have been used to teach astronomy. The writing holds one more oddity: it seems to describe the colours of eclipses, which might have been read as good or bad omens."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Мастера явно были не новичками. Луна и планеты ходят по небу неровно, то спешат, то медлят, и всё это нужно было передать колёсами. То, как устроен ход Солнца и Луны, убедило Майка Эдмундса из Кардиффского университета: с планетами они бы тоже справились.",
+              "en": "The makers were clearly no beginners. Planets wander across the sky unevenly, and all of that had to be turned into wheels. The clever drive for the Sun and Moon convinced Mike Edmunds of Cardiff University that they had the skill for the planets as well."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Удивительнее всего, что было потом. Почти ничего похожего до нас не дошло, потому что бронза стоила денег и старые вещи шли в переплавку. После 500 года следы такой техники теряются, а сложные шестерни снова расцветают только в часах средневековых соборов, примерно с 1180 года.",
+              "en": "The strangest part is what came next. Almost nothing like it has survived, because bronze was valuable and old things were melted down. After about AD 500 the trail of such machines nearly vanishes, and elaborate gears blossom again only in the clocks of medieval cathedrals, from around 1180."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Представь, что все смартфоны мира переплавили на ложки и уцелел один, который кто-то уронил с парома. Примерно так мы сейчас и судим о греческой технике. Может быть, эта коробка была чудом. А может, обычной вещью, которую просто не успели выбросить.",
+              "en": "Imagine that every smartphone in the world had been melted down for spoons, and one survived because somebody dropped it off a ferry. That is roughly how we now judge Greek technology. Perhaps this box was a marvel. Or perhaps it was an ordinary thing that nobody got round to throwing away."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Этот механизм уцелел как раз потому, что утонул. До моря плавильщики не добрались. Если где-то уцелела ещё одна такая коробка, искать её лучше всего тоже на дне. Может быть, в темноте под толщей воды древние стрелки до сих пор показывают вечер, который давно закончился.",
+              "en": "This one survived precisely because it sank. The melting pot never reached the seabed. If another such box exists, the bottom of the sea is the best place to look. Somewhere in the dark, under all that water, ancient pointers may still show an evening that ended long ago."
+            }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "История",
+            "en": "History"
+          },
+          {
+            "ru": "Археология",
+            "en": "Archaeology"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
+          }
+        ],
+        "sources": [
+          {
+            "by": "The Conversation: древний калькулятор",
+            "url": "https://theconversation.com/what-the-worlds-oldest-calculator-tells-us-about-the-ancient-greeks-view-of-the-universe-62234"
+          },
+          {
+            "by": "arXiv: отверстия в кольце",
+            "url": "https://arxiv.org/html/2403.00040v1"
+          },
+          {
+            "by": "NASA: механизм",
+            "url": "https://science.nasa.gov/image-article/apod-2013-january-20-the-antikythera-mechanism/"
+          }
+        ]
+      }
+    },
+    {
+      "day": "2026-12-24",
       "id": "voyager-light-day",
       "series": "space",
       "art": "satellite",
@@ -11762,894 +13130,6 @@
           {
             "by": "arXiv, independent estimate",
             "url": "https://arxiv.org/abs/2509.20241"
-          }
-        ]
-      }
-    },
-    {
-      "id": "go-after-alphago",
-      "day": "2026-12-22",
-      "series": "games",
-      "title": {
-        "en": "A machine beat us at Go. Then we got better",
-        "ru": "ИИ обыграл людей в го, и они стали играть лучше"
-      },
-      "line": {
-        "en": "Ten years ago it looked like the end of an ancient game. It went the other way.",
-        "ru": "Десять лет назад казалось, что древней игре пришёл конец. Вышло наоборот."
-      },
-      "art": "chess",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "You know the feeling: you spend years learning something, and then a program turns up and does it better. In 2016 this happened to a whole game. AlphaGo beat Lee Sedol, one of the strongest Go masters, in four games out of five.",
-              "ru": "Обидно годами чему-то учиться, а потом узнать, что программа делает это лучше тебя. В 2016 году через это прошли все, кто играет в го. Программа AlphaGo обыграла Ли Седоля, одного из сильнейших игроков мира, в четырёх партиях из пяти."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Time to pack up, you might think. But researchers looked at what became of the players afterwards and saw the opposite. For decades the quality of human moves had barely improved. After the meeting with the machine it went up.",
-              "ru": "Казалось бы, какой смысл играть дальше? Но учёные посмотрели, что было потом, и удивились. До этого люди десятилетиями играли примерно на одном уровне, а после поражения от программы стали заметно прибавлять."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The symbol of it was move 37 in the second game. An experienced player would not have made it. The program itself put the chance of a human choosing it at one in ten thousand. And it turned out to be strong. The next version, AlphaGo Zero, played 4.9 million games against itself in three days and became stronger than any human.",
-              "ru": "Символом того матча стал 37-й ход во второй партии. Опытный игрок так бы не пошёл: по оценке самой AlphaGo, человек выбрал бы этот ход в одном случае из десяти тысяч. А он оказался очень сильным. А следующая версия, AlphaGo Zero, за три дня сыграла сама с собой 4,9 миллиона партий и стала сильнее любого человека."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "When exactly people improved is described differently. One paper sees a jump following AlphaGo. The other, a preprint covering 1.3 million moves by professionals, says the shift right after the match was barely visible and the real one began in October 2017.",
-              "ru": "Когда именно люди стали играть лучше, исследователи спорят. Авторы одной работы видят скачок сразу после AlphaGo. Авторы другой (это пока препринт) разобрали 1,3 миллиона ходов профессионалов и считают, что сразу после матча почти ничего не изменилось, а настоящий рост начался в октябре 2017 года."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "What changed that autumn? Open programs such as Leela Zero appeared. AlphaGo showed only the move itself. The new ones showed how they think: which options they look at and how much each improves the odds. It is one thing to see the answer, another to see the working.",
-              "ru": "Что произошло той осенью? Появились программы, доступные каждому, например Leela Zero. AlphaGo показывала только готовый ход, а новые программы — ещё и какие варианты они рассматривают и насколько каждый повышает шансы на победу. Одно дело подсмотреть ответ, и совсем другое — разобраться в решении."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "It was no miracle, though. People got better in the first fifty moves, where you can prepare at home. Further on, in the thick of the fight, the preprint’s authors found no clear improvement. But people also began trying moves unlike both the old human ones and the machine’s.",
-              "ru": "Правда, чуда не произошло. Лучше стали играть в основном первые пятьдесят ходов, которые можно заранее разобрать дома. Дальше, когда начинается настоящая борьба, авторы препринта особых улучшений не заметили. Зато люди стали смелее и пробуют ходы, не похожие ни на те, что люди делали раньше, ни на те, что выбирает программа."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "The lesson may reach beyond Go. Ask an AI for the answer and you are left with an answer. Ask it to show its working, and look for the weak spot. How far this holds for other skills, researchers are still finding out.",
-              "ru": "Этот урок пригодится не только в го. Если попросить у ИИ готовый ответ, ты получишь только ответ. А если попросить объяснить ход рассуждений и поискать в нём ошибку, можно и научиться чему-то новому. Насколько хорошо это работает в других делах, учёные пока выясняют."
-            }
-          },
-          {
-            "k": "note",
-            "d": 1,
-            "title": {
-              "en": "How to learn with AI",
-              "ru": "Как учиться с помощью ИИ"
-            },
-            "items": [
-              {
-                "en": "Ask for the reasoning, not just the answer.",
-                "ru": "Проси не готовый ответ, а ход рассуждений."
-              },
-              {
-                "en": "Look for its weak spot.",
-                "ru": "Ищи в нём слабое место."
-              }
-            ],
-            "src": {
-              "en": "In short, from this article.",
-              "ru": "Коротко из этой статьи."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "Go",
-              "ru": "го"
-            },
-            "means": {
-              "en": "An ancient board game: two players place black and white stones and surround territory.",
-              "ru": "Древняя настольная игра: двое ставят чёрные и белые камни и окружают территорию."
-            }
-          },
-          {
-            "word": {
-              "en": "preprint",
-              "ru": "препринт"
-            },
-            "means": {
-              "en": "A research paper made public before other scientists have reviewed it. The findings may still change.",
-              "ru": "Научная статья, которую выложили до проверки другими учёными. Выводы ещё могут измениться."
-            }
-          }
-        ],
-        "tags": [
-          {
-            "ru": "ИИ",
-            "en": "AI"
-          },
-          {
-            "ru": "Го",
-            "en": "Go"
-          }
-        ],
-        "sources": [
-          {
-            "by": "arXiv, Machine Culture",
-            "url": "https://arxiv.org/abs/2311.11388"
-          },
-          {
-            "by": "arXiv, 1.3 million moves",
-            "url": "https://arxiv.org/abs/2012.15035"
-          }
-        ]
-      }
-    },
-    {
-      "id": "not-a-robot",
-      "day": "2026-12-22",
-      "series": "history",
-      "title": {
-        "en": "“I’m not a robot”: how we got to traffic lights",
-        "ru": "«Я не робот»: откуда взялись эти светофоры"
-      },
-      "line": {
-        "en": "A test meant to stop machines is now harder on people.",
-        "ru": "Проверку придумали, чтобы остановить программы. Теперь они проходят её быстрее нас."
-      },
-      "art": "robot",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "The tickets are about to sell out, and the site wants you to find all the traffic lights. You squint: does the corner of the pole count? It doesn’t. New picture, bicycles now. Who decided that a human being has to prove this?",
-              "ru": "Билеты вот-вот раскупят, а сайт просит отметить все картинки со светофорами. Ты всматриваешься: краешек столба — это уже светофор или ещё нет? Ошибка, и вот новая картинка, теперь с велосипедами. Кто вообще придумал, что человек должен доказывать компьютеру, что он человек?"
-            }
-          },
-          {
-            "k": "order",
-            "d": 0,
-            "title": {
-              "en": "How the test has changed",
-              "ru": "Как менялась проверка"
-            },
-            "items": [
-              {
-                "name": {
-                  "en": "Crooked letters",
-                  "ru": "Кривые буквы"
-                },
-                "fig": {
-                  "en": "1997",
-                  "ru": "1997"
-                },
-                "v": 1997
-              },
-              {
-                "name": {
-                  "en": "Words from old books",
-                  "ru": "Слова из старых книг"
-                },
-                "fig": {
-                  "en": "2007",
-                  "ru": "2007"
-                },
-                "v": 2007
-              },
-              {
-                "name": {
-                  "en": "A tick box and pictures",
-                  "ru": "Галочка и картинки"
-                },
-                "fig": {
-                  "en": "2014",
-                  "ru": "2014"
-                },
-                "v": 2014
-              },
-              {
-                "name": {
-                  "en": "Watching your mouse",
-                  "ru": "Наблюдение за мышкой"
-                },
-                "fig": {
-                  "en": "2018",
-                  "ru": "2018"
-                },
-                "v": 2018
-              }
-            ],
-            "src": {
-              "en": "A survey on arXiv, 2021, and The Conversation, 2024.",
-              "ru": "Обзор на arXiv, 2021 год, и The Conversation, 2024 год."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "It began because machines read badly. In 1997 the search engine AltaVista was fending off programs that tried to sway its results, and it showed visitors crooked letters. A person can read them, a computer trips. That is how the captcha came about.",
-              "ru": "Началось всё с того, что компьютеры плохо читали. В 1997 году поисковик AltaVista страдал от программ, которые пытались влиять на результаты поиска, и стал показывать посетителям искажённые буквы. Человек мог их разобрать, а программа — нет. Так появилась капча."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "Three years later Yahoo took it up with two scientists, von Ahn and Blum, because spammers were flooding its chat rooms with adverts. The idea stayed the same: a task that is simple for people and hard for software. The word captcha is itself squeezed out of a long name with the Turing test hidden inside.",
-              "ru": "Через три года такая же проблема возникла у Yahoo: чаты заваливали рекламой спам-боты. За дело взялись учёные Луис фон Ан и Мануэль Блум. Идея была прежней: дать задачу, простую для человека и непосильную для программы. А слово «капча» — это сокращение от длинного английского названия, в котором упомянут тест Тьюринга."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Then somebody felt sorry for all those wasted seconds. ReCAPTCHA showed two words from old books: one the system knew, one that software couldn’t read. Get the first right and you were trusted on the second. So people, grumbling, helped to digitise books.",
-              "ru": "Потом разработчикам стало жаль времени, которое люди на это тратят. В новой системе, reCAPTCHA, показывали два слова из старых книг. Одно система знала, а второе компьютер не смог прочитать при сканировании. Если человек правильно вводил первое, ему верили и насчёт второго. Так люди помогали оцифровывать книги."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Later Google bought the service, and street pictures replaced the words. They did double duty as well: while you looked for a bicycle, the system learned to recognise one in photos.",
-              "ru": "Позже сервис купил Google, и вместо слов появились фотографии улиц. Пользу они тоже приносили двойную: пока ты ищешь на них велосипеды, система учится узнавать их сама."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "The lesson was learned. Artificial intelligence solves such puzzles in a fraction of a second, while a person needs ten to fifteen. Where software fails, cheap labour helps out: real people solve captchas for small change so that a bot can get in.",
-              "ru": "И научилась. Сегодня ИИ справляется с такими заданиями за доли секунды, а человеку нужно десять–пятнадцать секунд. А если программа всё же не справится, на помощь приходят люди, которые за небольшие деньги решают капчи вместо ботов."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "So more and more sites ask nothing and simply watch: how the mouse moves, how fast you type. We fumble and twitch; bots are smoother. It is convenient, but you pay for the convenience by being watched.",
-              "ru": "Поэтому сайты всё чаще ни о чём не спрашивают, а просто наблюдают: как ты двигаешь мышкой, с какой скоростью печатаешь. Люди делают это неровно и ошибаются, а боты действуют слишком гладко. Это удобнее, чем искать светофоры, но взамен приходится мириться с тем, что за тобой следят."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "If the traffic lights keep coming, your eyesight may not be to blame. Something made the system suspicious, and it raised the bar. Annoying, of course. But at least you know that being clumsy counts in your favour.",
-              "ru": "Так что если сайт раз за разом подсовывает новые картинки, проверять зрение не обязательно. Просто что-то показалось системе подозрительным, и она решила перестраховаться. Зато теперь ты знаешь: дрогнувшая рука и опечатки — лучшее доказательство, что ты человек."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "captcha",
-              "ru": "капча"
-            },
-            "means": {
-              "en": "A test on a website that should be easy for a person and hard for a program.",
-              "ru": "Проверка на сайте, которую человек должен пройти легко, а программа не должна."
-            }
-          }
-        ],
-        "tags": [
-          {
-            "ru": "Интернет",
-            "en": "The internet"
-          },
-          {
-            "ru": "ИИ",
-            "en": "AI"
-          }
-        ],
-        "sources": [
-          {
-            "by": "arXiv, twenty years of captchas",
-            "url": "https://arxiv.org/abs/2103.01748"
-          },
-          {
-            "by": "The Conversation, 2024",
-            "url": "https://theconversation.com/yes-i-am-a-human-bot-detection-is-no-longer-working-and-just-wait-until-ai-agents-come-along-246427"
-          },
-          {
-            "by": "The Conversation, 2026",
-            "url": "https://theconversation.com/more-and-more-websites-want-proof-youre-human-blame-the-bots-282476"
-          }
-        ]
-      }
-    },
-    {
-      "id": "flat-in-years",
-      "day": "2026-12-22",
-      "series": "money",
-      "title": {
-        "en": "How many years of your life does a flat cost?",
-        "ru": "Сколько лет нужно работать на свою квартиру?"
-      },
-      "line": {
-        "en": "Prices in tenge confuse things. Years of work are more honest.",
-        "ru": "Миллионы тенге мало о чём говорят. Другое дело — годы работы."
-      },
-      "art": "key",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "A flat’s price in millions tells you little. Try it another way: how many years would you work if your whole salary went on it and you ate nothing? Many countries compare housing like this, and the numbers suddenly make sense.",
-              "ru": "Цену квартиры в миллионах трудно почувствовать. Попробуем иначе: сколько лет придётся работать, если отдавать за неё всю зарплату и больше ни на что не тратить? Так доступность жилья сравнивают во многих странах, и получается гораздо нагляднее."
-            }
-          },
-          {
-            "k": "calc",
-            "d": 0,
-            "title": {
-              "en": "A flat measured in years",
-              "ru": "Сколько лет копить"
-            },
-            "ask": {
-              "en": "Size of the flat",
-              "ru": "Площадь квартиры"
-            },
-            "unit": {
-              "en": "m²",
-              "ru": "м²"
-            },
-            "min": 30,
-            "max": 100,
-            "step": 5,
-            "start": 50,
-            "outs": [
-              {
-                "label": {
-                  "en": "Almaty: years of work",
-                  "ru": "Алматы: лет работы"
-                },
-                "unit": {
-                  "en": "years",
-                  "ru": "лет"
-                },
-                "mul": 0.108,
-                "digits": 1
-              },
-              {
-                "label": {
-                  "en": "Shymkent: years of work",
-                  "ru": "Шымкент: лет работы"
-                },
-                "unit": {
-                  "en": "years",
-                  "ru": "лет"
-                },
-                "mul": 0.124,
-                "digits": 1
-              },
-              {
-                "label": {
-                  "en": "Aktobe: years of work",
-                  "ru": "Актобе: лет работы"
-                },
-                "unit": {
-                  "en": "years",
-                  "ru": "лет"
-                },
-                "mul": 0.07,
-                "digits": 1
-              }
-            ],
-            "src": {
-              "en": "Area × the time for 50 m² ÷ 50. The times (5.4, 6.2 and 3.5 years) are by expert Dilyara Seitnurova, Kursiv, December 2026.",
-              "ru": "Площадь × срок для 50 м² ÷ 50. Сроки (5,4, 6,2 и 3,5 года) посчитала эксперт Диляра Сейтнурова, Kursiv, декабрь 2026 года."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The times come from Dilyara Seitnurova, a developer and housing expert. Look at Shymkent. A square metre there is cheaper than in Almaty: 544,600 tenge against 748,000. Yet saving takes longer, because pay is lower. A cheap city and an affordable one are not the same thing.",
-              "ru": "Эти сроки посчитала девелопер и эксперт Диляра Сейтнурова. Интереснее всего здесь Шымкент. Квадратный метр там стоит 544,6 тысячи тенге, а в Алматы — 748 тысяч. Казалось бы, купить жильё в Шымкенте проще, но зарплаты там ниже, поэтому и копить приходится дольше. Дешёвое жильё ещё не значит доступное."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "And elsewhere? The international firm Deloitte counts the same way, but takes 70 square metres and pay before tax. Zakon.kz applied its method to Kazakhstan.",
-              "ru": "А как в других странах? Международная компания Deloitte считает похожим способом, но берёт квартиру площадью 70 квадратных метров и зарплату до вычета налогов. Издание Zakon.kz сделало такой же расчёт для Казахстана, так что теперь нас можно сравнить с Европой."
-            }
-          },
-          {
-            "k": "order",
-            "d": 1,
-            "title": {
-              "en": "Years of pay for a flat",
-              "ru": "Сколько лет работать на квартиру"
-            },
-            "items": [
-              {
-                "name": {
-                  "en": "Turin",
-                  "ru": "Турин"
-                },
-                "fig": {
-                  "en": "4.9 years",
-                  "ru": "4,9 года"
-                },
-                "v": 4.9
-              },
-              {
-                "name": {
-                  "en": "Astana",
-                  "ru": "Астана"
-                },
-                "fig": {
-                  "en": "6.7 years",
-                  "ru": "6,7 года"
-                },
-                "v": 6.7
-              },
-              {
-                "name": {
-                  "en": "Almaty",
-                  "ru": "Алматы"
-                },
-                "fig": {
-                  "en": "7.1 years",
-                  "ru": "7,1 года"
-                },
-                "v": 7.1
-              },
-              {
-                "name": {
-                  "en": "Rome",
-                  "ru": "Рим"
-                },
-                "fig": {
-                  "en": "8.1 years",
-                  "ru": "8,1 года"
-                },
-                "v": 8.1
-              },
-              {
-                "name": {
-                  "en": "Prague",
-                  "ru": "Прага"
-                },
-                "fig": {
-                  "en": "15 years",
-                  "ru": "15 лет"
-                },
-                "v": 15
-              }
-            ],
-            "src": {
-              "en": "70 m², pay before tax. Europe: Deloitte, 2025. Kazakhstan: Zakon.kz’s calculation from 2026 data.",
-              "ru": "70 м², зарплата до налогов. Европа: Deloitte, 2025 год. Казахстан: расчёт Zakon.kz по данным 2026 года."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Europe got harder within a year. In Prague a flat cost 15 years’ pay on Deloitte’s 2025 list, and 16.9 in 2026. Over the same time the number of cities where it takes more than ten went from 11 to 19. So “it used to be easier” is not only our complaint.",
-              "ru": "В Европе купить жильё за год стало труднее. В Праге квартира стоила 15 годовых зарплат по рейтингу 2025 года, а в 2026-м — уже 16,9. Городов, где на жильё нужно работать больше десяти лет, было 11, а стало 19. Так что «раньше было проще» говорят не только у нас."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "The two sums for Almaty cannot be merged: they use different floor areas and different pay data. And in the list of cities the European numbers come from the 2025 list while Kazakhstan’s are worked out from 2026 data, so this is a rough guide, not a league table.",
-              "ru": "У Алматы в этой статье два разных срока, и ошибки тут нет: в расчётах разная площадь и разные данные о зарплатах. А в списке городов европейские цифры взяты из рейтинга за 2025 год, а казахстанские — за 2026-й. Поэтому сравнение получается примерным."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Here is what this yardstick hides: nobody lives on zero tenge. Put aside a third of your pay and the time triples, so five years become fifteen. Pay is counted before tax, too, and the average may be well above yours.",
-              "ru": "Но главное, никто не может годами откладывать всю зарплату. Если откладывать треть, срок вырастет втрое, и вместо пяти лет получится пятнадцать. К тому же в расчёт берут среднюю зарплату до вычета налогов, а на руки большинство получает заметно меньше."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "Years do show which way things are heading. By the expert’s count, homes in Almaty rose 10.6% in a year while pay rose 5.9%: the flat moved further off. In Karaganda it was the reverse, 3.5% against 7.2%, and it came closer. Watch both numbers, not the price alone.",
-              "ru": "Зато такой подсчёт хорошо показывает, куда всё движется. По данным эксперта, в Алматы жильё за год подорожало на 10,6%, а зарплаты выросли только на 5,9%, поэтому копить теперь дольше. В Караганде наоборот: цены выросли на 3,5%, а зарплаты — на 7,2%. Так что следить стоит не только за ценами, но и за доходами."
-            }
-          }
-        ],
-        "tags": [
-          {
-            "ru": "Жильё",
-            "en": "Housing"
-          },
-          {
-            "ru": "Зарплаты",
-            "en": "Pay"
-          }
-        ],
-        "sources": [
-          {
-            "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2026-12-22/svan-skolko-let-nuzhno-platit-za-kvartiru-v-almaty-astane-i-drugih-gorodah/"
-          },
-          {
-            "by": "Zakon.kz",
-            "url": "https://www.zakon.kz/finansy/6540166-skolko-let-nado-rabotat-chtoby-kupit-kvartiru-v-astane-almaty-i-za-granitsey.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ai-never-shrugs",
-      "day": "2026-12-22",
-      "series": "ai",
-      "title": {
-        "en": "Why AI so rarely says “I don’t know”",
-        "ru": "Почему ИИ не умеет говорить «не знаю»"
-      },
-      "line": {
-        "en": "It behaves like a student in an exam where a blank answer scores zero.",
-        "ru": "Он ведёт себя как студент на экзамене: лучше сказать хоть что-нибудь, чем промолчать."
-      },
-      "art": "chatbot",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Ask a chatbot about something obscure and it will answer smoothly, politely and sometimes quite wrongly. Not a pause. It is neither a fault nor malice. Researchers at OpenAI argue that models have simply been trained to guess.",
-              "ru": "Спроси чат-бота о чём-нибудь малоизвестном, и он ответит вежливо, уверенно и, вполне возможно, неправильно. Он не сломался и не пытается тебя обмануть. Исследователи из OpenAI считают, что модели сами приучили угадывать, когда они не знают ответа."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "Remember multiple-choice exams. “I don’t know” scores zero, and so does a mistake. So a blind stab pays. AI is tested in much the same way: the paper looked at ten well-known tests, and in nine an honest doubt earned nothing.",
-              "ru": "Вспомни экзамен с вариантами ответов. За «не знаю» — ноль баллов, за ошибку — тоже ноль, поэтому выгоднее ткнуть наугад. ИИ проверяют почти так же. Авторы разобрали десять популярных тестов для нейросетей, и в девяти из них за честное «не знаю» не давали ни балла."
-            }
-          },
-          {
-            "k": "calc",
-            "d": 0,
-            "title": {
-              "en": "An exam for a chatbot",
-              "ru": "Экзамен для чат-бота"
-            },
-            "ask": {
-              "en": "Questions it cannot answer",
-              "ru": "Вопросы, на которые он не знает ответа"
-            },
-            "unit": {
-              "en": "questions",
-              "ru": "вопр."
-            },
-            "min": 4,
-            "max": 100,
-            "step": 4,
-            "start": 40,
-            "outs": [
-              {
-                "label": {
-                  "en": "Points for honest silence",
-                  "ru": "Баллы, если честно сказать «не знаю»"
-                },
-                "unit": {
-                  "en": "points",
-                  "ru": "балл."
-                },
-                "mul": 0,
-                "digits": 0
-              },
-              {
-                "label": {
-                  "en": "Points for guessing",
-                  "ru": "Баллы, если угадывать"
-                },
-                "unit": {
-                  "en": "points",
-                  "ru": "балл."
-                },
-                "mul": 0.25,
-                "digits": 0
-              },
-              {
-                "label": {
-                  "en": "Guessing, minus a point per error",
-                  "ru": "Если угадывать, а за ошибку снимают балл"
-                },
-                "unit": {
-                  "en": "points",
-                  "ru": "балл."
-                },
-                "mul": -0.5,
-                "digits": 0
-              }
-            ],
-            "src": {
-              "en": "Kün’s example: one guess in four is right. Questions × 0.25, or with the penalty × (0.25 − 0.75). The idea is from OpenAI’s paper.",
-              "ru": "Пример Kün: угадывается один ответ из четырёх. Вопросы × 0,25, а со штрафом × (0,25 − 0,75). Идея из работы OpenAI."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Start taking points off for errors and guessing stops paying. That is roughly what the authors propose. There is a snag, though: not everyone will like a bot that keeps shrugging. We prefer confident company too.",
-              "ru": "Если за ошибки начать снимать баллы, угадывать станет невыгодно. Примерно это авторы и предлагают. Но есть загвоздка: бот, который то и дело признаётся, что не знает, многим не понравится. Уверенный собеседник приятнее, даже если он ошибается."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Keep in mind how it works. A model does not look the answer up; it picks a plausible next word, over and over. Plausible and true often match. Not always, though: in one study AI tools misrepresented the news 45% of the time.",
-              "ru": "Важно помнить и о том, как работает чат-бот. Он не ищет ответ в справочнике, а слово за словом подбирает самое правдоподобное продолжение. Чаще всего оно оказывается верным, но не всегда. По данным одного исследования, ИИ-сервисы искажали новости в 45% случаев."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Rare facts are the hardest for models. When one was asked for the birthday of a co-author of that very paper, it gave three different answers, all of them wrong.",
-              "ru": "Хуже всего у моделей с редкими фактами. Одну из них спросили, когда родился соавтор этого самого исследования. Она трижды назвала разные даты, и ни одна не была верной."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Worse, you cannot hear the mistake in the tone. In a 2026 preprint, five open models answered 142 questions. Three quarters of the wrong answers came without a single caveat. And when a question lacked a key detail, the models asked for it only about a third of the time.",
-              "ru": "Беда в том, что по тону ошибку не распознать. В препринте 2026 года пять открытых моделей отвечали на 142 вопроса, и три четверти неправильных ответов прозвучали совершенно уверенно. А если в вопросе не хватало важной детали, модели уточняли её лишь примерно в трети случаев."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "So what do you do? Ask the whole question: who, where, which year. Ask for a link, and open it. Check dates, figures and names somewhere else, and anything to do with health, money or the law. A confident voice proves nothing here.",
-              "ru": "Что с этим делать? Задавай вопрос подробно: о ком речь, где и когда это было. Проси ссылку на источник и обязательно открывай её. А даты, цифры, имена и всё, что касается здоровья, денег и законов, проверяй отдельно. Уверенный тон ещё не значит, что бот прав."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "A caveat for this article too: the preprint tested only open models, and the OpenAI paper comes from a company that makes chatbots itself. Other researchers may explain the errors differently.",
-              "ru": "У самих исследований тоже есть ограничения. В препринте проверяли только открытые модели, а первую работу написали в OpenAI — компании, которая сама делает чат-ботов. Другие учёные могут объяснять эти ошибки иначе."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "preprint",
-              "ru": "препринте"
-            },
-            "means": {
-              "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
-              "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
-            }
-          }
-        ],
-        "tags": [
-          {
-            "ru": "ИИ",
-            "en": "AI"
-          },
-          {
-            "ru": "Чат-боты",
-            "en": "Chatbots"
-          }
-        ],
-        "sources": [
-          {
-            "by": "arXiv, why models hallucinate",
-            "url": "https://arxiv.org/abs/2509.04664"
-          },
-          {
-            "by": "arXiv, wrong with confidence",
-            "url": "https://arxiv.org/abs/2611.18728"
-          },
-          {
-            "by": "The Conversation, the exam trap",
-            "url": "https://theconversation.com/why-openais-solution-to-ai-hallucinations-would-kill-chatgpt-tomorrow-265107"
-          },
-          {
-            "by": "The Conversation, chatbots as search",
-            "url": "https://theconversation.com/using-your-ai-chatbot-as-a-search-engine-be-careful-what-you-believe-277616"
-          }
-        ]
-      }
-    },
-    {
-      "id": "el-nino-2026",
-      "day": "2026-12-22",
-      "series": "world",
-      "title": {
-        "en": "Has the weather lost its mind? It has a name",
-        "ru": "Почему погода сошла с ума? Отчасти из-за Эль-Ниньо"
-      },
-      "line": {
-        "en": "Warm water in the Pacific is changing the weather on the other side of the world.",
-        "ru": "Вода в Тихом океане стала теплее, а последствия чувствует весь мир."
-      },
-      "art": "umbrella",
-      "full": {
-        "blocks": [
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "A heatwave nobody can remember the like of, then a flood, then a drought. It feels as if somebody broke the weather. Part of the chaos has a name: El Niño. The World Meteorological Organization (WMO) says the 2026 one could be the strongest on record.",
-              "ru": "То небывалая жара, то потоп, то засуха — кажется, погода окончательно сломалась. Отчасти в этом виноват Эль-Ниньо. По данным Всемирной метеорологической организации (ВМО), в 2026 году он может стать самым сильным за всю историю наблюдений."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "El Niño starts far from here: in the tropical Pacific the water gets warmer than usual. An extra 0.5 of a degree is enough to raise the alert.",
-              "ru": "Так называют время, когда вода в тропической части Тихого океана становится теплее обычного. Достаточно, чтобы она прогрелась всего на 0,5 градуса выше нормы, и учёные уже говорят об Эль-Ниньо."
-            }
-          },
-          {
-            "k": "levels",
-            "d": 0,
-            "title": {
-              "en": "How far above normal the water gets",
-              "ru": "Насколько вода теплее обычного"
-            },
-            "items": [
-              {
-                "name": {
-                  "en": "counts as El Niño",
-                  "ru": "уже Эль‑Ниньо"
-                },
-                "fig": {
-                  "en": "0.5°",
-                  "ru": "0,5°"
-                },
-                "v": 0.5
-              },
-              {
-                "name": {
-                  "en": "earlier strong ones",
-                  "ru": "прежние сильные"
-                },
-                "fig": {
-                  "en": "about 3°",
-                  "ru": "около 3°"
-                },
-                "v": 3
-              },
-              {
-                "name": {
-                  "en": "forecast this winter",
-                  "ru": "прогноз на эту зиму"
-                },
-                "fig": {
-                  "en": "up to 3.8°",
-                  "ru": "до 3,8°"
-                },
-                "v": 3.8
-              }
-            ],
-            "src": {
-              "en": "WMO forecast for November 2026 to January 2027, via UN News, October 2026.",
-              "ru": "Прогноз ВМО на ноябрь 2026 – январь 2027 года, по UN News, октябрь 2026 года."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "Why would a puddle, even an ocean-sized one, spoil the weather in other countries? Warm water passes its heat to the air, and the usual rains shift. One place is drenched while another’s fields dry out. In August 2026 El Niño was linked to downpours, to drought and to wildfires in Indonesia.",
-              "ru": "Как тёплая вода может испортить погоду на другом конце света? Океан отдаёт тепло воздуху, и дожди идут не там, где обычно. Где-то начинаются ливни, а где-то сохнут поля. В августе 2026 года с Эль-Ниньо связывали и сильные дожди, и засуху, и пожары в Индонезии."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "El Niño does not make new heat. It lets out what the ocean has stored, and the store is at a record high: about 90% of the extra heat trapped by greenhouse gases ends up there. So scientists talk about two causes at once. A natural swing has landed on top of warming caused by people.",
-              "ru": "При этом сам Эль-Ниньо планету не нагревает: он только выпускает тепло, которое накопил океан. А накопилось его рекордно много, ведь океан забирает около 90% лишнего тепла, которое удерживают парниковые газы. Поэтому причин у нынешней погоды сразу две: природный цикл и потепление, которое вызвал человек."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The thermometer shows the result. Over the first nine months of 2026 the planet was about 1.47 degrees warmer than before the industrial age. The past 12 years are the warmest ever measured.",
-              "ru": "Это видно и по температуре. За первые девять месяцев 2026 года на планете было примерно на 1,47 градуса теплее, чем до появления заводов и фабрик. А последние 12 лет стали самыми тёплыми за всё время измерений."
-            }
-          },
-          {
-            "k": "p",
-            "d": 1,
-            "text": {
-              "en": "The peak was expected towards the end of 2026. There is no relaxing straight after it, though: the WMO warns that the effects will be felt long afterwards.",
-              "ru": "Сильнее всего Эль-Ниньо должен был проявиться к концу 2026 года. Но сразу после этого погода в норму не придёт: в ВМО предупреждают, что последствия будут ощущаться ещё долго."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "en": "Could it reach your wallet? The UN warned that El Niño threatens harvests, above all where fields live from one rain to the next. Hunger could deepen for 50 million people.",
-              "ru": "Может ли это сказаться на ценах в магазине? В ООН предупреждали, что Эль-Ниньо угрожает урожаям, особенно там, где поля не орошают и всё зависит от дождей. Из-за него от голода могут сильнее страдать до 50 миллионов человек."
-            }
-          },
-          {
-            "k": "p",
-            "d": 0,
-            "text": {
-              "en": "What these reports do not contain is a forecast for Kazakhstan. You cannot blame every blizzard on El Niño: it shifts the odds, it does not write the timetable. The WMO expects its effects to last well into 2027.",
-              "ru": "А вот о Казахстане в этих отчётах отдельно не говорится. Поэтому винить Эль-Ниньо в каждом буране не стоит: он делает необычную погоду вероятнее, но не определяет, что будет завтра. По оценке ВМО, влиять на погоду он будет и в 2027 году."
-            }
-          }
-        ],
-        "terms": [
-          {
-            "word": {
-              "en": "greenhouse gases",
-              "ru": "парниковые газы"
-            },
-            "means": {
-              "en": "Gases such as carbon dioxide that keep heat from escaping into space. Burning coal, oil and gas adds more of them.",
-              "ru": "Газы вроде углекислого, которые не дают теплу уйти в космос. Их добавляет сжигание угля, нефти и газа."
-            }
-          }
-        ],
-        "tags": [
-          {
-            "ru": "Погода",
-            "en": "Weather"
-          },
-          {
-            "ru": "Эль-Ниньо",
-            "en": "El Niño"
-          }
-        ],
-        "sources": [
-          {
-            "by": "UN News, October 2026",
-            "url": "https://news.un.org/en/story/2026/10/1168639"
-          },
-          {
-            "by": "UN News, November 2026",
-            "url": "https://news.un.org/en/story/2026/11/1168760"
-          },
-          {
-            "by": "UN News, August heat",
-            "url": "https://news.un.org/en/story/2026/09/1168317"
           }
         ]
       }
