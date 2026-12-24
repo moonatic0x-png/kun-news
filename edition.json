@@ -1666,6 +1666,672 @@
   ],
   "more": [
     {
+      "topic": "politics",
+      "art": "parliament",
+      "title": {
+        "ru": "Мясо для кафе будут пускать только через проверенный убой",
+        "en": "Meat for cafes will pass only through inspected slaughter"
+      },
+      "line": {
+        "ru": "Курултай принял в третьем чтении закон о ветеринарии: убойные площадки перестанут быть разрешённым местом убоя, а на отрасль планируют выделять около 27 млрд тенге в год.",
+        "en": "The Kurultai passed a veterinary law in its third reading: slaughter yards will no longer be allowed places to slaughter, and the sector is set to get about 27 billion tenge a year."
+      },
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-24/tsse-v-kazahstane-uzhestochat-pravila-uboya-skota-i-prodazhi-myasa-deputaty-prinyali-zakon/",
+      "lang": "ru",
+      "day": "2026-12-24",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Если ты заказываешь в кафе мясо на углях, тебе вряд ли приходит в голову, где зарезали барана. Скоро ответ станет коротким: только на установленных объектах убоя. 23 декабря Курултай, парламент Казахстана, принял в третьем чтении закон, который ужесточает требования в ветеринарии.",
+              "en": "If you order grilled meat in a cafe, you probably never wonder where the sheep was slaughtered. Soon that question will have a short answer: only at designated slaughter facilities. On 23 December the Kurultai, Kazakhstan’s parliament, passed in its third reading a law that tightens veterinary rules."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "По данным пресс-службы Курултая, закон усилит контроль за продажей мяса и ограничит места убоя сельхозживотных. Убойные площадки исключат из списка разрешённых мест. Дальше документ отправят на подпись президенту, поэтому новые правила пока не действуют.",
+              "en": "According to the Kurultai press service, the law will tighten control over meat sales and limit where farm animals may be slaughtered. Slaughter yards will also be dropped from the list of permitted slaughter places. The document now goes to the president for signature, so the new rules are not in force yet."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Отдельный блок касается общепита, то есть кафе, столовых и ресторанов. Для мяса, которое идёт им, вводят запрет на убой вне установленных объектов. Кроме того, такое мясо нельзя будет пускать в дело без предубойного осмотра и ветеринарно-санитарной экспертизы, которую проводит ветеринар.",
+              "en": "A separate block covers catering, meaning cafes, canteens and restaurants. Animals meant for them may not be slaughtered outside designated facilities. Their meat also cannot be used without a pre-slaughter inspection and a veterinary and sanitary examination, a check carried out by a vet."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Торговые точки, где продают животных, мясо и сырьё животного происхождения, будут проверять постоянно. Если появится подозрение на особо опасную болезнь скота, временные меры смогут ввести ещё до окончательного диагноза или карантина. К ним относятся изоляция животных, ограничение работы хозяйства и остановка заготовки, убоя, перевозки и продажи.",
+              "en": "Shops and markets that sell animals, meat and animal raw materials will be inspected constantly, not now and then. If a particularly dangerous livestock disease is suspected, temporary measures may start before a final diagnosis or quarantine. These include isolating animals, limiting a farm’s work and halting procurement, slaughter, transport and sales."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Путь закона о ветеринарии",
+              "en": "The path of the veterinary law"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "23 декабря",
+                  "en": "23 December"
+                },
+                "text": {
+                  "ru": "Курултай принял закон во втором и третьем чтениях.",
+                  "en": "The Kurultai passed the law in its second and third readings."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Подпись президента",
+                  "en": "President’s signature"
+                },
+                "text": {
+                  "ru": "После третьего чтения закон направляют президенту.",
+                  "en": "After the third reading the law is sent to the president."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "ru": "Вступление в силу",
+                  "en": "Entry into force"
+                },
+                "text": {
+                  "ru": "Новые требования пока не действуют, дату вступления в силу источники не называют.",
+                  "en": "The new requirements are not in force yet, and the sources give no start date."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "ru": "Пресс-служба Курултая, через Kursiv и Vlast",
+              "en": "Kurultai press service, via Kursiv and Vlast"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Ответственность хозяев скота тоже вырастет. Организованные хозяйства будут обязаны за свой счёт метить животных, держать в штате ветеринара или привлекать его со стороны и маркировать продукцию, препараты и корма. Заодно закон запрещает давать продуктивным животным стимуляторы роста и антибиотики, которыми лечат людей.",
+              "en": "Livestock owners will also carry more responsibility. Organised farms will have to tag their animals at their own expense, keep a vet on staff or hire one, and label produce, medicines and feed. The law also bans giving productive animals growth stimulants and antibiotics meant for treating people."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Деньги на это тоже заложены. По словам депутата Боты Елеусизовой, из бюджета планируют выделять около 27 млрд тенге в год, в том числе на повышение зарплат ветеринарам. Им обещают выплаты к отпуску, равные двум окладам, надбавки за учёную степень, спецодежду и оборудование. Ещё появится ветеринарный статуарный орган, общественная организация для защиты прав ветеринарных врачей.",
+              "en": "Money is set aside for this too. According to MP Bota Yeleusizova, the budget is set to provide about 27 billion tenge a year, partly for higher vets’ pay. Vets are promised a holiday payment equal to two monthly salaries, bonuses for an academic degree, work clothes and equipment. A veterinary statutory body will also appear, a public organisation to defend vets’ rights."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Получается, что ветеринар станет заметнее и в хозяйстве, и на рынке. Для владельцев скота это новые обязанности, а для посетителя кафе — надежда, что мясо на тарелке кто-то осмотрел до кухни. Когда президент подпишет закон и с какого дня он заработает, пока неизвестно.",
+              "en": "So the vet will become more visible both on the farm and at the market. For people who keep livestock this means new duties, and for a cafe customer it is a hope that someone looked at the meat before it reached the kitchen. When the president will sign the law and from what day it will apply is not yet known."
+            }
+          }
+        ],
+        "terms": [
+          {
+            "word": {
+              "ru": "Курултай",
+              "en": "Kurultai"
+            },
+            "means": {
+              "ru": "Парламент Казахстана, который принимает законы.",
+              "en": "Kazakhstan’s parliament, which passes laws."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-24/tsse-v-kazahstane-uzhestochat-pravila-uboya-skota-i-prodazhi-myasa-deputaty-prinyali-zakon/"
+          },
+          {
+            "by": "Vlast",
+            "url": "https://vlast.kz/novosti/72063-kurultaj-prinal-zakonoproekt-predusmatrivausij-povysenie-zarplat-veterinaram.html"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "nature",
+      "art": "paw",
+      "title": {
+        "ru": "Под Атырау волки напали на лошадь, в сёлах их не нашли",
+        "en": "Wolves attacked a horse near Atyrau; none were found in villages"
+      },
+      "line": {
+        "ru": "Инспекция подтвердила нападение волков на лошадь возле села Дамба, при этом на части роликов из соцсетей оказалась собака хаски, а на людях волки не нападали.",
+        "en": "The inspection confirmed wolves attacked a horse near the village of Damba, while some social-media clips turned out to show a husky, and no wolves attacked people."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/atyirauskoy-oblasti-ofitsialno-podtverdili-napadenie-volkov-615922/",
+      "lang": "ru",
+      "day": "2026-12-24",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "В Атырауской области официально подтвердили, что волки напали на лошадь рядом с селом Дамба. Об этом сообщила областная инспекция лесного хозяйства и животного мира, а проверку проводил Комитет лесного хозяйства и животного мира. Сообщения о нападении разошлись 20 декабря, и потом несколько дней спорили, правда ли хищники подобрались к Атырау.",
+              "en": "In the Atyrau region, officials have confirmed that wolves attacked a horse near the village of Damba. The regional territorial inspectorate for forestry and wildlife reported this, and the Forestry and Wildlife Committee carried out the check. Reports of the attack spread on 20 December, and for several days social media argued over whether predators had really come close to Atyrau."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "После этих сообщений о встречах с волками заговорили и в других сёлах, и в микрорайонах Атырау. В Threads и Instagram разошлись фото и видео волков на заснеженных улицах, а родители волновались за детей, идущих в школу в темноте. Появлялись даже сообщения о нападении на женщину с детьми.",
+              "en": "After those reports, residents of other villages and of Atyrau neighbourhoods also began describing encounters with wolves. Photos and videos of wolves on snowy streets spread on Threads and Instagram, and parents worried about children walking to school in the dark. There were even reports of an attack on a woman with children."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "22 декабря власти области провели экстренную встречу для журналистов. Руководитель областного управления природных ресурсов Арман Мулдашев сказал, что сведения о нападении на женщину с детьми не подтвердились. На поиски отправили три мобильные группы. Они прочесали сёла с окрестностями, а также земли природного резервата «Акжайык», в том числе с помощью беспилотников.",
+              "en": "On 22 December regional authorities held an emergency meeting with journalists. Arman Muldashev, head of the regional natural resources department, said the reports of an attack on a woman with children were not confirmed. Three mobile teams went out to search, checking settlements, their surroundings and the Akzhayik nature reserve, using drones as well."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Как развивалась история с волками",
+              "en": "How the wolf story developed"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "20 декабря",
+                  "en": "20 December"
+                },
+                "text": {
+                  "ru": "Разошлись сообщения о нападении волков на лошадь возле села Дамба.",
+                  "en": "Reports spread that wolves had attacked a horse near the village of Damba."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "22 декабря",
+                  "en": "22 December"
+                },
+                "text": {
+                  "ru": "Власти провели экстренную встречу для журналистов, начались рейды с беспилотниками.",
+                  "en": "Authorities held an emergency meeting with journalists, and searches with drones began."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "23–24 декабря",
+                  "en": "23–24 December"
+                },
+                "text": {
+                  "ru": "Инспекция подтвердила нападение на лошадь и сообщила, что в сёлах волков не нашли.",
+                  "en": "The inspectorate confirmed the attack on the horse and said no wolves were found in the villages."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "ru": "Областная территориальная инспекция, через Tengrinews и Kursiv",
+              "en": "Regional territorial inspectorate, via Tengrinews and Kursiv"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "По итогам рейдов в обследованных населённых пунктах волков не обнаружили. Заодно выяснилось, что на отдельных видео из соцсетей снята собака породы хаски, а часть фотографий, судя по всему, создана или изменена искусственным интеллектом. По данным Kursiv, история успела стать мемом, и в том же ночном переулке на снимках появились медведи, кабаны и даже тираннозавр.",
+              "en": "The searches found no wolves in the settlements that were checked. It also turned out that some social-media videos showed a husky dog, and some photos show signs of being made or edited with artificial intelligence. According to Kursiv, the story became a meme, and bears, wild boars and even a tyrannosaur appeared in pictures of the same night alley."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "По официальным данным, волки ни разу не нападали на людей. При этом, несмотря на результаты рейдов, сельчан призвали провожать детей в школу. Ещё им советуют не выходить в одиночку за пределы села ночью, держать домашний скот ночью в загонах, а при встрече с волком сразу звонить по номерам 102 или 109.",
+              "en": "There are no officially registered cases of wolves attacking people. Still, despite the search results, villagers were urged to walk their children to school. They are also advised not to go alone outside the village at night, to keep livestock in pens overnight, and to call 102 or 109 at once if they see a wolf."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Сколько волков живёт в области, известно по зимнему учёту 2026 года: волков насчитали 2 151, а шакалов — 3 877. В этом году власти разрешили отстрел 1 067 волков и 1 357 шакалов. В инспекции заверяют, что ситуация под контролем, а рейды и наблюдение за территориями продолжаются.",
+              "en": "A winter count in 2026 put the region’s population at 2,151 wolves and 3,877 jackals. This year authorities allowed 1,067 wolves and 1,357 jackals to be shot. The inspectorate says the situation is under control, and searches and monitoring of the area continue."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/kazakhstan_news/atyirauskoy-oblasti-ofitsialno-podtverdili-napadenie-volkov-615922/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-23/svvo-selchan-v-atyrauskoi-oblasti-prizvali-provozhat-detei-v-shkolu-iz-za-volkov/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "world",
+      "art": "globe",
+      "title": {
+        "ru": "ООН впервые возглавит женщина, но только на два месяца",
+        "en": "A woman will lead the UN for the first time, but only for two months"
+      },
+      "line": {
+        "ru": "Генассамблея утвердила Кэтрин Поллард исполняющей обязанности генсека с 1 января по 28 февраля 2027 года, потому что Совбез так и не выбрал постоянного преемника Гутерриша.",
+        "en": "The General Assembly approved Catherine Pollard as acting secretary-general from 1 January to 28 February 2027, because the Security Council has not chosen a permanent successor to Guterres."
+      },
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-24/tsse-ketrin-pollard-oficzialno-naznachili-ispolnyayushhei-obyazannosti-genseka-oon/",
+      "lang": "ru",
+      "day": "2026-12-24",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Если ты следишь за новостями ООН, то знаешь, что во главе организации всегда стояли мужчины. С 1 января это изменится, хотя и ненадолго. 23 декабря Генеральная Ассамблея ООН утвердила Кэтрин Поллард, дипломата из Гайаны, исполняющей обязанности генерального секретаря.",
+              "en": "If you follow UN news, you are used to seeing men at the head of the organisation. From 1 January that will change, though not for long. On 23 December the UN General Assembly approved Catherine Pollard, a diplomat from Guyana, as acting secretary-general."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "По данным Reuters, которые приводит Kursiv, она станет первой женщиной во главе ООН за 81 год существования организации. Полномочия Поллард продлятся до 28 февраля 2027 года. Временное назначение понадобилось потому, что члены Совета Безопасности не договорились, кто сменит Антониу Гутерриша, срок которого истекает 31 декабря.",
+              "en": "According to Reuters, as cited by Kursiv, she will be the first woman to lead the UN in its 81 years. Pollard’s term runs until 28 February 2027. The temporary appointment was needed because Security Council members could not agree on who should replace António Guterres, whose term ends on 31 December."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "С июля 2026 года Совбез провёл 11 неофициальных голосований. Ни один из семи кандидатов не получил поддержки всех пяти постоянных членов: США, России, Китая, Великобритании и Франции. У каждого из них есть право вето, поэтому одного голоса против достаточно, чтобы остановить кандидата.",
+              "en": "Since July 2026 the Security Council has held 11 informal votes. None of the seven candidates won the support of all five permanent members: the US, Russia, China, the UK and France. Each of them has a veto, so a single vote against is enough to stop a candidate."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Как ООН получила временного руководителя",
+              "en": "How the UN got a temporary leader"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "21 декабря",
+                  "en": "21 December"
+                },
+                "text": {
+                  "ru": "Совет Безопасности рекомендовал Поллард на пост исполняющей обязанности генсека.",
+                  "en": "The Security Council recommended Pollard for the post of acting secretary-general."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "23 декабря",
+                  "en": "23 December"
+                },
+                "text": {
+                  "ru": "Генеральная Ассамблея утвердила её назначение.",
+                  "en": "The General Assembly approved her appointment."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "31 декабря",
+                  "en": "31 December"
+                },
+                "text": {
+                  "ru": "Заканчивается срок полномочий Антониу Гутерриша.",
+                  "en": "António Guterres’s term ends."
+                },
+                "done": false
+              },
+              {
+                "head": {
+                  "ru": "1 января — 28 февраля 2027",
+                  "en": "1 January to 28 February 2027"
+                },
+                "text": {
+                  "ru": "Поллард исполняет обязанности генсека, пока идёт выбор постоянного руководителя.",
+                  "en": "Pollard serves as acting secretary-general while the choice of a permanent leader continues."
+                },
+                "done": false
+              }
+            ],
+            "src": {
+              "ru": "ООН и Reuters, через Kursiv, NUR.KZ и Vlast",
+              "en": "UN and Reuters, via Kursiv, NUR.KZ and Vlast"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Решение Ассамблеи, в которую входят 193 государства, опиралось на рекомендацию Совбеза от 21 декабря. По условиям этой резолюции Поллард не может претендовать на постоянный пост, так что в кресле она будет ровно столько, сколько нужно, чтобы найти другого человека. По данным Kursiv, она станет ещё и первым временным руководителем ООН с 1961 года.",
+              "en": "The Assembly, which has 193 member states, acted on a Security Council recommendation from 21 December. Under that resolution Pollard cannot be considered for the permanent post, so she will hold the chair only as long as it takes to find someone else. According to Kursiv, she will also be the first temporary UN leader since 1961."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Поллард 66 лет, и в системе ООН она работает с 1989 года. В 2008 году тогдашний генсек Пан Ги Мун назначил её своим помощником по управлению персоналом. В 2015 году она стала заместителем генсека по делам Генассамблеи и конференционному управлению, а с сентября 2019 года отвечает за стратегию и контроль в управлении, включая бюджет.",
+              "en": "Pollard is 66 and has worked in the UN system since 1989. In 2008 then secretary-general Ban Ki-moon made her his assistant for human resources management. In 2015 she became under-secretary-general for General Assembly affairs and conference management, and since September 2019 she has overseen strategy and management oversight, including the budget."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Kursiv отмечает и казахстанскую деталь. В 2011–2013 годах нынешний президент Казахстана Касым-Жомарт Токаев был заместителем генсека и руководил отделением ООН в Женеве. Поллард в то же время ведала кадрами секретариата в Нью-Йорке. Сама она после назначения сказала, что хочет передать следующему генсеку организацию, которая работает в полную силу. Поиск постоянного руководителя продолжится, но когда он закончится, источники не сообщают.",
+              "en": "Kursiv also notes a Kazakh detail. In 2011–2013 Kazakhstan’s current president, Kassym-Jomart Tokayev, was a deputy secretary-general running the UN office in Geneva. At the same time Pollard oversaw personnel at the secretariat in New York. After her appointment she said she wants to hand the next secretary-general an organisation working at full strength. The search for a permanent leader will continue, but the sources do not say when it will end."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-24/tsse-ketrin-pollard-oficzialno-naznachili-ispolnyayushhei-obyazannosti-genseka-oon/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/world/2471592-ketrin-pollard-naznachili-ispolnyayushchey-obyazannosti-genseka-oon/"
+          },
+          {
+            "by": "Vlast",
+            "url": "https://vlast.kz/novosti/72071-oon-utverdila-ketrin-pollard-na-dolznost-vrio-generalnogo-sekretara.html"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "country",
+      "art": "tap",
+      "title": {
+        "ru": "В Семее под бывшим общежитием стоят канализационные стоки",
+        "en": "Sewage sits under a former dormitory in Semey"
+      },
+      "line": {
+        "ru": "В трёхэтажном доме на улице Терешковой, 6/8, где живут 18 семей, стоки скапливаются под первым этажом, а жилищная инспекция говорит, что ремонт — обязанность собственников.",
+        "en": "In a three-storey building at 6/8 Tereshkova Street, home to 18 families, sewage collects under the ground floor, and the housing inspectorate says repairs are the owners’ responsibility."
+      },
+      "by": "Kursiv",
+      "url": "https://kz.kursiv.media/2026-12-24/tsse-zhiteli-mnogoetazhki-v-semee-pozhalovalis-na-zatoplenie-doma-kanalizaczionnymi-stokami/",
+      "lang": "ru",
+      "day": "2026-12-24",
+      "via": {
+        "ru": "КТК",
+        "en": "KTK"
+      },
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "В Семее жители трёхэтажного дома по улице Терешковой, 6/8, жалуются на постоянную сырость и тяжёлый запах в квартирах. Под зданием бывшего общежития скапливаются канализационные стоки. Об этом рассказал телеканал КТК, а его сюжет пересказали Kursiv и NUR.KZ.",
+              "en": "In Semey, residents of a three-storey building at 6/8 Tereshkova Street complain of constant damp and a heavy smell in their flats. Sewage collects under the former dormitory. The KTK TV channel reported this, and Kursiv and NUR.KZ retold its report."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "По словам жильцов, проблемы с канализацией здесь бывали и раньше, но такого сильного затопления ещё не случалось. Запах проникает в квартиры и подъезды, и проветривание не помогает. Жители опасаются плесени и распространения инфекций.",
+              "en": "Residents say the building had sewage problems before, but never flooding this bad. The smell gets into flats and stairwells, and airing the rooms does not help. Residents fear mould and the spread of infections."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "В доме живут 18 семей, среди них пенсионеры, многодетные семьи и люди с инвалидностью. Одна из жительниц, многодетная мать, рассказала КТК, что её ребёнок болеет астмой и тяжело переносит сырость. У многих жильцов, по данным Kursiv, нет денег на капитальный ремонт и возможности временно переехать.",
+              "en": "The building is home to 18 families, including pensioners, large families and people with disabilities. One resident, a mother of several children, told KTK that her child has asthma and struggles with the damp. According to Kursiv, many residents have neither the money for major repairs nor anywhere to move temporarily."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Жильцы не раз собирали деньги на ремонт коммуникаций и откачку стоков, но помогало это ненадолго. Трубы у первого подъезда чистили и меняли на пластиковые, однако проблема вернулась. Сами жители считают, что причина в неисправных трубах.",
+              "en": "Residents have repeatedly pooled money to repair pipes and pump out sewage, but the relief never lasted. Pipes by the first entrance were cleaned and replaced with plastic ones, yet the problem came back. The residents themselves believe faulty pipes are the cause."
+            }
+          },
+          {
+            "k": "sides",
+            "d": 1,
+            "title": {
+              "ru": "Как жильцы и инспекция видят ремонт",
+              "en": "How residents and the inspectorate see the repairs"
+            },
+            "sides": [
+              {
+                "who": {
+                  "ru": "Жильцы дома",
+                  "en": "Residents"
+                },
+                "says": {
+                  "ru": "Собирали деньги и ремонтировали трубы, но из-за отсутствия подвала добраться до них трудно, а на капитальный ремонт средств нет.",
+                  "en": "They pooled money and repaired pipes, but without a basement the pipes are hard to reach, and there is no money for major repairs."
+                }
+              },
+              {
+                "who": {
+                  "ru": "Жилищная инспекция",
+                  "en": "Housing inspectorate"
+                },
+                "says": {
+                  "ru": "Внутридомовые трубы — общее имущество собственников, поэтому платить за их капитальный ремонт должны сами жильцы.",
+                  "en": "Pipes inside the building are the owners’ common property, so the residents themselves must pay for major repairs."
+                }
+              }
+            ],
+            "src": {
+              "ru": "Пересказ по сюжету КТК, через Kursiv и NUR.KZ",
+              "en": "Retold from the KTK report, via Kursiv and NUR.KZ"
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Дело осложняет устройство здания: подвала в нём нет, и к трубам можно подобраться только через небольшие люки. Собственники полагают, что для полной замены коммуникаций нужно будет разобрать полы и стены квартир на первом этаже.",
+              "en": "The building’s design makes things harder: it has no basement, and the pipes can be reached only through small hatches. Owners think that fully replacing the pipes would mean opening floors and walls in the ground-floor flats."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Специалисты городской жилищной инспекции, как там сообщили, уже побывали в доме. Техническое обследование здания намечено на 2027 год. При этом, по словам чиновников, ремонтировать внутридомовые коммуникации должны сами собственники, потому что по закону эти трубы считаются общим имуществом.",
+              "en": "The city housing inspectorate said its specialists have already visited. A technical survey of the building is planned for 2027. At the same time, officials say the owners themselves must repair the pipes inside the building, because the law treats them as common property."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Жильцы могут воспользоваться программой модернизации жилья, но сначала им нужно создать орган управления домом. По данным NUR.KZ, такого органа до сих пор нет. Признают ли здание аварийным и когда удастся устранить проблему, пока неизвестно.",
+              "en": "Residents can use the housing modernisation programme, but first they need to set up a building management body. According to NUR.KZ, no such body exists yet. Whether the building will be declared unsafe, and when the problem can be fixed, is not yet known."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-24/tsse-zhiteli-mnogoetazhki-v-semee-pozhalovalis-na-zatoplenie-doma-kanalizaczionnymi-stokami/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2471610-zapah-uzhas-zhiteli-trehetazhki-v-semee-zadyhayutsya-v-svoih-kvartirah-iz-za-nechistot/"
+          }
+        ]
+      }
+    },
+    {
+      "topic": "science",
+      "art": "rocket",
+      "title": {
+        "ru": "Starship впервые вернул на Землю обе ступени за один полёт",
+        "en": "Starship brought both stages back to Earth in one flight"
+      },
+      "line": {
+        "ru": "После запуска 21 декабря ускоритель Super Heavy и корабль Starship поймали механические захваты стартовой башни в Техасе, и обе ступени планируют использовать повторно.",
+        "en": "After the 21 December launch, the Super Heavy booster and the Starship craft were caught by the launch tower’s mechanical arms in Texas, and both stages are to be reused."
+      },
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/world_news/spacex-sovershila-fundamentalnyiy-proryiv-otkryivayuschiy-615911/",
+      "lang": "ru",
+      "day": "2026-12-23",
+      "full": {
+        "blocks": [
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Если тебе хоть раз попадался запуск ракеты, то знаешь, чем он обычно заканчивается: ступени падают в океан или сгорают, и в следующий раз всё строят заново. 21 и 22 декабря компания SpaceX впервые вернула орбитальную ракету целиком. И ускоритель Super Heavy, и корабль Starship поймали механические захваты стартовой башни на космодроме Starbase в Техасе.",
+              "en": "If you have ever watched a rocket launch, you know how it usually ends: the stages fall into the ocean or burn up, and next time everything is built again. On 21 and 22 December the company SpaceX brought an orbital rocket back whole for the first time. Both the Super Heavy booster and the Starship craft were caught by the mechanical arms of the launch tower at Starbase in Texas."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Запуск состоялся днём 21 декабря, это был 16-й испытательный полёт Starship. Примерно через 6,5 минуты после старта ускоритель вернулся на стартовую площадку. Раньше сажать ускорители этой модели на башню не удавалось.",
+              "en": "The launch took place in the daytime on 21 December and was Starship’s 16th test flight. About 6.5 minutes after liftoff the booster returned to the launch pad. Earlier attempts to land boosters of this model at the tower had not succeeded."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Сам корабль вышел на орбиту и провёл там около 22 часов. 22 декабря он затормозил двигателем, чтобы сойти с орбиты, прошёл атмосферу и вернулся к той же башне, где его тоже поймали захватами. Так обе части ракеты оказались на земле целыми.",
+              "en": "The craft itself reached orbit and stayed there for about 22 hours. On 22 December it fired an engine to leave orbit, entered the atmosphere and returned to the same tower, where the arms caught it too. So both parts of the rocket ended up on the ground intact."
+            }
+          },
+          {
+            "k": "steps",
+            "d": 1,
+            "title": {
+              "ru": "Как прошёл 16-й полёт Starship",
+              "en": "How Starship’s 16th flight went"
+            },
+            "steps": [
+              {
+                "head": {
+                  "ru": "21 декабря, день",
+                  "en": "21 December, daytime"
+                },
+                "text": {
+                  "ru": "Starship стартовал с космодрома Starbase в Техасе.",
+                  "en": "Starship lifted off from Starbase in Texas."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Примерно через 6,5 минуты",
+                  "en": "About 6.5 minutes later"
+                },
+                "text": {
+                  "ru": "Ускоритель Super Heavy вернулся, и его поймали захваты башни.",
+                  "en": "The Super Heavy booster came back and was caught by the tower’s arms."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "Около 22 часов на орбите",
+                  "en": "About 22 hours in orbit"
+                },
+                "text": {
+                  "ru": "Корабль Starship летал вокруг Земли.",
+                  "en": "The Starship craft circled the Earth."
+                },
+                "done": true
+              },
+              {
+                "head": {
+                  "ru": "22 декабря",
+                  "en": "22 December"
+                },
+                "text": {
+                  "ru": "Корабль вернулся к башне, и его тоже поймали захваты.",
+                  "en": "The craft returned to the tower and was caught by the arms as well."
+                },
+                "done": true
+              }
+            ],
+            "src": {
+              "ru": "SpaceX, через Tengrinews, NUR.KZ и Informburo",
+              "en": "SpaceX, via Tengrinews, NUR.KZ and Informburo"
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Глава SpaceX Илон Маск написал во вторник в соцсети X, что корабль и ускоритель в хорошем состоянии и их используют повторно. Многоразовость он назвал прорывом, без которого людям почти невозможно жить на нескольких планетах. Логика простая: если ракету не нужно строить заново после каждого полёта, запуски могут стать заметно дешевле.",
+              "en": "SpaceX head Elon Musk wrote on X on Tuesday that the craft and the booster are in good condition and will be flown again. He called reusability a breakthrough without which people could hardly live on several planets. The logic is simple: if a rocket does not have to be built again after every flight, launches can become much cheaper."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "В ноябре, по данным Informburo, SpaceX впервые поймала корабль Starship после возвращения с орбиты, но ускоритель тогда упал в Мексиканский залив. Теперь обе ступени вернулись за один полёт. Когда компания снова запустит возвращённые ступени, источники не сообщают.",
+              "en": "In November, according to Informburo, SpaceX caught the Starship craft after its return from orbit for the first time, but the booster fell into the Gulf of Mexico that time. Now both stages came back in a single flight. The sources do not say when the company will fly the recovered stages again."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "by": "Tengrinews",
+            "url": "https://tengrinews.kz/world_news/spacex-sovershila-fundamentalnyiy-proryiv-otkryivayuschiy-615911/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/world/2471484-spacex-vpervye-v-istorii-vernula-na-zemlyu-vsyu-raketu-starship/"
+          },
+          {
+            "by": "Informburo",
+            "url": "https://informburo.kz/novosti/spacex-vpervye-vernula-na-zemliu-obe-stupeni-rakety-starship-za-odin-polet"
+          }
+        ]
+      }
+    },
+    {
       "topic": "money",
       "title": {
         "ru": "Покупки наличных долларов упали до минимума с 2022 года",
