@@ -129,6 +129,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Топливо",
+            "en": "Fuel"
+          },
+          {
+            "ru": "Граница",
+            "en": "Borders"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -251,6 +261,20 @@
               "ru": "Пока расценки остаются прежними. Имеет смысл просто следить за квитанцией: когда цифры появятся, они появятся именно там.",
               "en": "For now the rates stay the same. The useful thing is to watch the bill: when the figures appear, that is where they will show up."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Тарифы",
+            "en": "Tariffs"
+          },
+          {
+            "ru": "Коммуналка",
+            "en": "Utilities"
+          },
+          {
+            "ru": "Экология",
+            "en": "Environment"
           }
         ],
         "sources": [
@@ -392,6 +416,16 @@
               "ru": "Эта область снова покажется с Земли примерно через неделю, уже в конце декабря. Насколько сильным может быть удар по зондам и есть ли риск для Земли, Tengrinews и NUR.KZ не сообщают. Пока учёные прямо пишут: непонятны и источник взрыва, и его причины.",
               "en": "Earth will see this region again in about seven days, at the end of December. Tengrinews and NUR.KZ do not say how hard a hit on the probes might be, or whether Earth faces any risk. For now the scientists write plainly that neither the source of the blast nor its cause is known."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Солнце",
+            "en": "The Sun"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
           }
         ],
         "sources": [
@@ -544,6 +578,20 @@
               "ru": "Когда появятся QR-коды и как быстро ответят на жалобы, Kursiv и NUR.KZ не уточняют. Если самочувствие резко ухудшилось, одного приложения мало: в таких случаях нужен врач.",
               "en": "Neither Kursiv nor NUR.KZ says when the QR codes will appear or how quickly complaints will be answered. If someone suddenly feels much worse, the app is not enough: that is a moment to see a doctor."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Лекарства",
+            "en": "Medicines"
+          },
+          {
+            "ru": "Цены",
+            "en": "Prices"
+          },
+          {
+            "ru": "Приложения",
+            "en": "Apps"
           }
         ],
         "sources": [
@@ -714,6 +762,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Энергетики",
+            "en": "Energy drinks"
+          },
+          {
+            "ru": "Налоги",
+            "en": "Taxes"
+          },
+          {
+            "ru": "Цены",
+            "en": "Prices"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -867,6 +929,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Караганда",
+            "en": "Karaganda"
+          },
+          {
+            "ru": "Воздух",
+            "en": "Air quality"
+          },
+          {
+            "ru": "Экология",
+            "en": "Environment"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -1009,6 +1085,16 @@
               "ru": "По Южной и Центральной Азии вычислительные мощности остаются слабым местом со средним баллом 12,19. Когда запустят дата-центр на 500 мегаватт, The Astana Times и Tengrinews не уточняют. Tengrinews датирует закон об ИИ ноябрём 2025 года, а The Astana Times пишет о законе 2026 года: в текстах изданий здесь расхождение.",
               "en": "Across South and Central Asia, computing power remains the weak spot, with an average score of 12.19. Neither The Astana Times nor Tengrinews says when the 500-megawatt centre will open. Tengrinews dates the AI law to November 2025, while The Astana Times writes of a 2026 law: the outlets differ on that point."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Рейтинги",
+            "en": "Rankings"
           }
         ],
         "sources": [
@@ -1159,6 +1245,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Барыс",
+            "en": "Barys"
+          },
+          {
+            "ru": "Хоккей",
+            "en": "Ice hockey"
+          },
+          {
+            "ru": "КХЛ",
+            "en": "KHL"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -1300,6 +1400,25 @@
             }
           }
         ],
+        "links": [
+          {
+            "word": {
+              "ru": "видео ZTB News",
+              "en": "ZTB News video"
+            },
+            "url": "https://kz.kursiv.media/2026-12-23/ezif-zaderzhan-kontraktnik-izbivshii-12-soldat-v-naczgvardii-kazahstana/"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Армия",
+            "en": "Army"
+          },
+          {
+            "ru": "Нацгвардия",
+            "en": "National Guard"
+          }
+        ],
         "sources": [
           {
             "by": "Kazinform",
@@ -1413,6 +1532,20 @@
               "ru": "Когда правила заработают, источники не говорят. Шаталов ранее ждал подписи президента в первой половине следующего года, если заключения придут вовремя. Пока заказ из-за рубежа по-прежнему зависит от тарифа площадки и твоей осторожности.",
               "en": "The sources do not say when the rules will start. Shatalov earlier expected the president’s signature in the first half of next year if the reviews arrive on time. For now an order from abroad still depends on the platform’s terms and your own caution."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Temu",
+            "en": "Temu"
+          },
+          {
+            "ru": "Маркетплейсы",
+            "en": "Marketplaces"
+          },
+          {
+            "ru": "Права потребителей",
+            "en": "Consumer rights"
           }
         ],
         "sources": [
@@ -1539,6 +1672,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Электричество",
+            "en": "Electricity"
+          },
+          {
+            "ru": "Морозы",
+            "en": "Frost"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -1649,6 +1792,20 @@
               "ru": "Ни Tengri Life, ни Inbusiness не уточняют породу щенков и как они оказались на улице в Косшы. Зато известно главное для этой зимы: оба остались вместе и больше не ночуют на снегу.",
               "en": "Neither Tengri Life nor Inbusiness says what breed the puppies are or how they ended up outside in Kosshy. What is known, and what matters this winter, is that both stayed together and no longer sleep on the snow."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Косшы",
+            "en": "Kosshy"
+          },
+          {
+            "ru": "Животные",
+            "en": "Animals"
+          },
+          {
+            "ru": "Соцсети",
+            "en": "Social media"
           }
         ],
         "sources": [
@@ -1798,6 +1955,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Еда",
+            "en": "Food"
+          },
+          {
+            "ru": "Законы",
+            "en": "Laws"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -1841,6 +2008,25 @@
             "text": {
               "ru": "После этих сообщений о встречах с волками заговорили и в других сёлах, и в микрорайонах Атырау. В Threads и Instagram разошлись фото и видео волков на заснеженных улицах, а родители волновались за детей, идущих в школу в темноте. Появлялись даже сообщения о нападении на женщину с детьми.",
               "en": "After those reports, residents of other villages and of Atyrau neighbourhoods also began describing encounters with wolves. Photos and videos of wolves on snowy streets spread on Threads and Instagram, and parents worried about children walking to school in the dark. There were even reports of an attack on a woman with children."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Один из снимков",
+              "en": "One of the pictures"
+            },
+            "url": "https://www.threads.com/@salta._9009/post/DhOGGPOpNTk",
+            "who": "@salta._9009",
+            "what": {
+              "ru": "Ночная заснеженная улица. Вдалеке, под фонарями, стоит зверь, похожий на волка.",
+              "en": "A snowy street at night. Far off, under the street lamps, stands an animal that looks like a wolf."
+            },
+            "doubt": "unsure",
+            "src": {
+              "ru": "Пост в Threads, 21 декабря. Его показал «Курсив».",
+              "en": "Threads post, 21 December, shown by Kursiv."
             }
           },
           {
@@ -1923,6 +2109,29 @@
             }
           }
         ],
+        "links": [
+          {
+            "word": {
+              "ru": "отдельных видео из соцсетей",
+              "en": "some social-media videos"
+            },
+            "url": "https://tengrinews.kz/kazakhstan_news/atyirauskoy-oblasti-ofitsialno-podtverdili-napadenie-volkov-615922/"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Волки",
+            "en": "Wolves"
+          },
+          {
+            "ru": "Атырау",
+            "en": "Atyrau"
+          },
+          {
+            "ru": "Животные",
+            "en": "Animals"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -1931,6 +2140,10 @@
           {
             "by": "Kursiv",
             "url": "https://kz.kursiv.media/2026-12-23/svvo-selchan-v-atyrauskoi-oblasti-prizvali-provozhat-detei-v-shkolu-iz-za-volkov/"
+          },
+          {
+            "by": "Kursiv",
+            "url": "https://kz.kursiv.media/2026-12-22/zhki-volki-ili-neyroset-v-atyrau-obsuzhdayut-nochnye-foto-zhivotnyh-na-ulicah/"
           }
         ]
       }
@@ -2057,6 +2270,16 @@
               "ru": "Kursiv отмечает и казахстанскую деталь. В 2011–2013 годах нынешний президент Казахстана Касым-Жомарт Токаев был заместителем генсека и руководил отделением ООН в Женеве. Поллард в то же время ведала кадрами секретариата в Нью-Йорке. Сама она после назначения сказала, что хочет передать следующему генсеку организацию, которая работает в полную силу. Поиск постоянного руководителя продолжится, но когда он закончится, источники не сообщают.",
               "en": "Kursiv also notes a Kazakh detail. In 2011–2013 Kazakhstan’s current president, Kassym-Jomart Tokayev, was a deputy secretary-general running the UN office in Geneva. At the same time Pollard oversaw personnel at the secretariat in New York. After her appointment she said she wants to hand the next secretary-general an organisation working at full strength. The search for a permanent leader will continue, but the sources do not say when it will end."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "ООН",
+            "en": "United Nations"
+          },
+          {
+            "ru": "Кэтрин Поллард",
+            "en": "Catherine Pollard"
           }
         ],
         "sources": [
@@ -2187,6 +2410,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Семей",
+            "en": "Semey"
+          },
+          {
+            "ru": "Коммуналка",
+            "en": "Utilities"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -2222,6 +2455,24 @@
             "text": {
               "ru": "Если тебе хоть раз попадался запуск ракеты, то знаешь, чем он обычно заканчивается: ступени падают в океан или сгорают, и в следующий раз всё строят заново. 21 и 22 декабря компания SpaceX впервые вернула орбитальную ракету целиком. И ускоритель Super Heavy, и корабль Starship поймали механические захваты стартовой башни на космодроме Starbase в Техасе.",
               "en": "If you have ever watched a rocket launch, you know how it usually ends: the stages fall into the ocean or burn up, and next time everything is built again. On 21 and 22 December the company SpaceX brought an orbital rocket back whole for the first time. Both the Super Heavy booster and the Starship craft were caught by the mechanical arms of the launch tower at Starbase in Texas."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Посадка на видео",
+              "en": "The landing on video"
+            },
+            "url": "https://x.com/SpaceX/status/2135491927021932996",
+            "who": "SpaceX",
+            "what": {
+              "ru": "Два коротких видео. На одном часть ракеты опускается к стартовой башне.",
+              "en": "Two short videos. In one, part of the rocket comes down to the launch tower."
+            },
+            "src": {
+              "ru": "Пост SpaceX в X, 23 декабря по времени Казахстана.",
+              "en": "X post by SpaceX, 23 December Kazakhstan time."
             }
           },
           {
@@ -2313,6 +2564,29 @@
               "ru": "В ноябре, по данным Informburo, SpaceX впервые поймала корабль Starship после возвращения с орбиты, но ускоритель тогда упал в Мексиканский залив. Теперь обе ступени вернулись за один полёт. Когда компания снова запустит возвращённые ступени, источники не сообщают.",
               "en": "In November, according to Informburo, SpaceX caught the Starship craft after its return from orbit for the first time, but the booster fell into the Gulf of Mexico that time. Now both stages came back in a single flight. The sources do not say when the company will fly the recovered stages again."
             }
+          }
+        ],
+        "links": [
+          {
+            "word": {
+              "ru": "написал во вторник в соцсети X",
+              "en": "wrote on X on Tuesday"
+            },
+            "url": "https://x.com/elonmusk/status/2135465970013499459"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "SpaceX",
+            "en": "SpaceX"
+          },
+          {
+            "ru": "Илон Маск",
+            "en": "Elon Musk"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
           }
         ],
         "sources": [
@@ -2471,6 +2745,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Доллар",
+            "en": "The dollar"
+          },
+          {
+            "ru": "Деньги дома",
+            "en": "Household money"
+          }
+        ],
         "sources": [
           {
             "by": "Kapital",
@@ -2591,6 +2875,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Жильё",
+            "en": "Housing"
+          },
+          {
+            "ru": "Страхование",
+            "en": "Insurance"
+          },
+          {
+            "ru": "Законы",
+            "en": "Laws"
+          }
+        ],
         "sources": [
           {
             "by": "Kazinform",
@@ -2689,6 +2987,16 @@
               "ru": "Ранее министерство уже показывало пилот для электронных заявлений. Новый проект шире: он касается и отказа, не только назначения выплаты.",
               "en": "The ministry had already shown a pilot for electronic applications. The new draft is wider: it also covers a refusal, not only the grant of a payment."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Соцвыплаты",
+            "en": "Social benefits"
+          },
+          {
+            "ru": "Законы",
+            "en": "Laws"
           }
         ],
         "sources": [
@@ -2823,6 +3131,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Суд",
+            "en": "Courts"
+          },
+          {
+            "ru": "Мошенничество",
+            "en": "Fraud"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -2938,6 +3256,16 @@
               "ru": "Kapital пишет то же самое про заявки компаний и тоже не называет дату приёма машин у населения. Адресов пунктов сдачи в этих текстах нет. Пока программа открыта для переработчиков, а не для тех, у кого ржавеет старый седан.",
               "en": "Kapital reports the same company applications and also gives no date for taking cars from the public. These texts list no drop-off addresses. For now the programme is open to recyclers, not to someone whose old saloon is rusting."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Машины",
+            "en": "Cars"
+          },
+          {
+            "ru": "Экология",
+            "en": "Environment"
           }
         ],
         "sources": [
@@ -3066,6 +3394,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Нефть",
+            "en": "Oil"
+          },
+          {
+            "ru": "КазМунайГаз",
+            "en": "KazMunayGas"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -3180,6 +3518,25 @@
               "ru": "Погода может всё испортить: 24 декабря синоптики обещали снег и метель в Астане и ещё ряде областей. Если небо закроют облака, крупную Луну можно не увидеть. Следующие даты в 2027 году как раз для такого случая.",
               "en": "Weather may spoil it: for 24 December forecasters promised snow and drifting snow in Astana and several other regions. If clouds cover the sky, the large Moon may stay hidden. The 2027 dates are there for that case."
             }
+          }
+        ],
+        "links": [
+          {
+            "word": {
+              "ru": "ходили другие цифры",
+              "en": "Other figures circulated"
+            },
+            "url": "https://tengrinews.kz/curious/superlunie-uvidyat-jiteli-kazahstana-skolko-smotret-nebo-24-615903/"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Луна",
+            "en": "The Moon"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
           }
         ],
         "sources": [
@@ -3298,6 +3655,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Алматы",
+            "en": "Almaty"
+          },
+          {
+            "ru": "Скульптура",
+            "en": "Sculpture"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -3406,6 +3773,20 @@
               "ru": "Суд лишил осуждённого звания старшего лейтенанта. Отбывать наказание он будет в колонии средней безопасности.",
               "en": "The court stripped the convicted man of the rank of senior lieutenant. He will serve the sentence in a medium-security prison."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Мошенничество",
+            "en": "Fraud"
+          },
+          {
+            "ru": "Концерты",
+            "en": "Concerts"
+          },
+          {
+            "ru": "Армия",
+            "en": "Army"
           }
         ],
         "sources": [
@@ -3522,6 +3903,16 @@
               "ru": "В 2003 году сайгаков было всего 21 тысяча. Нынешние 4,7 миллиона — совсем другая степь, и спор теперь о том, как жить рядом с таким стадом.",
               "en": "In 2003 there were only 21,000 saiga. Today’s 4.7 million is a different steppe, and the argument now is how to live beside such a herd."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Сайгаки",
+            "en": "Saigas"
+          },
+          {
+            "ru": "Животные",
+            "en": "Animals"
           }
         ],
         "sources": [
@@ -3656,6 +4047,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Дастан Сатпаев",
+            "en": "Dastan Satpayev"
+          },
+          {
+            "ru": "Футбол",
+            "en": "Football"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -3766,6 +4167,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Казахстанские учёные",
+            "en": "Kazakh scientists"
+          },
+          {
+            "ru": "Стройка",
+            "en": "Construction"
+          }
+        ],
         "sources": [
           {
             "by": "Kapital",
@@ -3864,6 +4275,16 @@
               "ru": "Холден Карнофски из Anthropic сказал, что доклад показал, насколько уязвимы нынешние системы. Компания обещает использовать его как карту исправлений.",
               "en": "Holden Karnofsky of Anthropic said the report showed how vulnerable current systems are. The company says it will use the report as a map of fixes."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Anthropic",
+            "en": "Anthropic"
+          },
+          {
+            "ru": "ИИ",
+            "en": "AI"
           }
         ],
         "sources": [
@@ -3972,6 +4393,16 @@
               "ru": "Сумму сделки стороны не раскрыли. Поэтому судить о партнёрстве пока можно только по обещаниям приложения и трансляций, а не по ценнику контракта.",
               "en": "The sides did not disclose the value of the deal. So the partnership can so far be judged only by the promises of an app and broadcasts, not by a contract price."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Елена Рыбакина",
+            "en": "Elena Rybakina"
+          },
+          {
+            "ru": "Теннис",
+            "en": "Tennis"
           }
         ],
         "sources": [
@@ -4090,6 +4521,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Кыргызстан",
+            "en": "Kyrgyzstan"
+          },
+          {
+            "ru": "Праздники",
+            "en": "Holidays"
+          },
+          {
+            "ru": "Работа",
+            "en": "Work"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -4200,6 +4645,16 @@
               "ru": "Пока закон не принят, возврат билета по-прежнему зависит от тарифа. Первое чтение только открыло спор, а не закрыло его.",
               "en": "Until the law is passed, a ticket refund still depends on the fare. The first reading only opened the argument, it did not close it."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Авиабилеты",
+            "en": "Air tickets"
+          },
+          {
+            "ru": "Права потребителей",
+            "en": "Consumer rights"
           }
         ],
         "sources": [
@@ -4318,6 +4773,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Визы",
+            "en": "Visas"
+          },
+          {
+            "ru": "Законы",
+            "en": "Laws"
+          }
+        ],
         "sources": [
           {
             "by": "Kapital",
@@ -4426,6 +4891,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Усть-Каменогорск",
+            "en": "Oskemen"
+          },
+          {
+            "ru": "Стройка",
+            "en": "Construction"
+          },
+          {
+            "ru": "Суд",
+            "en": "Courts"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -4516,6 +4995,16 @@
               "ru": "Ждать следующего раза до 2035 года не придётся. Tengri Life со ссылкой на Time and Date называет 22 января и 21 февраля 2027 года. Если 24 декабря небо закроют облака, Луна никуда не денется: она просто снова отойдёт дальше по своей орбите.",
               "en": "You will not have to wait until 2035 for the next one. Tengri Life, citing Time and Date, names 22 January and 21 February 2027. If clouds cover the sky on 24 December, the Moon will not vanish: it will simply move farther away again on its orbit."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Луна",
+            "en": "The Moon"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
           }
         ],
         "sources": [
@@ -4640,6 +5129,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Праздники",
+            "en": "Holidays"
+          },
+          {
+            "ru": "Работа",
+            "en": "Work"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -4732,6 +5231,16 @@
               "ru": "Ответ премьера, Tengri Health и Kursiv",
               "en": "The prime minister’s reply, Tengri Health and Kursiv"
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Энергетики",
+            "en": "Energy drinks"
+          },
+          {
+            "ru": "Сон",
+            "en": "Sleep"
           }
         ],
         "sources": [
@@ -4844,6 +5353,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Доллар",
+            "en": "The dollar"
+          },
+          {
+            "ru": "Деньги дома",
+            "en": "Household money"
+          }
+        ],
         "sources": [
           {
             "by": "Kapital",
@@ -4936,6 +5455,24 @@
               "ru": "Если ловишь себя на том, что листаешь уже не историю, а десятый похожий ролик, можно просто закрыть приложение. Это не правило на всю жизнь. Это способ вернуть себе ту самую паузу, ради которой палец и остановился.",
               "en": "If you catch yourself scrolling not the story but the tenth similar clip, you can simply close the app. That is not a rule for life. It is a way to get back the pause that made your finger stop."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Соцсети",
+            "en": "Social media"
+          },
+          {
+            "ru": "Животные",
+            "en": "Animals"
+          },
+          {
+            "ru": "Косшы",
+            "en": "Kosshy"
+          },
+          {
+            "ru": "Привычки",
+            "en": "Habits"
           }
         ],
         "sources": [
@@ -5069,6 +5606,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Солнце",
+            "en": "The Sun"
+          },
+          {
+            "ru": "Космос",
+            "en": "Space"
+          }
+        ],
         "sources": [
           {
             "by": "Tengrinews",
@@ -5180,6 +5727,16 @@
               "en": "The habit is easy to use to your advantage. Tell the story from the other person’s side and ask what they might be upset about. Or ask straight out: where am I wrong here? And if you need someone who may really disagree with you, call a friend. That is what they are for.",
               "ru": "Но эту привычку можно обойти. Перескажи ссору от лица другого человека и спроси, что его могло задеть. Или попроси прямо: назови, в чём я ошибаюсь. А если нужен тот, кто по-настоящему возразит, позвони другу. Он-то молчать не станет."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Чат-боты",
+            "en": "Chatbots"
           }
         ],
         "sources": [
@@ -5355,6 +5912,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Каталин Карико",
+            "en": "Katalin Karikó"
+          },
+          {
+            "ru": "Нобелевская премия",
+            "en": "Nobel Prize"
+          }
+        ],
         "sources": [
           {
             "by": "NobelPrize.org",
@@ -5466,6 +6033,16 @@
               "en": "For now, buy smaller ones and smell them before you put them in the bag. At home keep them on the table and not in the fridge if you plan to eat them in the next few days. It will not taste of August, but at least you will not lose the taste it has.",
               "ru": "А пока бери те, что помельче, и нюхай, прежде чем положить в пакет. Если съешь их за пару дней, держи дома на столе, а не в холодильнике. Летнего вкуса так не получишь, но хотя бы не потеряешь тот, что есть."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Еда",
+            "en": "Food"
+          },
+          {
+            "ru": "Овощи",
+            "en": "Vegetables"
           }
         ],
         "sources": [
@@ -5604,6 +6181,20 @@
               "en": "So a feeder outside the window is not a trifle. If you hang up a feeder, keep it filled and not just now and then: in that experiment it was food the birds could count on that helped. And tomorrow’s run to the car will seem a little shorter.",
               "ru": "Так что кормушка за окном — не мелочь. Если решишь её повесить, насыпай корм постоянно, а не от случая к случаю: в том опыте помогала именно еда, на которую можно рассчитывать. А дорога от машины до подъезда после этого покажется совсем короткой."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Птицы",
+            "en": "Birds"
+          },
+          {
+            "ru": "Животные",
+            "en": "Animals"
+          },
+          {
+            "ru": "Морозы",
+            "en": "Frost"
           }
         ],
         "sources": [
@@ -5749,6 +6340,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Рождество",
+            "en": "Christmas"
+          },
+          {
+            "ru": "Праздники",
+            "en": "Holidays"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation",
@@ -5865,6 +6466,16 @@
               "en": "Our advice, based on the studies in the article.",
               "ru": "Советы наши, на основе исследований из статьи."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Соцсети",
+            "en": "Social media"
+          },
+          {
+            "ru": "Интернет",
+            "en": "The internet"
           }
         ],
         "sources": [
@@ -5999,6 +6610,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Память",
+            "en": "Memory"
+          },
+          {
+            "ru": "Праздники",
+            "en": "Holidays"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation",
@@ -6129,6 +6750,16 @@
               "en": "The unpleasant feeling at the moment you part with money. The term dates from 1996.",
               "ru": "Неприятное чувство в момент, когда расстаёшься с деньгами. Термин появился в 1996 году."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          {
+            "ru": "Деньги дома",
+            "en": "Household money"
           }
         ],
         "sources": [
@@ -6281,6 +6912,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Луна",
+            "en": "The Moon"
+          },
+          {
+            "ru": "Фото",
+            "en": "Photos"
+          }
+        ],
         "sources": [
           {
             "by": "NASA",
@@ -6424,6 +7065,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Движение",
+            "en": "Movement"
+          },
+          {
+            "ru": "Привычки",
+            "en": "Habits"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation",
@@ -6544,6 +7195,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Солнце",
+            "en": "The Sun"
+          },
+          {
+            "ru": "Зима",
+            "en": "Winter"
+          }
+        ],
         "sources": [
           {
             "by": "NASA",
@@ -6652,6 +7313,16 @@
               "en": "In short, from this article.",
               "ru": "Коротко из этой статьи."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Отпуск",
+            "en": "Time off"
+          },
+          {
+            "ru": "Работа",
+            "en": "Work"
           }
         ],
         "sources": [
@@ -6818,6 +7489,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Смартфоны",
+            "en": "Smartphones"
+          },
+          {
+            "ru": "Реклама",
+            "en": "Advertising"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation, 2021",
@@ -6952,6 +7633,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Фото",
+            "en": "Photos"
+          },
+          {
+            "ru": "Фейки",
+            "en": "Fakes"
+          }
+        ],
         "sources": [
           {
             "by": "arXiv, Real or Not Quiz",
@@ -7076,6 +7771,24 @@
               "en": "A good question to ask yourself: after talking to the bot, do you feel like writing to a real person, or the opposite? If loneliness has weighed on you for weeks, tell someone close or a psychologist. They may disagree with you, and that can help, too.",
               "ru": "Поэтому после разговора с ботом полезно спросить себя: мне теперь хочется написать кому-то из друзей или, наоборот, никого не видеть? Если одиночество не отпускает неделями, расскажи об этом близким или психологу. Они не будут соглашаться с каждым твоим словом, и как раз это иногда и нужно."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Чат-боты",
+            "en": "Chatbots"
+          },
+          {
+            "ru": "Отношения",
+            "en": "Relationships"
+          },
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Одиночество",
+            "en": "Loneliness"
           }
         ],
         "sources": [
@@ -7240,6 +7953,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Электричество",
+            "en": "Electricity"
+          }
+        ],
         "sources": [
           {
             "by": "Our World in Data",
@@ -7370,6 +8093,16 @@
               "en": "A research paper made public before other scientists have reviewed it. The findings may still change.",
               "ru": "Научная статья, которую выложили до проверки другими учёными. Выводы ещё могут измениться."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Го",
+            "en": "Go"
           }
         ],
         "sources": [
@@ -7532,6 +8265,16 @@
               "en": "A test on a website that should be easy for a person and hard for a program.",
               "ru": "Проверка на сайте, которую человек должен пройти легко, а программа не должна."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Интернет",
+            "en": "The internet"
+          },
+          {
+            "ru": "ИИ",
+            "en": "AI"
           }
         ],
         "sources": [
@@ -7753,6 +8496,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Жильё",
+            "en": "Housing"
+          },
+          {
+            "ru": "Зарплаты",
+            "en": "Pay"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -7919,6 +8672,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Чат-боты",
+            "en": "Chatbots"
+          }
+        ],
         "sources": [
           {
             "by": "arXiv, why models hallucinate",
@@ -8078,6 +8841,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Погода",
+            "en": "Weather"
+          },
+          {
+            "ru": "Эль-Ниньо",
+            "en": "El Niño"
+          }
+        ],
         "sources": [
           {
             "by": "UN News, October 2026",
@@ -8194,6 +8967,16 @@
               "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
               "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Смартфоны",
+            "en": "Smartphones"
+          },
+          {
+            "ru": "Морозы",
+            "en": "Frost"
           }
         ],
         "sources": [
@@ -8332,6 +9115,16 @@
               "en": "One more trick to know: some posts are written on purpose to make you angry. Spotting that is half the job. From then on your anger works for you, not for someone else’s statistics.",
               "ru": "И ещё одно: некоторые посты специально пишут так, чтобы тебя разозлить. Если почувствуешь, что закипаешь, спроси себя, не этого ли от тебя и добивались. Обычно после этого отвечать уже не хочется."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Соцсети",
+            "en": "Social media"
+          },
+          {
+            "ru": "Новости",
+            "en": "News"
           }
         ],
         "sources": [
@@ -8496,6 +9289,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Машины",
+            "en": "Cars"
+          },
+          {
+            "ru": "Дороги",
+            "en": "Roads"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation, the maths of jams",
@@ -8650,6 +9453,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Музыка",
+            "en": "Music"
+          },
+          {
+            "ru": "Память",
+            "en": "Memory"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation, what makes tunes stick",
@@ -8777,6 +9590,20 @@
               "en": "A research paper made public before other scientists have reviewed it. The findings may change.",
               "ru": "Препринт — научная статья, которую выложили до проверки другими учёными. Выводы могут измениться."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Мошенничество",
+            "en": "Fraud"
+          },
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Фейки",
+            "en": "Fakes"
           }
         ],
         "sources": [
@@ -8929,6 +9756,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Отношения",
+            "en": "Relationships"
+          },
+          {
+            "ru": "Одиночество",
+            "en": "Loneliness"
+          }
+        ],
         "sources": [
           {
             "by": "The Conversation, reaching out",
@@ -9077,6 +9914,16 @@
               "en": "A period when prices fall on average. Not the same as slower inflation, when they are still rising.",
               "ru": "Время, когда цены в среднем снижаются. Не путай с замедлением инфляции: при нём они всё ещё растут."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Цены",
+            "en": "Prices"
+          },
+          {
+            "ru": "Инфляция",
+            "en": "Inflation"
           }
         ],
         "sources": [
@@ -9264,6 +10111,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "ИИ",
+            "en": "AI"
+          },
+          {
+            "ru": "Работа",
+            "en": "Work"
+          }
+        ],
         "sources": [
           {
             "by": "UN News, ILO estimate",
@@ -9419,6 +10276,16 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Солнце",
+            "en": "The Sun"
+          },
+          {
+            "ru": "Зима",
+            "en": "Winter"
+          }
+        ],
         "sources": [
           {
             "by": "Royal Observatory Greenwich",
@@ -9529,6 +10396,16 @@
               "en": "A hormone the brain makes in the dark. It tells the body that night has come.",
               "ru": "Гормон, который мозг вырабатывает в темноте. Он сообщает телу, что наступила ночь."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Сон",
+            "en": "Sleep"
+          },
+          {
+            "ru": "Зима",
+            "en": "Winter"
           }
         ],
         "sources": [
@@ -9687,6 +10564,16 @@
             "ru": "Что это для тебя: если твой доход за год не вырос примерно на 9%, ты в среднем можешь купить меньше, чем раньше. Средняя цифра не знает, что именно покупаешь ты, так что загляни в свои чеки. Они честнее любого графика.",
             "en": "What it means for you: if your income did not rise about 9% in a year, on average you can buy less than before. An average does not know what you buy, so look at your receipts. They are more honest than any chart."
           }
+        }
+      ],
+      "tags": [
+        {
+          "ru": "Цены",
+          "en": "Prices"
+        },
+        {
+          "ru": "Инфляция",
+          "en": "Inflation"
         }
       ],
       "sources": [
@@ -9911,6 +10798,20 @@
           }
         }
       ],
+      "tags": [
+        {
+          "ru": "Права потребителей",
+          "en": "Consumer rights"
+        },
+        {
+          "ru": "Покупки",
+          "en": "Shopping"
+        },
+        {
+          "ru": "Законы",
+          "en": "Laws"
+        }
+      ],
       "sources": [
         {
           "by": "Digital Business",
@@ -10044,6 +10945,20 @@
             "ru": "Читателю от этого разнобоя польза одна. смотреть не на заголовок, а на то, чего в текстах нет. Нет даты, нет суммы в квитанции и нет расчёта по городам. Пока эти три вещи не появятся, спор о мусоре остаётся предупреждением, а не новым платежом.",
             "en": "The reader gains one thing from the different angles: look not at the headline, but at what the texts leave out. There is no date, no figure on the bill, and no city-by-city calculation. Until those three things appear, the waste argument remains a warning, not a new payment."
           }
+        }
+      ],
+      "tags": [
+        {
+          "ru": "Тарифы",
+          "en": "Tariffs"
+        },
+        {
+          "ru": "Коммуналка",
+          "en": "Utilities"
+        },
+        {
+          "ru": "Экология",
+          "en": "Environment"
         }
       ],
       "sources": [
@@ -10185,6 +11100,16 @@
               "ru": "Kursiv пишет, что внутри стало светлее и появились комнаты для маломобильных пассажиров. Часть помещений, включая кафе, ещё готовят.",
               "en": "Kursiv writes that the inside is brighter and rooms for passengers with limited mobility have appeared. Some spaces, including a cafe, are still being finished."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Алматы",
+            "en": "Almaty"
+          },
+          {
+            "ru": "Поезда",
+            "en": "Trains"
           }
         ],
         "sources": [
@@ -10329,6 +11254,16 @@
               "ru": "За какой срок сделаны ставки и выиграли ли чиновники, прокуратура не говорит. Без этих двух ответов история остаётся про запрет и дисциплину, а не про итог игры.",
               "en": "Prosecutors do not say over what period the bets were placed, or whether the officials won. Without those two answers the story stays about a ban and discipline, not about the result of the game."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Павлодарская область",
+            "en": "Pavlodar region"
+          },
+          {
+            "ru": "Ставки",
+            "en": "Betting"
           }
         ],
         "sources": [
@@ -10487,6 +11422,25 @@
             }
           }
         ],
+        "links": [
+          {
+            "word": {
+              "ru": "жалобы 21 декабря в Telegram-канал «111»",
+              "en": "complaint on 21 December to the Telegram channel 111"
+            },
+            "url": "https://kz.kursiv.media/2026-12-23/svvo-skandal-so-strizhkoi-nogtei-v-shkole-zhambylskoi-oblasti-poluchil-prodolzhenie/"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Кулан",
+            "en": "Kulan"
+          },
+          {
+            "ru": "Школа",
+            "en": "School"
+          }
+        ],
         "sources": [
           {
             "by": "Kursiv",
@@ -10623,6 +11577,20 @@
             }
           }
         ],
+        "tags": [
+          {
+            "ru": "Елимай",
+            "en": "Yelimai"
+          },
+          {
+            "ru": "Футбол",
+            "en": "Football"
+          },
+          {
+            "ru": "Семей",
+            "en": "Semey"
+          }
+        ],
         "sources": [
           {
             "by": "Tengri Sport",
@@ -10750,22 +11718,25 @@
               "ru": "Три случая за год не доказывают одну поломку. Они лишь показывают, что пассажиры снова смотрят на метро внимательнее.",
               "en": "Three cases in a year do not prove one single fault. They only show that passengers are again watching the metro more closely."
             }
+          }
+        ],
+        "links": [
+          {
+            "word": {
+              "ru": "появились кадры дыма",
+              "en": "footage of smoke"
+            },
+            "url": "https://tengrinews.kz/kazakhstan_news/stantsiyu-metro-almatyi-zapolnilo-dyimom-chto-tam-proizoshlo-615880/"
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Алматы",
+            "en": "Almaty"
           },
           {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Метрополитен говорит, что угрозы пассажирам не было и поезда ходят по расписанию. Видео в соцсетях при этом показывает дым на станции.",
-              "en": "The metro says passengers were not in danger and trains are running to timetable. Social-media video, meanwhile, shows smoke on the station."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Сколько длилось задымление и выводили ли людей, метрополитен в этом сообщении не уточнил. Известно только, что ремонт эскалатора закончился дымом и станция потом вернулась к обычному режиму.",
-              "en": "The metro did not say in this statement how long the smoke lasted or whether people were led out. What is known is that escalator repairs ended in smoke and the station later returned to normal."
-            }
+            "ru": "Метро",
+            "en": "Metro"
           }
         ],
         "sources": [
@@ -10898,6 +11869,16 @@
               "ru": "В горах Алматинской области ночью обещают мороз до 29 градусов. Для тех, кто едет через перевалы, это важнее любого городского прогноза.",
               "en": "In the mountains of Almaty region, overnight frost down to 29 degrees is forecast. For anyone crossing the passes, that matters more than any city forecast."
             }
+          }
+        ],
+        "tags": [
+          {
+            "ru": "Погода",
+            "en": "Weather"
+          },
+          {
+            "ru": "Морозы",
+            "en": "Frost"
           }
         ],
         "sources": [
