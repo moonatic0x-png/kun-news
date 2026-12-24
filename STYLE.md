@@ -20,10 +20,12 @@ Every article has these parts, in this order:
 | **Ending** | What changes for the reader, what to do, or what is still open | No moral, no slogan, no summary |
 
 - Speak to one reader as «ты», in widgets too ⚙. Never assume the reader is a man: no past-tense verbs or adjectives that give «ты» a gender («ты устал», «ты готов»).
-- One dry joke per article, about a situation, a habit or an institution. Never about victims, looks, nationality, faith or gender.
+- **A little humour in every light article: two or three touches,** spread out, so that one comes near the opening and one near the end. Dry and short, half a sentence is enough. The best ones are a comparison from ordinary life, a detail from the story that is absurd by itself, or a calm remark after a strange fact: «Детям на катке дают опоры в виде пингвинов. Взрослым, к сожалению, не предлагают».
+- Joke about a situation, a habit, a thing or an institution, and about ourselves. Never about victims, illness, poverty, looks, nationality, faith or gender, and never at the reader's expense.
+- The fact comes first, the joke second. If a paragraph is clearer without the joke, cut the joke. No puns for their own sake, no memes that will be old in a month, no «шутка» or exclamation mark to announce it, and never the same joke in two articles of an edition.
 - No quizzes, no tests, nothing the reader has to answer.
 
-**Grave stories are written plainly:** death, injury, illness, violence, disasters, children in trouble, an accusation against a named person or company. Keep every rule here except the joke, the «ты» and the scene from life. Open with the fact.
+**Grave stories are written plainly:** death, injury, illness, violence, disasters, children in trouble, an accusation against a named person or company. Keep every rule here except the humour, the «ты» and the scene from life: not one light remark. Open with the fact.
 
 ## 2. Context
 
@@ -94,7 +96,7 @@ Writing and editing are two separate jobs. After writing an article, stop. Then 
 5. Is every ending, case, comma and pronoun right?
 6. Is it clear who claims what, and can the reader open every post I mention?
 7. Does the ending give something, without a moral?
-8. Is it in the format above, and not an agency report? For a grave story: is it plain and calm?
+8. Is it in the format above, and not an agency report? Did I smile at least twice? For a grave story: is it plain and calm, without a single joke?
 9. Does every number match the source?
 
 **One "no" means the passage is written again from the facts,** not patched. Then all nine questions are asked again. After three tries, leave the story out.
