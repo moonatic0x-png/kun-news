@@ -41,6 +41,14 @@ A reader who has seen no other news today must understand the article alone. Bef
 
 Never refer to something you haven't introduced. If you had to read the source to understand your own sentence, the context is missing.
 
+**The stranger's test.** Before you finish, read the article as somebody who has seen no news for a month, lives in another city and doesn't know the subject. After the `d: 0` blocks they must be able to say what happened, to whom, and why it matters. After the whole article they must have no obvious “but what is…?” or “but why…?” left, or the text says plainly that the answer isn't known. If something is missing, open the source again and add a paragraph, even if the article gets long.
+
+- **How it works:** explain the mechanism in everyday words: why a stuck brake makes smoke, what a transfer ban stops, how a seasonal price is set.
+- **What came before:** one or two sentences of history, when the news is a continuation.
+- **What state it is in now:** planned, approved, being built, cancelled. “A rod fell from the LRT” is not enough if the LRT is still under construction.
+- **What a number counts:** 1.6 billion kilowatt-hours of what, for whom, over what time.
+- **Never fill space** by repeating an earlier sentence in other words. Every paragraph adds something new.
+
 ## 3. Russian
 
 Write the Russian first, from a bare list of facts, with the sources closed. Don't draft in English, not even in your head. The English is then written from the same facts: it isn't a translation, but every fact and number matches.

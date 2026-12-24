@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { checkEdition, outletOk } from './schema.ts';
 import type { Edition, Full, Text } from './schema.ts';
-import { copied, numbersIn, pageText, review, postsIn } from './check.ts';
+import { copied, hiddenOutlets, numbersIn, pageText, review, postsIn } from './check.ts';
 import { articleProblems, postMentions, styleProblems } from './style.ts';
 import { mediaProblems } from './media.ts';
 import { LICENCE, postOf } from './schema.ts';
@@ -231,5 +231,15 @@ await test('tags are few, short and never doubled', () => {
   const f = ed.brief[0]!.full!;
   const g = (ru: string): Text => ({ ru, en: ru });
   for (const [tags, bad] of [[[g('Цены'), g('Жильё')], 0], [[], 1], [[g('Цены'), g('цены')], 1], [['a', 'b', 'c', 'd', 'e', 'f'].map(g), 1], [[g('х'.repeat(29))], 2]] as const) { f.tags = tags as Text[]; assert.equal(checkEdition(ed).length, bad, JSON.stringify(tags)); }
+});
+await test('words about a post open the post, or name the outlet they open', () => {
+  const page = 'https://tengrinews.kz/a';
+  const f = (ru: string, word: string, url = page): Full => ({ sources: [{ by: 'Tengrinews', url: page }], links: [{ word: { ru: word, en: word }, url }], blocks: [{ k: 'p', d: 0, text: { ru, en: ru } }] });
+  const said = 'Пассажирка написала в Threads, что её не пустили в самолёт.';
+  assert.deepEqual(hiddenOutlets(f(said, 'написала в Threads')), ['написала в Threads']);
+  assert.deepEqual(hiddenOutlets(f(said, 'написала в Threads', 'https://www.threads.com/@someone/post/DhTF2ydCK_L')), []);
+  assert.deepEqual(hiddenOutlets(f('Пост в Threads удалили, скриншот показал Tengrinews.', 'скриншот показал Tengrinews')), []);
+  assert.deepEqual(hiddenOutlets(f('Учёные описали находку в журнале.', 'описали находку')), []);
+  assert.deepEqual(hiddenOutlets(f(said, 'написала в Threads'), new Set([said])), []);
 });
 console.log(`${n} news desk tests passed`);

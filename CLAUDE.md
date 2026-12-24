@@ -79,7 +79,7 @@ The reader should want to tell someone about at least three of these stories.
 **Every story needs a `full` article**: The Brief, More stories, Near you, and also the three sections `number`, `thread` and `many`. The check refuses an edition where one is missing. Readers open these to read, so write them in full.
 
 - **Sources:** read the whole page before you write. Look for a second source every time, and always use one for an accusation. List everything you used in `full.sources` (`by` is a short plain name, not `{en, ru}`).
-- **Length:** The Brief and the three sections: 300 to 450 Russian words. More stories and Near you: 200 to 300. The check notes anything under 180.
+- **Length:** as long as the reader needs to understand it. Usually The Brief and the three sections take 300 to 450 Russian words, More stories and Near you 200 to 300, but **context comes before length**: going over is fine, up to 16 blocks. The check notes anything under 180.
 - **Where length comes from:** the background, how the thing works, earlier events, the other side, what it changes for the reader, what is still unknown. All of it from pages you opened. Never stretch with repetition or guesses. If a short notice is all there is, write it short or choose another story.
 - **Shape:** 7 to 10 paragraphs of up to 480 characters. Open with a scene the reader knows, and stop when the story is told. An ending may be useful, funny or just a fact, but don't give every article the same kind. The voice in `STYLE.md` applies all the way through, not only to the first lines.
 - **Echoes:** the check rejects a run of words copied from a source, names of organisations included. Turn the sentence around instead of swapping one word.
@@ -125,7 +125,9 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 
 1. **The post itself as a `post` card,** right after the paragraph that speaks of it, when its look, its wording or the argument about it is the story.
 2. **A link on the words** when the post is only a source: `full.links`, up to 6, for example `{ "word": { "ru": "написал в X", "en": "wrote on X" }, "url": "https://x.com/elonmusk/status/2135465970013499459" }`. The words must stand in a paragraph exactly as written, in both languages. Link the person's own post, not somebody's repost.
-3. **A link to the outlet's page that shows it** when the post is deleted, closed or not to be found, or belongs to a private person in a story about crime, illness, children or humiliation. Say so plainly: «скриншот показал Tengrinews».
+3. **A link to the outlet's page that shows it** only when the post is deleted, closed or not to be found, or shows a child, a victim or somebody's documents or address. Then the linked words name the outlet: «скриншот показал Tengrinews». Never put an outlet's page behind words like «пожаловалась в соцсетях»: the reader taps them to see the post. The check refuses it.
+
+Somebody who posted publicly to be heard, such as a passenger complaining about an airline, gets a link to their own post, but not a card and not their name in the text. **Read the post before you write.** It often tells more than the outlet does, and sometimes something different: when a company and a person disagree, both versions go in.
 
 To find the post, open the source page: it often embeds the post or links to it. If neither the post nor a page that shows it exists, nobody can check it, so leave the sentence out. Telegram and Facebook posts can be linked but not shown as a card. A link doesn't count as a widget.
 

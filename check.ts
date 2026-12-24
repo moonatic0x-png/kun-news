@@ -12,7 +12,7 @@ import { ART, checkEdition, outletOk, referenceOk, TOPICS } from './schema.ts';
 import type { Block, Edition, Full, Read, Story, Text } from './schema.ts';
 import { articleProblems, postMentions, styleProblems } from './style.ts';
 import { mediaProblems } from './media.ts';
-import { postOf } from './schema.ts';
+import { postLink, postOf } from './schema.ts';
 
 /** Every passage in a widget that a reader could take as fact. Labels and notes about the drawing itself are left out. */
 function widgetTexts(v: unknown, key = ''): Text[] {
@@ -95,6 +95,18 @@ async function open(url: string): Promise<Page> {
 
 /** Edition text is written by a model that read web pages, so nothing in it may act as Markdown or a mention. */
 const safe = (s: string): string => s.replace(/[\\`*_{}[\]()#<>|~!]/g, '\\$&').replace(/@/g, '@\u200b').replace(/\s+/g, ' ');
+
+/** Linked words beside a mention of a post that open an outlet's article without saying so. The reader taps them to see the post. */
+export function hiddenOutlets(f: Full, known: Set<string> = new Set()): string[] {
+  const outlets = f.sources.map((x) => x.by.toLowerCase());
+  const links = f.links ?? [];
+  return f.blocks.flatMap((b, i, all) => {
+    if (b.k !== 'p' || known.has(b.text.ru) || !postMentions(b.text.ru).length) return [];
+    const here = links.filter((l) => b.text.ru.includes(l.word.ru));
+    if (here.some((l) => postLink(l.url)) || all[i - 1]?.k === 'post' || all[i + 1]?.k === 'post') return [];
+    return here.map((l) => l.word.ru).filter((w) => !outlets.some((o) => w.toLowerCase().includes(o.slice(0, 6))));
+  });
+}
 
 export async function review(x: unknown, previous: Edition | null, today: string): Promise<{ fix: string[]; look: string[]; report: string }> {
   const fix = checkEdition(x);
@@ -195,6 +207,7 @@ export async function review(x: unknown, previous: Edition | null, today: string
         ((s as Partial<Read>).series ? look : fix).push(`“${safe(s.title.en)}” speaks of a post the reader can't open: “${safe(m.said.slice(0, 90))}”. Put the post card next to that paragraph, or add the words to full.links with the address of the post or of the outlet's page that shows it.`);
       }
     });
+    for (const w of hiddenOutlets(s.full, known)) fix.push(`“${safe(s.title.en)}”: the words “${safe(w)}” open an outlet's article, not the post. Link the post itself; if that is impossible, name the outlet in the linked words, for example «скриншот показал Tengrinews».`);
     for (const l of links) if (postOf(l.url)) {
       const r = await mediaProblems({ k: 'post', d: 0, title: l.word, what: l.word, src: l.word, url: l.url, who: '' } as Block, undefined, true);
       fix.push(...r.fix.map((w) => `“${safe(s.title.en)}”: ${safe(w)}`));
