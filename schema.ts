@@ -62,6 +62,10 @@ export interface Full {
   blocks: Block[];
   /** Words explained on tap. Each must appear, spelled the same way, in a paragraph. */
   terms?: { word: Text; means: Text }[];
+  /** 2 to 5 names a reader would follow: people, companies, places, subjects. */
+  tags?: Text[];
+  /** Words in a paragraph that open the post they speak of, or the outlet's page that shows it. */
+  links?: { word: Text; url: string }[];
   sources: { by: string; url: string }[];
 }
 /** Pictures drawn for Kün, one per subject. CLAUDE.md says what each one suits. */
@@ -165,6 +169,8 @@ export function postOf(url: unknown): Post | null {
   if (tt) return { site: 'TikTok', id: tt[1]!, embed: null, tall: true };
   return null;
 }
+/** A single post, also on the networks Kün can link to but not show. */
+export const postLink = (url: unknown): boolean => postOf(url) !== null || (typeof url === 'string' && /^https:\/\/(t\.me\/\w{4,32}\/\d+|www\.facebook\.com\/[\w.]+\/(posts|videos)\/[\w-]+\/?)$/.test(url));
 /** Licences that let anyone show a picture as long as its author is named. */
 export const LICENCE = /^(Public domain|CC0( 1\.0)?|CC BY(-SA)? [1-4]\.[05]( [a-z]{2,4})?)$/i;
 const FILE = /^[^/\\?#<>[\]{}|]{3,200}\.(jpe?g|png|webp)$/i;
@@ -393,6 +399,20 @@ function check(x: unknown, filed: boolean): string[] {
         text(o.word, `${b}.word`, 40);
         text(o.means, `${b}.means`, 260);
         if (isObj(o.word)) for (const l of ['en', 'ru'] as const) if (!said[l].includes(String(o.word[l]))) bad.push(`${b}.word.${l}: does not appear in any paragraph`);
+      });
+    }
+    if (x.tags !== undefined) {
+      if (!Array.isArray(x.tags) || x.tags.length < 1 || x.tags.length > 5) bad.push(`${at}.tags: needs 2 to 5`);
+      else {
+        x.tags.forEach((g, i) => text(g, `${at}.tags[${i}]`, 28));
+        if (new Set(x.tags.map((g) => String((g as Obj | null)?.ru).toLowerCase())).size < x.tags.length) bad.push(`${at}.tags: one is there twice`);
+      }
+    }
+    if (x.links !== undefined) {
+      list(x.links, `${at}.links`, 1, 6, (o, b) => {
+        text(o.word, `${b}.word`, 60);
+        if (isObj(o.word)) for (const l of ['en', 'ru'] as const) if (!said[l].includes(String(o.word[l]))) bad.push(`${b}.word.${l}: does not appear in any paragraph`);
+        if (!postLink(o.url) && !outletOk(o.url) && !(read && referenceOk(o.url))) bad.push(`${b}.url: must be the plain address of one post, or the page of an outlet in OUTLETS that shows it`);
       });
     }
     list(x.sources, `${at}.sources`, 1, 6, (o, b) => {

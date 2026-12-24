@@ -92,7 +92,7 @@ Writing and editing are two separate jobs. After writing an article, stop. Then 
 3. Does each sentence follow from the one before?
 4. Would I say every sentence aloud to a friend in Almaty?
 5. Is every ending, case, comma and pronoun right?
-6. Is it clear who claims what?
+6. Is it clear who claims what, and can the reader open every post I mention?
 7. Does the ending give something, without a moral?
 8. Is it in the format above, and not an agency report? For a grave story: is it plain and calm?
 9. Does every number match the source?

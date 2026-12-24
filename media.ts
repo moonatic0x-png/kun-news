@@ -10,12 +10,14 @@ const get: Get = async (url) => {
 const plain = (s: string): string => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().toLowerCase();
 const alike = (a: string, b: string): boolean => { const [x, y] = [plain(a), plain(b)]; return x !== '' && y !== '' && (x.includes(y) || y.includes(x)); };
 
-export async function mediaProblems(b: Block, ask: Get = get): Promise<{ fix: string[]; look: string[] }> {
+/** `link` is for a post that is only linked: it has to exist, and nobody has said whose it is. */
+export async function mediaProblems(b: Block, ask: Get = get, link = false): Promise<{ fix: string[]; look: string[] }> {
   const fix: string[] = [];
   const look: string[] = [];
   try {
     if (b.k === 'post') {
       const p = postOf(b.url)!;
+      if (link && (p.site === 'Instagram' || p.site === 'Threads')) return { fix, look };
       if (p.site === 'Instagram') look.push(`Instagram can't be checked automatically: open ${b.url} and make sure that it is public and that ${b.who} posted it`);
       else if (p.site === 'Threads') {
         if (!alike(b.url.split('@')[1]!.split('/')[0]!, b.who)) fix.push(`the address ${b.url} does not name ${b.who}`);
@@ -24,6 +26,7 @@ export async function mediaProblems(b: Block, ask: Get = get): Promise<{ fix: st
         const r = await ask(`${{ YouTube: 'https://www.youtube.com/oembed?format=json&', TikTok: 'https://www.tiktok.com/oembed?', X: 'https://publish.twitter.com/oembed?omit_script=1&' }[p.site]}url=${encodeURIComponent(b.url)}`);
         const o = r.json as { author_name?: string; author_url?: string; embed_product_id?: string } | null;
         if (r.status === 429 || r.status >= 500) look.push(`${p.site} did not answer about ${b.url}`);
+        else if (link && (o?.author_name || o?.embed_product_id === p.id)) return { fix, look };
         else if (p.site === 'TikTok' && o?.embed_product_id === p.id && !o.author_name) {
           // TikTok confirms that the video exists but may leave out whose it is, and it ignores a wrong name in the address.
           if (!alike(b.url.split('@')[1]!.split('/')[0]!, b.who)) fix.push(`the address ${b.url} does not name ${b.who}`);

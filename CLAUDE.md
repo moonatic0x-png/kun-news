@@ -87,6 +87,15 @@ The reader should want to tell someone about at least three of these stories.
 - **Terms:** up to 3 words a reader may not know, in your own words. Each must appear in a paragraph with exactly the same spelling, in both languages.
 - **Say what is not known:** a missing price, an unconfirmed record, an unanswered question.
 
+### Tags
+
+Every article has `full.tags`, 2 to 5 of them, for example `[{ "ru": "SpaceX", "en": "SpaceX" }, { "ru": "Космос", "en": "Space" }]`. A tap on a tag opens everything Kün has about it, and “Read next” is chosen by them.
+
+- **Something a reader would follow:** a person by their full name, a company, a team, a city, or a subject that keeps coming back («Цены», «Жильё», «Морозы»). Never a mood, a verb or a whole phrase.
+- **Use one that exists** in `previous.json` when it fits, spelled exactly the same. A tag that is only ever used once ties nothing together: at least one in every article should be a common one.
+- In the nominative, up to 28 characters, without a `#`. Don't repeat the `topic` or `series` as a tag, except «ИИ».
+- **Never the name of a private person,** a victim, a child, or a suspect who isn't a public figure.
+
 ### Widgets
 
 Give most articles one, at most three. Choose by what the story is, and don't use the same kind more than six times in an edition. Leave it out if nothing fits.
@@ -111,6 +120,14 @@ Give most articles one, at most three. Choose by what the story is, and don't us
 | `photo` | The reader has to see the real thing | See “Posts and photographs” |
 
 ### Posts and photographs
+
+**Never mention a post the reader can't open.** “Elon Musk wrote on X”, “a video spread on Threads”, “residents complained on Instagram”: each needs a reference in that same place. The check stops a news article without one. Do the first of these that is possible:
+
+1. **The post itself as a `post` card,** right after the paragraph that speaks of it, when its look, its wording or the argument about it is the story.
+2. **A link on the words** when the post is only a source: `full.links`, up to 6, for example `{ "word": { "ru": "написал в X", "en": "wrote on X" }, "url": "https://x.com/elonmusk/status/2135465970013499459" }`. The words must stand in a paragraph exactly as written, in both languages. Link the person's own post, not somebody's repost.
+3. **A link to the outlet's page that shows it** when the post is deleted, closed or not to be found, or belongs to a private person in a story about crime, illness, children or humiliation. Say so plainly: «скриншот показал Tengrinews».
+
+To find the post, open the source page: it often embeds the post or links to it. If neither the post nor a page that shows it exists, nobody can check it, so leave the sentence out. Telegram and Facebook posts can be linked but not shown as a card. A link doesn't count as a widget.
 
 Every article has at least one card: a widget, a post or a photo. The check stops a new article that is only text. Only a grave court or crime story may go without.
 

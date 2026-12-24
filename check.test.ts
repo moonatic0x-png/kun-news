@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { checkEdition, outletOk } from './schema.ts';
-import type { Edition, Full } from './schema.ts';
+import type { Edition, Full, Text } from './schema.ts';
 import { copied, numbersIn, pageText, review, postsIn } from './check.ts';
-import { articleProblems, styleProblems } from './style.ts';
+import { articleProblems, postMentions, styleProblems } from './style.ts';
 import { mediaProblems } from './media.ts';
 import { LICENCE, postOf } from './schema.ts';
 
@@ -209,5 +209,27 @@ await test('posts and photos are checked with their sites', async () => {
 });
 await test('posts shown by a source are found', () => {
   assert.deepEqual(postsIn('<a href="https://www.threads.net/@a.b/post/DhOGGPOpNTk?x=1"> "https:\\/\\/twitter.com\\/SpaceX\\/status\\/2135491927021932996" <iframe src="https://www.youtube.com/embed/nij2SeF120M?rel=0"> https://www.instagram.com/nasa/'), ['https://www.threads.com/@a.b/post/DhOGGPOpNTk', 'https://x.com/SpaceX/status/2135491927021932996', 'https://www.youtube.com/watch?v=nij2SeF120M']);
+});
+
+await test('a mention of a post is noticed, other uses of the names are not', () => {
+  for (const [t, named] of [['Илон Маск написал в X, что полёт удался.', true], ['Глава SpaceX написал во вторник в соцсети X об этом.', true], ['В Threads разошлись фото волков.', true], ['Певица выложила видео с репетиции.', true], ['В соцсетях появились кадры дыма.', false], ['Жители пожаловались в Telegram-канале города.', true]] as const) assert.deepEqual(postMentions(t).map((m) => m.named), [named], t);
+  for (const t of ['Еврокомиссия оштрафовала TikTok на 1,91 млрд евро.', 'Продавал он их через WhatsApp и Threads.', 'Самолёт Су-57 показали в Дубае.', 'Он занял пост министра.', 'SpaceX посадила ракету.']) assert.deepEqual(postMentions(t), [], t);
+});
+await test('words can link to a post or to an outlet, and only to those', () => {
+  const ed = good();
+  const one = ed.brief[0]!;
+  const p = one.full!.blocks.find((b) => b.k === 'p')!;
+  const same = { word: { ru: p.text.ru.slice(0, 12), en: p.text.en.slice(0, 12) } };
+  const said = (url: string): number => { one.full!.links = [{ ...same, url }]; return checkEdition(ed).length; };
+  for (const u of ['https://x.com/elonmusk/status/2135465970013499459', 'https://t.me/kun_kz/12', one.url]) assert.equal(said(u), 0, u);
+  for (const u of ['https://x.com/elonmusk', 'https://evil.example/a', 'javascript:alert(1)', 'https://t.me/kun_kz']) assert.equal(said(u), 1, u);
+  one.full!.links = [{ word: { ru: 'таких слов нет', en: 'no such words' }, url: one.url }];
+  assert.equal(checkEdition(ed).length, 2);
+});
+await test('tags are few, short and never doubled', () => {
+  const ed = good();
+  const f = ed.brief[0]!.full!;
+  const g = (ru: string): Text => ({ ru, en: ru });
+  for (const [tags, bad] of [[[g('Цены'), g('Жильё')], 0], [[], 1], [[g('Цены'), g('цены')], 1], [['a', 'b', 'c', 'd', 'e', 'f'].map(g), 1], [[g('х'.repeat(29))], 2]] as const) { f.tags = tags as Text[]; assert.equal(checkEdition(ed).length, bad, JSON.stringify(tags)); }
 });
 console.log(`${n} news desk tests passed`);

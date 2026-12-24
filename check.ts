@@ -9,8 +9,8 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { ART, checkEdition, outletOk, referenceOk, TOPICS } from './schema.ts';
-import type { Edition, Full, Story, Text } from './schema.ts';
-import { articleProblems, styleProblems } from './style.ts';
+import type { Block, Edition, Full, Read, Story, Text } from './schema.ts';
+import { articleProblems, postMentions, styleProblems } from './style.ts';
 import { mediaProblems } from './media.ts';
 import { postOf } from './schema.ts';
 
@@ -172,6 +172,33 @@ export async function review(x: unknown, previous: Edition | null, today: string
     const wrong = new Set(passages(s).filter((t) => !known.has(t)).flatMap(styleProblems));
     if (s.full && paragraphs(s.full).some((t) => !known.has(t))) for (const w of articleProblems(paragraphs(s.full))) wrong.add(w);
     for (const w of wrong) fix.push(`“${safe(s.title.ru)}” breaks STYLE.md: ${safe(w)}`);
+  }
+  // Tags tie stories together, so every new article has them, spelled the way they already are.
+  const spelled = new Map<string, Text>();
+  const same = (g: Text): string => g.en.toLowerCase();
+  if (previous) for (const s of [...previous.brief, ...(previous.more ?? []), ...previous.places, ...(previous.reads ?? [])]) for (const g of s.full?.tags ?? []) spelled.set(same(g), g);
+  for (const s of long) {
+    if (sections.includes(s as never) || paragraphs(s.full).every((t) => known.has(t))) continue;
+    if ((s.full.tags ?? []).length < 2) fix.push(`“${safe(s.title.en)}” needs 2 to 5 tags in full.tags, see “Tags” in CLAUDE.md`);
+    for (const g of s.full.tags ?? []) if (spelled.has(same(g)) && spelled.get(same(g))!.ru !== g.ru) fix.push(`The tag “${safe(g.ru)}” in “${safe(s.title.en)}” already exists as “${safe(spelled.get(same(g))!.ru)}”: spell it the same way`);
+  }
+  // A reader who hears of a post wants to open it: a link on those words, or the post itself beside them.
+  for (const s of long) {
+    const links = s.full.links ?? [];
+    const any = links.length > 0 || s.full.blocks.some((b) => b.k === 'post');
+    s.full.blocks.forEach((b, i, all) => {
+      if (b.k !== 'p' || known.has(b.text.ru)) return;
+      const here = links.some((l) => b.text.ru.includes(l.word.ru)) || all[i - 1]?.k === 'post' || all[i + 1]?.k === 'post';
+      for (const m of postMentions(b.text.ru)) {
+        if (here || (!m.named && any)) continue;
+        // An article that isn't news may speak of posts in general, so there a person decides.
+        ((s as Partial<Read>).series ? look : fix).push(`“${safe(s.title.en)}” speaks of a post the reader can't open: “${safe(m.said.slice(0, 90))}”. Put the post card next to that paragraph, or add the words to full.links with the address of the post or of the outlet's page that shows it.`);
+      }
+    });
+    for (const l of links) if (postOf(l.url)) {
+      const r = await mediaProblems({ k: 'post', d: 0, title: l.word, what: l.word, src: l.word, url: l.url, who: '' } as Block, undefined, true);
+      fix.push(...r.fix.map((w) => `“${safe(s.title.en)}”: ${safe(w)}`));
+    }
   }
   // An article is never only text, except a grave one that no card would suit.
   for (const s of long) {

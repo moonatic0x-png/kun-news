@@ -31,17 +31,21 @@ let written = 0;
 for (const s of [...ed.brief, ...(ed.more ?? []), ...ed.places, ...(ed.reads ?? [])] as any[]) {
   if (!s.full) continue;
   const key = keyOf(s);
-  const article = { key, title: s.title, full: s.full, day: s.day, url: s.url, id: s.id, series: s.series, art: s.art, by: s.by };
+  const article = { key, title: s.title, full: s.full, day: s.day, url: s.url, id: s.id, series: s.series, art: s.art, by: s.by, topic: s.topic };
   // A corrected story overwrites its article, so old links show the correction.
   const path = `${out}/articles/${key}.json`;
   const text = `${JSON.stringify(article)}\n`;
   if (!existsSync(path) || readFileSync(path, 'utf8') !== text) { writeFileSync(path, text); written++; }
   const old = reads.findIndex((x) => x.key === key);
   if (old >= 0) reads[old] = { ...reads[old], title: s.title, line: s.line, series: s.series, art: s.art };
+  // What a list needs to sort and to draw a story. Those filed before this existed get it while they are still in the edition.
+  const more = { topic: s.topic, tags: s.full.tags, art: s.art };
+  for (const items of days.values()) { const at = items.findIndex((x) => x.key === key); if (at >= 0) items[at] = { ...items[at], ...more }; }
+  if (old >= 0) reads[old] = { ...reads[old], tags: s.full.tags };
   if (listed.has(key)) continue;
   listed.add(key);
-  if (s.series) freshReads.push({ key, title: s.title, line: s.line, day: s.day, series: s.series, art: s.art });
-  else fresh.push({ key, title: s.title, line: s.line ?? s.text[0], by: s.by, day: s.day });
+  if (s.series) freshReads.push({ key, title: s.title, line: s.line, day: s.day, series: s.series, art: s.art, tags: s.full.tags });
+  else fresh.push({ key, title: s.title, line: s.line ?? s.text[0], by: s.by, day: s.day, ...more });
 }
 if (fresh.length) days.set(ed.edition, [...fresh, ...(days.get(ed.edition) ?? [])]);
 for (const [day, items] of days) write(`${out}/days/${day}.json`, items);
