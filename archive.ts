@@ -2,7 +2,7 @@
  * Files an edition away so its stories stay readable after the next one replaces it.
  *   node --experimental-strip-types archive.ts edition.json out/
  * writes out/index.json (the days), out/days/<date>.json (each day's headlines), out/reads.json (the
- * articles that aren't news, newest first) and
+ * articles that aren't news, newest first), out/times.json (when each story was published) and
  * out/articles/<key>.json (one article each, fetched only when someone opens it).
  * A story is listed once, under the first day it appeared. Nothing is ever removed.
  */
@@ -23,6 +23,9 @@ const write = (path: string, data: unknown): void => writeFileSync(path, `${JSON
 
 const days = new Map<string, any[]>(readdirSync(`${out}/days`).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), read(`${out}/days/${f}`)]));
 const reads: any[] = existsSync(`${out}/reads.json`) ? read(`${out}/reads.json`) : [];
+// Kün shows readers when a story came out. It runs a minute after publishing, so now is that moment.
+const times: Record<string, string> = existsSync(`${out}/times.json`) ? read(`${out}/times.json`) : {};
+const now = `${new Date().toISOString().slice(0, 16)}Z`;
 const listed = new Set([...days.values(), reads].flat().map((x) => x.key));
 
 const fresh: unknown[] = [];
@@ -44,11 +47,13 @@ for (const s of [...ed.brief, ...(ed.more ?? []), ...ed.places, ...(ed.reads ?? 
   if (old >= 0) reads[old] = { ...reads[old], tags: s.full.tags };
   if (listed.has(key)) continue;
   listed.add(key);
+  times[key] = now;
   if (s.series) freshReads.push({ key, title: s.title, line: s.line, day: s.day, series: s.series, art: s.art, tags: s.full.tags });
   else fresh.push({ key, title: s.title, line: s.line ?? s.text[0], by: s.by, day: s.day, ...more });
 }
 if (fresh.length) days.set(ed.edition, [...fresh, ...(days.get(ed.edition) ?? [])]);
 for (const [day, items] of days) write(`${out}/days/${day}.json`, items);
+write(`${out}/times.json`, times);
 write(`${out}/reads.json`, [...freshReads, ...reads].sort((a: any, b: any) => b.day.localeCompare(a.day)));
 write(`${out}/index.json`, { days: [...days].sort(([a], [b]) => b.localeCompare(a)).map(([day, items]) => ({ day, n: items.length })) });
 console.log(`${ed.edition}: ${fresh.length} new stories and ${freshReads.length} articles filed, ${written} articles written`);
