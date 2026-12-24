@@ -3309,8 +3309,8 @@
                   "en": "Stadler"
                 },
                 "says": {
-                  "ru": "Вагоны исправны и рассчитаны на мороз до −50 °C. Подвело топливо не для таких температур: оно забивало фильтры, и генераторы не запускались.",
-                  "en": "The carriages are sound and built for −50 °C. The fuel wasn’t suited to such temperatures: it clogged the filters and the generators wouldn’t start."
+                  "ru": "Вагоны исправны и рассчитаны на мороз до −50 °C. Подвели топливо не для таких температур, из-за которого не запускались генераторы, и перебои с электричеством для вагонов.",
+                  "en": "The carriages are sound and built for −50 °C. Two things failed: fuel unsuited to such cold, which kept generators from starting, and an unsteady power supply to the carriages."
                 }
               },
               {
@@ -18092,8 +18092,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Страна разделится пополам. Через север, центр и юг пройдёт циклон, а с ним снег и низовая метель, то есть ветер, который гонит снег у самой земли. Западу, востоку и юго-востоку достался антициклон: осадков там нет, зато холодно.",
-              "en": "The country will be split in two. A cyclone crosses the north, centre and south, bringing snow and drifting, when the wind drives the snow along the ground. The west, east and south-east get an anticyclone: no snow there, but plenty of cold."
+              "ru": "Страна разделится пополам. Через север и северо-запад, центр и юг пройдёт циклон, а с ним снег и низовая метель, то есть ветер, который гонит снег у самой земли. Западу, востоку и юго-востоку достался антициклон: осадков там нет, зато холодно.",
+              "en": "The country will be split in two. A cyclone crosses the north and north-west, the centre and the south, bringing snow and drifting, when the wind drives the snow along the ground. The west, east and south-east get an anticyclone: no snow there, but plenty of cold."
             }
           },
           {
@@ -18166,8 +18166,8 @@
           "en": "Frosts of 25–29 degrees are expected at night in Zhetysu and in the north and east of Almaty region."
         },
         {
-          "ru": "На севере, в центре и на юге страны обещают снег и низовую метель. Перед дорогой посмотри свежую сводку.",
-          "en": "Snow and drifting are forecast for the north, centre and south. Check a fresh bulletin before you travel."
+          "ru": "На севере и северо-западе, в центре и на юге обещают снег и низовую метель. Перед дорогой посмотри свежую сводку.",
+          "en": "Snow and drifting are forecast for the north and north-west, the centre and the south. Check a fresh bulletin before you travel."
         }
       ]
     },
