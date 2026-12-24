@@ -2809,7 +2809,7 @@
         "en": "El País"
       },
       "title": {
-        "ru": "Отец придумал номер, и выиграла тысяча человек",
+        "ru": "Отец придумал номер лотереи, и выиграла тысяча человек",
         "en": "A father picked a number, and a thousand people won"
       },
       "full": {
@@ -3942,11 +3942,11 @@
         "en": "Gizmodo"
       },
       "title": {
-        "ru": "Канадцам посоветовали запас наличных, и купюры кончились",
-        "en": "Canada advised keeping cash, and the banknotes ran out"
+        "ru": "Канадцы кинулись снимать наличные, и купюр не хватило",
+        "en": "Canadians rushed to withdraw cash, and the notes ran out"
       },
       "line": {
-        "ru": "Власти предупредили об атаках с помощью ИИ, и в некоторых банках не осталось мелких денег.",
+        "ru": "Власти предупредили об атаках с помощью ИИ, и в некоторых банках не осталось мелких купюр.",
         "en": "Officials warned of AI-powered attacks, and some banks ran out of small notes."
       },
       "full": {
@@ -4181,7 +4181,7 @@
       "by": "Digital Business",
       "url": "https://digitalbusiness.kz/2026-12-24/sbornuyu-kazahstana-po-cs2-vstretili-posle-chm-i-nagradili-dengami-skolko-poluchil-kazhdiy/",
       "title": {
-        "ru": "Сборная по CS2 взяла серебро мира и по 5 млн тенге",
+        "ru": "Сборная по CS2 взяла серебро мира, игрокам дали по 5 млн",
         "en": "Kazakhstan’s CS2 team won world silver and 5 m tenge each"
       },
       "line": {
@@ -4331,7 +4331,7 @@
       "topic": "law",
       "art": "oil",
       "title": {
-        "ru": "Дизель на 3 млрд тенге ушёл за границу пустыми фурами",
+        "ru": "Полиция: в баках пустых фур вывезли дизель на 3 млрд тенге",
         "en": "Diesel worth 3 billion tenge left the country in empty trucks"
       },
       "by": "Tengrinews",
@@ -5624,7 +5624,7 @@
       "topic": "politics",
       "art": "parliament",
       "title": {
-        "ru": "Мясо для кафе будут пускать только через проверенный убой",
+        "ru": "Кафе смогут брать мясо только с проверенных боен",
         "en": "Meat for cafes will pass only through inspected slaughter"
       },
       "line": {
@@ -6568,7 +6568,7 @@
     {
       "topic": "money",
       "title": {
-        "ru": "Жильё хотят обязать страховать от стихии",
+        "ru": "Страховку жилья от стихии хотят сделать обязательной",
         "en": "A draft law would make disaster home insurance mandatory"
       },
       "art": "umbrella",
@@ -6698,7 +6698,7 @@
     {
       "topic": "money",
       "title": {
-        "ru": "Отказы в соцвыплатах тоже хотят отдать программе",
+        "ru": "Решать, кому отказать в соцвыплате, может начать программа",
         "en": "Social-benefit refusals may also be handed to software"
       },
       "art": "maze",
@@ -6962,7 +6962,7 @@
     {
       "topic": "auto",
       "title": {
-        "ru": "Утилизацию старых авто снова открыли, но не для водителей",
+        "ru": "Программу утилизации авто запустили, но сдать машину негде",
         "en": "Old-car recycling opened again, but not yet for drivers"
       },
       "art": "car",
@@ -7614,7 +7614,7 @@
     {
       "topic": "nature",
       "title": {
-        "ru": "Сайгаков стало 4,7 миллиона, а план изъятия не выполнен",
+        "ru": "Сайгаков уже 4,7 миллиона: сократить стада не успевают",
         "en": "Saiga numbers reached 4.7 million, and the cull target was missed"
       },
       "art": "paw",
@@ -7882,7 +7882,7 @@
     {
       "topic": "science",
       "title": {
-        "ru": "Казахстанские учёные собрали бетон, который держит трещины",
+        "ru": "Новый казахстанский бетон не рушится, даже если треснул",
         "en": "Kazakh scientists made concrete that still holds after cracking"
       },
       "art": "crane",
@@ -8356,7 +8356,7 @@
     {
       "topic": "travel",
       "title": {
-        "ru": "Авиакомпании спорят с правом вернуть даже невозвратный билет",
+        "ru": "Авиакомпании против возврата денег за невозвратные билеты",
         "en": "Airlines argue with the right to refund even a non-refundable ticket"
       },
       "art": "suitcase",
@@ -8592,7 +8592,7 @@
     {
       "topic": "law",
       "title": {
-        "ru": "Двух застройщиков в Усть-Каменогорске приговорили к срокам",
+        "ru": "Двум застройщикам в Усть-Каменогорске дали 6 и 7 лет",
         "en": "Two developers in Oskemen were given prison terms"
       },
       "art": "gavel",
@@ -15598,7 +15598,7 @@
       "by": "Kursiv",
       "url": "https://kz.kursiv.media/2026-12-24/ezif-armatura-s-lrt-probila-mashinu-s-rebenkom-v-astane-semya-prosit-52-mln-kompensaczii/",
       "title": {
-        "ru": "На машину упал прут с LRT, о выплате предложили судиться",
+        "ru": "На машину упал прут с LRT, а за деньгами отправили в суд",
         "en": "A rod from the LRT hit a car; its owner was told to go to court"
       },
       "text": [
@@ -15933,7 +15933,7 @@
       "by": "NUR.KZ",
       "url": "https://www.nur.kz/society/2471789-menya-zvali-nurlan-pilot-iz-ssha-spustya-24-goda-ishchet-rodnyh-v-kazahstane/",
       "title": {
-        "ru": "Американский пилот ищет в Актобе родных через 24 года",
+        "ru": "Американский пилот через 24 года ищет родных в Актобе",
         "en": "An American pilot is looking for his family in Aktobe"
       },
       "text": [
