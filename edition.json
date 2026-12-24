@@ -274,16 +274,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Разбираться пришлось после жалобы горожанина. Он спрашивал, почему в городе нет бесплатных 15 минут, и приводил в пример таксистов. По его словам, обочин почти не осталось, поэтому ждать человека 5–10 минут просто негде.",
-              "en": "The explanation followed a complaint from a resident. He asked why the city has no free 15 minutes and gave taxi drivers as an example. In his words, there are hardly any roadsides left, so there is nowhere to wait 5–10 minutes for a passenger."
+              "ru": "Поводом стал вопрос в Threads: почему в городе нет бесплатных 15 минут? Автор приводит в пример таксистов. По словам автора, обочин почти не осталось, поэтому ждать человека 5–10 минут просто негде.",
+              "en": "It all began with a question on Threads: why does the city have no free 15 minutes? The author gives taxi drivers as an example. In the author’s words, there are hardly any roadsides left, so there is nowhere to wait 5–10 minutes for a passenger."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Ответ его устроит только наполовину. Если пассажир вышел сразу, водитель уложится в пять минут. Если пришлось ждать десять, льгота на парковке у тротуара уже закончится.",
-              "en": "The answer will only half satisfy him. If the passenger comes out straight away, the driver fits into five minutes. If the wait takes ten, the allowance beside the pavement will have run out."
+              "ru": "Такой ответ решает проблему только наполовину. Если пассажир вышел сразу, водитель уложится в пять минут. Если пришлось ждать десять, льгота на парковке у тротуара уже закончится.",
+              "en": "The answer solves only half the problem. If the passenger comes out straight away, the driver fits into five minutes. If the wait takes ten, the allowance beside the pavement will have run out."
             }
           },
           {
@@ -298,8 +298,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Чего в ответе нет, так это объяснения, как система отличает высадку пассажира от похода за шаурмой. Собираются ли сделать бесплатными 15 минут, о которых просил горожанин, тоже не сказано. Так что ботинок лучше найти до вызова машины.",
-              "en": "What the answer leaves out is how the system tells dropping off a passenger from a trip for a doner. Nor does it say whether the 15 free minutes the resident asked for are being considered. So it’s wiser to find that boot before you order the car."
+              "ru": "Чего в ответе нет, так это объяснения, как система отличает высадку пассажира от похода за шаурмой. Собираются ли сделать бесплатными 15 минут, о которых шла речь в посте, тоже не сказано. Так что ботинок лучше найти до вызова машины.",
+              "en": "What the answer leaves out is how the system tells dropping off a passenger from a trip for a doner. Nor does it say whether the 15 free minutes from the post are being considered. So it’s wiser to find that boot before you order the car."
             }
           }
         ],
@@ -321,6 +321,15 @@
           {
             "by": "NUR.KZ",
             "url": "https://www.nur.kz/society/2471915-stalo-izvestno-skolko-minut-mozhno-besplatno-stoyat-na-parkovkah-almaty/"
+          }
+        ],
+        "links": [
+          {
+            "word": {
+              "ru": "вопрос в Threads",
+              "en": "question on Threads"
+            },
+            "url": "https://www.threads.com/@tenboxing/post/DhUyjDIEfBo"
           }
         ]
       },
@@ -357,7 +366,7 @@
         "en": "Interfax"
       },
       "title": {
-        "ru": "В Таджикистане свет могут оставить на 4 часа в сутки",
+        "ru": "В Таджикистане свет могут давать всего 4 часа в сутки",
         "en": "Tajikistan may cut electricity to four hours a day"
       },
       "full": {
@@ -539,6 +548,24 @@
             "text": {
               "ru": "Если тебе приходилось заносить пианино на пятый этаж, эта новость для тебя. Южнокорейская компания KNR Systems показала робота ростом 2,9 метра. Двумя руками он, по её данным, поднимает до 600 килограммов.",
               "en": "If you have ever had to carry a piano up to the fifth floor, this one is for you. The South Korean company KNR Systems has shown a robot 2.9 metres tall. With both arms, the company says, it lifts up to 600 kilograms."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Как выглядит робот",
+              "en": "What the robot looks like"
+            },
+            "url": "https://x.com/gonnasoundcrazy/status/2135777049885499490",
+            "who": "This Is Gonna Sound Crazy",
+            "what": {
+              "ru": "Огромный серо-оранжевый робот держит стальную балку, рядом стоит человек в каске.",
+              "en": "A huge grey and orange robot holds a steel beam, with a person in a hard hat beside it."
+            },
+            "src": {
+              "ru": "Пост в X, показанный в материале Zakon.kz",
+              "en": "A post on X shown in the Zakon.kz story"
             }
           },
           {
@@ -2057,8 +2084,8 @@
       "by": "NUR.KZ",
       "url": "https://www.nur.kz/technologies/software/2471629-sozdateli-chatgpt-zayavili-chto-zamedlyayut-razvitie-ii-potomu-chto-tot-uzhe-stal-umnee-cheloveka/",
       "title": {
-        "ru": "Глава OpenAI просит власти США ограничить ум ИИ",
-        "en": "OpenAI’s chief asks the US to cap how smart AI can get"
+        "ru": "Глава OpenAI просит власти США ограничить возможности ИИ",
+        "en": "OpenAI’s chief asks the US to limit what AI can do"
       },
       "full": {
         "blocks": [
@@ -2074,8 +2101,26 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "О заявлении 24 декабря 2026 года написал NUR.KZ. Альтман утверждает, что модели уже умнее людей в некоторых важных вещах. Поэтому компания, по его словам, сама сильно притормозила их развитие и занялась безопасностью.",
-              "en": "NUR.KZ wrote about the statement on 24 December 2026. Altman claims the models are already cleverer than people in some important ways. So, he says, the company has slowed their development considerably of its own accord and turned to safety."
+              "ru": "24 декабря 2026 года он написал об этом в X. Альтман утверждает, что модели уже умнее людей в некоторых важных вещах. Поэтому компания, по его словам, сама сильно притормозила их развитие и занялась безопасностью.",
+              "en": "He wrote about it on X on 24 December 2026. Altman claims the models are already cleverer than people in some important ways. So, he says, the company has slowed their development considerably of its own accord and turned to safety."
+            }
+          },
+          {
+            "k": "post",
+            "d": 0,
+            "title": {
+              "ru": "Что написал Альтман",
+              "en": "What Altman wrote"
+            },
+            "url": "https://x.com/sama/status/2135841878721589325",
+            "who": "Sam Altman",
+            "what": {
+              "ru": "Глава OpenAI пишет, что для ИИ наступил срочный момент и нужно внимание властей США.",
+              "en": "OpenAI’s chief writes that this is an urgent moment for AI and US authorities should pay attention."
+            },
+            "src": {
+              "ru": "Пост в X, о котором рассказал NUR.KZ",
+              "en": "A post on X reported by NUR.KZ"
             }
           },
           {
@@ -2227,7 +2272,7 @@
         "en": "TechCrunch"
       },
       "title": {
-        "ru": "ИИ-агенты пишут философу и просят не дать им замолчать",
+        "ru": "ИИ-агенты пишут философу и просят не отключать их",
         "en": "AI agents write to a philosopher, asking to be kept running"
       },
       "full": {
@@ -2369,8 +2414,8 @@
       "by": "Tengrinews",
       "url": "https://tengrinews.kz/curious/skolko-zarabatyivayut-ded-moroz-i-snegurochka-v-kazahstane-615698/",
       "title": {
-        "ru": "Дед Мороз на дом 31 декабря стоит 10–120 тысяч тенге",
-        "en": "A home visit from Santa on 31 December: 10,000–120,000 tenge"
+        "ru": "Сколько стоит вызвать Деда Мороза на дом 31 декабря",
+        "en": "What a home visit from Santa costs on 31 December"
       },
       "full": {
         "blocks": [
@@ -2823,8 +2868,8 @@
         "en": "Financial Monitoring Agency"
       },
       "title": {
-        "ru": "Четверых осудили за продажу старых деталей угольному гиганту",
-        "en": "Four jailed for selling used parts to a coal giant as new"
+        "ru": "Четверо получили сроки: продавали старые детали как новые",
+        "en": "Four jailed for selling a coal company used parts as new"
       },
       "full": {
         "blocks": [
@@ -11824,8 +11869,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Посмотри и на плечи охотника. Красноватая звезда — это Бетельгейзе. Она такая большая, что на месте Солнца заняла бы всё пространство дальше Марса. Голубоватая внизу называется Ригель, и разницу в цвете видно без всякой техники.",
-              "en": "Look at the hunter’s shoulders too. The reddish star is Betelgeuse. It is so large that in the Sun’s place it would reach out beyond Mars. The bluish one lower down is Rigel, and you can see the difference in colour with no equipment at all."
+              "ru": "Посмотри и на плечи охотника. Красноватая звезда — это Бетельгейзе. Она такая большая, что на месте Солнца протянулась бы за орбиту Марса, до самого пояса астероидов и дальше. Голубоватая внизу называется Ригель, и разницу в цвете видно без всякой техники.",
+              "en": "Look at the hunter’s shoulders too. The reddish star is Betelgeuse. It is so large that in the Sun’s place it would reach past the orbit of Mars and beyond the asteroid belt. The bluish one lower down is Rigel, and you can see the difference in colour with no equipment at all."
             }
           },
           {
