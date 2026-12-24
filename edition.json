@@ -50,8 +50,16 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Об этом в декабре 2026 года написал Business Insider. Астролог Эми Анджело, по его данным, консультирует Meta, Figma, Plaid и OpenAI, создателя ChatGPT. Осенью одна из творческих команд OpenAI попросила её изучить знаки зодиака 26 сотрудников.",
-              "en": "Business Insider wrote about it in December 2026. It says astrologer Amy Angelo advises Meta, Figma, Plaid and OpenAI, the maker of ChatGPT. In the autumn one of OpenAI’s creative teams asked her to study the star signs of 26 employees."
+              "ru": "Об этом в декабре 2026 года написал Business Insider. Астролог Эми Анджело, по его данным, консультирует четыре известные компании. Это Meta, которой принадлежит Instagram, сервис для дизайнеров Figma, финтех Plaid и OpenAI, создатель ChatGPT.",
+              "en": "Business Insider wrote about it in December 2026. It says astrologer Amy Angelo advises four well-known companies: Meta, which owns Instagram, the design service Figma, the fintech firm Plaid and OpenAI, the maker of ChatGPT."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Осенью творческая команда OpenAI попросила Анджело изучить знаки зодиака своих 26 сотрудников. Идея была в том, чтобы понять, каких качеств коллективу не хватает. В обычных офисах для этого проводят тренинг с верёвками.",
+              "en": "In the autumn a creative team at OpenAI asked Angelo to study the star signs of its 26 members. The idea was to learn which qualities the group was missing. Ordinary offices do a ropes course for that."
             }
           },
           {
@@ -68,6 +76,14 @@
             "text": {
               "ru": "Ведьмак Корбин Чемберлин ездит в Пало-Альто из Седоны, это город в Аризоне. Себя он называет духовным дворецким: проводит ритуалы и советует, кого и когда нанимать. Среди его клиентов, как он утверждает, есть люди из сферы ИИ. Названий он не раскрыл.",
               "en": "Corbin Chamberlin, a male witch, travels to Palo Alto from Sedona, a town in Arizona. He calls himself a spiritual butler: he performs rituals and advises on whom to hire and when. He says his clients include people from AI. He would not name the companies."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Шалфей при таком обряде поджигают, гасят и обходят комнату с дымящимся пучком. Те, кто в это верит, считают, что дым прогоняет плохую энергию. Доказательств, что офис после этого работает лучше, в статье нет.",
+              "en": "In this rite sage is lit, put out and carried smoking round the room. Believers think the smoke drives bad energy away. The article offers no evidence that an office works better afterwards."
             }
           },
           {
@@ -110,6 +126,14 @@
             "text": {
               "ru": "Насколько мода широкая, судить трудно: о своих клиентах рассказывают сами астрологи и ведьмы. Один из сотрудников признался, что всерьёз в гороскопы не верит. Просто разобраться, куда движется отрасль, теперь трудно даже ему.",
               "en": "It is hard to say how wide the fashion is, since the astrologers and witches themselves are the ones describing their clients. One employee admitted that he doesn’t seriously believe in horoscopes. It’s just that the industry leaves even him losing the thread."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Почему за советом идут именно сейчас, объясняет Сара Райнис из Пенсильванского университета, она изучает связь технологий и веры. Когда привычный мир быстро меняется, людям хочется уверенности. Услуги экстрасенсов в США, по оценке IBISWorld, уже приносят 2,3 миллиарда долларов.",
+              "en": "Why people seek such advice now is explained by Sara Reinis of the University of Pennsylvania, who studies technology and belief. When the familiar world changes fast, people want certainty. Psychic services in the US are already worth 2.3 billion dollars, IBISWorld estimates."
             }
           },
           {
@@ -192,6 +216,14 @@
             "k": "p",
             "d": 0,
             "text": {
+              "ru": "Базовая ставка — это цена, от которой государство отталкивается, когда продаёт свою землю. Её умножают на коэффициент района и на площадь, и получается кадастровая, то есть официальная стоимость участка. К цене из объявлений она отношения почти не имеет.",
+              "en": "The base rate is the price the state starts from when it sells its own land. It is multiplied by the district’s coefficient and the area, which gives the cadastral, or official, value of a plot. It has almost nothing to do with the prices in adverts."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
               "ru": "Планы показали депутатам маслихата, городского совета, и 24 декабря 2026 года о них написали сразу несколько изданий. Заработать новые цены могут с 1 марта 2027 года. Саму новую ставку в управлении пока называют предварительной, так что цифра ещё может измениться.",
               "en": "The plans were shown to the deputies of the maslikhat, the city council, and several outlets reported them on 24 December 2026. The new prices could take effect on 1 March 2027. The office still calls the new rate preliminary, so the figure may change."
             }
@@ -242,8 +274,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Объясняют это разрывом с рынком. Руководитель управления Гульнара Кокобаева говорит, что настоящая цена участков выше государственной в среднем в 21 раз. В Медеуском районе коммерческая земля дороже даже в 33 раза. Для сравнения, во Франции и Германии разница достигает 8–9 раз.",
-              "en": "The reason given is the gap with the market. Gulnara Kokobayeva, who heads the office, says real plot prices are on average 21 times the state’s. In the Medeu district commercial land costs as much as 33 times more. In France and Germany, by comparison, the gap is eight or ninefold."
+              "ru": "Объясняют это разрывом с рынком. Возьмём Медеуский район: там официальная стоимость сотки под дом 930 тысяч тенге, а продают её в среднем за 17,9 миллиона. По словам руководителя управления Гульнары Кокобаевой, в целом по городу рынок дороже кадастра примерно в 21 раз.",
+              "en": "The reason given is the gap with the market. Take Medeu district: 100 square metres for a house are officially worth 930 thousand tenge, yet sell for 17.9 million on average. Gulnara Kokobayeva, who heads the office, says the market across the city is about 21 times dearer than the official value."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Почему взялись за это сейчас? В ноябре 2025 года президент поручил пересмотреть ставки, а в январе Высшая аудиторская палата, главный проверяющий бюджета, потребовала их повысить. Сначала вышло даже 45 700 тенге. Цифру снизили, потому что в Алматы сейсмика и плохой воздух.",
+              "en": "Why now? In November 2025 the president ordered a review of the rates, and in January the Supreme Audit Chamber, the chief inspector of public money, demanded that they rise. The first calculation gave 45,700 tenge. It was lowered because Almaty has earthquakes and bad air."
             }
           },
           {
@@ -320,6 +360,14 @@
             "text": {
               "ru": "Если участок уже твой, доплачивать из-за новых зон не нужно. Рассрочку, которую оформили раньше, тоже не пересчитают. Сделок между соседями ставка напрямую не касается, хотя в управлении допускают, что рынок ненадолго подорожает и притихнет.",
               "en": "If the plot is already yours, there is nothing extra to pay because of the new zones. Instalment deals signed earlier won’t be recalculated either. The rate doesn’t directly touch sales between neighbours, though the office admits the market may briefly get dearer and quieter."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Важно не перепутать две новости. Границы пяти зон начнут действовать 1 марта 2027 года, это решено. А ставку в 14 600 тенге депутатам только показали. Если её не примут, землю посчитают в новых зонах, но по старым 6 200.",
+              "en": "Two pieces of news are easy to mix up. The borders of the five zones take effect on 1 March 2027, and that is settled. The rate of 14,600 tenge has only been shown to the deputies. If it isn’t adopted, land will be valued in the new zones at the old 6,200."
             }
           },
           {
@@ -422,6 +470,14 @@
             "k": "p",
             "d": 0,
             "text": {
+              "ru": "Карасаз — небольшое село в Райымбекском районе, в предгорьях на юго-востоке страны. В том же районе лежит озеро Тузколь, в котором отражаются горы. Так что зимой у этих мест появился второй повод для поездки.",
+              "en": "Karasaz is a small village in Raiymbek district, in the foothills of the south-east. The same district has Lake Tuzkol, which mirrors the mountains. So in winter these parts now have a second reason to visit."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
               "ru": "Башня стоит на въезде в село, посреди белого поля. По бокам висят длинные сосульки, а с вершины продолжает бить фонтан. На солнце брызги похожи на пар, поэтому издалека кажется, что гора дымится.",
               "en": "It stands at the entrance to the village, in the middle of a white field. Long icicles hang down its sides, and a fountain still shoots from the top. In sunlight the spray looks like steam, so from a distance the mountain seems to smoke."
             }
@@ -450,6 +506,14 @@
             "text": {
               "ru": "Устроено всё просто. Наверху видна труба, из которой под напором идёт вода. На сильном морозе она сразу замерзает, и каждый слой ложится на предыдущий. Работает это без архитектора и без сметы.",
               "en": "The mechanism is simple. A pipe is visible at the top, and water comes out of it under pressure. In hard frost it freezes at once, each layer settling on the last. No architect was needed, nor a budget."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Такие горы изо льда в Казахстане уже видели, их ещё называют ледяными вулканами. Название обманчиво: внутри нет ни лавы, ни кратера. Есть вода под давлением, мороз и время, поэтому весной башня просто растает.",
+              "en": "Kazakhstan has seen such mountains of ice before; people also call them ice volcanoes. The name misleads, since there is no lava inside and no crater. There is water under pressure, frost and time, so in spring the tower will simply melt."
             }
           },
           {
@@ -736,6 +800,14 @@
           },
           {
             "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "SK Group — это конгломерат, то есть группа компаний из разных отраслей с одним хозяином. Поэтому за разводом следили и те, кому чужая семья неинтересна: делили состояние человека, от которого зависит огромный бизнес. В итоге жена получит деньги, а не долю в нём.",
+              "en": "SK Group is a conglomerate, a group of companies from different industries with one owner. So even people with no interest in other families watched the divorce: the fortune being split belongs to a man on whom a huge business depends. In the end his wife gets money and not a share of it."
+            }
+          },
+          {
+            "k": "p",
             "d": 1,
             "text": {
               "ru": "Но Со Ен тоже не из обычной семьи: её отец был первым президентом Южной Кореи, которого выбрали на демократических выборах. Поэтому за делом следила вся страна, а местная пресса прозвала его «разводом века».",
@@ -746,8 +818,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Началось всё больше девяти лет назад. Тогда миллиардер признал, что у него есть отношения вне брака и ребёнок от них. Дальше суды выясняли, сколько было у супругов вначале и что каждый из них вложил в общее состояние.",
-              "en": "It began more than nine years ago, when the billionaire admitted to a relationship outside the marriage and a child from it. After that the courts worked out what the couple had at the start and what each had put into their shared fortune."
+              "ru": "Началось всё больше девяти лет назад. Тогда миллиардер признал, что у него есть отношения вне брака и ребёнок от них. После этого пара начала разводиться, а главным стал вопрос о деньгах.",
+              "en": "It began more than nine years ago, when the billionaire admitted to a relationship outside the marriage and a child from it. The couple then started divorce proceedings, and money became the main question."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Суду предстояло решить, что из состояния считать общим. Для этого смотрели, что было у каждого в день свадьбы и какой вклад он внёс потом. На этом и построено соглашение, которое Верховный суд утвердил окончательно.",
+              "en": "The court had to decide how much of the fortune was shared. It looked at what each had on their wedding day and what each contributed later. The settlement that the Supreme Court has now finally approved rests on this."
             }
           },
           {
@@ -828,18 +908,6 @@
             "by": "NUR.KZ",
             "url": "https://www.nur.kz/world/2471841-razvod-veka-milliarder-iz-yuzhnoy-korei-vyplatit-byvshey-zhene-706-mln-dollarov-posle-izmeny/"
           }
-        ],
-        "terms": [
-          {
-            "word": {
-              "ru": "конгломерат",
-              "en": "conglomerate"
-            },
-            "means": {
-              "ru": "Группа компаний из разных отраслей, которыми управляют из одного центра.",
-              "en": "A group of companies from different industries run from one centre."
-            }
-          }
         ]
       }
     },
@@ -893,6 +961,14 @@
             }
           },
           {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Сейчас узнать, где машина, можно одним способом: перезвонить диспетчеру. Он отвечает тебе и в это время не принимает чей-то новый вызов. Поэтому карта нужна не только тем, кто ждёт, но и самой скорой.",
+              "en": "At the moment there is one way to learn where the vehicle is: call the dispatcher back. While answering you, the dispatcher isn’t taking somebody’s new call. So the map is for the ambulance service as much as for those waiting."
+            }
+          },
+          {
             "k": "steps",
             "d": 0,
             "title": {
@@ -943,8 +1019,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Смысл не только в спокойствии. Если видно, что машина за углом, можно вовремя открыть шлагбаум и встретить врачей. К тому же диспетчерам будут реже звонить с вопросом «ну где же они», и линия освободится для других.",
-              "en": "It isn’t only about peace of mind. If you can see the vehicle is round the corner, you can raise the barrier in time and meet the medics. Dispatchers will also get fewer “where are they” calls, which frees the line for others."
+              "ru": "Если видно, что машина за углом, можно вовремя открыть шлагбаум, встретить врачей у подъезда и заранее достать документы больного. Эти минуты часто уходят на поиски нужного входа и объяснения через домофон.",
+              "en": "If you can see the vehicle is round the corner, you can raise the barrier in time, meet the medics at the entrance and have the patient’s papers ready. Those minutes often go on finding the right door and explaining through the intercom."
             }
           },
           {
@@ -953,6 +1029,14 @@
             "text": {
               "ru": "Проект делают городское управление цифровизации, Минздрав и местная компания Яндекс Такси. Kursiv пишет, что меморандум уже подписан, а NUR.KZ — что документы ещё подписывают. В любом случае включить карту пока нельзя.",
               "en": "The project belongs to the city’s digital office, the health ministry and the local Yandex taxi company. Kursiv writes that the memorandum has been signed; NUR.KZ says the papers are still being signed. Either way, the map can’t be switched on yet."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Это часть больших перемен. Минздрав обновил правила скорой по всей стране: вызовы разделят на четыре категории, а движение бригад станет видно в реальном времени. О других городах, где заработает такая карта, пока не сообщали.",
+              "en": "It is part of a wider change. The health ministry has updated the rules for ambulances nationwide: calls will be split into four categories, and crews’ movements will be visible in real time. No other cities with such a map have been named yet."
             }
           },
           {
@@ -1553,8 +1637,16 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Началось с того, что женщина показала снимок в Threads и спросила, видели ли остальные такую красоту. В министерстве внутренних дел ответили, что барс в паспорте с 3 июля 2025 года. С ним ходят уже 1,6 миллиона казахстанцев.",
-              "en": "It started when a woman posted a picture on Threads and asked whether others had seen such a beauty. The interior ministry replied that the leopard has been in the passport since 3 July 2025. By now 1.6 million people in Kazakhstan carry one."
+              "ru": "Началось со снимка в Threads: женщина спросила, видели ли остальные такую красоту. Страницу паспорта с барсом можно рассмотреть на скриншоте, который показал Tengrinews. В министерстве внутренних дел ответили, что рисунок там с 3 июля 2025 года и что новых паспортов выдали уже 1,6 миллиона.",
+              "en": "It started with a picture on Threads: a woman asked whether others had seen such a beauty. The passport page with the leopard can be seen in the screenshot shown by Tengrinews. The interior ministry replied that the picture has been there since 3 July 2025 and that 1.6 million new passports have been issued."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Тайны из этого никто не делал. В июле 2025 года министерство показало новый паспорт на заседании правительства и объяснило, что усиливает защиту документа. Но презентации смотрят немногие, а в паспорт заглядывают перед отпуском.",
+              "en": "Nobody kept it secret. In July 2025 the ministry showed the new passport at a government meeting and explained that it was strengthening the document’s protection. But few people watch presentations, and passports come out just before a holiday."
             }
           },
           {
@@ -1635,8 +1727,8 @@
         "links": [
           {
             "word": {
-              "ru": "показала снимок в Threads",
-              "en": "posted a picture on Threads"
+              "ru": "скриншоте, который показал Tengrinews",
+              "en": "screenshot shown by Tengrinews"
             },
             "url": "https://tengrinews.kz/kazakhstan_news/kazahstantsyi-zametili-izmeneniya-v-svoih-pasportah-615941/"
           }
@@ -1892,10 +1984,18 @@
           },
           {
             "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Вообще городские коты сами выбирают, где перезимовать. В Талдыкоргане один поселился в обувной мастерской, и его там оставили. Сейчас он болеет, и посетители собирают деньги на лечение.",
+              "en": "City cats do choose for themselves where to spend the winter. In Taldykorgan one moved into a shoe repair shop, and it was allowed to stay. It is now ill, and money is being raised for its treatment."
+            }
+          },
+          {
+            "k": "p",
             "d": 2,
             "text": {
-              "ru": "В Якутске, где днём бывает минус 47, до той же мысли дошла собака. Большой бродячий пёс зашёл в городской автобус и тоже нашёл себе место. Никто из пассажиров не возразил, и ролик с ним тоже разошёлся по соцсетям.",
-              "en": "In Yakutsk, where the daytime can reach 47 below, a dog has had the same idea. A big stray walked onto a city bus and found itself a place too. No passenger objected, and that clip has spread as well."
+              "ru": "До той же мысли дошла собака в Якутске, самом холодном крупном городе мира. Там 23 декабря даже днём было минус 47. Большой бродячий пёс зашёл в городской автобус и устроился на сиденье. Никто из пассажиров не возразил, и ролик с ним тоже разошёлся по соцсетям.",
+              "en": "A dog in Yakutsk, the coldest large city in the world, has had the same idea. On 23 December it was 47 below there even by day. A big stray walked onto a city bus and settled on a seat. No passenger objected, and that clip has spread as well."
             }
           },
           {
@@ -1973,6 +2073,14 @@
             "k": "p",
             "d": 0,
             "text": {
+              "ru": "ЭЦП — это файл с паролем, который в интернете заменяет твою подпись. С ним получают справки на eGov, подают заявления и подписывают договоры. Если кто-то научится его подделывать, он сможет подписаться за тебя.",
+              "en": "The e-signature is a file with a password that stands in for your handwriting online. It is used to get certificates on eGov, file applications and sign contracts. Anyone who learned to forge it could sign in your name."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
               "ru": "Запрос премьер-министру Олжасу Бектенову он направил 24 декабря 2026 года. В нём просьба проверить госорганы, банки и системы подписи, а потом составить план перехода на новую защиту. Решения и сроков пока нет.",
               "en": "He sent the request to Prime Minister Olzhas Bektenov on 24 December 2026. It asks for a check of state bodies, banks and signature systems, then a plan for moving to new protection. There is no decision yet, and no dates."
             }
@@ -1981,8 +2089,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Дело в том, что ЭЦП держится на математических задачах, которые обычному компьютеру не по силам. Достаточно мощный квантовый сможет решать некоторые из них гораздо быстрее. Тогда появится риск, что чужую подпись сумеют подделать.",
-              "en": "The signature relies on mathematical problems that defeat an ordinary computer. A powerful enough quantum one could solve some of them far faster. Then there would be a risk of somebody forging a signature."
+              "ru": "Держится всё на паре ключей. Закрытым ты подписываешь, а открытым любой может проверить, что это ты. Вычислить один по другому обычный компьютер не в силах. Достаточно мощный квантовый, который считает по-другому, однажды сможет, и тогда чужую подпись удастся подделать.",
+              "en": "It all rests on a pair of keys. You sign with the private one, and anybody can check with the public one that it was you. An ordinary computer can’t work out one from the other. A powerful enough quantum computer, which calculates differently, may one day manage it, and then a signature could be forged."
             }
           },
           {
@@ -2052,8 +2160,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "От тебя пока ничего не требуется. Файл с подписью на рабочем столе под названием «ЭЦП новая 2» по-прежнему опаснее любого квантового компьютера.",
-              "en": "Nothing is required of you so far. A signature file lying on the desktop under the name “new signature 2” is still more dangerous than any quantum computer."
+              "ru": "Квантовые компьютеры — лишь часть запроса. Депутат просит проверить и то, как страна проживёт сутки без интернета. В день казахстанцы делают больше 39 миллионов безналичных платежей, и почти все идут через сеть или QR.",
+              "en": "Quantum computers are only part of the request. The deputy also asks how the country would live through a day without the internet. People here make more than 39 million cashless payments a day, almost all of them online or by QR code."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "От тебя пока ничего не требуется, перевыпускать подпись нужно, только если у неё закончился срок. А файл на рабочем столе под названием «ЭЦП новая 2» по-прежнему опаснее любого квантового компьютера.",
+              "en": "Nothing is required of you so far; the signature needs renewing only if it has expired. And a file on the desktop called “new signature 2” is still more dangerous than any quantum computer."
             }
           }
         ],
@@ -2120,6 +2236,14 @@
             "k": "p",
             "d": 0,
             "text": {
+              "ru": "Freedom Holding — казахстанская финансовая группа. Ей принадлежит банк, где 5,9 миллиона клиентов, и приложение, которым пользуются больше семи миллионов человек. Теперь она хочет зарабатывать ещё и на вычислениях, то есть сдавать мощные компьютеры в аренду.",
+              "en": "Freedom Holding is a financial group from Kazakhstan. It owns a bank with 5.9 million clients and an app used by more than seven million people. Now it wants to earn from computing too, by renting out powerful machines."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
               "ru": "О заказе основатель холдинга Тимур Турлов рассказал 8 декабря 2026 года, подводя итоги года. Техника нужна для большого ИИ-центра: Freedom возводит его в партнёрстве с правительством Казахстана. На таких чипах обучают большие языковые модели, то есть программы вроде ChatGPT.",
               "en": "Founder Timur Turlov announced the order on 8 December 2026, when summing up the year. The equipment is for an artificial intelligence centre the group is building with Kazakhstan’s government. Such chips are used to train large language models, programs like ChatGPT."
             }
@@ -2128,8 +2252,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Вывезти их из США без лицензии нельзя, поэтому дата поставки зависит не от покупателя. О сотрудничестве стороны договорились в октябре, когда в Астану приезжал глава NVIDIA Дженсен Хуанг.",
-              "en": "They can’t leave the US without a licence, so the delivery date isn’t up to the buyer. The two sides agreed to work together in October, when NVIDIA’s head, Jensen Huang, came to Astana."
+              "ru": "Вывезти такие чипы из США без лицензии нельзя, поэтому дата поставки зависит не от покупателя. О сотрудничестве стороны договорились в октябре, когда в Астану приезжал глава NVIDIA Дженсен Хуанг. Его компания делает процессоры, на которых учится большая часть современного ИИ.",
+              "en": "Such chips can’t leave the US without a licence, so the delivery date isn’t up to the buyer. The two sides agreed to work together in October, when NVIDIA’s head, Jensen Huang, came to Astana. His company makes the processors on which most modern AI is trained."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Размер таких центров считают не в компьютерах, а в мегаваттах, то есть по электричеству, которое им нужно. Первая партия потребует 6,5 мегаватта. Поэтому рядом с чипами всегда стоит скучный, но дорогой вопрос о розетке.",
+              "en": "The size of such centres is counted in megawatts and not in computers, meaning by the electricity they need. The first batch will take 6.5 megawatts. So beside the chips there is always the dull but expensive question of the socket."
             }
           },
           {
@@ -2324,8 +2456,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Исследователь из Пекина Тан Дацзе считает, что дело тут не в цене металла: такой подарок показывает уважение и привязывает человека к компании. Идея расходится. Игровая студия Moonton в октябре раздала работникам золотые браслеты по пять граммов.",
-              "en": "Beijing researcher Tang Dajie thinks the price of the metal isn’t the point: such a gift shows respect and ties a person to the company. The idea is spreading. In October the game studio Moonton gave its workers gold bracelets of five grams each."
+              "ru": "Зачем столько тратить на подарки? Исследователь из Пекина Тан Дацзе считает, что дело не в цене металла: такой знак показывает уважение и привязывает человека к компании. Проще говоря, уйти к конкурентам становится чуть обиднее.",
+              "en": "Why spend so much on gifts? Beijing researcher Tang Dajie thinks the price of the metal isn’t the point: such a token shows respect and ties a person to the company. Put simply, leaving for a rival starts to feel a little sadder."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Haidilao не одна такая. Производитель роботов-пылесосов Dreame раздавал работникам золотые банкноты по одному грамму, а игровая студия Moonton в октябре — браслеты по пять. Золото в Китае вообще любят: в этом году страна вторая в мире по его закупкам, после Польши.",
+              "en": "Haidilao isn’t alone. Robot vacuum maker Dreame gave its workers gold banknotes of one gram, and in October the game studio Moonton gave bracelets of five. China is fond of gold in general: this year it is the world’s second-biggest buyer, after Poland."
             }
           },
           {
@@ -2375,8 +2515,8 @@
         "en": "Flying with a child who has another surname? Bring one more paper"
       },
       "line": {
-        "ru": "Маму с трёхлетним сыном не пускали на рейс FlyArystan, пока она не показала свидетельство о браке.",
-        "en": "A mother and her three-year-old son were kept off a FlyArystan flight until she showed her marriage certificate."
+        "ru": "Маму с трёхлетним сыном 50 минут не пускали на рейс FlyArystan, и о том, каких бумаг не хватило, стороны рассказывают по-разному.",
+        "en": "A mother and her three-year-old were kept off a FlyArystan flight for 50 minutes, and the two sides disagree about which paper was missing."
       },
       "full": {
         "blocks": [
@@ -2384,24 +2524,32 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "В семейную поездку берут запасные носки, перекус и мультики в телефоне. Если у тебя с ребёнком разные фамилии, добавь в список свидетельство о браке. Без него можно застрять у самого выхода на посадку.",
-              "en": "A family trip needs spare socks, snacks and cartoons on the phone. If you and your child have different surnames, add the marriage certificate to the list. Without it you can get stuck right at the gate."
+              "ru": "В семейную поездку берут запасные носки, перекус и мультики в телефоне. Если у тебя с ребёнком разные фамилии, положи к ним документы о смене фамилии. Одна мама недавно выяснила, что иначе можно застрять у самого выхода на посадку.",
+              "en": "A family trip needs spare socks, snacks and cartoons on the phone. If you and your child have different surnames, pack the papers about your change of name as well. One mother has just found out that you can otherwise get stuck right at the gate."
             }
           },
           {
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Так случилось с пассажиркой рейса Алматы – Туркестан авиакомпании FlyArystan. Она пожаловалась в соцсетях, что её с трёхлетним сыном не пускали в самолёт 50 минут и говорили с ней грубо. NUR.KZ рассказал об этом 24 декабря 2026 года.",
-              "en": "It happened to a passenger on FlyArystan’s flight from Almaty to Turkistan. She complained on social media that she and her three-year-old son were kept off the plane for 50 minutes and spoken to rudely. NUR.KZ reported it on 24 December 2026."
+              "ru": "22 декабря 2026 года она летела с трёхлетним сыном из Алматы в Туркестан рейсом FlyArystan. Её нынешняя фамилия не совпала с той, под которой мать записана в свидетельстве о рождении сына. Сотрудники это заметили и остановили посадку.",
+              "en": "On 22 December 2026 she was flying from Almaty to Turkistan with her three-year-old son on FlyArystan. Her present surname didn’t match the one under which the mother is listed on the boy’s birth certificate. Staff noticed and stopped the boarding."
             }
           },
           {
             "k": "p",
-            "d": 1,
+            "d": 0,
             "text": {
-              "ru": "В компании объяснили, что фамилия женщины не совпала с фамилией матери в свидетельстве о рождении ребёнка. Поэтому сотрудники попросили подтвердить родство. Когда она показала свидетельство о браке, где указана прежняя фамилия, их пустили на рейс.",
-              "en": "The airline explained that the woman’s surname didn’t match the mother’s surname on the child’s birth certificate. So staff asked for proof that they were related. Once she showed the marriage certificate, which gives her former name, they were allowed on board."
+              "ru": "Дальше версии расходятся. Женщина написала в Threads, что сразу показала удостоверение, свидетельство о рождении и свидетельство о браке, где указаны обе фамилии. Но от неё требовали ещё и справку о смене фамилии, причём говорили грубо. Ждать пришлось около 50 минут, и ребёнок расплакался.",
+              "en": "From here the accounts differ. The woman wrote on Threads that she showed her ID, the birth certificate and the marriage certificate, which gives both surnames, straight away. But staff also demanded a separate certificate of her name change, she says, and were rude about it. The wait took about 50 minutes, and the child burst into tears."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "В FlyArystan ответили NUR.KZ иначе: пассажирку попросили подтвердить родство и пустили, как только она предъявила свидетельство о браке. По её же словам, пустили лишь под обещание, что муж привезёт ту самую справку. Кто прав, по этим ответам не понять.",
+              "en": "FlyArystan told NUR.KZ otherwise: the passenger was asked to prove the relationship and let on as soon as she presented the marriage certificate. She says they were let on only after promising that her husband would bring the certificate in question. The replies don’t settle who is right."
             }
           },
           {
@@ -2434,24 +2582,24 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "В FlyArystan ссылаются на пункт 25 правил перевозки пассажиров. По нему авиакомпания может попросить бумаги о родстве или о праве везти ребёнка. Показывает их тот взрослый, который с ним летит.",
-              "en": "FlyArystan points to clause 25 of the passenger transport rules. It lets an airline ask for papers proving kinship or the right to travel with a child. The adult who is flying with them has to show these."
+              "ru": "Спрашивать документы авиакомпания действительно может. Это пункт 25 правил перевозки пассажиров: по нему взрослый, который летит с ребёнком, должен по запросу подтвердить родство или право его везти.",
+              "en": "The airline may indeed ask for papers. Under clause 25 of the passenger transport rules, an adult flying with a child must prove kinship, or the right to travel with them, when asked."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Почему проверка заняла столько времени, в ответе не сказано. О грубости, на которую жаловалась пассажирка, там тоже ни слова.",
-              "en": "The reply doesn’t say why the check took so long. Nor is there a word in it about the rudeness the passenger complained of."
+              "ru": "А вот отдельной справки в списке, который теперь советует сама компания, нет. Там сказано: свидетельство о браке или другой документ о смене фамилии. О грубости в ответе для NUR.KZ ни слова, а в соцсети пассажирке предложили подать официальную жалобу.",
+              "en": "A separate certificate, however, isn’t on the list the company itself now recommends. The list says a marriage certificate or another document showing the change of name. The reply to NUR.KZ says nothing about rudeness; on social media the passenger was invited to file an official complaint."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Зато порядок теперь понятен, и действует он на рейсах внутри страны. Свидетельство весит несколько граммов, так что даже у лоукостера за него не попросят доплатить.",
-              "en": "The procedure, at least, is now clear, and it applies to flights within the country. The certificate weighs a few grams, so even a budget airline won’t charge extra for it."
+              "ru": "Поэтому перед поездкой сохрани этот список и положи бумаги в ручную кладь. Действует он на рейсах внутри страны. Бумаги весят несколько граммов, так что даже лоукостер не попросит за них доплатить.",
+              "en": "So save this list before the trip and keep the papers in your hand luggage. It applies to flights within the country. The papers weigh a few grams, so even a budget airline won’t charge extra for them."
             }
           }
         ],
@@ -2477,15 +2625,19 @@
           {
             "by": "NUR.KZ",
             "url": "https://www.nur.kz/society/2471931-menya-doveli-do-slez-u-kazahstanki-voznikli-problemy-s-posadkoy-na-reys-flyarystan-iz-za-familiy/"
+          },
+          {
+            "by": "NUR.KZ",
+            "url": "https://www.nur.kz/society/2471844-kazahstanka-zayavila-chto-ee-s-trehletnim-synom-50-minut-ne-puskali-na-reys-v-aeroportu-almaty/"
           }
         ],
         "links": [
           {
             "word": {
-              "ru": "пожаловалась в соцсетях",
-              "en": "complained on social media"
+              "ru": "написала в Threads",
+              "en": "wrote on Threads"
             },
-            "url": "https://www.nur.kz/society/2471931-menya-doveli-do-slez-u-kazahstanki-voznikli-problemy-s-posadkoy-na-reys-flyarystan-iz-za-familiy/"
+            "url": "https://www.threads.com/@ditzhnva/post/DhTF2ydCK_L"
           }
         ]
       }
@@ -2513,6 +2665,14 @@
             "text": {
               "ru": "Корзина собрана, скидка вот-вот сгорит, а карта осталась в другой куртке. Нацбанк придумал, как обойтись без неё. Он хочет, чтобы единый QR, которым уже платят в наших магазинах, принимали и зарубежные маркетплейсы.",
               "en": "The basket is full, the discount is about to expire, and the card is in the other jacket. The National Bank has thought of a way round it. It wants the single QR code, already used in our shops, to be accepted by foreign marketplaces as well."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Единый QR — это один код для всех банков. Раньше на кассе спрашивали, каким приложением ты платишь, а теперь один и тот же квадратик читает любое. За границу этот способ пока не выходил, поэтому для иностранных сайтов нужна карта.",
+              "en": "The single QR is one code for every bank. The till used to ask which app you were paying with; now any of them reads the same little square. The method hasn’t gone abroad yet, so foreign sites still need a card."
             }
           },
           {
@@ -2584,6 +2744,14 @@
             "text": {
               "ru": "Станут ли от этого дешевле сами товары, никто не обещает. Комиссию платит магазин, а как он распорядится разницей, решать ему.",
               "en": "Nobody promises that the goods themselves will get cheaper. The shop pays the fee, and what it does with the difference is up to the shop."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "Параллельно готовят и поездки. Казахстан, Азербайджан, Кыргызстан, Таджикистан и Узбекистан договорились связать свои системы, чтобы за границей можно было платить через приложение своего банка. Проверить это хотят во второй половине 2027 года.",
+              "en": "Travel is being prepared in parallel. Kazakhstan, Azerbaijan, Kyrgyzstan, Tajikistan and Uzbekistan have agreed to link their systems, so that people can pay abroad with their own bank’s app. A trial is planned for the second half of 2027."
             }
           },
           {
@@ -3837,6 +4005,14 @@
             "k": "p",
             "d": 1,
             "text": {
+              "ru": "Деньги были только частью совета. Правительство предложило собрать запас еды и воды на три дня и сделать бумажные копии важных документов, например страховки. Обычно так готовятся к урагану, а теперь к сбою в компьютерах.",
+              "en": "Cash was only part of the advice. The government suggested a three-day supply of food and water, and paper copies of important documents such as insurance. People usually prepare like this for a hurricane; now it is for a computer failure."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
               "ru": "Эксперты считают, что это временно и банки довезут деньги. Канада здесь не одинока: Великобритания и Австралия раньше давали своим жителям похожие советы.",
               "en": "Experts say it is temporary and the banks will bring in more. Canada is not alone: Britain and Australia gave their people similar advice earlier."
             }
@@ -4028,6 +4204,14 @@
             "text": {
               "ru": "Команду встретили в аэропорту Астаны 23 декабря 2026 года. Турнир международной федерации IESF шёл с 15 по 20 декабря в Индонезии, в провинции Бантен.",
               "en": "The team was met at Astana airport on 23 December 2026. The tournament, run by the international federation IESF, took place from 15 to 20 December in Banten, Indonesia."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Counter-Strike — это командная стрельба, где пятеро играют против пятерых. Одни должны заложить бомбу, другие помешать. Быстрых пальцев мало: нужно, как в футболе, договориться, кто куда бежит. IESF проводит чемпионат, на котором играют не клубы, а сборные стран.",
+              "en": "Counter-Strike is a team shooter with five players against five. One side must plant a bomb, the other must stop it. Quick fingers aren’t enough: as in football, you have to agree who runs where. The IESF holds a championship played by national teams and not by clubs."
             }
           },
           {
@@ -5042,6 +5226,14 @@
             }
           },
           {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Поэтому такие игры называют матчами за четыре очка: победитель не только набирает своё, но и не даёт набрать соседу. «Барыс» перед этим вечером держался на последнем проходном месте. Теперь оно у «Ак Барса», а нашим нужно догонять.",
+              "en": "That is why such games are called four-pointers: the winner gains points and keeps a neighbour from gaining them. Before this evening Barys held the last qualifying place. Now Ak Bars has it, and the Astana side must catch up."
+            }
+          },
+          {
             "k": "compare",
             "d": 0,
             "title": {
@@ -5189,10 +5381,18 @@
           },
           {
             "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Срочники — это призывники, которые обязаны отслужить. Контрактник служит по договору и получает зарплату. Нацгвардия подчиняется министерству внутренних дел, поэтому за расследованием следит именно МВД.",
+              "en": "Conscripts are young men who are obliged to serve. A contract soldier serves under an agreement and is paid. The National Guard belongs to the interior ministry, which is why that ministry is overseeing the investigation."
+            }
+          },
+          {
+            "k": "p",
             "d": 1,
             "text": {
-              "ru": "Kursiv пишет, что часть №6505 находится в посёлке Долинка Карагандинской области, и ссылается на видео ZTB News, где мужчина бьёт военнослужащих дубинкой. Kazinform называет часть 6505 в Караганде и не описывает орудие. Другие подробности следствие не раскрывает.",
-              "en": "Kursiv writes that unit No. 6505 is in the village of Dolinka in Karaganda region, and cites ZTB News video in which a man strikes soldiers with a baton. Kazinform names unit 6505 in Karaganda and does not describe the weapon. Investigators are not releasing other details."
+              "ru": "По сети разошлось видео, где мужчина бьёт военнослужащих дубинкой. Кадры описал Kursiv. Kazinform пишет о части в Караганде, а в самой Нацгвардии журналистам Kursiv не уточнили ни место, ни статью уголовного дела.",
+              "en": "A video in which a man strikes soldiers with a baton has spread online. The footage was described by Kursiv. Kazinform writes of a unit in Karaganda, while the National Guard itself did not tell Kursiv the place or the article of the criminal case."
             }
           },
           {
@@ -5207,8 +5407,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "В декабре в Казахстане уже звучали другие жалобы срочников на насилие. Kursiv напоминает о части в Усть-Каменогорске и о двух госпитализированных солдатах в Актау. Эти случаи расследуют отдельно, и к делу в Караганде они прямо не относятся.",
-              "en": "In December other conscript complaints about violence had already surfaced in Kazakhstan. Kursiv recalls a unit in Oskemen and two hospitalised soldiers in Aktau. Those cases are being investigated separately and are not directly part of the Karaganda case."
+              "ru": "Это не единственный случай за месяц. В Усть-Каменогорске задержали нескольких руководителей воинской части: солдаты пожаловались на избиения, угрозы и поборы. В Актау двух срочников положили в больницу. Эти дела расследуют отдельно.",
+              "en": "It is not the only case this month. In Oskemen several officials of a military unit were detained after soldiers complained of beatings, threats and extortion. In Aktau two conscripts were taken to hospital. Those cases are being investigated separately."
             }
           },
           {
@@ -5262,16 +5462,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Пока неизвестны статья обвинения, мотив и то, предъявлено ли подозрение официально в формулировке следствия. Имена пострадавших издания не называют, и в этой истории они тоже не нужны.",
-              "en": "The charge, the motive and whether suspicion has been formally worded by investigators are still unknown. The outlets do not name the injured soldiers, and this story does not need those names either."
+              "ru": "Почему это произошло и что говорит сам подозреваемый, пока неизвестно. Имён военные не называют.",
+              "en": "Why it happened, and what the suspect himself says, is not yet known. The military has given no names."
             }
           }
         ],
         "links": [
           {
             "word": {
-              "ru": "видео ZTB News",
-              "en": "ZTB News video"
+              "ru": "Кадры описал Kursiv",
+              "en": "footage was described by Kursiv"
             },
             "url": "https://kz.kursiv.media/2026-12-23/ezif-zaderzhan-kontraktnik-izbivshii-12-soldat-v-naczgvardii-kazahstana/"
           }
@@ -5365,8 +5565,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Kursiv пишет, что у соседей в Кыргызстане мороз и слабые сети уже приводят к отключениям на несколько часов. Казахстан при этом продолжает поставки. В KEGOC называют 1,6 млрд киловатт-часов максимумом, который страна может обеспечить сейчас.",
-              "en": "Kursiv writes that in neighbouring Kyrgyzstan, frost and overloaded networks mean power is cut for several hours. Kazakhstan is still supplying electricity. KEGOC calls 1.6 billion kilowatt-hours the most the country can provide right now."
+              "ru": "У соседей труднее: в Кыргызстане из-за мороза и перегруженных сетей свет отключают на несколько часов. Казахстан помогает и согласился поставить туда 1,6 миллиарда киловатт-часов. В KEGOC говорят, что больше отдать сейчас нельзя.",
+              "en": "The neighbours have it harder: in Kyrgyzstan frost and overloaded grids mean power cuts of several hours. Kazakhstan is helping and has agreed to send 1.6 billion kilowatt-hours. KEGOC says it can’t give more at present."
             }
           },
           {
@@ -5381,16 +5581,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Рекорд сам по себе не обещает спокойную зиму до конца. Он лишь говорит, что в эти морозы станции выдали больше прежнего, и оператор не стал ограничивать потребителей.",
-              "en": "A record does not by itself promise a calm winter to the end. It only says that in this freeze the plants produced more than before, and the operator did not limit consumers."
+              "ru": "KEGOC — это компания, которая управляет высоковольтными линиями всей страны, как диспетчер в аэропорту. Электричество нельзя запасти впрок в больших объёмах. Поэтому, когда миллионы людей включают обогреватели, станции должны выдать больше в ту же минуту. Рекорд как раз об этом.",
+              "en": "KEGOC is the company that runs the whole country’s high-voltage lines, like a controller at an airport. Electricity can’t be stored up in large amounts. So when millions of people switch on heaters, power stations must produce more that very minute. That is what the record is about."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Оператор отдельно пишет, что население, больницы, школы и заводы получают свет без ограничений. Это заявление компании, а не независимый замер по каждому дому.",
-              "en": "The operator also writes that households, hospitals, schools and factories are getting power without limits. That is the company’s statement, not an independent check of every home."
+              "ru": "Всё это слова самой компании, независимой проверки в сообщениях нет. И рекорд не обещает, что свет не погаснет в отдельном доме, ведь речь идёт обо всей стране сразу.",
+              "en": "All this is the company’s own account; the reports contain no independent check. Nor does the record promise that the lights won’t go out in one particular house, since it describes the whole country at once."
             }
           }
         ],
@@ -5686,8 +5886,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "По итогам рейдов в обследованных населённых пунктах волков не обнаружили. Заодно выяснилось, что на отдельных видео из соцсетей снята собака породы хаски, а часть фотографий, судя по всему, создана или изменена искусственным интеллектом. По данным Kursiv, история успела стать мемом, и в том же ночном переулке на снимках появились медведи, кабаны и даже тираннозавр.",
-              "en": "The searches found no wolves in the settlements that were checked. It also turned out that some social-media videos showed a husky dog, and some photos show signs of being made or edited with artificial intelligence. According to Kursiv, the story became a meme, and bears, wild boars and even a tyrannosaur appeared in pictures of the same night alley."
+              "ru": "Волков в обследованных сёлах не нашли. Зато разобрались с роликами. Как пишет Tengrinews, на некоторых видео оказалась собака породы хаски, а часть фотографий, судя по всему, сделал или изменил искусственный интеллект. По данным Kursiv, шутники добавили в тот же ночной переулок медведей, кабанов и даже тираннозавра.",
+              "en": "No wolves were found in the villages that were searched. The clips, however, were explained. As Tengrinews writes, some videos turned out to show a husky, and some photos were apparently made or altered with artificial intelligence. Kursiv says jokers added bears, wild boars and even a tyrannosaur to the same night alley."
             }
           },
           {
@@ -5710,8 +5910,8 @@
         "links": [
           {
             "word": {
-              "ru": "отдельных видео из соцсетей",
-              "en": "some social-media videos"
+              "ru": "Как пишет Tengrinews",
+              "en": "As Tengrinews writes"
             },
             "url": "https://tengrinews.kz/kazakhstan_news/atyirauskoy-oblasti-ofitsialno-podtverdili-napadenie-volkov-615922/"
           }
@@ -6330,16 +6530,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Почему именно в октябре интерес так ослаб, одной причиной издания не объясняют. Они связывают охлаждение с укреплением тенге и высокими ставками по вкладам. Данных за ноябрь и декабрь в этих сводках пока нет.",
-              "en": "The outlets do not give a single reason why interest cooled so sharply in October. They link the cooling to a stronger tenge and high deposit rates. November and December figures are not in these roundups yet."
+              "ru": "Главная причина видна по курсу. В сентябре 2025 года доллар в среднем стоил 540,74 тенге, а через год 449,75. Кто купил доллары тогда и продал теперь, потерял около 17%. Желающих повторить стало меньше.",
+              "en": "The exchange rate shows the main reason. In September 2025 a dollar cost 540.74 tenge on average, and a year later 449.75. Anyone who bought then and sold now lost about 17%. Fewer people want to repeat that."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для человека это не курс в обменнике, а привычка. Если тенге крепкий и вклад даёт процент, бумажный доллар перестаёт быть единственной заначкой.",
-              "en": "For a person this is not the booth rate, but a habit. If the tenge is firm and a deposit pays interest, a paper dollar stops being the only stash."
+              "ru": "По стране картина разная. В Алматы за десять месяцев купили долларов на 12,2% больше, чем год назад, а в Шымкенте почти на треть меньше. В Восточном Казахстане и вовсе сдали больше, чем купили. Там, похоже, наконец разобрали заначку.",
+              "en": "The picture varies across the country. Over ten months Almaty bought 12.2% more dollars than a year earlier, and Shymkent almost a third less. East Kazakhstan actually sold more than it bought. Somebody there seems to have finally emptied the secret drawer."
             }
           }
         ],
@@ -6468,8 +6668,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Пока это проект. Платить завтра никого не заставят: сначала три года фонд копит резервы.",
-              "en": "For now this is a draft. Nobody will be forced to pay tomorrow: first the fund builds reserves for three years."
+              "ru": "Зачем обязывать всех? Если полис покупают только те, кто живёт у реки, денег в общем котле не хватит. Когда платят все понемногу, их достаточно, чтобы помочь тем, кому не повезло. Сейчас после паводка дома восстанавливает в основном государство, то есть те же налогоплательщики.",
+              "en": "Why oblige everyone? If only people by a river buy a policy, the common pot runs short. When everybody pays a little, there is enough to help the unlucky. At present it is mostly the state that rebuilds homes after a flood, which means the same taxpayers."
             }
           }
         ],
@@ -6574,8 +6774,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для получателя главный вопрос простой: если программа откажет зря, кто и как быстро это исправит.",
-              "en": "For a recipient the main question is simple: if the program wrongly refuses, who fixes it and how fast."
+              "ru": "Представь, что программа не увидела справку и отказала. Живому специалисту можно объяснить ошибку, а кому писать здесь, журналистам не объяснили. Для семьи, которая осталась без зарплаты, даже неделя ожидания имеет значение.",
+              "en": "Imagine that the program missed a certificate and said no. You can explain a mistake to a human specialist; whom to write to here, reporters weren’t told. For a family left without a wage, even a week’s wait matters."
             }
           },
           {
@@ -6648,6 +6848,14 @@
           },
           {
             "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Самого Бишимбаева тогда арестовали по делу об убийстве жены, Салтанат Нукеновой. Родственница, как установил суд, сказала его матери, что антикоррупционная служба собирается забрать сбережения, и предложила спрятать их у себя. Деньги, по словам потерпевшей, лежали в чемодане.",
+              "en": "Bishimbayev himself had then been arrested over the murder of his wife, Saltanat Nukenova. The court found that the relative told his mother the anti-corruption service was about to take her savings, and offered to hide them. The money, the victim says, was in a suitcase."
+            }
+          },
+          {
+            "k": "p",
             "d": 1,
             "text": {
               "ru": "Суд первой инстанции назначил шесть лет и восемь месяцев лишения свободы с конфискацией имущества. Исполнение отсрочили на год из-за малолетнего ребёнка, в пользу потерпевшей взыскали свыше 500 млн тенге. Апелляция это решение подтвердила.",
@@ -6674,8 +6882,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Осуждённая ранее настаивала на невиновности. Кассация эту позицию не приняла.",
-              "en": "The convicted woman earlier insisted she was innocent. Cassation did not accept that position."
+              "ru": "Осуждённая вину не признаёт. В суде она говорила, что в чемодане были документы на недвижимость, а не деньги. За день до заседания она обратилась к президенту и снова заявила о невиновности.",
+              "en": "The convicted woman denies guilt. She told the court that the suitcase held property papers, not money. The day before the hearing she appealed to the president and again declared her innocence."
             }
           },
           {
@@ -6724,8 +6932,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Суд первой инстанции уже вынес приговор, апелляция его подтвердила. Кассация стала третьей ступенью, и все три жалобы она отклонила.",
-              "en": "The trial court had already passed sentence, and an appeals court upheld it. Cassation was the third step, and it rejected all three appeals."
+              "ru": "Кассация — это третья ступень: она не слушает дело заново, а проверяет, не нарушили ли закон два предыдущих суда. Нарушений она не нашла, поэтому приговор остаётся прежним.",
+              "en": "Cassation is the third stage: it doesn’t hear the case afresh but checks whether the two earlier courts broke the law. It found no violations, so the sentence stands."
             }
           }
         ],
@@ -6782,6 +6990,14 @@
             "text": {
               "ru": "Запуск тянулся из-за более жёстких требований Минпрома к переработчикам. Поправки, по словам Тукенова, уже приняты, список одобренных предприятий опубликуют на сайте оператора. Когда начнут принимать машины у людей, он не сказал.",
               "en": "The launch dragged on because the Industry Ministry tightened rules for recyclers. Tukenov said the amendments are adopted and the list of approved firms will appear on the operator’s site. He did not say when cars from the public will be accepted."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Смысл программы простой: сдаёшь старую машину и получаешь скидку на новую. Завод разбирает её и отправляет металл в дело. «Жасыл даму» — государственная компания, которая следит, чтобы за это заплатили производители и импортёры.",
+              "en": "The idea of the programme is simple: hand in an old car and get a discount on a new one. A plant takes it apart and reuses the metal. Zhasyl Damu is the state company that makes sure manufacturers and importers pay for this."
             }
           },
           {
@@ -6851,8 +7067,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Kapital пишет то же самое про заявки компаний и тоже не называет дату приёма машин у населения. Адресов пунктов сдачи в этих текстах нет. Пока программа открыта для переработчиков, а не для тех, у кого ржавеет старый седан.",
-              "en": "Kapital reports the same company applications and also gives no date for taking cars from the public. These texts list no drop-off addresses. For now the programme is open to recyclers, not to someone whose old saloon is rusting."
+              "ru": "Беда в том, что сдавать пока некуда. С 2024 года до марта 2026-го заявки подали всего три переработчика, и всем отказали: не подошли под требования. Некоторые владельцы уже сняли машины с учёта и теперь ждут, где их примут. Старый седан в это время терпеливо служит полкой во дворе.",
+              "en": "The trouble is that there is nowhere to take them yet. From 2024 to March 2026 only three recyclers applied, and all were refused for not meeting the requirements. Some owners have already deregistered their cars and are waiting for somewhere to take them. Meanwhile the old saloon patiently serves as a shelf in the yard."
             }
           }
         ],
@@ -6971,24 +7187,24 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Пока это соглашение о принципах, а не начало бурения на 10 километров.",
-              "en": "For now this is an agreement of principles, not the start of drilling to 10 kilometres."
+              "ru": "Глубина до 10 километров — это больше, чем высота Эвереста. На пути ещё и толстый слой соли, который мешает и бурить, и видеть, что под ним. Поэтому сначала землю «просветят»: пустят звуковые волны и по эху нарисуют карту. Это и есть сейсморазведка.",
+              "en": "A depth of up to 10 kilometres is more than the height of Everest. On the way there is also a thick layer of salt, which makes it hard both to drill and to see what lies below. So first the ground is “scanned”: sound waves are sent down and their echo draws a map. That is seismic surveying."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "В 2026 году КМГ уже бурила скважину на 5750 метров на Каратоне. Новый консорциум смотрит ещё глубже, на горизонты под солью.",
-              "en": "In 2026 KMG already drilled a 5,750-metre well at Karaton. The new consortium is looking even deeper, at horizons under the salt."
+              "ru": "Первая глубокая проба уже была. На участке Каратон, где КМГ работает с российской «Татнефтью», скважину довели до 5 750 метров, и из неё пошёл газ с сероводородом. Сколько его там, ещё считают, а рядом бурят вторую скважину, на шесть километров.",
+              "en": "There has already been a first deep try. At Karaton, where KMG works with Russia’s Tatneft, a well reached 5,750 metres and gas containing hydrogen sulphide flowed from it. How much there is, is still being worked out, while a second well, six kilometres deep, is being drilled nearby."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Бюджет проекта и дату полевых работ компании пока не называют. До этих цифр разговор о новой большой нефти остаётся планом, а не скважиной.",
-              "en": "The companies still give no project budget and no date for fieldwork. Until those figures appear, talk of new big oil remains a plan, not a well."
+              "ru": "Зачем лезть так глубоко? По данным Минэнерго, из 15 нефтяных бассейнов страны десять почти не изучены, а старые месторождения не вечны. Но до бензина в твоём баке далеко: пока подписано соглашение о принципах, без бюджета и даты начала работ.",
+              "en": "Why go so deep? The energy ministry says ten of the country’s 15 oil basins are barely studied, and old fields don’t last for ever. But petrol for your tank is a long way off: what has been signed is an agreement on principles, with no budget or start date."
             }
           }
         ],
@@ -7055,8 +7271,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "В соцсетях ходили другие цифры: будто Луна будет на 8% больше и на 16% ярче, а следующего раза ждать до 2035 года. Мошкина эти оценки не подтверждала. По данным Time and Date, которые приводит Tengri Life, следующее суперлуние будет уже в 2027 году: 22 января и 21 февраля.",
-              "en": "Other figures circulated on social media: that the Moon would be 8% larger and 16% brighter, and that the next one would wait until 2035. Moshkina did not confirm those estimates. Tengri Life cites Time and Date as saying the next supermoons come in 2027, on 22 January and 21 February."
+              "ru": "Не верь слухам, что следующего суперлуния ждать до 2035 года. Как пишет Tengri Life, их распространяли в соцсетях вместе с цифрами скромнее: 8% к размеру и 16% к яркости. На деле, по данным Time and Date, такая Луна вернётся уже 22 января и 21 февраля 2027 года.",
+              "en": "Don’t believe the rumour that the next supermoon will have to wait until 2035. As Tengri Life writes, it spread on social media along with more modest figures: 8% in size and 16% in brightness. In fact, Time and Date says such a Moon returns as early as 22 January and 21 February 2027."
             }
           },
           {
@@ -7121,8 +7337,8 @@
         "links": [
           {
             "word": {
-              "ru": "ходили другие цифры",
-              "en": "Other figures circulated"
+              "ru": "Как пишет Tengri Life",
+              "en": "As Tengri Life writes"
             },
             "url": "https://tengrinews.kz/curious/superlunie-uvidyat-jiteli-kazahstana-skolko-smotret-nebo-24-615903/"
           }
@@ -7240,16 +7456,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Горожане спорили не только о форме. Их злило, что объект появился без обсуждения.",
-              "en": "Residents argued about more than the shape. They were angry that the object appeared without discussion."
+              "ru": "«Атакент» — выставочный центр в Алматы, и площадка перед ним у всех на виду. Она называется «Өрлеу», то есть «подъём», но народное имя прижилось быстрее. Возмущались не только видом: жителей никто заранее не спросил.",
+              "en": "Atakent is an exhibition centre in Almaty, and the square before it is in plain sight. The figure is called “Örleu”, meaning “rise”, but the popular name caught on faster. People objected to more than its looks: nobody had asked the residents beforehand."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Снять объект, по словам управления, должен сам автор. Бюджетных денег на установку, как утверждает акимат, не было.",
-              "en": "The city office says the author himself must remove the object. No budget money, the office claims, was spent on installing it."
+              "ru": "Чем займут место, в управлении не сказали. У белки судьба тоже была непростая: солома начала разрушаться, фигуру обещали перенести внутрь комплекса, но так и не перенесли. Похоже, площадка перед арками просто любит простор.",
+              "en": "The office hasn’t said what will take its place. The squirrel had a hard time too: its straw began to fall apart, and a promised move inside the complex never happened. Perhaps the square before the arches simply likes its space."
             }
           }
         ],
@@ -7324,8 +7540,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "МВД уже советовало покупать билеты только у официальных продавцов.",
-              "en": "The Interior Ministry has already advised buying tickets only from official sellers."
+              "ru": "Как не попасться? Полиция советует покупать билеты только у официальных продавцов. Проверить картинку на глаз почти нельзя: здесь подделку делали из настоящего билета, и выглядела она правильно. Осторожнее всего стоит быть со скидкой, которую незнакомец предлагает в переписке.",
+              "en": "How do you avoid being caught? Police advise buying tickets only from official sellers. It is almost impossible to check a picture by eye: these fakes were made from a genuine ticket and looked right. Be most careful with a discount that a stranger offers in a chat."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Обжаловать приговор осуждённый пытался, но военный суд оставил его в силе. Билеты на звёзд подделывают не впервые: в прошлом году в Алматы задержали человека, который, по версии полиции, продавал фальшивые билеты на Дженнифер Лопес.",
+              "en": "The convicted man tried to appeal, but the military court upheld the sentence. Fake tickets to see stars are nothing new: last year a man was arrested in Almaty who, police say, was selling false tickets for Jennifer Lopez."
             }
           },
           {
@@ -7362,14 +7586,6 @@
             "src": {
               "ru": "Военный суд, Tengrinews",
               "en": "Military court, Tengrinews"
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Суд лишил осуждённого звания старшего лейтенанта. Отбывать наказание он будет в колонии средней безопасности.",
-              "en": "The court stripped the convicted man of the rank of senior lieutenant. He will serve the sentence in a medium-security prison."
             }
           }
         ],
@@ -7490,16 +7706,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Пока мясокомбинаты не расширят приём, план снова упрётся в склады, а не в степь. Министр связал недобор с тем, сколько мяса готовы взять предприятия.",
-              "en": "Until meat plants can take more, the plan will again hit warehouses rather than the steppe. The minister tied the shortfall to how much meat the plants are ready to accept."
+              "ru": "Продать это мясо тоже непросто. Летом 2026 года в министерстве сельского хозяйства признали, что спрос упал, а на складах скопились запасы. Магазины не спешат брать товар, который бывает только в сезон. Консервы из сайгачатины разрешили хранить в государственном резерве.",
+              "en": "Selling the meat isn’t easy either. In summer 2026 the agriculture ministry admitted that demand had fallen and stock had piled up. Shops are in no hurry to take a product that comes only in season. Tinned saiga meat may now be kept in the state reserve."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "В 2003 году сайгаков было всего 21 тысяча. Нынешние 4,7 миллиона — совсем другая степь, и спор теперь о том, как жить рядом с таким стадом.",
-              "en": "In 2003 there were only 21,000 saiga. Today’s 4.7 million is a different steppe, and the argument now is how to live beside such a herd."
+              "ru": "Почему бы не оставить животных в покое? Министр отвечает, что огромные стада вредят фермерам. Поэтому массовый отстрел возобновили в 2025 году. Так зверь, которого двадцать лет назад едва не потеряли, попал в планы на сотни тысяч голов.",
+              "en": "Why not leave the animals alone? The minister replies that huge herds harm farmers. That is why mass culling resumed in 2025. So an animal that was nearly lost twenty years ago now features in plans for hundreds of thousands."
             }
           }
         ],
@@ -7632,16 +7848,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для Сатпаева это значит одно: клуб снова может искать усиление, пока сам нападающий только вернулся после травмы.",
-              "en": "For Satpayev this means one thing: the club can look for reinforcements again, while the forward himself has only just returned from injury."
+              "ru": "Трансферное эмбарго — это запрет покупать новых игроков. Для команды, которая идёт предпоследней, он особенно неприятен: зима — единственный шанс усилиться посреди сезона. Тренер Фабио Челестини уже подтвердил, что клуб хочет новичков.",
+              "en": "A transfer embargo is a ban on buying new players. It hurts a team lying second from bottom most of all, since winter is the only chance to strengthen in mid-season. Manager Fabio Celestini has already confirmed that the club wants newcomers."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Следующий матч «Бернли» проведёт 26 декабря в гостях у «Болтона». До открытия окна остаётся чуть больше недели.",
-              "en": "Burnley’s next match is away to Bolton on 26 December. A little more than a week remains before the window opens."
+              "ru": "Чемпионшип — второй по силе дивизион Англии, и три последние команды из него вылетают ещё ниже. Сатпаев из-за травмы пропустил девять матчей подряд, так что подмога нужна и ему самому. Правда, новый нападающий может стать не только помощником, но и конкурентом.",
+              "en": "The Championship is England’s second tier, and its bottom three teams drop lower still. Injury kept Satpayev out of nine matches in a row, so he could use the help himself. Then again, a new striker may turn out to be a rival as well as a helper."
             }
           }
         ],
@@ -7752,16 +7968,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для сейсмоопасных городов такой материал интересен именно трещинами. Пока учёные обещают повторные испытания, а не поставки на стройку.",
-              "en": "For earthquake-prone cities such a material matters because of cracks. For now the scientists promise repeat tests, not deliveries to a building site."
+              "ru": "Обычный бетон отлично держит вес, но плохо гнётся: при толчке он трескается и может сразу разрушиться. Волокна работают как нитки в ткани. Трещина появляется, но края не расходятся, и стена продолжает держать дом. При землетрясении это даёт людям время выйти.",
+              "en": "Ordinary concrete bears weight superbly but bends badly: when shaken it cracks and may fail at once. The fibres work like threads in cloth. A crack appears, but its edges stay together and the wall goes on holding the house up. In an earthquake that gives people time to get out."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Лучший состав выдержал 300 циклов заморозки и оттаивания. Для казахстанской зимы это не мелочь, а проверка, без которой бетон на улицу не выпускают.",
-              "en": "The best mix survived 300 freeze-thaw cycles. For a Kazakh winter that is not a detail, but a test without which concrete is not sent outdoors."
+              "ru": "Зимой бетону достаётся не меньше. Вода попадает в поры, замерзает и рвёт его изнутри, поэтому новый состав триста раз замораживали и оттаивали. Дальше учёные повторят испытания и отдельно проверят, как он переносит мороз и воду.",
+              "en": "Winter is just as hard on concrete. Water gets into its pores, freezes and tears it from inside, which is why the new mix was frozen and thawed three hundred times. Next the scientists will repeat the tests and check separately how it stands up to frost and water."
             }
           }
         ],
@@ -7862,16 +8078,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для обычного пользователя это далеко. Но слабый внутренний контроль становится общей проблемой отрасли.",
-              "en": "For an ordinary user this is distant. But weak internal control becomes a problem for the whole field."
+              "ru": "ИИ-агент — это программа, которая не только отвечает, но и сама делает работу: пишет код, запускает другие программы, открывает файлы. Anthropic создаёт чат-бота Claude и использует таких агентов у себя. Проверка была непростой: один из авторов доклада для этого работал внутри компании.",
+              "en": "An AI agent is a program that does work as well as answering: it writes code, starts other programs and opens files. Anthropic makes the chatbot Claude and uses such agents in-house. The check went deep: one of the report’s authors worked inside the company to do it."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Холден Карнофски из Anthropic сказал, что доклад показал, насколько уязвимы нынешние системы. Компания обещает использовать его как карту исправлений.",
-              "en": "Holden Karnofsky of Anthropic said the report showed how vulnerable current systems are. The company says it will use the report as a map of fixes."
+              "ru": "Почему это важно и за пределами одной компании? Аналитик METR Дэвид Рейн говорит, что все разработчики ИИ хотят поручить исследования самим машинам. Чем больше работы делают агенты, тем меньше её может проверить человек.",
+              "en": "Why does it matter beyond one company? METR analyst David Rein says all AI developers want to hand research over to the machines themselves. The more of the work agents do, the less of it a person can check."
             }
           }
         ],
@@ -7972,24 +8188,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Партнёрство длится уже пятый год. Для зрителя важнее не пресс-релиз, а появятся ли в приложении корты и трансляции.",
-              "en": "The partnership is already in its fifth year. For a viewer, what matters more than the press release is whether the app really gets courts and broadcasts."
+              "ru": "Рыбакина — главная звезда казахстанского тенниса и успела побывать первой ракеткой мира. Для компании её лицо на рекламе говорит само за себя. Сама она после подписания сказала, что рада помогать развивать теннис в стране.",
+              "en": "Rybakina is Kazakhstan’s biggest tennis star and has been the world number one. For the company, her face in an advert speaks for itself. After signing, she said she was glad to help develop tennis in the country."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "С 2022 года главная теннисная арена в Астане носит имя Beeline. Там занимаются 1800 детей, и компания связывает новый договор именно с этой школой.",
-              "en": "Since 2022 the main tennis arena in Astana has carried the Beeline name. 1,800 children train there, and the company ties the new deal to that school."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Сумму сделки стороны не раскрыли. Поэтому судить о партнёрстве пока можно только по обещаниям приложения и трансляций, а не по ценнику контракта.",
-              "en": "The sides did not disclose the value of the deal. So the partnership can so far be judged only by the promises of an app and broadcasts, not by a contract price."
+              "ru": "VEON — международная группа, в которую входит Beeline Казахстан, поэтому договор касается сразу нескольких брендов. Недавно на мероприятии VEON в Нью-Йорке теннисистке вручили награду за то, что она вдохновляет девушек заниматься спортом.",
+              "en": "VEON is the international group that Beeline Kazakhstan belongs to, so the deal covers several brands at once. At a recent VEON event in New York the player received an award for inspiring young women through sport."
             }
           }
         ],
@@ -8106,16 +8314,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Разница не в самом празднике, а в том, сколько рабочих дней вокруг него съедает календарь.",
-              "en": "The difference is not the holiday itself, but how many working days the calendar eats around it."
+              "ru": "Откуда у нас лишний понедельник? Праздники выпали на пятницу и субботу. По закону выходной, который совпал с праздником, переносят, поэтому субботу «вернули» 4 января. Тем, кто работает по субботам, возвращать нечего: для них это обычный рабочий день.",
+              "en": "Where does our extra Monday come from? The holidays fall on a Friday and a Saturday. By law a day off that coincides with a holiday is moved, so the Saturday is “returned” on 4 January. Those who work Saturdays get nothing back: for them it is an ordinary working day."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "31 декабря в Казахстане остаётся рабочим днём. Поэтому длинные каникулы здесь короче, чем у соседей, даже без учёта 8 января.",
-              "en": "31 December remains a working day in Kazakhstan. So the long break here is shorter than next door, even without counting 8 January."
+              "ru": "Кыргызстанцам повезло не всем. Длинный отдых получили те, кому платит бюджет, например работники госорганов. За 8 января им сохранят средний дневной заработок. На частные компании постановление не распространяется, так что кто-то и там поедет на работу мимо спящих чиновников.",
+              "en": "Not everyone in Kyrgyzstan is so lucky. The long break goes to those paid from the budget, such as government staff. They keep their average daily pay for 8 January. The order doesn’t cover private companies, so somebody there will still drive to work past sleeping officials."
             }
           }
         ],
@@ -8232,16 +8440,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "В том же законопроекте отдельно обсуждают возврат смартфонов и медицинских изделий.",
-              "en": "The same bill also discusses returns of smartphones and medical devices."
+              "ru": "Почему билет вообще бывает невозвратным? Он дешевле, потому что компания точно знает: деньги останутся у неё, даже если ты передумаешь. Если вернуть можно будет любой, перевозчики, по их словам, понесут убытки, а некоторые могут закрыться. Романовская тоже опасается, что без конкуренции цены вырастут.",
+              "en": "Why are some tickets non-refundable at all? They are cheaper because the airline knows it will keep the money even if you change your mind. If any ticket can be returned, carriers say they will lose money and some may close. Romanovskaya also fears that without competition prices will rise."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Пока закон не принят, возврат билета по-прежнему зависит от тарифа. Первое чтение только открыло спор, а не закрыло его.",
-              "en": "Until the law is passed, a ticket refund still depends on the fare. The first reading only opened the argument, it did not close it."
+              "ru": "Билеты — лишь одна глава. Тот же закон может разрешить возвращать исправные смартфоны и медицинские изделия. Но это первое чтение, а впереди как минимум ещё одно. Так что чек от телефона выбрасывать рано, а радоваться тем более.",
+              "en": "Tickets are only one chapter. The same law may let people return working smartphones and medical devices. But this was the first reading, and at least one more lies ahead. So it is too early to throw away the phone receipt, and earlier still to celebrate."
             }
           }
         ],
@@ -8350,24 +8558,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Без понятной суммы и срока рассмотрения человеку пока нечего подавать, кроме интереса.",
-              "en": "Without a clear sum and review time a person still has nothing to file except interest."
+              "ru": "«Алтын» по-казахски значит «золотой». Золотые визы придумали не у нас: так во многих странах называют право жить в стране в обмен на вложения или редкие знания. Обычная виза пускает на срок, а такая приглашает остаться и работать.",
+              "en": "“Altyn” is Kazakh for “golden”. Golden visas weren’t invented here: many countries use the name for a right to live there in return for investment or rare skills. An ordinary visa lets you in for a while; this kind invites you to stay and work."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Депутаты одобрили норму во втором и третьем чтениях. Это уже не просто идея с брифинга, но и ещё не открытая очередь заявлений.",
-              "en": "Deputies approved the rule in the second and third readings. It is no longer just a briefing idea, but it is not yet an open queue of applications."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Kapital пишет, что статус не снимает государственный контроль. Пока нет анкеты и понятных требований, иностранцу рано собирать чемоданы ради этой визы.",
-              "en": "Kapital writes that the status does not remove state control. Until there is a form and clear requirements, a foreigner should not pack a suitcase for this visa."
+              "ru": "Любопытно, где спрятали эту новость. Поправки про визу для инвесторов вошли в закон о поддержке детей и людей с инвалидностью. Так бывает: в один документ складывают правки к разным законам. Когда визу начнут выдавать, депутаты не сказали.",
+              "en": "It is curious where this news was hiding. The amendments on a visa for investors went into a law on supporting children and people with disabilities. It happens: changes to different laws are put into one document. The deputies didn’t say when the visa will be issued."
             }
           }
         ],
@@ -8484,8 +8684,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Приговор ещё можно обжаловать. Пока дом в тексте суда так и не назван сданным.",
-              "en": "The verdict can still be appealed. In the court text the building is still not described as handed over."
+              "ru": "Дольщик — это человек, который платит за квартиру, пока дом ещё строится. Чтобы люди не остались без денег, Казахстанская жилищная компания даёт гарантию, что дом достроят. В августе 2024 года эта гарантия понадобилась.",
+              "en": "A shareholder in housing is someone who pays for a flat while the building is still going up. So that people aren’t left with nothing, the Kazakhstan Housing Company guarantees that the building will be completed. In August 2024 that guarantee was needed."
+            }
+          },
+          {
+            "k": "p",
+            "d": 2,
+            "text": {
+              "ru": "Из 139 миллионов ущерба около 78,85 миллиона пришлось на эту компанию. Похожее дело недавно закончилось в Астане. Там за обман 140 дольщиков двух жилых комплексов суд отправил в колонию девять человек на сроки от пяти до десяти лет.",
+              "en": "Of the 139 million in damage, about 78.85 million fell on that company. A similar case ended recently in Astana. There a court gave nine people five to ten years for deceiving 140 buyers in two housing complexes."
             }
           }
         ],
@@ -15409,16 +15617,16 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Жительница Астаны добивается 5,2 миллиона тенге за машину, которую пробил металлический прут с линии LRT. В City Transportation Systems, компании, которая отвечает за эту городскую железную дорогу, ей предложили обратиться в суд.",
-              "en": "A resident of Astana is seeking 5.2 million tenge for a car pierced by a metal rod from the LRT line. City Transportation Systems, the company in charge of this urban railway, suggested that she go to court."
+              "ru": "В Астане строят LRT, городскую железную дорогу на эстакаде. 30 ноября 2026 года с этой стройки на проезжавшую внизу машину упал металлический прут и пробил капот. За рулём была женщина, с ней ехал её восьмилетний ребёнок.",
+              "en": "Astana is building the LRT, an urban railway on an overpass. On 30 November 2026 a metal rod fell from the construction site onto a car passing below and went through its bonnet. A woman was driving, with her eight-year-old child in the car."
             }
           },
           {
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Это произошло 30 ноября 2026 года на улице Айтматова. Женщина везла восьмилетнего ребёнка в школу, когда прут упал сверху и пробил капот. Она резко затормозила и, по её словам, повредила мышцы шеи.",
-              "en": "It happened on 30 November 2026 on Aitmatov Street. The woman was taking her eight-year-old child to school when the rod fell from above and went through the bonnet. She braked sharply and says she injured the muscles of her neck."
+              "ru": "Она просит 5,2 миллиона тенге: за ремонт и за моральный вред. В City Transportation Systems, компании, которая отвечает за LRT, ей предложили обратиться в суд. Прошло больше трёх недель, а договориться стороны так и не смогли.",
+              "en": "She is asking for 5.2 million tenge, for the repair and for moral damages. City Transportation Systems, the company in charge of the LRT, suggested that she go to court. More than three weeks have passed, and the two sides have not reached an agreement."
             }
           },
           {
@@ -15461,16 +15669,24 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "О случившемся она рассказала в соцсетях. По её словам, сначала ей обещали оплатить ремонт по оценке сервиса, но договориться не удалось. Подрядчик, утверждает она, за три недели так и не позвонил и не извинился.",
-              "en": "She described what happened on social media. She says she was first promised payment for the repair based on a garage’s estimate, but no agreement was reached. The contractor, she claims, did not call or apologise in three weeks."
+              "ru": "О случившемся женщина рассказала в Threads. По её словам, она резко затормозила и повредила шею, поэтому носит медицинский воротник. Полицию они с ребёнком ждали около часа на холоде.",
+              "en": "The woman described what happened on Threads. She says she braked sharply and injured her neck, so she wears a medical collar. She and the child waited about an hour in the cold for the police."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "В City Transportation Systems отвечают, что говорили с женщиной в день происшествия и тогда же предложили ей обратиться в суд. Сумму ремонта, 3 760 992 тенге, компания не скрывает: она указана в оценке сервисного центра.",
-              "en": "City Transportation Systems replies that it spoke to the woman on the day itself and suggested going to court then. The company does not hide the cost of the repair, 3,760,992 tenge: it is stated in the service centre’s estimate."
+              "ru": "Спор идёт о том, кто и на каких условиях заплатит. Женщина утверждает, что сначала ей обещали возместить ремонт по оценке сервиса. Когда она принесла расчёт и попросила ещё и компенсацию за моральный вред, разговор зашёл в тупик. Подрядчик, по её словам, ей не звонил.",
+              "en": "The dispute is over who pays, and on what terms. The woman says she was first promised the cost of the repair, based on a garage’s estimate. When she brought the figures and also asked for moral damages, the talks stalled. The contractor, she says, has not called her."
+            }
+          },
+          {
+            "k": "p",
+            "d": 1,
+            "text": {
+              "ru": "В City Transportation Systems отвечают, что говорили с ней в день происшествия и тогда же посоветовали решать вопрос через суд. Сумму ремонта, 3 760 992 тенге, назвал сервисный центр в акте от 1 декабря.",
+              "en": "City Transportation Systems replies that it spoke to her on the day itself and advised settling the matter in court then. The repair cost, 3,760,992 tenge, was stated by the service centre in a report dated 1 December."
             }
           },
           {
@@ -15525,10 +15741,10 @@
         "links": [
           {
             "word": {
-              "ru": "рассказала в соцсетях",
-              "en": "on social media"
+              "ru": "рассказала в Threads",
+              "en": "described what happened on Threads"
             },
-            "url": "https://kz.kursiv.media/2026-12-24/ezif-armatura-s-lrt-probila-mashinu-s-rebenkom-v-astane-semya-prosit-52-mln-kompensaczii/"
+            "url": "https://www.threads.com/@asayat_/post/DhS2MobE4J1"
           }
         ]
       }
@@ -15576,6 +15792,14 @@
             "text": {
               "ru": "Сейчас город называется Форт-Шевченко, это Мангистауская область. Станция была первой на территории Казахстана, и её здание стоит до сих пор. О нём 24 декабря 2026 года вспомнил Kursiv LifeStyle.",
               "en": "The town is now called Fort-Shevchenko, in Mangystau region. The station was the first on the territory of Kazakhstan, and its building still stands. Kursiv LifeStyle told its story on 24 December 2026."
+            }
+          },
+          {
+            "k": "p",
+            "d": 0,
+            "text": {
+              "ru": "Вещать музыку она не умела. Это был радиотелеграф: он передавал точки и тире по воздуху, без проводов. Для города на полуострове это меняло всё, ведь до того приказ или известие ждали вместе с кораблём.",
+              "en": "It couldn’t play music. This was a radiotelegraph: it sent dots and dashes through the air, without wires. For a town on a peninsula that changed everything, since an order or a piece of news used to arrive with a ship."
             }
           },
           {
@@ -15648,16 +15872,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "До этого новости приходили сюда по морю, на кораблях. Теперь станция сама связывалась с Астраханью, нынешней Махачкалой и судами на севере Каспия. А в ноябре 1917 года через неё узнали о революции в Петрограде.",
-              "en": "Until then news came here by sea, on ships. Now the station itself could reach Astrakhan, today’s Makhachkala and vessels in the northern Caspian. And in November 1917 it brought word of the revolution in Petrograd."
+              "ru": "Теперь станция сама связывалась с Астраханью, нынешней Махачкалой и судами на севере Каспия. В ноябре 1917 года через неё узнали о революции в Петрограде. А в 1918-м отсюда отправил телеграмму в Москву революционер Алиби Джангильдин.",
+              "en": "Now the station itself could reach Astrakhan, today’s Makhachkala and vessels in the northern Caspian. In November 1917 it brought word of the revolution in Petrograd. And in 1918 the revolutionary Alibi Dzhangildin sent a telegram to Moscow from here."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Музыку и передачи отсюда не вещали: станция только обменивалась сообщениями. Поэтому историю казахского радио обычно считают с 1921 года, когда в Оренбурге начались передачи на казахском языке.",
-              "en": "No music or programmes went out from here: the station only exchanged messages. So the history of Kazakh radio is usually counted from 1921, when broadcasts in Kazakh began in Orenburg."
+              "ru": "Историю казахского радио обычно считают с 1921 года, когда в Оренбурге начались передачи на казахском языке. Разница простая: там говорили со всеми сразу, а станция на Каспии только обменивалась сообщениями с другими станциями.",
+              "en": "The history of Kazakh radio is usually counted from 1921, when broadcasts in Kazakh began in Orenburg. The difference is simple: that station spoke to everybody at once, while the one on the Caspian only exchanged messages with other stations."
             }
           },
           {
@@ -15744,8 +15968,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "О поисках он рассказал в Facebook, в группе для семей, которые усыновляли детей из Казахстана. Он предполагает, что у него могут быть старшие братья или сёстры, и просит откликнуться тех, кто что-то знает.",
-              "en": "He described his search on Facebook, in a group for families who adopted children from Kazakhstan. He thinks he may have older brothers or sisters and asks anyone who knows something to get in touch."
+              "ru": "Его обращение появилось в Facebook, в группе для семей, которые усыновляли детей из Казахстана. Пилот предполагает, что у него могут быть старшие братья или сёстры, и просит откликнуться тех, кто что-то знает. Историю пересказал NUR.KZ.",
+              "en": "His appeal appeared on Facebook, in a group for families who adopted children from Kazakhstan. He thinks he may have older brothers or sisters and asks anyone who knows something to get in touch. The story was retold by NUR.KZ."
             }
           },
           {
@@ -15818,8 +16042,8 @@
         "links": [
           {
             "word": {
-              "ru": "рассказал в Facebook",
-              "en": "described his search on Facebook"
+              "ru": "Историю пересказал NUR.KZ",
+              "en": "retold by NUR.KZ"
             },
             "url": "https://www.nur.kz/society/2471789-menya-zvali-nurlan-pilot-iz-ssha-spustya-24-goda-ishchet-rodnyh-v-kazahstane/"
           }
@@ -15933,16 +16157,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для пассажира важны не только цифры. Светлый зал, лифт и комната для ребёнка меняют саму поездку.",
-              "en": "For a passenger, figures are not the only thing that matters. A bright hall, a lift and a room for a child change the trip itself."
+              "ru": "Ремонт вокзала длился почти два года, и в мае правительство даже потребовало ускориться из-за неудобств для пассажиров.",
+              "en": "The station’s renovation lasted almost two years, and in May the government even demanded that it be speeded up because of the inconvenience to passengers."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Kursiv пишет, что внутри стало светлее и появились комнаты для маломобильных пассажиров. Часть помещений, включая кафе, ещё готовят.",
-              "en": "Kursiv writes that the inside is brighter and rooms for passengers with limited mobility have appeared. Some spaces, including a cafe, are still being finished."
+              "ru": "Теперь вокзал рассчитан на 10 597 человек в сутки, а приезжает и уезжает около 6,2 тысячи. То есть места хватит с запасом. Здание хотели сделать ещё и устойчивее к землетрясениям, что для Алматы важнее любых эскалаторов.",
+              "en": "The station is now built for 10,597 people a day, while about 6,200 pass through. So there is room to spare. The plan was also to make the building more resistant to earthquakes, which in Almaty matters more than any escalator."
             }
           }
         ],
@@ -16079,24 +16303,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Имена игроков прокуратура не называет. Пока неизвестно, остались ли они на службе.",
-              "en": "Prosecutors do not name the players. It is still unknown whether they remained in post."
+              "ru": "Кто это был? По данным прокуратуры, один работал в районном отделе по чрезвычайным ситуациям и перевёл букмекеру больше 10,5 миллиона тенге. Второй, главный специалист акимата, отправил туда свыше 6,2 миллиона. Каждый сделал больше пяти тысяч ставок.",
+              "en": "Who were they? Prosecutors say one worked in the district emergencies department and transferred more than 10.5 million tenge to a bookmaker. The other, a chief specialist at the akimat, sent over 6.2 million. Each placed more than five thousand bets."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "С 2024 года госслужащим нельзя делать ставки. Проверка в Баянауле показала, что запрет на бумаге и жизнь в районе пока расходятся.",
-              "en": "Since 2024 civil servants may not place bets. The Bayanaul check showed that the ban on paper and life in the district still diverge."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "За какой срок сделаны ставки и выиграли ли чиновники, прокуратура не говорит. Без этих двух ответов история остаётся про запрет и дисциплину, а не про итог игры.",
-              "en": "Prosecutors do not say over what period the bets were placed, or whether the officials won. Without those two answers the story stays about a ban and discipline, not about the result of the game."
+              "ru": "Запрет ввели не из вредности. Человек, который распоряжается бюджетом и задолжал букмекеру, становится риском для всех. Случай не единственный: в Экибастузе на ставках раньше попались сразу несколько чиновников, среди них аким сельского округа.",
+              "en": "The ban isn’t there out of spite. A person who handles public money and owes a bookmaker is a risk to everyone. Nor is this the only case: several officials in Ekibastuz were caught betting earlier, among them the head of a rural district."
             }
           }
         ],
@@ -16163,8 +16379,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Проверка началась после анонимной жалобы 21 декабря в Telegram-канал «111». Автор утверждал, что ногти остригли принудительно, некоторым якобы до крови, и отобрали телефоны. Похожее сообщение публиковал канал EgovPress.",
-              "en": "The check began after an anonymous complaint on 21 December to the Telegram channel 111. The author claimed the nails were cut by force, some allegedly until they bled, and that phones were taken. The channel EgovPress posted similar claims."
+              "ru": "Проверка началась после анонимной жалобы, которая пришла 21 декабря в Telegram-канал «111». О ней написал Kursiv. Автор утверждал, что девочкам стригли ногти силой, некоторым якобы до крови, и отбирали телефоны.",
+              "en": "The check began after an anonymous complaint sent to the Telegram channel 111 on 21 December. It was reported by Kursiv. The author claimed that the girls’ nails were cut by force, some allegedly until they bled, and that phones were taken."
             }
           },
           {
@@ -16245,32 +16461,24 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "История касается детей, поэтому тон здесь спокойный. Подтверждён сам факт стрижки в медкабинете.",
-              "en": "This story concerns children, so the tone stays calm. The nail-cutting in the clinic is confirmed."
+              "ru": "Это ученицы 9-х и 11-х классов школы в селе Кулан, в районе имени Турара Рыскулова. В управлении образования подтвердили: пяти девочкам остригли ногти ножницами в медицинском кабинете, при школьной медсестре.",
+              "en": "They are pupils of the 9th and 11th grades at a school in the village of Kulan, in Turar Ryskulov district. The education department confirmed that five girls had their nails cut with scissors in the medical room, with the school nurse present."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Материалы о медсестре передали районной больнице. Отдельно рассмотрят ответственность директора. Решения пока нет.",
-              "en": "The papers on the nurse went to the district hospital. The principal’s responsibility will be considered separately. There is no decision yet."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Обвинения в крови и отобранных телефонах ведомства пока не подтвердили. Пока нет решения о наказании, школа продолжает работать, а проверка остаётся на контроле.",
-              "en": "The agencies have not yet confirmed claims about blood and confiscated phones. Until a punishment is decided, the school continues to work and the check remains under watch."
+              "ru": "Рассказы о крови и отобранных телефонах ведомства не подтвердили. В управлении образования при этом подчеркнули: любые действия, которые унижают ученика, недопустимы. Руководству школы напомнили, что к детям нужно относиться с уважением.",
+              "en": "The authorities have not confirmed the accounts of blood and confiscated phones. The education department did stress that any act that humiliates a pupil is unacceptable. The school’s management was reminded to treat children with respect."
             }
           }
         ],
         "links": [
           {
             "word": {
-              "ru": "жалобы 21 декабря в Telegram-канал «111»",
-              "en": "complaint on 21 December to the Telegram channel 111"
+              "ru": "О ней написал Kursiv",
+              "en": "reported by Kursiv"
             },
             "url": "https://kz.kursiv.media/2026-12-23/svvo-skandal-so-strizhkoi-nogtei-v-shkole-zhambylskoi-oblasti-poluchil-prodolzhenie/"
           }
@@ -16380,32 +16588,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Для болельщика из Семея это редкий случай, когда за один день уходит почти целый стартовый состав.",
-              "en": "For a fan in Semey this is a rare case of almost a whole starting side leaving in one day."
+              "ru": "Почему ушли сразу все? Они стали свободными агентами, то есть могут перейти в любую команду без платы за переход. Сезон вышел средним: шестое место и 45 очков в 30 матчах. Перед новым чемпионатом команду решили перестроить.",
+              "en": "Why did they all go at once? They became free agents, meaning they can join any team without a transfer fee. The season was middling: sixth place and 45 points from 30 matches. The club decided to rebuild before the new championship."
             }
           },
           {
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Трое казахстанцев уже ушли в другие клубы страны. Остальным пока предстоит искать новую команду самостоятельно.",
-              "en": "Three Kazakh players have already moved to other clubs in the country. The others still have to find a new team themselves."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Клуб пока не назвал новичков. Для болельщика это значит, что зимняя пауза начнётся с пустых мест в заявке, а не с готового нового состава.",
-              "en": "The club has not yet named newcomers. For a fan that means the winter break will start with empty places on the squad list, not with a finished new team."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "Шотландский тренер Питер Левен принял команду уже после шестого места. Перестройка состава — первый заметный шаг новой скамейки.",
-              "en": "Scottish coach Peter Leven took the team after the sixth-place finish. The squad overhaul is the first visible step of the new bench."
+              "ru": "Строить новую команду будет шотландец Питер Левен, он пришёл уже после конца сезона. Одиннадцать — ровно столько футболистов выходит на поле. Так что задача у тренера почти школьная: собрать команду с нуля.",
+              "en": "A Scot, Peter Leven, will build the new team; he arrived after the season ended. Eleven is exactly how many players take the field. So the coach’s task is almost a school one: put together a team from scratch."
             }
           }
         ],
@@ -16480,8 +16672,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "23 декабря 2026 года в соцсетях появились кадры дыма на станции метро «Бауыржан Момышулы» в Алматы. Метрополитен объяснил, что в этот день ремонтировали эскалатор, а после работ его тормоза вовремя не разблокировали. Отсюда и «небольшое» задымление.",
-              "en": "On 23 December 2026, footage of smoke at Bauyrzhan Momyshuly metro station in Almaty appeared on social media. The metro said an escalator was being repaired that day, and after the work its brakes were not released in time. That caused the “small” amount of smoke."
+              "ru": "23 декабря 2026 года станцию метро «Бауыржан Момышулы» в Алматы затянуло дымом, и снимки разошлись по сети. Кадры описал Tengrinews. Метрополитен объяснил, что в тот день чинили эскалатор, а после ремонта его тормоза вовремя не разблокировали. Отсюда и «небольшое» задымление.",
+              "en": "On 23 December 2026 smoke filled Bauyrzhan Momyshuly metro station in Almaty, and pictures spread online. The footage was described by Tengrinews. The metro explained that an escalator was being repaired that day, and its brakes were not released in time afterwards. That caused the “small” amount of smoke."
             }
           },
           {
@@ -16559,16 +16751,16 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Три случая за год не доказывают одну поломку. Они лишь показывают, что пассажиры снова смотрят на метро внимательнее.",
-              "en": "Three cases in a year do not prove one single fault. They only show that passengers are again watching the metro more closely."
+              "ru": "Откуда берётся дым, если ничего не горит? Когда мотор тянет ленту, а тормоз держит, детали трутся и перегреваются. То же бывает с машиной, если поехать на ручнике. Пострадавших нет, станция и поезда, по данным метро, работают как обычно.",
+              "en": "Where does smoke come from if nothing is burning? When the motor pulls and the brake holds, parts rub together and overheat. The same happens to a car driven with the handbrake on. Nobody was hurt, and the metro says the station and trains are running as usual."
             }
           }
         ],
         "links": [
           {
             "word": {
-              "ru": "появились кадры дыма",
-              "en": "footage of smoke"
+              "ru": "Кадры описал Tengrinews",
+              "en": "footage was described by Tengrinews"
             },
             "url": "https://tengrinews.kz/kazakhstan_news/stantsiyu-metro-almatyi-zapolnilo-dyimom-chto-tam-proizoshlo-615880/"
           }
@@ -16694,24 +16886,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Прогноз может смениться за ночь. Если едешь далеко утром 24 декабря, свежая сводка Казгидромета полезнее вчерашнего предупреждения.",
-              "en": "A forecast can change overnight. If you travel far on the morning of 24 December, Kazhydromet’s latest bulletin is more useful than yesterday’s warning."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "В Шымкенте ждут туман, на юге местами гололёд. Это не закрытие дорог, а предупреждение: утром лучше выехать раньше и не рассчитывать на сухой асфальт.",
-              "en": "Shymkent can expect fog, and the south ice in places. This is not a road closure, but a warning: in the morning it is better to leave earlier and not count on dry asphalt."
-            }
-          },
-          {
-            "k": "p",
-            "d": 2,
-            "text": {
-              "ru": "В горах Алматинской области ночью обещают мороз до 29 градусов. Для тех, кто едет через перевалы, это важнее любого городского прогноза.",
-              "en": "In the mountains of Almaty region, overnight frost down to 29 degrees is forecast. For anyone crossing the passes, that matters more than any city forecast."
+              "ru": "Штормовое предупреждение не значит, что буря придёт к каждому дому. Его объявляют, когда погода может стать опасной хотя бы в части области. Низовая метель, например, поднимает уже лежащий снег: небо бывает ясным, а дороги впереди не видно.",
+              "en": "A storm warning doesn’t mean a storm at every door. It is issued when the weather may turn dangerous in at least part of a region. A ground blizzard, for example, lifts snow that has already fallen: the sky may be clear while the road ahead can’t be seen."
             }
           }
         ],
