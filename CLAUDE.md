@@ -376,7 +376,7 @@ Every story in `brief`, `more`, `places` and `reads` needs `art`: the name of th
 
 **Read `STYLE.md` before you write anything, every time.** It is the strict standard for the format, the context and the Russian, and every article must pass its editor's pass. The check refuses an edition whose new texts break the rules it can recognise.
 
-- Bold headline, honest story. The headline may tease, but the article must fully support it.
+- Clear headline, honest story. It must make sense to somebody who has not followed the news, and the article must fully support it. Follow “Headlines” in `STYLE.md` and do its test on the whole edition before you commit.
 - **Write the Russian first,** from your notes, as described in `STYLE.md`. Then write the English from the same facts. Neither is a translation of the other: sentences, jokes and even the opening may differ, but the facts and numbers must match. Leave `kk` out for now.
 - Plain words, no officialese. Mix short and longer sentences; a row of clipped ones reads like a telegram. Two short paragraphs for each story in `brief` and `places`; exactly one sentence in `more`. Open and read the article for `more` too.
 - Use your own words and your own order. Never carry over a sentence, and don't quote.

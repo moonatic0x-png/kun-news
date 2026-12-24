@@ -27,6 +27,20 @@ Every article has these parts, in this order:
 
 **Grave stories are written plainly:** death, injury, illness, violence, disasters, children in trouble, an accusation against a named person or company. Keep every rule here except the humour, the «ты» and the scene from life: not one light remark. Open with the fact.
 
+
+## Headlines
+
+Most people read only the headline. Write it last, in Russian first, and give it as much care as the article.
+
+1. **A stranger understands it.** Somebody who has seen no news for a month can say who, what and where after one reading. An unknown name gets a word that explains it: «корейская SK Group», «зонд «Вояджер-1»», «теннисистка Рыбакина». Add the city or the country when the story could be anywhere.
+2. **No insider words.** Not «кассация», «трансферное эмбарго», «чистые покупки», «срочники» beside «контрактник», or a nickname only locals know. Say what happened to people.
+3. **It says the news.** Not a riddle, a hint or a mood. «ИИ должен был делать чипы, а сыграл свадьбу» leaves the reader lost; «ИИ-агенты OpenAI забросили работу и сыграли свадьбу» is just as funny and clear.
+4. **It doesn't mislead.** A plan is «хотят» or «может», not a fact. A claim says whose it is. A figure says what it counts. If the article has a catch that changes the meaning, the headline doesn't hide it.
+5. **People talk like that.** Read it aloud as if telling a friend. Officialese, word-for-word English, stacked nouns and a missing verb all fail: not «Казахстан поднялся на 48-е место по готовности к ИИ» but «Казахстан занял 48-е место в мире по готовности к ИИ».
+6. **No tricks.** No «но есть нюанс», «вот почему», «вы не поверите». A question only when the article answers it, and never one that tests the reader.
+
+**The test:** cover the article, read all the headlines in a row, and say in one sentence what each story is about. If you have to open the article to do it, rewrite the headline.
+
 ## 2. Context
 
 A reader who has seen no other news today must understand the article alone. Before you finish, the text has to answer all of these, or say that the sources don't:
