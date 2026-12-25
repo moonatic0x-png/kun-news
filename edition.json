@@ -2273,6 +2273,27 @@
        "ru": "Праздничное меню собирают из того, что не портится: консервированные овощи, ореховый рулет и шоколадный десерт. Свежего тут не купишь, ближайшего супермаркета нет и близко. Зато вид из окна такой, ради которого многие летели бы через полмира.",
        "en": "The festive menu is built from things that keep: tinned vegetables, a nut roast and a chocolate dessert. There is nowhere to buy anything fresh, with no supermarket anywhere near. But the view from the window is one many people would cross half the world for."
       }
+     },
+     {
+      "k": "photo",
+      "d": 1,
+      "title": {
+       "ru": "Зрители и сцена",
+       "en": "The audience and the venue"
+      },
+      "file": "Gentoo penguins and shack at Port Lockroy.jpg",
+      "w": 5616,
+      "h": 3744,
+      "alt": {
+       "ru": "Папуанские пингвины на камнях рядом с чёрным домиком с красной дверью, за ним вода и ледник.",
+       "en": "Gentoo penguins on rocks beside a black hut with a red door, with water and a glacier behind."
+      },
+      "author": "Jason Auch",
+      "licence": "CC BY 2.0",
+      "src": {
+       "ru": "Порт-Локрой, архивный снимок 2008 года, Wikimedia Commons",
+       "en": "Port Lockroy, archive photo from 2008, Wikimedia Commons"
+      }
      }
     ],
     "tags": [
@@ -7571,6 +7592,24 @@
        "ru": "Для станции это был уже 287-й выход наружу ради стройки и ремонта. Дом, который всё время чинят, живёт долго, и на Земле это правило тоже работает.",
        "en": "For the station this was the 287th outing for building and repairs. A home that is always being mended lasts a long time, and the rule holds on Earth too."
       }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "Что сообщила станция",
+       "en": "What the station said"
+      },
+      "url": "https://x.com/Space_Station/status/2135175660805259449",
+      "who": "International Space Station",
+      "what": {
+       "ru": "Пост о неполадке в одном из двух внешних контуров охлаждения и снимок станции целиком.",
+       "en": "A post about a fault in one of the two outer cooling loops, with a picture of the whole station."
+      },
+      "src": {
+       "ru": "Официальный аккаунт МКС",
+       "en": "The station’s official account"
+      }
      }
     ],
     "tags": [
@@ -8761,6 +8800,24 @@
       "text": {
        "ru": "Самое тревожное утро наступило 25 декабря. Чтобы вернуться, нужно было включить двигатель, и в центре управления молча ждали. Наконец Ловелл сообщил, что Санта-Клаус существует. Так на Земле поняли, что экипаж летит домой.",
        "en": "The most anxious morning came on 25 December. To get back they had to fire the engine, and mission control waited in silence. At last Lovell reported that there was a Santa Claus. That was how Earth learned the crew was on its way home."
+      }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "То самое поздравление",
+       "en": "The greeting itself"
+      },
+      "url": "https://www.youtube.com/watch?v=ToHhQUhdyBY",
+      "who": "NASA Video",
+      "what": {
+       "ru": "Запись NASA: обращение экипажа «Аполлона-8» в сочельник 1968 года.",
+       "en": "NASA’s recording of the Apollo 8 crew’s message on Christmas Eve 1968."
+      },
+      "src": {
+       "ru": "Канал NASA",
+       "en": "NASA’s channel"
       }
      }
     ],
