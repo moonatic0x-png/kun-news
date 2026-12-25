@@ -10876,8 +10876,8 @@
    "en": "Why passengers froze on new Stadler trains: what is known"
   },
   "sub": {
-   "ru": "Завод винит топливо и перебои с током, КТЖ ждёт экспертизу. Её результатов пока нет.",
-   "en": "The maker blames fuel and power cuts, KTZ is waiting for tests. The results are not out yet."
+   "ru": "Завод винит топливо, перебои с током и плохой прогрев, КТЖ ждёт экспертизу. Её результатов пока нет.",
+   "en": "The maker blames fuel, power cuts and poor pre-heating; KTZ is waiting for tests. The results are not out yet."
   },
   "steps": [
    {
@@ -10896,12 +10896,12 @@
    {
     "day": "2026-12-21",
     "head": {
-     "ru": "Завод назвал две причины",
-     "en": "The maker named two causes"
+     "ru": "Завод назвал три причины",
+     "en": "The maker named three causes"
     },
     "text": {
-     "ru": "Stadler заявил, что виноваты неподходящее топливо и нестабильное электричество, а не вагоны.",
-     "en": "Stadler said the blame lies with unsuitable fuel and unstable power, not with the carriages."
+     "ru": "Stadler заявил, что виноваты не вагоны, а неподходящее топливо, нестабильное электричество и плохой прогрев поездов перед рейсом.",
+     "en": "Stadler blamed unsuitable fuel, unstable power and trains not warmed up properly before departure, not the carriages."
     },
     "by": "Kursiv",
     "url": "https://kz.kursiv.media/2026-12-21/zhnb-nesmotrya-na-plohoe-diztoplivo-i-nestabilnoe-elektrosnabzhenie-vagony-stadler-perevezli-45-tys-passazhirov/"
@@ -10976,8 +10976,8 @@
      "k": "p",
      "d": 1,
      "text": {
-      "ru": "Stadler Kazakhstan говорит, что дизель не подходил для мороза. На холоде в неподходящем топливе появляется парафин, похожий на воск, и забивает фильтры. Вторая причина, по версии завода, — перебои с электричеством.",
-      "en": "Stadler Kazakhstan says the diesel was wrong for the frost. In the cold, unsuitable fuel forms paraffin, a kind of wax, which clogs the filters. The second cause, the maker says, is interruptions in the power supply."
+      "ru": "Stadler Kazakhstan говорит, что дизель не подходил для мороза. На холоде в неподходящем топливе появляется парафин, похожий на воск, и забивает фильтры. Вторая причина, по версии завода, — перебои с электричеством. Третьей он называет прогрев: перед рейсом вагоны не прогревали как положено.",
+      "en": "Stadler Kazakhstan says the diesel was wrong for the frost. In the cold, unsuitable fuel forms paraffin, a kind of wax, which clogs the filters. The second cause, the maker says, is interruptions in the power supply. The third it names is warming up: the carriages were not heated properly before departure."
      }
     },
     {
