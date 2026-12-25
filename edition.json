@@ -122,6 +122,22 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Откуда такая строгость? Внутри пауэрбанка литиевый аккумулятор. Если он повреждён или перегрелся, то может задымиться и вспыхнуть. В кабине пожар заметят и потушат быстро, а в багажном отсеке до него не дотянуться, поэтому сдавать такие батареи в багаж и нельзя.",
+       "en": "Why so strict? A power bank holds a lithium battery. If it is damaged or overheats, it can smoke and catch fire. In the cabin a fire is noticed and put out quickly, while in the hold nobody can reach it, which is why these batteries can’t be checked in."
+      }
+     },
+     {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Проверить свою модель можно за минуту. Умножь миллиампер-часы на напряжение, обычно это 3,7 вольта, и раздели на тысячу. У пауэрбанка на 20 тысяч получится 74 ватт-часа, и он проходит. У модели на 30 тысяч выйдет 111, а это уже перебор.",
+       "en": "You can check yours in a minute. Multiply the milliamp-hours by the voltage, usually 3.7 volts, and divide by a thousand. A 20,000 model gives 74 watt-hours and passes. A 30,000 one gives 111, which is over the limit."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Сдавать пауэрбанк в багаж по-прежнему нельзя, только ручная кладь. На полку над головой его тоже советуют не класть. Заряжать сам пауэрбанк от розетки в кресле не нужно, а на взлёте и посадке от него не заряжают и телефон.",
@@ -260,6 +276,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Главный совет эксперта скучный, но рабочий: проверь счётчики воды и срок их поверки. Без счётчика воду начисляют по норме, 15 кубометров на человека. Семья из трёх человек заплатит за холодную воду и канализацию около 14,3 тысячи тенге вместо примерно 1,9 тысячи по факту.",
+       "en": "The expert’s main advice is dull but works: check your water meters and when they are due for inspection. Without a meter water is billed by a fixed rate of 15 cubic metres per person. A family of three would pay about 14,300 tenge for cold water and sewage instead of about 1,900 by actual use."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Летом станет легче: батареи холодные, и вся сумма выйдет около 19 тысяч. Правда, до лета ещё надо дожить с январской квитанцией на холодильнике.",
@@ -272,6 +296,14 @@
       "text": {
        "ru": "Экономить эксперт советует всем домом. Если утеплить подъезд, двери, подвал и чердак и потратить на 10% меньше тепла, та же квартира сбережёт примерно 1,4 тысячи тенге в месяц.",
        "en": "The expert advises saving as a whole building. Insulate the stairwell, doors, basement and attic, use 10% less heat, and the same flat keeps about 1,400 tenge a month."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Ещё один совет — поставить на весь дом общий счётчик тепла и автоматику, которая убавляет батареи в тёплые дни. При счётчике одна гигакалория, единица, в которой меряют тепло, обходится на 18% дешевле. Решать это нужно на собрании жильцов.",
+       "en": "Another tip is to fit a heat meter for the whole building and controls that turn the radiators down on warm days. With a meter, a gigacalorie, the unit heat is measured in, costs 18% less. That has to be decided at a residents’ meeting."
       }
      },
      {
@@ -472,6 +504,22 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Наличные были не единственным советом. Власти предложили держать дома запас еды и воды на три дня и сделать бумажные копии важных документов: банковских и страховых. Смысл простой: если техника встанет, семья должна спокойно пережить несколько дней без карт и приложений.",
+       "en": "Cash was not the only advice. The authorities suggested keeping three days of food and water at home and making paper copies of important bank and insurance documents. The idea is simple: if the systems stop, a household should be able to get through a few days without cards or apps."
+      }
+     },
+     {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "При чём тут искусственный интеллект? Такие программы умеют искать слабые места в чужих системах и писать убедительные письма-обманки гораздо быстрее человека. Поэтому власти нескольких стран стали заранее объяснять людям, что делать, если платежи на время отключатся.",
+       "en": "What does AI have to do with it? Such programs can hunt for weak spots in other people’s systems and write convincing scam messages far faster than a person. So the authorities in several countries have started explaining in advance what to do if payments go down for a while."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Похожие советы раньше дали жителям Великобритании и Австралии. В США настроены спокойнее, хотя в нескольких штатах специалистам уже пришлось отбивать атаки ИИ на государственные учреждения.",
@@ -600,6 +648,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Как вообще продают лес, который стоит под охраной? Дерево на складе и в отчётах должно совпадать: сколько срубили при уходе за лесом, столько и отпустили по документам. Фиктивные бумаги, о которых говорит следствие, позволяют скрыть разницу. Поэтому отчёты за несколько лет и изъяли.",
+       "en": "How can protected timber be sold at all? What is in the yard and what is in the reports should match: whatever was cut while tending the forest is what goes out on paper. The forged documents investigators describe would hide a gap. That is why several years of reports were seized."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Это не первое такое дело в регионе. В феврале 2024 года там задержали руководителя резервата «Ертіс орманы». Его подозревали в том, что он брал взятки за разрешение незаконно рубить и продавать лес. Чем закончилось то дело, источники не пишут.",
@@ -620,6 +676,14 @@
       "text": {
        "ru": "Резерват — это охраняемая территория, где лес берегут и восстанавливают. Такие дела касаются не одних денег: на месте срубленного дерева новое растёт десятилетиями.",
        "en": "Such a reserve is a protected area where the forest is looked after and restored. These cases are not only about money: a new tree takes decades to grow where one was cut."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Задержание ещё не приговор. Дальше следователи должны доказать, кто и что подписывал, куда ушла древесина и кому достались деньги. Только после этого дело может попасть в суд. Если вину не докажут, оба останутся невиновными.",
+       "en": "An arrest is not a verdict. Investigators now have to prove who signed what, where the timber went and who got the money. Only then can the case reach court. If guilt is not proven, both remain innocent."
       }
      }
     ],
@@ -779,6 +843,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Такие машины без водителя уже возят пассажиров как такси в собственном парке Tesla: вызвал, сел, доехал. Новость в другом — теперь Cybercab может принадлежать обычному человеку и стоять у его дома. Заказы открыли в ноябре, но приглашения купить получили только избранные.",
+       "en": "Driverless cars like this already carry passengers as taxis in Tesla’s own fleet: you call one, get in and arrive. The news is that a Cybercab can now belong to an ordinary person and sit outside their house. Orders opened in November, but only selected customers were invited to buy."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Дома зарядить покупку не выйдет: ей подходит только быстрая зарядка. Зато она сама съездит на станцию, где её подключит работник, и вернётся обратно. Почти как взрослый ребёнок, только с аккумулятором.",
@@ -791,6 +863,32 @@
       "text": {
        "ru": "Вопросы к машине остаются и у американских властей. Ведомство по безопасности на дорогах проверяет, можно ли вообще выпускать на улицы автомобиль без руля и педалей. Чем закончится проверка, пока неизвестно.",
        "en": "American officials still have questions as well. The road safety agency is checking whether a car without a wheel and pedals meets the federal rules at all. How that will end is not yet known."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Покупатель, кстати, не совсем случайный: Мэтт Холм продаёт недвижимость и основал клуб владельцев Tesla в Остине. И есть ещё правило: пока машина едет, хозяин должен сидеть внутри. Отправить её за хлебом без себя или подрабатывать на ней такси без особого разрешения нельзя.",
+       "en": "The buyer is not quite random: Matt Holm sells property and founded a Tesla owners’ club in Austin. And there is another rule: while the car is moving, the owner has to be in it. Sending it out for bread on its own, or running it as a taxi without special permission, is not allowed."
+      }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "Машина подъезжает сама",
+       "en": "The car pulls up on its own"
+      },
+      "url": "https://x.com/MattHolm3/status/2135781925860110636",
+      "who": "Matt Holm",
+      "what": {
+       "ru": "Видео покупателя: золотистая двухместная машина без водителя подъезжает по улице к его дому.",
+       "en": "The buyer’s video: a gold two-seater with no driver comes up the street to his house."
+      },
+      "src": {
+       "ru": "Пост самого покупателя, о нём написал Kursiv",
+       "en": "The buyer’s own post, reported by Kursiv"
       }
      }
     ],
@@ -886,6 +984,14 @@
       }
      },
      {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Что такое THE SIX? Это выставочный турнир: шесть сильных теннисисток приезжают перед новым сезоном сыграть ради зрителей и призовых. Он идёт в Инчхоне с 25 по 27 декабря. Очки мирового рейтинга здесь не дают, поэтому и атмосфера легче обычной.",
+       "en": "What is THE SIX? It is an exhibition event: six top players come before the new season to play for the crowd and the prize money. It runs in Incheon from 25 to 27 December. No ranking points are at stake, so the mood is lighter than usual."
+      }
+     },
+     {
       "k": "compare",
       "d": 1,
       "title": {
@@ -941,6 +1047,32 @@
       "text": {
        "ru": "Победительница получит 500 тысяч долларов, вторая 300 тысяч. На рейтинг турнир не повлияет. Поражение в палочках тоже.",
        "en": "The winner takes 500,000 dollars, the runner-up 300,000. The tournament won’t affect the rankings. Neither will losing with chopsticks."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Елена Рыбакина играет за Казахстан и в 2026 году поднялась на первое место в мировом рейтинге. До неё там была Арина Соболенко, поэтому их встреча интересна и без очков: это спор двух лучших. Начало в 10:10 по Астане — удобно, если выспаться в субботу.",
+       "en": "Elena Rybakina plays for Kazakhstan and reached number one in the world in 2026. Aryna Sabalenka held that place before her, so their meeting is interesting even without points: it is the top two having it out. It starts at 10:10 Astana time, handy after a Saturday lie-in."
+      }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "Теннис палочками",
+       "en": "Tennis with chopsticks"
+      },
+      "url": "https://x.com/ryballery/status/2136009171887894774",
+      "who": "rybakina gallery",
+      "what": {
+       "ru": "Видео с турнира: Рыбакина и Андреева переносят крошечные мячи палочками для еды.",
+       "en": "A clip from the event: Rybakina and Andreeva move tiny balls with chopsticks."
+      },
+      "src": {
+       "ru": "Пост фанатского аккаунта, о нём написал Zakon.kz",
+       "en": "A fan account’s post, reported by Zakon.kz"
       }
      }
     ],
@@ -1082,6 +1214,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Что именно запрещено? Держать телефон в руке за рулём: звонить, листать ленту, переписываться, смотреть на нём маршрут. Разговаривать можно через наушники или громкую связь, а телефон в держателе на панели формально не нарушение. Штраф — 5 МРП, столько же, сколько за непристёгнутый ремень.",
+       "en": "What exactly is banned? Holding a phone while driving: calling, scrolling, texting, checking the route on it. Talking through earphones or a speaker is allowed, and a phone in a dashboard holder is not formally an offence. The fine is 5 MRP, the same as for an unfastened seat belt."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Против штрафа за телефон адвокат Дамир Ишмаметов советует взять у оператора детализацию звонков. Если разговора в это время не было, это сильный довод. Ещё можно попросить снимок с камеры и документы на неё.",
@@ -1124,6 +1264,14 @@
       "text": {
        "ru": "Говорить за рулём по закону можно через наушники или громкую связь. Есть шоколад закон не запрещает, но теперь это требует смелости.",
        "en": "By law you may talk at the wheel through headphones or a loudspeaker. The law doesn’t forbid chocolate, but it now takes courage."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Если пришёл штраф, а ты уверен, что не виноват, сначала запроси снимок и не спеши платить. На обжалование есть 10 дней. Жалобу можно подать в административный суд или через сайт e-Otinish, и чем раньше, тем спокойнее.",
+       "en": "If a fine arrives and you are sure you did nothing wrong, ask for the photo first and don’t rush to pay. You have 10 days to appeal. A complaint can go to an administrative court or through the e-Otinish website, and the sooner the better."
       }
      }
     ],
@@ -1292,6 +1440,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Зачем такой яркий свет? Чем он ярче и тоньше луч, тем мельче детали видно и тем быстрее идёт съёмка. Можно следить, что происходит внутри материала прямо во время работы: например, как меняется батарея, пока она заряжается, и где в металле начинается трещина.",
+       "en": "Why such bright light? The brighter and finer the beam, the smaller the details it shows and the faster it records. Researchers can watch what happens inside a material while it works: how a battery changes as it charges, for instance, or where a crack starts in metal."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Институт физики высоких энергий, который руководил стройкой, говорит, что теперь видит внутренние трещины в титановых сплавах очень ясно. Раньше такие дефекты оставались невидимыми.",
@@ -1304,6 +1460,32 @@
       "text": {
        "ru": "Пользоваться установкой обещают дать учёным из разных стран. Про казахстанских исследователей в сообщениях пока ничего не сказано. Зато теперь понятно, куда обращаться, если обычная лампа не помогла.",
        "en": "Scientists from different countries are promised access. The reports say nothing yet about researchers from Kazakhstan. But at least we know where to turn when an ordinary lamp isn’t enough."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Уже сейчас там изучали электроды литий-ионных батарей, таких же по принципу, как в твоём телефоне, сверхпроводники, которые проводят ток без потерь, и материалы для солнечных элементов. До покупателя такие открытия доходят годами, но начинаются они именно с того, что дефект наконец увидели.",
+       "en": "Researchers there have already studied electrodes from lithium-ion batteries, the same kind of thing as in your phone, superconductors, which carry current without loss, and materials for solar cells. Such findings take years to reach shoppers, but they start with finally seeing the flaw."
+      }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "Как выглядит установка",
+       "en": "What the machine looks like"
+      },
+      "url": "https://x.com/ShanghaiEye/status/2135887427508003145",
+      "who": "ShanghaiEye",
+      "what": {
+       "ru": "Видео: огромное кольцо под Пекином с высоты и кадры изнутри.",
+       "en": "A video: the huge ring outside Beijing from the air, and shots from inside."
+      },
+      "src": {
+       "ru": "Пост китайского издания, о нём написал Zakon.kz",
+       "en": "A Chinese outlet’s post, reported by Zakon.kz"
       }
      }
     ],
@@ -1460,6 +1642,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Чем очки опаснее телефона? Телефон для съёмки нужно достать и навести, и это видно. Очки снимают туда, куда смотрит хозяин, и руки у него свободны. Именно это и возмутило истцов: человек может даже не узнать, что его записали и куда потом отправили ролик.",
+       "en": "Why are glasses worse than a phone? To film with a phone you have to take it out and point it, and people see that. Glasses film wherever the wearer looks, with both hands free. That is what angered the claimants: a person may never learn they were recorded, or where the clip went."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Споры идут не только там. Во Франции расследуют скрытую съёмку женщин, в пакистанской провинции Пенджаб очки временно запретили, а в Норвегии хотят ограничить их в общественных местах.",
@@ -1472,6 +1662,14 @@
       "text": {
        "ru": "Дошло и до Казахстана. За день до решения суда депутат Курултая Даулет Карибек предложил ограничить умные очки в школах, больницах, судах и госорганах. Это пока предложение, а не закон. Так что вежливый вопрос «ты меня снимаешь?» ещё долго будет единственной защитой.",
        "en": "It has reached Kazakhstan as well. A day before the ruling, Kurultai deputy Daulet Karibek proposed limiting smart glasses in schools, hospitals, courts and state offices. It is a proposal, not a law. So a polite “are you filming me?” will remain the only protection for a while."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Meta отвечает, что очки соответствуют европейским правилам о личных данных, а защиты в них больше, чем в смартфонах. Купить их в Нидерландах сейчас нельзя, но тех, что уже куплены, запрет продаж не отбирает. Окончательное слово за апелляцией.",
+       "en": "Meta replies that the glasses comply with European data rules and protect privacy better than smartphones do. They can’t be sold in the Netherlands for now, but a sales ban doesn’t take away pairs people already own. The appeal will have the last word."
       }
      }
     ],
@@ -1674,6 +1872,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Кто такие эти богатыри? Желаяк бегает быстрее ветра, Таусогар сдвигает горы, Колтауысар управляется с водой, а Саккулак слышит беду издалека. Продюсер сравнивает их с героями комиксов: у каждого свой дар, а вместе они сильнее любого злодея.",
+       "en": "Who are these heroes? Zhelayaq runs faster than the wind, Tausogar moves mountains, Koltauysar commands water and Sakkulak hears trouble from far away. The producer compares them to comic-book heroes: each has one gift, and together they beat any villain."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Вопросов пока больше, чем кадров. Когда выйдет «Желаяк», кто в нём сыграет и сколько денег нужно на эффекты, не сказали. Без сильных эффектов быстрый герой рискует стать просто человеком, который опаздывает.",
@@ -1686,6 +1892,32 @@
       "text": {
        "ru": "Остальных фильмов тоже ждать не скоро: снимать начнут только первый. Зато есть время перечитать сказки и заранее решить, за кого болеть.",
        "en": "The other films are not close either, since only the first is about to be shot. That leaves time to reread the tales and decide whom to root for."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Сам Ерлан Бухарбаев говорит, что хочет построить киновселенную на культурном и духовном наследии казахского народа и показать этих героев всему миру. Пока объявлены только компания Tiger Films, первый фильм и месяц начала съёмок — январь 2027 года.",
+       "en": "Erlan Bukharbayev says he wants to build a film universe on the cultural and spiritual heritage of the Kazakh people and show these heroes to the whole world. So far only the studio, Tiger Films, the first film and the month shooting starts, January 2027, have been announced."
+      }
+     },
+     {
+      "k": "post",
+      "d": 1,
+      "title": {
+       "ru": "Постер «Желаяка»",
+       "en": "The Zhelayaq poster"
+      },
+      "url": "https://www.instagram.com/p/DhSydfooRdS/",
+      "who": "erlan.bukharbayev",
+      "what": {
+       "ru": "Постер проекта: бегущий юноша в меховой шапке и подпись, что работа над фильмом началась.",
+       "en": "The project’s poster: a young man running in a fur hat, with a line saying work on the film has begun."
+      },
+      "src": {
+       "ru": "Пост продюсера, о нём написал Kursiv",
+       "en": "The producer’s post, reported by Kursiv"
       }
      }
     ],
@@ -1844,6 +2076,22 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Как устроена эта игра? В MillionDay нужно угадать пять чисел. Розыгрышей два в день, дневной и вечерний, и билет действует только на тот, на который его записали. Поэтому одна и та же пятёрка на двух дневных билетах выиграла дважды.",
+       "en": "How does the game work? In MillionDay you pick five numbers. There are two draws a day, afternoon and evening, and a ticket counts only for the draw it is registered for. So the same five numbers on two afternoon tickets won twice."
+      }
+     },
+     {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Почему победителя никто не знает? Билет в такой лотерее не подписывают именем: кто принёс выигравший, тот и получает деньги после проверки. Поэтому потерянный или забытый в куртке билет — настоящая беда, и хозяйка магазина помочь тут ничем не может.",
+       "en": "Why does nobody know who won? A ticket like this carries no name: whoever brings in the winning one gets the money after checks. So a ticket lost or forgotten in a coat is a real disaster, and the shop owner can do nothing about it."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Чтобы получить деньги, нужно в течение 60 дней прийти в банк или в офис лотереи. Так что карманы зимних курток жителям Фано сейчас лучше проверить.",
@@ -1996,6 +2244,14 @@
      },
      {
       "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Что люди делают на таком крошечном острове? Порт-Локрой — это бывшая исследовательская база, где теперь работают сезонные смотрители. Отсюда и почтмейстер: на базе есть почта. А пингвины здесь папуанские — с оранжевым клювом и белым пятном над глазом.",
+       "en": "What do people do on such a tiny island? Port Lockroy is a former research base now run by seasonal staff. Hence the postmaster: the base has a post office. The penguins are gentoos, with an orange bill and a white patch above the eye."
+      }
+     },
+     {
+      "k": "p",
       "d": 2,
       "text": {
        "ru": "Подарки сделают своими руками и раздадут тайно, чтобы каждый гадал, от кого. Когда людей всего четверо, интрига, честно говоря, продержится недолго.",
@@ -2008,6 +2264,14 @@
       "text": {
        "ru": "Кларк ждёт ещё одного гостя. В прошлом году во время снегопада мимо их окна прошёл пингвин, белый целиком, а это большая редкость. Придёт ли он на спектакль, никто не обещает.",
        "en": "Clarke is hoping for one more guest. Last year, during a snowfall, a penguin that was white all over, a great rarity, walked past their window. Nobody can promise that it will come to the show."
+      }
+     },
+     {
+      "k": "p",
+      "d": 2,
+      "text": {
+       "ru": "Праздничное меню собирают из того, что не портится: консервированные овощи, ореховый рулет и шоколадный десерт. Свежего тут не купишь, ближайшего супермаркета нет и близко. Зато вид из окна такой, ради которого многие летели бы через полмира.",
+       "en": "The festive menu is built from things that keep: tinned vegetables, a nut roast and a chocolate dessert. There is nowhere to buy anything fresh, with no supermarket anywhere near. But the view from the window is one many people would cross half the world for."
       }
      }
     ],
