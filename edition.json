@@ -331,8 +331,8 @@
          "en": "Until 27 December 2034"
         },
         "text": {
-         "ru": "Старые можно только обменять в банке или на почте.",
-         "en": "The old ones can only be exchanged, at a bank or post office."
+         "ru": "Старые меняют банки и Казпочта. Филиалы Нацбанка меняют их и дальше, без срока.",
+         "en": "Banks and Kazpost exchange the old ones. National Bank branches go on doing so with no time limit."
         },
         "done": false
        }
@@ -346,8 +346,8 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Бежать в банк со старыми двадцатками тоже незачем. Пять лет обе купюры будут ходить вместе, и отказаться от старой продавец не имеет права. Менять их Нацбанк станет сам и постепенно, пока они проходят через кассы.",
-       "en": "There is no need to rush to the bank with old twenties either. Both notes will circulate together for five years, and a shop has no right to refuse the old one. The central bank will swap them gradually as they pass through the tills."
+       "ru": "Бежать в банк со старыми двадцатками тоже незачем. Пять лет обе купюры будут ходить вместе, и отказаться от старой продавец не имеет права. Менять их Нацбанк станет сам и постепенно, пока они проходят через кассы. Даже после 2034 года старую купюру обменяют в филиале Нацбанка.",
+       "en": "There is no need to rush to the bank with old twenties either. Both notes will circulate together for five years, and a shop has no right to refuse the old one. The central bank will swap them gradually as they pass through the tills. Even after 2034 a National Bank branch will exchange an old note."
       }
      },
      {
