@@ -3844,8 +3844,8 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Одного его не оставляют. Ходить роботу запретили, а рядом стоит человек с пультом, который в любой момент может взять управление. Если к рукам OIBOT подойти ближе чем на 90 сантиметров, он замрёт.",
-       "en": "It is never left alone. The robot is not allowed to walk, and a person with a remote stands beside it, able to take over at any moment. If something comes within 90 centimetres of its arms, OIBOT freezes."
+       "ru": "Одного его не оставляют. Ходьбу ему пока отключили: передвигаться по аудитории инженеры его ещё учат. Рядом стоит человек с пультом, который в любой момент может взять управление. Если к рукам OIBOT подойти ближе чем на 90 сантиметров, он замрёт.",
+       "en": "It is never left alone. Walking is switched off for now: engineers are still teaching it to move around the room. A person with a remote stands beside it, able to take over at any moment. If something comes within 90 centimetres of its arms, OIBOT freezes."
       }
      },
      {
@@ -5986,8 +5986,8 @@
     "en": "A model of a satellite that replaces masts tours Almaty"
    },
    "line": {
-    "ru": "Связь без вышек пока есть только на Android, айфоны Beeline обещает подключить в ближайшие дни.",
-    "en": "Phone service without masts works only on Android so far; Beeline promises iPhones in the coming days."
+    "ru": "Связь без вышек уже есть и на Android, и на iPhone: с 29 декабря подходят модели от iPhone 13.",
+    "en": "Phone service without masts now works on Android and iPhone: since 29 December, the iPhone 13 and later."
    },
    "full": {
     "blocks": [
@@ -6039,18 +6039,18 @@
          "en": "iPhone"
         },
         "fig": {
-         "ru": "обещают",
-         "en": "promised"
+         "ru": "уже есть",
+         "en": "available"
         },
         "text": {
-         "ru": "Beeline говорит о ближайших днях, точной даты нет.",
-         "en": "Beeline says in the coming days, with no exact date."
+         "ru": "С 29 декабря: iPhone 13 и новее с iOS 27.3, подключают тоже через Janymda.",
+         "en": "Since 29 December: iPhone 13 or newer with iOS 27.3, also through Janymda."
         }
        }
       ],
       "src": {
-       "ru": "По сообщению Beeline Казахстан, NUR.KZ, 28 декабря 2026 года",
-       "en": "From Beeline Kazakhstan’s statement, NUR.KZ, 28 December 2026"
+       "ru": "По сообщениям Beeline Казахстан, NUR.KZ и Tengrinews, 28 и 29 декабря 2026 года",
+       "en": "From Beeline Kazakhstan’s statements, NUR.KZ and Tengrinews, 28 and 29 December 2026"
       }
      },
      {
@@ -6073,8 +6073,8 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Всё это рассказывает сам оператор. Сколько стоит услуга, как быстро идут сообщения и что бывает в сильный буран, в публикации не сказано. Перед дальней дорогой лучше проверить, работает ли связь на твоём телефоне, ещё в городе.",
-       "en": "All this comes from the operator itself. What the service costs, how fast messages travel and what happens in a heavy snowstorm, the article does not say. Before a long drive, it is wiser to check in town that it works on your phone."
+       "ru": "Всё это рассказывает сам оператор. До 31 января 2027 года услуга бесплатная, а цену после этой даты пока не назвали. Как быстро идут сообщения и что бывает в сильный буран, в публикациях не сказано. Перед дальней дорогой лучше ещё в городе подключить услугу и обновить телефон.",
+       "en": "All this comes from the operator itself. The service is free until 31 January 2027, and the price after that has not been named. How fast messages travel and what happens in a heavy snowstorm, the articles do not say. Before a long drive, it is wiser to switch the service on and update your phone while still in town."
       }
      },
      {
@@ -6108,6 +6108,10 @@
      {
       "by": "NUR.KZ",
       "url": "https://www.nur.kz/technologies/business/2473082-kosmos-blizhe-chem-kazhetsya-almatincy-zametili-sputnik-starlink-na-ulicah-goroda/"
+     },
+     {
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/beeline-kazahstan-zapustil-sputnikovuyu-svyaz-starlink-616254/"
      }
     ]
    }
