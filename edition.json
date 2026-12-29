@@ -9627,7 +9627,7 @@
       "k": "p",
       "d": 2,
       "text": {
-       "ru": "Билетов на это представление не продают, расписания тоже нет. Зато если в ({city}) ударит мороз, выгляни вечером в окно до того, как задёрнешь шторы. Солнце садится в {sunset}, так что ждать темноты недолго.",
+       "ru": "Билетов на это представление не продают, расписания тоже нет. Зато если у тебя в городе ({city}) ударит мороз, выгляни вечером в окно до того, как задёрнешь шторы. Солнце садится в {sunset}, так что ждать темноты недолго.",
        "en": "There are no tickets for this show and no timetable. But if a hard frost comes to your city ({city}), look out of the window one evening before you draw the curtains. The sun sets at {sunset}, so you won’t wait long for the dark."
       }
      }
