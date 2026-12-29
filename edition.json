@@ -131,6 +131,15 @@
       "en": "United Nations"
      }
     ],
+    "links": [
+     {
+      "word": {
+       "ru": "Демократы",
+       "en": "Democrats"
+      },
+      "url": "https://tengrinews.kz/usa/demokratyi-ssha-namerenyi-obuzdat-trampa-udara-kube-616236/"
+     }
+    ],
     "sources": [
      {
       "by": "NUR.KZ",
@@ -1151,8 +1160,8 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Если не ответить на первое сообщение, придёт второе. После него есть три рабочих дня. Промолчишь снова, и выплату приостановят. Правила вступают в силу 1 января 2027 года.",
-       "en": "If you don’t answer the first message, a second one comes. After that you have three working days. Stay silent again and the payment is paused. The rules take effect on 1 January 2027."
+       "ru": "Если не ответить на первое сообщение, придёт второе. После него есть три рабочих дня. Промолчишь снова, и выплату приостановят. Правила вступают в силу 1 января 2027 года. Они касаются, например, разовой выплаты на рождение ребёнка и ежемесячного пособия по уходу за малышом до полутора лет.",
+       "en": "If you don’t answer the first message, a second one comes. After that you have three working days. Stay silent again and the payment is paused. The rules take effect on 1 January 2027. They cover, among others, the one-off payment for the birth of a child and the monthly allowance for looking after a child up to eighteen months old."
       }
      },
      {
@@ -1249,8 +1258,8 @@
       "k": "p",
       "d": 2,
       "text": {
-       "ru": "Полного списка этих 12 выплат в статьях нет, поэтому про своё пособие лучше спросить прямо. И предупреди родителей: рука, привыкшая удалять рекламу, может удалить и это.",
-       "en": "The articles give no full list of the 12 payments, so it is best to ask about yours directly. And warn your parents: a thumb used to deleting adverts may delete this one too."
+       "ru": "Кроме двух детских пособий, статьи выплат не называют, полного списка из 12 в них нет, поэтому про своё пособие лучше спросить прямо. И предупреди родителей: рука, привыкшая удалять рекламу, может удалить и это.",
+       "en": "Beyond the two child benefits the articles name no payments and give no full list of the 12, so it is best to ask about yours directly. And warn your parents: a thumb used to deleting adverts may delete this one too."
       }
      }
     ],
@@ -1917,7 +1926,7 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Сюжет прошлого сезона давно выветрился: никто не помнит, чем он кончился сезон, а его продолжение всё снимают. В 2027 году Netflix обещает отдать долги сразу за 19 сериалов. Среди них «Уэнздей», «Бриджертоны» и «Задача трёх тел».",
+       "ru": "Сюжет прошлого сезона давно выветрился: никто не помнит, чем он кончился, а его продолжение всё снимают. В 2027 году Netflix обещает отдать долги сразу за 19 сериалов. Среди них «Уэнздей», «Бриджертоны» и «Задача трёх тел».",
        "en": "The plot of last season has long since faded, and they are still filming the next. In 2027 Netflix promises to settle its debts for 19 series at once. Among them are Wednesday, Bridgerton and 3 Body Problem."
       }
      },
@@ -3231,8 +3240,8 @@
     "en": "Rating: Satpaev is third among young forwards of his type"
    },
    "line": {
-    "ru": "Исследователи центра CIES посчитали игру футболистов 2007 года рождения и младше. Впереди американец и украинец.",
-    "en": "Researchers at CIES rated players born in 2007 or later. An American and a Ukrainian are ahead of him."
+    "ru": "Центр CIES сравнил игроков 2007 года рождения и младше вне пяти ведущих чемпионатов Европы. Впереди американец и украинец.",
+    "en": "CIES rated players born in 2007 or later outside Europe’s top five leagues. An American and a Ukrainian are ahead of him."
    },
    "full": {
     "blocks": [
@@ -3240,8 +3249,8 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Спор о том, кто сильнее, обычно решают на кухне, громкостью. Исследователи из центра CIES сделали это скучнее, цифрами, и получилось приятно: казахстанец Дастан Сатпаев третий в мире среди молодых нападающих своего типа.",
-       "en": "Arguments over who is better are usually settled in the kitchen, by volume. Researchers at the CIES centre did it the dull way, with numbers, and the result is pleasing: Kazakhstan’s Dastan Satpaev is third in the world among young forwards of his type."
+       "ru": "Спор о том, кто сильнее, обычно решают на кухне, громкостью. Исследователи из центра CIES сделали это скучнее, цифрами, и получилось приятно: казахстанец Дастан Сатпаев третий среди молодых нападающих своего типа. Пять ведущих чемпионатов Европы в этот рейтинг не входят.",
+       "en": "Arguments over who is better are usually settled in the kitchen, by volume. Researchers at the CIES centre did it the dull way, with numbers, and the result is pleasing: Kazakhstan’s Dastan Satpaev is third among young forwards of his type. Europe’s top five leagues are not part of this rating."
       }
      },
      {
@@ -3303,16 +3312,16 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Важная оговорка спрятана в словах «своего типа». Игроков разделили на 17 групп по тому, что они делают на поле. Сатпаев попал к центральным нападающим, которые отходят назад и помогают разыгрывать мяч, а не ждут его у ворот.",
-       "en": "The important catch is in the words “of his type”. Players were split into 17 groups by what they do on the pitch. Satpaev is among centre forwards who drop deep to help build the play rather than wait by the goal."
+       "ru": "Оговорок здесь две. Первая: смотрели только тех, кто играет не в пяти ведущих лигах Европы. Вторая спрятана в словах «своего типа». Игроков разделили на 17 групп по тому, что они делают на поле. Сатпаев попал к центральным нападающим, которые отходят назад и помогают разыгрывать мяч, а не ждут его у ворот.",
+       "en": "There are two catches. First, only players outside Europe’s five leading leagues were considered. The second is in the words “of his type”. Players were split into 17 groups by what they do on the pitch. Satpaev is among centre forwards who drop deep to help build the play rather than wait by the goal."
       }
      },
      {
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Поэтому рейтинг говорит не «третий лучший нападающий планеты», а «третий среди ровесников на такой роли». Тоже неплохо: роль редкая, работы много, а в новости обычно попадает тот, кто потом забил.",
-       "en": "So the rating does not say “the planet’s third-best striker” but “third among his peers in this role”. Not bad either: there is a lot of running in it, and the headlines usually go to whoever scores afterwards."
+       "ru": "Поэтому рейтинг говорит не «третий лучший нападающий планеты», а «третий среди ровесников на такой роли, если не считать пять главных лиг Европы». Тоже неплохо: работы на этой позиции много, а в новости обычно попадает тот, кто потом забил.",
+       "en": "So the rating does not say “the planet’s third-best striker” but “third among his peers in this role, leaving out Europe’s five biggest leagues”. Not bad either: there is a lot of running in it, and the headlines usually go to whoever scores afterwards."
       }
      },
      {
@@ -4165,8 +4174,8 @@
     "en": "Noon in Kazakhstan almost never comes at 12:00"
    },
    "line": {
-    "ru": "Время в стране одно, а Солнце на востоке встаёт в зенит на два часа раньше, чем на западе.",
-    "en": "The country keeps one time, but the Sun peaks two hours earlier in the east than in the west."
+    "ru": "Время в стране одно, а Солнце на востоке поднимается выше всего на два часа раньше, чем на западе.",
+    "en": "The country keeps one time, but the Sun is at its highest two hours earlier in the east than in the west."
    },
    "art": "compass",
    "full": {
@@ -4924,8 +4933,8 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Придумал мозговой штурм рекламщик Алекс Осборн, глава агентства BBDO. Его книги об этом вышли в 1940-х и 1950-х и стали бестселлерами. Проверять метод взялись в Йельском университете: 48 студентов решали задачи поодиночке, а ещё четыре группы по 12 человек вместе. Одиночки придумали больше и лучше.",
-       "en": "Brainstorming was invented by an adman, Alex Osborn, head of the BBDO agency. His books on it came out in the 1940s and 1950s and sold in huge numbers. Yale University put the method to the test: 48 students tackled puzzles alone, and four groups of 12 did so together. The loners had more ideas, and better ones."
+       "ru": "Придумал мозговой штурм рекламщик Алекс Осборн, глава агентства BBDO. Его книги об этом вышли в 1940-х и 1950-х и стали бестселлерами. Проверять метод взялись в Йельском университете: 48 студентов решали задачи поодиночке, а ещё столько же в группах. Одиночки придумали больше и лучше.",
+       "en": "Brainstorming was invented by an adman, Alex Osborn, head of the BBDO agency. His books on it came out in the 1940s and 1950s and sold in huge numbers. Yale University put the method to the test: 48 students tackled puzzles alone, and as many again worked in groups. The loners had more ideas, and better ones."
       }
      },
      {
