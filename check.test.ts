@@ -243,3 +243,14 @@ await test('words about a post open the post, or name the outlet they open', () 
   assert.deepEqual(hiddenOutlets(f(said, 'написала в Threads'), new Set([said])), []);
 });
 console.log(`${n} news desk tests passed`);
+
+test('a promise on a story is checked, and so is what became of one', () => {
+  const ed = JSON.parse(readFileSync(new URL('edition.json', import.meta.url), 'utf8'));
+  ed.more[0].vow = { title: 'Открыть мост', who: 'Акимат', when: 'весной 2027', due: '2027-05-31', plan: false };
+  ed.more[1].settles = { id: 's-abc', state: 'kept', note: 'Мост открыт.' };
+  assert.deepEqual(checkEdition(ed), []);
+  ed.more[0].vow = { title: '', who: 'x', when: 'y', due: 'скоро' };
+  ed.more[1].settles = { id: 'bridge', state: 'broken', note: 'z' };
+  const wrong = checkEdition(ed).join(' ');
+  for (const part of ['vow.title', 'vow.due', 'vow.plan', 'settles.id', 'settles.state']) assert.match(wrong, new RegExp(part.replace('.', '\\.')));
+});

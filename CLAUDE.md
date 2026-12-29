@@ -74,6 +74,33 @@ The reader should want to tell someone about at least three of these stories.
 | `many` | One event covered by at least 3 outlets, with the time shown on each outlet's page |
 | `places` | At least 6 stories from different parts of the country, and more when there are good ones, with the longitude and latitude of the place |
 
+## Promises
+
+Kün keeps a page, «Обещали», of what was promised and what came of it. You keep it up to date through `edition.json`, in Russian only.
+
+Before writing, run `git fetch origin archive && git show origin/archive:vows.json`. If the file isn't there yet, read `vows-first.json`. Then look through your stories for two things.
+
+**A new promise.** A named person or body says they will do something a reader could later check: open, build, repair, return, lower, publish. Put it on that story, in `brief`, `more` or `places`:
+
+```json
+"vow": { "title": "Открыть новый мост через Иртыш под Павлодаром", "who": "Областной акимат", "when": "весной 2027", "due": "2027-05-31", "plan": false, "topic": "transport" }
+```
+
+- `title` starts with a verb and says no more than the source does.
+- `topic` is one of `transport`, `city` (housing, water, heat), `life` (school, health, army, documents), `nature`, `economy`, `culture` (sport and science too).
+- `who` is whoever the source says promised it. If the source doesn't say, leave the promise out.
+- `when` is the deadline in the source's words; `due` is the last day those words allow (spring ends 31 May, "by summer" is 1 June, a year is 31 December). With no deadline, `due` is `null` and `when` says so, such as «срок не назван».
+- `plan` is `true` for "want to", "plan to", "propose"; `false` for "will".
+- Skip laws and prices already decided, adverts, forecasts, and one-off trifles. Two or three good ones an edition is plenty, and none is fine.
+
+**News of an old one.** If a story shows that a listed promise was done, missed or given a new date, add to that story:
+
+```json
+"settles": { "id": "s-1u75b1", "state": "moved", "note": "Открытие перенесли на март.", "when": "в марте 2027", "due": "2027-03-31" }
+```
+
+`state` is `kept`, `late` (done after its date, or the date passed and a source says it is not done) or `moved`. `note` is one plain sentence from the story. A date going by with no news changes nothing: **never write that a promise was broken, or settle one, without a source that says so.** When a deadline in the list falls in the next few days, search for news of it.
+
 ## Full articles
 
 **Every story needs a `full` article**: The Brief, More stories, Near you, and also the three sections `number`, `thread` and `many`. The check refuses an edition where one is missing. Readers open these to read, so write them in full.
