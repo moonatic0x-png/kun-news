@@ -130,6 +130,15 @@ export interface Read {
 }
 /** Kün replaces these in the paragraphs of a Read with the reader's own day, for example {sunrise} with 08:17. */
 export const TOKENS = ['city', 'sunrise', 'sunset', 'day', 'latest', 'latestDay'] as const;
+/**
+ * A promise a story reports, filed away until its date (see vows.json on the archive branch).
+ * Russian only, like the page that shows them.
+ */
+export const VOW_TOPICS = ['transport', 'city', 'life', 'nature', 'economy', 'culture'] as const;
+export interface VowNew { title: string; who: string; when: string; due: string | null; plan: boolean; topic?: (typeof VOW_TOPICS)[number] }
+/** What a later story says became of one. `id` is the promise's id in vows.json. */
+export interface VowNews { id: string; state: 'kept' | 'late' | 'moved'; note: string; when?: string; due?: string }
+
 export interface Edition {
   edition: string;
   brief: BriefStory[];
@@ -248,11 +257,35 @@ function check(x: unknown, filed: boolean): string[] {
     if (o.via !== undefined) text(o.via, `${at}.via`, 90);
     if (o.cc !== undefined && typeof o.cc !== 'boolean') bad.push(`${at}.cc: must be true or left out`);
   };
+  const vows = (o: Obj, at: string): void => {
+    if (o.vow !== undefined) {
+      const v = o.vow;
+      if (!isObj(v)) bad.push(`${at}.vow: is not a promise`);
+      else {
+        str(v.title, `${at}.vow.title`, 90);
+        str(v.who, `${at}.vow.who`, 60);
+        str(v.when, `${at}.vow.when`, 40);
+        if (v.due !== null) day(v.due, `${at}.vow.due`);
+        if (typeof v.plan !== 'boolean') bad.push(`${at}.vow.plan: must be true or false`);
+        if (v.topic !== undefined && !VOW_TOPICS.includes(v.topic as never)) bad.push(`${at}.vow.topic: must be one of ${VOW_TOPICS.join(', ')}`);
+      }
+    }
+    if (o.settles !== undefined) {
+      const v = o.settles;
+      if (!isObj(v)) return void bad.push(`${at}.settles: is not an update`);
+      if (typeof v.id !== 'string' || !/^s-[\w-]{1,40}$/.test(v.id)) bad.push(`${at}.settles.id: must be a promise's id from vows.json`);
+      if (v.state !== 'kept' && v.state !== 'late' && v.state !== 'moved') bad.push(`${at}.settles.state: must be kept, late or moved`);
+      str(v.note, `${at}.settles.note`, 200);
+      if (v.when !== undefined) str(v.when, `${at}.settles.when`, 40);
+      if (v.due !== undefined) day(v.due, `${at}.settles.due`);
+    }
+  };
   const story = (o: Obj, at: string): void => {
     if (!Array.isArray(o.text) || o.text.length < 1 || o.text.length > 3) bad.push(`${at}.text: needs 1 to 3 paragraphs`);
     else o.text.forEach((p, i) => text(p, `${at}.text[${i}]`, 320));
     credit(o, at);
     if (o.topic !== undefined && !TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
+    vows(o, at);
     if (o.full !== undefined) full(o.full, `${at}.full`);
   };
   const num = (v: unknown, at: string): void => {
@@ -448,6 +481,7 @@ function check(x: unknown, filed: boolean): string[] {
       if (!TOPICS.includes(o.topic as never)) bad.push(`${at}.topic: must be one of ${TOPICS.join(', ')}`);
       text(o.line, `${at}.line`, 200);
       if (o.full !== undefined) full(o.full, `${at}.full`);
+      vows(o, at);
       credit(o, at);
     });
   }

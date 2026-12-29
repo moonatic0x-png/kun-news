@@ -51,6 +51,28 @@ for (const s of [...ed.brief, ...(ed.more ?? []), ...ed.places, ...(ed.reads ?? 
   if (s.series) freshReads.push({ key, title: s.title, line: s.line, day: s.day, series: s.series, art: s.art, tags: s.full.tags });
   else fresh.push({ key, title: s.title, line: s.line ?? s.text[0], by: s.by, day: s.day, ...more });
 }
+// Promises: one list, growing. A story may add its own, or say what became of an earlier one.
+const first = new URL('vows-first.json', import.meta.url);
+const vows: any[] = existsSync(`${out}/vows.json`) ? read(`${out}/vows.json`) : existsSync(first) ? read(first as any) : [];
+for (const s of [...ed.brief, ...(ed.more ?? []), ...ed.places] as any[]) {
+  const key = keyOf(s);
+  const from = { story: s.title.ru, day: s.day, by: s.by, src: s.url };
+  if (s.vow) {
+    const { plan, ...v } = s.vow;
+    const state = v.due === null ? 'nodate' : plan ? 'plan' : 'wait';
+    const at = vows.findIndex((x) => x.id === key);
+    // A corrected story corrects its promise, unless something has since become of it.
+    if (at < 0) vows.push({ id: key, key, ...v, state, ...from });
+    else if (!vows[at].news) vows[at] = { ...vows[at], ...v, state, ...from };
+  }
+  if (s.settles) {
+    const { id, state, note, when, due } = s.settles;
+    const v = vows.find((x) => x.id === id);
+    if (!v) { console.warn(`no promise called ${id}: ${s.title.ru}`); continue; }
+    Object.assign(v, { state, note, ...(when ? { when } : {}), ...(due ? { due } : {}), news: { key, ...from } });
+  }
+}
+write(`${out}/vows.json`, vows);
 if (fresh.length) days.set(ed.edition, [...fresh, ...(days.get(ed.edition) ?? [])]);
 for (const [day, items] of days) write(`${out}/days/${day}.json`, items);
 write(`${out}/times.json`, times);
