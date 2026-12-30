@@ -2824,8 +2824,8 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "По данным Kursiv, это надолго: движение будут ограничивать до конца 2027 года. Поэтому объезд лучше выучить как следует. К следующему Новому году навигатор тебе уже не понадобится.",
-              "en": "According to Kursiv this is for the long haul: traffic will be restricted until the end of 2027. So the way round is worth learning properly. By next New Year you will not need the navigator."
+              "ru": "Это надолго. Ещё в ноябре Женис Касымбек, тогда аким столицы, говорил, что улицы из-за LRT будут частично закрыты до конца 2027 года. Поэтому объезд лучше выучить как следует. К следующему Новому году навигатор тебе уже не понадобится.",
+              "en": "This is for the long haul. Back in November Zhenis Kassymbek, then the city’s mayor, said streets would be restricted because of the LRT until the end of 2027. So the way round is worth learning properly. By next New Year you will not need the navigator."
             }
           }
         ],
@@ -2850,7 +2850,11 @@
           },
           {
             "by": "Kursiv",
-            "url": "https://kz.kursiv.media/2026-12-30/stroitelstvo-tarlan-astana-kak-ogranichat-dvizhenie-do-koncza-2027-goda/"
+            "url": "https://kz.kursiv.media/2026-12-30/nvbr-stroitelstvo-tarlan-astana-kak-ogranichat-dvizhenie-do-koncza-2027-goda/"
+          },
+          {
+            "by": "Zakon.kz",
+            "url": "https://www.zakon.kz/obshestvo/6538493-stroitelstvo-LRT-v-astane-kakie-ulitsy-zatronut-ogranicheniya.html"
           },
           {
             "by": "inbusiness.kz",
@@ -17122,24 +17126,24 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Пока тушили пожар, спасатели вынесли из здания газовый баллон на 50 литров. Такие баллоны ставят там, где нет подключения к газовой сети. В огне они опасны: давление внутри растёт, и баллон может взорваться.",
-              "en": "While fighting the fire crews carried a 50-litre gas cylinder out of the building. Such cylinders are used where there is no mains gas. In a fire they are dangerous: the pressure inside rises and the cylinder may explode."
+              "ru": "Пока тушили пожар, спасатели вынесли из здания в безопасное место газовый баллон на 50 литров. На месте работал оперативный штаб: он нужен, чтобы пожарные подразделения действовали согласованно. По словам МЧС, это помогло удержать огонь и не пустить его в другие части здания.",
+              "en": "While fighting the fire crews carried a 50-litre gas cylinder out of the building to a safe place. A command post was set up on the spot so that the fire units could act together. The ministry says this helped to keep the fire from spreading further."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Хлопком газовоздушной смеси спасатели называют взрыв газа, который вытек и смешался с воздухом. Для него бывает достаточно искры. Почему газ оказался в помещении, должна установить проверка.",
-              "en": "A “pop of a gas and air mixture” is what rescuers call an explosion of gas that has leaked and mixed with air. A spark can be enough. How the gas came to be in the room is for the inquiry to establish."
+              "ru": "Хлопок случился ещё до приезда первых пожарных. Хлопком газовоздушной смеси в МЧС называют взрыв газа, который смешался с воздухом. Был ли неисправен баллон или дело в чём-то другом, ведомство не говорит.",
+              "en": "The explosion came before the first crew arrived. The ministry calls it a “pop of a gas and air mixture”, which means that gas mixed with air and blew up. Whether the cylinder was faulty or something else was to blame, it does not say."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Tengrinews напоминает о похожем случае этого года. В феврале в Щучинске, это Акмолинская область, в кафе взорвался газовый баллон. Тогда погибли семь человек.",
-              "en": "Tengrinews recalls a similar case this year. In February a gas cylinder exploded in a café in Shchuchinsk, in the Akmola region. Seven people died."
+              "ru": "Tengrinews напоминает о похожем случае этого года. Вечером 26 февраля в Щучинске, это Акмолинская область, взорвался газовый баллон в кафе, где были десятки посетителей. Здание сразу загорелось. Пять человек погибли на месте, ещё двое умерли в реанимации.",
+              "en": "Tengrinews recalls a similar case this year. On the evening of 26 February a gas cylinder exploded in a café with dozens of customers in Shchuchinsk, in the Akmola region. The building caught fire at once. Five people died on the spot and two more in intensive care."
             }
           },
           {
