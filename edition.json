@@ -390,171 +390,192 @@
    }
   },
   {
-   "id": "phone-from-sky",
-   "topic": "tech",
-   "art": "phone",
+   "id": "chess-coins",
+   "topic": "culture",
+   "art": "chess",
    "tint": "night",
    "fig": {
-    "ru": "30 км",
-    "en": "30 km"
+    "ru": "5000",
+    "en": "5,000"
    },
    "unit": {
-    "ru": "почти с такой высоты упал телефон",
-    "en": "is nearly how far the phone fell"
+    "ru": "штук — тираж каждой шахматной монеты",
+    "en": "is the mintage of each chess coin"
    },
    "title": {
-    "ru": "Смартфон без чехла упал с высоты почти 30 км и работает",
-    "en": "A phone with no case fell almost 30 km and still works"
+    "ru": "Нацбанк выпустит монеты-шахматы и доску-альбом для них",
+    "en": "Kazakhstan’s central bank will issue chess coins and a board album"
    },
    "text": [
     {
-     "ru": "Китайский производитель сбросил аппарат над Англией из стратосферы. Книга рекордов Гиннесса засчитала это как мировой рекорд.",
-     "en": "A Chinese maker dropped the handset over England from the stratosphere. Guinness World Records counted it as a world record."
+     "ru": "Сначала выйдут четыре монеты: король и конь, белые и чёрные. Остальные фигуры обещают добавлять постепенно.",
+     "en": "Four coins come first: a king and a knight, in white and in black. The other pieces are promised gradually."
     },
     {
-     "ru": "Это проверка самой компании, а не независимый тест. Похожий рекорд был и раньше, но тот телефон летел в защитном чехле.",
-     "en": "This was the company’s own trial and not an independent test. There was a similar record before, but that phone fell in a protective case."
+     "ru": "Альбом для коллекции раскладывается как шахматная доска. Белый король в нём уже есть, пустые клетки нужно заполнить самому.",
+     "en": "The album unfolds like a chessboard. The white king is already in it, and the empty squares are for the collector to fill."
     }
    ],
    "by": "NUR.KZ",
-   "url": "https://www.nur.kz/technologies/devices/2473854-smartfon-perezhil-padenie-iz-stratosfery-bez-chehla-i-pobil-mirovoy-rekord-v-anglii/",
+   "url": "https://www.nur.kz/society/2474234-novye-monety-200-tengge-s-izobrazheniem-konya-i-korolya-vypustyat-v-kazahstane/",
    "lang": "ru",
-   "day": "2026-12-30",
+   "day": "2027-01-01",
    "full": {
     "blocks": [
      {
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Твой телефон падает со стола экраном вниз, и секунду никто не дышит. А теперь представь, что стол высотой почти 30 километров. Один смартфон такое падение пережил: его нашли в поле на востоке Англии, и он работал.",
-       "en": "Your phone slides off the table face down, and for a second nobody breathes. Now imagine the table is almost 30 kilometres high. One smartphone survived that drop: it was found on the plains of eastern England, working."
+       "ru": "Обычно мелочь копится в банке из-под кофе. Эту придётся расставлять по клеткам. Национальный банк Казахстана выпускает коллекционные монеты в виде шахматных фигур, а к ним альбом, который раскладывается как доска.",
+       "en": "Small change usually piles up in an old coffee jar. This kind goes on squares. The National Bank of Kazakhstan is issuing collector’s coins with chess pieces on them, and an album that unfolds like a board."
       }
      },
      {
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Опыт устроил 11 декабря китайский производитель телефонов вместе с британской командой, которая запускает грузы в стратосферу. Аппарат был без чехла. Книга рекордов Гиннесса признала это самым высоким падением смартфона без защиты на обычную землю.",
-       "en": "A Chinese phone maker staged the trial on 11 December with a British team that launches loads into the stratosphere. The handset had no case. Guinness World Records recognised it as the highest drop of an unprotected smartphone onto natural ground."
+       "ru": "Первыми выйдут король и конь, каждый в белом и чёрном цвете, то есть четыре монеты. Потом обещают и остальные фигуры. Когда начнутся продажи, банк пока не объявил.",
+       "en": "The king and the knight come first, each in white and in black, which makes four coins. The other pieces are promised later. The bank has not yet said when sales begin."
       }
      },
      {
-      "k": "compare",
+      "k": "steps",
       "d": 0,
       "title": {
-       "ru": "Кто летает выше",
-       "en": "Who flies higher"
+       "ru": "Как собирают эту партию",
+       "en": "How this game gets put together"
       },
-      "from": {
-       "tag": {
-        "ru": "Самолёт",
-        "en": "Airliner"
+      "steps": [
+       {
+        "head": {
+         "ru": "Проект объявлен",
+         "en": "The project is announced"
+        },
+        "text": {
+         "ru": "Он называется «Шахматы» и входит в серию «Искусство спорта».",
+         "en": "It is called “Chess” and belongs to the series “The Art of Sport”."
+        },
+        "done": true
        },
-       "fig": {
-        "ru": "≈10 км",
-        "en": "≈10 km"
+       {
+        "head": {
+         "ru": "Король и конь",
+         "en": "King and knight"
+        },
+        "text": {
+         "ru": "Четыре монеты, по две каждого цвета. Дату продаж ещё назовут.",
+         "en": "Four coins, two in each colour. The sale date is still to come."
+        },
+        "done": false
        },
-       "line": {
-        "ru": "обычная высота рейса, втрое ниже",
-        "en": "usual cruising height, a third as high"
-       },
-       "v": 10
-      },
-      "to": {
-       "tag": {
-        "ru": "Телефон",
-        "en": "Phone"
-       },
-       "fig": {
-        "ru": "≈30 км",
-        "en": "≈30 km"
-       },
-       "line": {
-        "ru": "отсюда его отпустили вниз",
-        "en": "this is where it was let go"
-       },
-       "v": 30
-      },
+       {
+        "head": {
+         "ru": "Остальные фигуры",
+         "en": "The other pieces"
+        },
+        "text": {
+         "ru": "Их добавят поэтапно, сроки не названы.",
+         "en": "They will be added in stages, with no dates given."
+        },
+        "done": false
+       }
+      ],
       "src": {
-       "ru": "NUR.KZ со ссылкой на журнал People",
-       "en": "NUR.KZ, citing People magazine"
+       "ru": "Национальный банк в пересказе NUR.KZ и Tengrinews",
+       "en": "National Bank, reported by NUR.KZ and Tengrinews"
       }
      },
      {
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Стратосфера — это слой воздуха выше того, где летают пассажирские самолёты. Если мерить небоскрёбами, там поместились бы больше 36 башен Бурдж-Халифа, самого высокого здания мира, поставленных друг на друга. Мороз на этой высоте от 40 до 55 градусов, и батарее там не курорт.",
-       "en": "The stratosphere is the layer of air above the one airliners use. Measured in skyscrapers, it would take more than 36 Burj Khalifas, the tallest building in the world, stacked on top of each other. It is 40 to 55 degrees below zero up there, no holiday for a battery."
+       "ru": "Белое от чёрного на монете отличает кольцо из пластика. Оно вставлено прямо в металл, технологию придумали на монетном дворе в Баварии, а чеканят всё в Казахстане. Сам металл — мельхиор, сплав, из которого бабушки доставали по праздникам ложки.",
+       "en": "What tells white from black on the coin is a plastic ring. It is set right into the metal; the technique comes from the mint in Bavaria, while the striking is done in Kazakhstan. The metal is cupronickel, the alloy of the spoons grandmothers brought out on holidays."
       }
      },
      {
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Подготовка заняла месяцы. Инженеры придумали держатель в виде креста, на нём разместили четыре телефона и две камеры. Форму рассчитали так, чтобы о землю первыми ударились именно смартфоны. Обычно мы стараемся добиться обратного.",
-       "en": "Preparation took months. The engineers devised a cross-shaped holder carrying four phones and two cameras. It was shaped so that the smartphones would be the first to hit the ground. Most of us aim for the opposite."
+       "ru": "Фигуры рисовали с оглядкой на Золотую Орду, средневековую державу, которой принадлежали и казахские степи. Каждая монета весит 15,6 грамма, а в ширину у неё 36 миллиметров. В обычный кошелёк поместится, но вид у неё не для маршрутки.",
+       "en": "The pieces were drawn with the Golden Horde in mind, the medieval power whose lands included the Kazakh steppe. Each coin weighs 15.6 grams and is 36 millimetres across. It will fit an ordinary purse, though it does not look made for bus fares."
       }
      },
      {
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Такой рекорд уже ставили, причём с похожей высоты. Но тогда аппарат летел в специальном защитном чехле, поэтому новое достижение записали отдельно.",
-       "en": "Such a record had been set before, from a similar height. But that handset fell in a special protective case, so the new feat is listed separately."
+       "ru": "Хотя заплатить ею можно. По закону это настоящие деньги, номинал 200 тенге, и любая касса обязана их принять. Вот только отдать коня за булочку решится разве что очень голодный коллекционер.",
+       "en": "Still, you can pay with it. By law it is real money with a face value of 200 tenge, and any till must take it. But only a very hungry collector would trade a knight for a bun."
       }
      },
      {
       "k": "p",
       "d": 2,
       "text": {
-       "ru": "Есть и вопросы. Испытание провёл сам производитель, и для него это ещё и реклама. NUR.KZ не называет ни марку, ни модель. Не сказано и о том, сколько из четырёх телефонов уцелело.",
-       "en": "There are questions too. The maker ran the trial itself, and for the company it is also advertising. NUR.KZ gives neither the brand nor the model. It does not say how many of the four phones survived either."
+       "ru": "Каждой монеты сделают по пять тысяч. Альбомов тоже будет немного, точное число банк не назвал. Не сказал он и о том, сколько придётся заплатить: цена у коллекционных монет своя, и с цифрой на них она не совпадает.",
+       "en": "Five thousand of each coin will be made. There will not be many albums either, though the bank gives no exact number. Nor does it say what buyers will pay: collector’s coins have a price of their own, which is not the figure stamped on them."
+      }
+     },
+     {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "На той же неделе банк показал серебряный баурсак и монету с божьей коровкой. Похоже, кто-то там всерьёз решил, что деньги должны поднимать настроение.",
+       "en": "In the same week the bank showed off a silver baursak and a coin with a ladybird. It looks as if somebody there has decided that money ought to cheer people up."
       }
      },
      {
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "К тому же падали они на мягкую английскую равнину. Кафельный пол в ванной Книга рекордов пока не проверяла, так что чехол лучше не выбрасывать.",
-       "en": "What is more, they landed on a soft English plain. The record book has yet to try a tiled bathroom floor, so keep your phone case."
+       "ru": "Следить за началом продаж нужно на сайте Нацбанка. А пока коллекция не собрана, партию можно отложить по уважительной причине: большинства фигур ещё нет.",
+       "en": "Watch the National Bank’s website for the start of sales. Until the set is complete there is a fine excuse for putting off a game: most of the pieces are not out yet."
       }
      }
     ],
     "terms": [
      {
       "word": {
-       "ru": "Стратосфера",
-       "en": "stratosphere"
+       "ru": "мельхиор",
+       "en": "cupronickel"
       },
       "means": {
-       "ru": "Слой атмосферы примерно над самолётами. Воздух там холодный и очень редкий.",
-       "en": "The layer of the atmosphere roughly above the planes. The air there is cold and very thin."
+       "ru": "Сплав меди с никелем. Блестит как серебро, а стоит намного дешевле.",
+       "en": "An alloy of copper and nickel. It shines like silver and costs far less."
       }
      }
     ],
     "tags": [
      {
-      "ru": "Смартфоны",
-      "en": "Smartphones"
+      "ru": "Монеты",
+      "en": "Coins"
      },
      {
-      "ru": "Рекорды",
-      "en": "Records"
+      "ru": "Шахматы",
+      "en": "Chess"
      },
      {
-      "ru": "Технологии",
-      "en": "Technology"
+      "ru": "Казахстан",
+      "en": "Kazakhstan"
      },
      {
-      "ru": "Великобритания",
-      "en": "United Kingdom"
+      "ru": "Деньги",
+      "en": "Money"
      }
     ],
     "sources": [
      {
       "by": "NUR.KZ",
-      "url": "https://www.nur.kz/technologies/devices/2473854-smartfon-perezhil-padenie-iz-stratosfery-bez-chehla-i-pobil-mirovoy-rekord-v-anglii/"
+      "url": "https://www.nur.kz/society/2474234-novye-monety-200-tengge-s-izobrazheniem-konya-i-korolya-vypustyat-v-kazahstane/"
+     },
+     {
+      "by": "Tengrinews",
+      "url": "https://tengrinews.kz/kazakhstan_news/novyie-kollektsionnyie-monetyi-vyipuskayut-v-kazahstane-616482/"
+     },
+     {
+      "by": "Forbes.kz",
+      "url": "https://forbes.kz/articles/bozhya-korovka-i-baursak-natsbank-kazahstana-vypuskaet-novye-monety"
      }
     ]
    }
@@ -686,8 +707,16 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Сдать подарок не проступок, а как раз исполнение закона. О тех, кто оставил вещь себе, этот список ничего не говорит. Всего по стране цифры в материале нет, названы только отдельные регионы.",
-       "en": "Handing in a gift is not an offence but exactly what the law asks. The list says nothing about those who kept theirs. The article gives no total for the whole country, only figures and examples from some regions."
+       "ru": "Всего в сводной таблице комитета 82 вещи, вместе их оценили примерно в 1,54 миллиона тенге. Пятьдесят ушли с торгов, за них выручили 567 598 тенге. Одну, коробку дорогого шафрана, выкупил тот, кто её и принёс. Ещё 15 пришлось уничтожить, а 16 пока ждут своей судьбы.",
+       "en": "The committee’s summary table has 82 items in all, valued together at about 1.54 million tenge. Fifty went at auction and brought in 567,598 tenge. One, a box of fine saffron, was bought back by the person who had handed it in. Another 15 had to be destroyed, and 16 are still waiting to learn their fate."
+      }
+     },
+     {
+      "k": "p",
+      "d": 1,
+      "text": {
+       "ru": "Сдать подарок не проступок, а как раз исполнение закона. О тех, кто оставил вещь себе, этот список ничего не говорит.",
+       "en": "Handing in a gift is not an offence but exactly what the law asks. The list says nothing about those who kept theirs."
       }
      },
      {
@@ -766,8 +795,8 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "В китайском городе Урумчи у родственника человека, который болел MERS, нашли антитела к этому вирусу. Сам родственник не болел. Об этом говорится в новом отчёте Всемирной организации здравоохранения (ВОЗ).",
-       "en": "In the Chinese city of Urumqi, antibodies to the MERS virus have been found in a relative of a person who had the disease. The relative was never ill. This is in a new report by the World Health Organization (WHO)."
+       "ru": "В китайском городе Урумчи у родственника человека, который болел MERS, нашли антитела к этому вирусу. Сам родственник не болел. Об этом говорится в отчёте Всемирной организации здравоохранения (ВОЗ). Он вышел 31 декабря под номером DON639 и есть на сайте организации.",
+       "en": "In the Chinese city of Urumqi, antibodies to the MERS virus have been found in a relative of a person who had the disease. The relative was never ill. This is in a report by the World Health Organization (WHO), published on its website on 31 December as DON639."
       }
      },
      {
@@ -13506,18 +13535,10 @@
     },
     {
      "k": "p",
-     "d": 0,
-     "text": {
-      "ru": "К 1 января тон стал жёстче. Журналисты спросили Трампа, можно ли сменить власть на Кубе без сухопутных войск. Отвергать ввод войск он не стал и сказал, что рассматривает все варианты.",
-      "en": "By 1 January the tone had hardened. Reporters asked Trump whether the government in Cuba could be changed without ground troops. He did not reject sending them and said he was looking at every option."
-     }
-    },
-    {
-     "k": "p",
      "d": 1,
      "text": {
-      "ru": "В тот же день Куба объявила о разрыве дипломатических отношений. Американским дипломатам велели уехать. Гавана также отказалась принимать самолёты с кубинцами, которых высылают из США. Обвинения в подготовке нападения там отвергают.",
-      "en": "The same day Cuba announced that it was breaking off diplomatic relations. American diplomats were told to leave. Havana also refused to accept planes carrying Cubans deported from the US. It rejects the accusation that it was preparing an attack."
+      "ru": "28 декабря, в день удара, Куба объявила о разрыве дипломатических отношений. Американским дипломатам велели уехать. Гавана также отказалась принимать самолёты с кубинцами, которых высылают из США. Обвинения в подготовке нападения там отвергают.",
+      "en": "On 28 December, the day of the strike, Cuba announced that it was breaking off diplomatic relations. American diplomats were told to leave. Havana also refused to accept planes carrying Cubans deported from the US. It rejects the accusation that it was preparing an attack."
      }
     },
     {
@@ -13576,22 +13597,6 @@
      "k": "p",
      "d": 1,
      "text": {
-      "ru": "Позже президент назвал и источник тревоги. По его словам, об угрозе предупредила израильская разведка: кубинские беспилотники якобы могли ударить по его поместью Мар-а-Лаго во Флориде. Куба называет такие обвинения клеветой.",
-      "en": "Later the president named the source of the alarm. He said Israeli intelligence had warned that Cuban drones could strike his Mar-a-Lago estate in Florida. Cuba calls such accusations slander."
-     }
-    },
-    {
-     "k": "p",
-     "d": 2,
-     "text": {
-      "ru": "В самих США спор тоже накаляется. Трамп поручил Министерству юстиции снова применять закон 1954 года о контроле над коммунистами, против тех, кого сочтут связанными с властями Кубы. Часть этого закона суд признал неконституционной ещё в 1973 году. Какими будут наказания, пока неясно.",
-      "en": "The argument is heating up inside the US as well. Trump told the justice department to apply the 1954 Communist Control Act again, to those deemed to have ties with Cuba’s government. A court found part of that law unconstitutional back in 1973. What the penalties would be is still unclear."
-     }
-    },
-    {
-     "k": "p",
-     "d": 1,
-     "text": {
       "ru": "29 декабря собрался Совет безопасности ООН, его попросили созвать Китай и Россия. Генеральный секретарь Антониу Гутерриш призвал обе стороны не делать новых военных шагов. На следующий день о переговорах попросил и папа римский Лев XIV.",
       "en": "On 29 December the UN Security Council met at the request of China and Russia. The Secretary-General, António Guterres, urged both sides to take no further military steps. The next day Pope Leo XIV called for talks as well."
      }
@@ -13624,8 +13629,32 @@
      "k": "p",
      "d": 2,
      "text": {
-      "ru": "Тогда же американская пресса рассказала о ещё одной оценке. По данным ЦРУ, как пишут СМИ, кубинские беспилотники не долетели бы до материковой части США. Трамп 28 декабря называл оружие Кубы смертельной угрозой.",
-      "en": "The American press also reported another assessment. According to the CIA, media say, Cuban drones could not have reached the US mainland. On 28 December Trump called Cuba’s weapons a deadly threat."
+      "ru": "Американская пресса рассказала и о другой оценке. По данным ЦРУ, как пишут СМИ, кубинские беспилотники не долетели бы до материковой части США. Трамп 28 декабря называл оружие Кубы смертельной угрозой.",
+      "en": "The American press has also reported another assessment. According to the CIA, media say, Cuban drones could not have reached the US mainland. On 28 December Trump called Cuba’s weapons a deadly threat."
+     }
+    },
+    {
+     "k": "p",
+     "d": 0,
+     "text": {
+      "ru": "К 1 января тон стал жёстче. Журналисты спросили Трампа, можно ли сменить власть на Кубе без сухопутных войск. Отвергать ввод войск он не стал и сказал, что рассматривает все варианты.",
+      "en": "By 1 January the tone had hardened. Reporters asked Trump whether the government in Cuba could be changed without ground troops. He did not reject sending them and said he was looking at every option."
+     }
+    },
+    {
+     "k": "p",
+     "d": 1,
+     "text": {
+      "ru": "В интервью телеканалу NBC News президент назвал и источник тревоги. По его словам, перед ударом об угрозе предупредила израильская разведка: кубинские беспилотники якобы могли ударить по его поместью Мар-а-Лаго во Флориде. Куба называет такие обвинения клеветой.",
+      "en": "In an interview with NBC News the president also named the source of the alarm. He said that before the strike Israeli intelligence had warned that Cuban drones could strike his Mar-a-Lago estate in Florida. Cuba calls such accusations slander."
+     }
+    },
+    {
+     "k": "p",
+     "d": 2,
+     "text": {
+      "ru": "В самих США спор тоже накаляется. Трамп поручил Министерству юстиции снова применять закон 1954 года о контроле над коммунистами, против тех, кого сочтут связанными с властями Кубы. Часть этого закона суд признал неконституционной ещё в 1973 году. Какими будут наказания, пока неясно.",
+      "en": "The argument is heating up inside the US as well. Trump told the justice department to apply the 1954 Communist Control Act again, to those deemed to have ties with Cuba’s government. A court found part of that law unconstitutional back in 1973. What the penalties would be is still unclear."
      }
     },
     {
