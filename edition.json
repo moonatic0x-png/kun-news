@@ -1325,8 +1325,8 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "К цифрам пока стоит относиться с осторожностью. Раскопано далеко не всё, поэтому высоту учёные оценивают, а не измеряют. Сколько времени займут работы, в статье не говорится.",
-              "en": "The figures call for some caution. Much is still buried, so the height is estimated and not measured. The article does not say how long the work will take."
+              "ru": "К цифрам пока стоит относиться с осторожностью. Раскопано далеко не всё, поэтому высоту учёные оценивают, а не измеряют. По мнению экспертов, чтобы раскрыть храм полностью, может понадобиться ещё десять лет.",
+              "en": "The figures call for some caution. Much is still buried, so the height is estimated and not measured. Experts think it may take another ten years to uncover the church completely."
             }
           },
           {
@@ -1496,8 +1496,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "Snap в этой очереди не первая. В августе на крупное соглашение со штатами пошла Meta, хозяйка Instagram и Facebook. Ещё раньше сама Snap уладила спор с двумя подростками, которые жаловались, что приложение навредило их здоровью.",
-              "en": "Snap is not the first in this queue. In August Meta, the owner of Instagram and Facebook, made a large deal with states. Earlier still, Snap itself settled with two teenagers who said the app had harmed their health."
+              "ru": "Snap в этой очереди не первая. В августе на крупное соглашение со штатами пошла Meta, хозяйка Instagram и Facebook. В ноябре и сама Snap уладила спор с двумя подростками, которые жаловались, что приложение навредило их здоровью.",
+              "en": "Snap is not the first in this queue. In August Meta, the owner of Instagram and Facebook, made a large deal with states. In November Snap itself settled with two teenagers who said the app had harmed their health."
             }
           },
           {
@@ -1553,17 +1553,17 @@
         "en": "22"
       },
       "unit": {
-        "ru": "младенца нашли в доме в Бишкеке до запрета",
+        "ru": "младенца нашли в одном доме в Бишкеке",
         "en": "babies were found in a Bishkek house"
       },
       "title": {
-        "ru": "Кыргызстан запретил иностранцам суррогатное материнство",
-        "en": "Kyrgyzstan bans surrogacy for foreigners"
+        "ru": "Кыргызстан ужесточил закон о суррогатном материнстве",
+        "en": "Kyrgyzstan tightens its law on surrogacy"
       },
       "text": [
         {
-          "ru": "Закон подписал президент Садыр Жапаров. Теперь и родители-заказчики, и сама суррогатная мать должны быть гражданами страны.",
-          "en": "President Sadyr Japarov has signed the law. Both the intended parents and the surrogate mother must now be citizens."
+          "ru": "Закон подписал президент Садыр Жапаров. По нему и родители-заказчики, и сама суррогатная мать должны быть гражданами страны.",
+          "en": "President Sadyr Japarov has signed the law. Under it, both the intended parents and the surrogate mother must be citizens."
         },
         {
           "ru": "Правила ужесточили после того, как в частном доме в Бишкеке нашли 22 младенцев. Их происхождение ещё выясняет следствие.",
@@ -1580,16 +1580,16 @@
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Президент Кыргызстана Садыр Жапаров подписал закон, который закрывает иностранцам доступ к суррогатному материнству в стране. Парламент одобрил его 30 декабря. Воспользоваться такой услугой смогут только граждане республики.",
-              "en": "President Sadyr Japarov of Kyrgyzstan has signed a law that closes surrogacy in the country to foreigners. Parliament approved it on 30 December. Only citizens of the republic will be able to use it."
+              "ru": "Президент Кыргызстана Садыр Жапаров подписал закон, который ужесточает правила суррогатного материнства. Парламент одобрил его 30 декабря. В законе закреплено, что воспользоваться такой услугой могут только граждане республики, а иностранцы нет.",
+              "en": "President Sadyr Japarov of Kyrgyzstan has signed a law that tightens the rules on surrogacy. Parliament approved it on 30 December. The law lays down that only citizens of the republic may use it, and foreigners may not."
             }
           },
           {
             "k": "p",
             "d": 0,
             "text": {
-              "ru": "Поводом стала история в Бишкеке. В частном доме обнаружили 22 младенцев. Предполагают, что их родили суррогатные матери. Гражданство детей к 30 декабря установить не смогли.",
-              "en": "The trigger was a case in Bishkek. Twenty-two babies were found in a private house. They are thought to have been born to surrogate mothers. By 30 December their citizenship had not been established."
+              "ru": "Поводом стала история в Бишкеке. В частном доме обнаружили 22 младенцев. Предполагают, что их родили суррогатные матери. Гражданство детей к 30 декабря установить не смогли. По данным NUR.KZ, 29 декабря в городе нашли ещё 10 младенцев, которых тоже могли родить суррогатные матери.",
+              "en": "The trigger was a case in Bishkek. Twenty-two babies were found in a private house. They are thought to have been born to surrogate mothers. By 30 December their citizenship had not been established. NUR.KZ reports that on 29 December another 10 babies, possibly also born to surrogate mothers, were found in the city."
             }
           },
           {
@@ -1678,16 +1678,16 @@
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "Суррогатная мать вынашивает ребёнка для других людей: эмбрион создают в пробирке, и родство у малыша с его родителями, а не с ней. Одни страны такое запрещают, другие разрешают. До сих пор в Кыргызстан за этим могли приезжать и иностранцы.",
-              "en": "A surrogate mother carries a child for other people: the embryo is created in a laboratory, and the baby is related to its parents and not to her. Some countries ban this and others allow it. Until now foreigners could come to Kyrgyzstan for it too."
+              "ru": "Суррогатная мать вынашивает ребёнка для других людей: эмбрион создают в пробирке, и родство у малыша с его родителями, а не с ней. Одни страны такое запрещают, другие разрешают. Спикер парламента Марлен Маматалиев говорит, что запрет в Кыргызстане ввели ещё в 2024 году, но клиники работали в обход закона.",
+              "en": "A surrogate mother carries a child for other people: the embryo is created in a laboratory, and the baby is related to its parents and not to her. Some countries ban this and others allow it. The speaker of parliament, Marlen Mamataliev, says Kyrgyzstan introduced a ban back in 2024, but clinics went on working in breach of the law."
             }
           },
           {
             "k": "p",
             "d": 1,
             "text": {
-              "ru": "В Казахстане похожий запрет ввели раньше, в июле 2026 года. Заказчиками здесь могут быть только граждане страны, которые состоят в браке. Теперь правила по обе стороны границы стали ближе.",
-              "en": "Kazakhstan brought in a similar ban earlier, in July 2026. Here the intended parents must be citizens and married. The rules on the two sides of the border are now closer."
+              "ru": "В Казахстане похожее ограничение ввели в июле 2026 года. Заказчиками здесь могут быть только граждане страны, которые состоят в браке. Теперь правила по обе стороны границы стали ближе.",
+              "en": "Kazakhstan brought in a similar restriction in July 2026. Here the intended parents must be citizens and married. The rules on the two sides of the border are now closer."
             }
           },
           {
@@ -4698,8 +4698,8 @@
             "k": "p",
             "d": 2,
             "text": {
-              "ru": "В затычках с шумодавом те же люди останавливались ниже 75 децибел. Им просто не приходилось перекрикивать поезд. Опыт небольшой, и гарантией для всех его считать рано.",
-              "en": "With noise-cancelling earbuds the same people stopped below 75 decibels. They simply had no need to shout over a train. The experiment is small, so it is too early to treat it as a guarantee for everyone."
+              "ru": "Затычки с шумодавом попробовали только десять человек, и в среднем они останавливались ниже 75 децибел. Им просто не приходилось перекрикивать поезд. Опыт небольшой, и гарантией для всех его считать рано.",
+              "en": "Only ten people tried the noise-cancelling earbuds, and on average they stopped below 75 decibels. They simply had no need to shout over a train. The experiment is small, so it is too early to treat it as a guarantee for everyone."
             }
           },
           {
