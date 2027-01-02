@@ -34,8 +34,8 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Передать данные банк сможет, только если согласятся сам получатель и все взрослые в его семье. О согласии спросят по SMS. На первое сообщение можно не ответить, тогда придёт второе. Если промолчать ещё три рабочих дня, выплату могут остановить.",
-       "en": "A bank may share the data only if the recipient and every adult in the family agree. Consent is requested by text message. If the first goes unanswered, a second arrives. Three more working days of silence, and the payment may be stopped."
+       "ru": "Данные банк передаст только с согласия, его спрашивают по SMS. Если просишь пособие впервые, согласиться нужно сразу, вместе со всеми взрослыми в семье. Тем, кто уже получает выплату и не ответил, придёт второе SMS. Не будет согласия и через три рабочих дня после него, деньги могут приостановить.",
+       "en": "The bank shares data only with consent, requested by text message. If you are applying for the first time, you and every adult in the family must agree at once. Those already receiving a payment who do not reply get a second text. With no consent within three working days of it, the money may be paused."
       }
      },
      {
@@ -2929,8 +2929,8 @@
       "k": "p",
       "d": 2,
       "text": {
-       "ru": "Опасность не прошла. С 2 по 4 января в горах ждут новый циклон и снегопады, предупреждение о лавинах действует в 12 округах. Ещё 13 человек в этих краях погибли раньше, когда сошли другие лавины и оползни.",
-       "en": "The danger is not over. A new storm and more snow are expected in the mountains from 2 to 4 January, and an avalanche warning is in force in 12 districts. Other avalanches and landslides in the region had already killed 13 more people."
+       "ru": "Опасность не прошла. С 2 по 4 января в горах ждут новый циклон и снегопады, предупреждение о лавинах действует в 12 округах. Кроме двух лавин в Гурезе, в регионе были и другие, а ещё оползни. От них погибли 13 человек, в том числе четверо военных.",
+       "en": "The danger is not over. A new storm and more snow are expected in the mountains from 2 to 4 January, and an avalanche warning is in force in 12 districts. Besides the two avalanches in Gurez, there were others in the region, and landslides too. They killed 13 people, including four soldiers."
       }
      },
      {
@@ -5283,12 +5283,12 @@
    "day": "2027-01-02",
    "series": "work",
    "title": {
-    "ru": "Под чужим взглядом мы стараемся больше, но ненамного",
-    "en": "We try harder when watched, but not by much"
+    "ru": "Работаем ли мы лучше под чужим взглядом, учёные спорят до сих пор",
+    "en": "Do we work better when watched? Scientists are still arguing"
    },
    "line": {
-    "ru": "Сто лет назад на заводе под Чикаго решили, что людям помогает внимание. Потом данные перепроверили.",
-    "en": "A century ago a factory near Chicago decided that attention helps people work. Then the data were checked again."
+    "ru": "Знаменитый опыт на заводе под Чикаго перепроверили, и легенда оказалась крепче доказательств.",
+    "en": "A famous experiment near Chicago was checked again, and the legend proved stronger than the evidence."
    },
    "art": "bulb",
    "full": {
@@ -5297,8 +5297,8 @@
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Начальник проходит мимо, и вкладка с диванами сама собой сворачивается, а пальцы стучат по клавишам бодрее. У этого чувства есть имя, хоторнский эффект: если люди знают, что на них смотрят, они ведут себя иначе.",
-       "en": "The boss walks past, the tab with sofas folds itself away and fingers rattle on the keys with more spirit. The feeling has a name, the Hawthorne effect: when people know they are being watched, they behave differently."
+       "ru": "Начальник проходит мимо, и вкладка с диванами сама собой сворачивается, а пальцы стучат по клавишам бодрее. Для этого есть имя, хоторнский эффект: мол, если люди знают, что на них смотрят, они ведут себя иначе. Звучит убедительно, но доказать это оказалось трудно.",
+       "en": "The boss walks past, the tab with sofas folds itself away and fingers rattle on the keys with more spirit. There is a name for it, the Hawthorne effect: the idea that people behave differently when they know they are watched. It sounds convincing, but proving it turned out to be hard."
       }
      },
      {
@@ -5353,8 +5353,8 @@
          "en": "2011: the old records turn up"
         },
         "text": {
-         "ru": "Экономисты пересчитывают опыт со светом. Эффект есть, но слабый.",
-         "en": "Economists recount the lighting experiment. There is an effect, but a weak one."
+         "ru": "Экономисты пересчитывают опыт со светом и видят лишь слабые следы эффекта.",
+         "en": "Economists recount the lighting experiment and see only faint traces of an effect."
         },
         "done": true
        },
@@ -5364,8 +5364,19 @@
          "en": "2014: a wider look"
         },
         "text": {
-         "ru": "Сравнили 19 исследований. Наблюдение на людей влияет, но насколько, сказать трудно.",
-         "en": "Nineteen studies are compared. Being watched matters, but how much is hard to say."
+         "ru": "Сравнили 19 исследований. Участие в опыте на людей влияет, но насколько и когда, сказать нельзя.",
+         "en": "Nineteen studies are compared. Taking part does affect people, but how much and when cannot be said."
+        },
+        "done": true
+       },
+       {
+        "head": {
+         "ru": "2022: строгая проверка",
+         "en": "2022: a strict test"
+        },
+        "text": {
+         "ru": "Обзор медицинских работ: в хорошо поставленных опытах надёжного эффекта нет.",
+         "en": "A review of medical studies: in well-designed ones there is no reliable effect."
         },
         "done": true
        }
@@ -5387,24 +5398,24 @@
       "k": "p",
       "d": 1,
       "text": {
-       "ru": "Мешает и то, что под одним именем прячется всё сразу. Кто-то старается из страха, кто-то от радости, что его заметили, а кто-то просто привык к новому заданию. Отделить одно от другого почти невозможно.",
-       "en": "It does not help that one name covers everything at once. Some try harder out of fear, some from the joy of being noticed, and some have just got used to a new task. Telling one from another is almost impossible."
+       "ru": "В 2022 году учёные собрали исследования из поликлиник. Если сложить всё вместе, люди под наблюдением и правда меняли поведение. Но стоило оставить только хорошо поставленные опыты, и разница перестала быть надёжной. Возможно, дело было не во взгляде, а в том, как эти опыты устроили.",
+       "en": "In 2022 researchers gathered studies from clinics. Taken all together, people under observation did change their behaviour. But once only the well-designed studies were kept, the difference was no longer reliable. Perhaps it was not the watching that mattered but how those studies were set up."
       }
      },
      {
       "k": "p",
       "d": 2,
       "text": {
-       "ru": "К наблюдению ещё и привыкают. В долгих исследованиях эффект постепенно слабеет, а когда смотреть перестают, часто пропадает совсем. Так что начальнику, который решил стоять за спиной весь год, наука большого успеха не обещает.",
-       "en": "People also get used to being watched. In long studies the effect gradually weakens, and when the watching stops it often vanishes. So science promises no great success to a boss who plans to stand behind you all year."
+       "ru": "Даже там, где эффект замечали, в долгих исследованиях он постепенно слабел: к наблюдению привыкают. А когда смотреть переставали, он пропадал полностью или частично. Так что начальнику, который решил стоять за спиной весь год, наука успеха не обещает.",
+       "en": "Even where the effect was seen, it gradually weakened in long studies: people get used to being watched. And when the watching stopped, it vanished wholly or in part. So science promises no success to a boss who plans to stand behind you all year."
       }
      },
      {
       "k": "p",
       "d": 0,
       "text": {
-       "ru": "Зато этим можно пользоваться самому. Если отчёт не пишется дома, возьми ноутбук туда, где сидят другие люди. Они на тебя, скорее всего, и не посмотрят, но пальцы об этом не знают.",
-       "en": "You can use it on yourself, though. If a report refuses to be written at home, take the laptop somewhere other people are sitting. They most likely will not look at you, but your fingers do not know that."
+       "ru": "Поэтому твёрдого ответа пока нет, и рецептом для работы этот эффект назвать нельзя. Если среди людей тебе пишется легче, чем дома, пользуйся этим. А вкладку с диванами можно закрыть и без начальника.",
+       "en": "So there is no firm answer yet, and the effect cannot be called a recipe for work. If you write more easily among people than at home, make use of it. And the tab with sofas can be closed without the boss."
       }
      }
     ],
